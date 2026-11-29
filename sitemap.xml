@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/all-products</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-iris-ohyama</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-panasonic</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/category-drinks</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3797,7 +3797,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-itoen</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4297,7 +4297,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/ranking-tea-drinks</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4307,7 +4307,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/ranking-soda-sports-drinks</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4387,7 +4387,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/ranking-kitchen-appliances</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -19017,7 +19017,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/new-arrivals</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -26539,6 +26539,31 @@
   <url>
     <loc>https://gearnote.net/product-suntory-greendakara-yasashii-kuromamecha-600-24</loc>
     <lastmod>2026-11-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms2</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-itoen-oiocha-premium-teabag-matcha-genmaicha-50</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-panasonic-tumbler-mixer-mx-xp102-k</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-jackery-portable-power-500-new-je-500a</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-pokka-sapporo-furano-hop-tansan-500-24</loc>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

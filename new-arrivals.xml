@@ -6,7 +6,42 @@
   <atom:link href="https://gearnote.net/new-arrivals.xml" rel="self" type="application/rss+xml" />
   <description>GEARNOTEに最近追加した商品の一覧です。仕様は各商品ページで確認できます。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 29 Nov 2026 06:28:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 08:47:24 +0000</lastBuildDate>
+  <item>
+    <title>アイリスオーヤマ 乾電池式LEDセンサーライト 壁付け式 置き式 自動点灯 常時点灯</title>
+    <link>https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms2</guid>
+    <description>アイリスオーヤマの乾電池式LEDセンサーライト「BSL-MS2」です。</description>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>伊藤園 おーいお茶 プレミアムティーバッグ 抹茶入り玄米茶 2.3g ×50袋</title>
+    <link>https://gearnote.net/product-itoen-oiocha-premium-teabag-matcha-genmaicha-50</link>
+    <guid isPermaLink="true">https://gearnote.net/product-itoen-oiocha-premium-teabag-matcha-genmaicha-50</guid>
+    <description>伊藤園の「お～いお茶 プレミアムティーバッグ 抹茶入り玄米茶 50袋」です。</description>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Jackery (ジャクリ) ポータブル電源 500 New 512Wh リン酸鉄 長寿命</title>
+    <link>https://gearnote.net/product-jackery-portable-power-500-new-je-500a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jackery-portable-power-500-new-je-500a</guid>
+    <description>Jackeryのポータブル電源「500 New」です。Jackery公式サイトの製品ページでは、容量は512Wh、重量は5.7kg、定格出力は500W（瞬間最大1000W）。</description>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ミキサー タンブラー スムージー ジュース レシピブック付 ブラック</title>
+    <link>https://gearnote.net/product-panasonic-tumbler-mixer-mx-xp102-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-tumbler-mixer-mx-xp102-k</guid>
+    <description>パナソニックのタンブラーミキサー「MX-XP102」（ブラック）です。</description>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ポッカサッポロ 北海道富良野ホップ炭酸水 500ml×24本 ペットボトル</title>
+    <link>https://gearnote.net/product-pokka-sapporo-furano-hop-tansan-500-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-pokka-sapporo-furano-hop-tansan-500-24</guid>
+    <description>ポッカサッポロの「北海道富良野ホップ炭酸水」500mlペットボトルの24本セットです。</description>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>ブラザー工業 ドキュメントスキャナー MDS-940DW</title>
     <link>https://gearnote.net/product-brother-mds-940dw-mobile-scanner</link>
@@ -321,41 +356,6 @@
     <guid isPermaLink="true">https://gearnote.net/product-zojirushi-hotplate-ea-df10am-ba</guid>
     <description>象印の1枚タイプのワイドなホットプレート（型番EA-DF10AM-BA。</description>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>AGF ちょっと贅沢な珈琲店 レギュラーコーヒー ドリップパック アソート 40袋</title>
-    <link>https://gearnote.net/product-agf-chotto-zeitaku-drip-pack-assort-40</link>
-    <guid isPermaLink="true">https://gearnote.net/product-agf-chotto-zeitaku-drip-pack-assort-40</guid>
-    <description>AGF「ちょっと贅沢な珈琲店」のドリップパックを、全3種類のブレンドで楽しめるアソートです。</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon Echo Dot（エコードット）第6世代 アガベグリーン</title>
-    <link>https://gearnote.net/product-amazon-echo-dot-6-agave-green</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-echo-dot-6-agave-green</guid>
-    <description>Amazonのコンパクトなスマートスピーカー「Echo Dot」の第6世代です。</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エプソン A4ドキュメントスキャナー DS-C420W</title>
-    <link>https://gearnote.net/product-epson-ds-c420w-document-scanner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-epson-ds-c420w-document-scanner</guid>
-    <description>エプソンのA4シートフィード型ドキュメントスキャナーです。メーカーの仕様ページでは、質量は約1.8kg、読み取り速度は200dpiでカラー片面30枚/分・両面60面/分。</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック メンズ シェーバー ラムダッシュ 3枚刃 ES-L381W-N</title>
-    <link>https://gearnote.net/product-panasonic-lamdash-3blade-es-l381w-n</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-lamdash-3blade-es-l381w-n</guid>
-    <description>パナソニック「ラムダッシュ 3枚刃」の全自動洗浄充電器付きモデルです。</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タイガー魔法瓶 電気圧力鍋 TIGER COOKPOT COK-B400WM マットホワイト</title>
-    <link>https://gearnote.net/product-tiger-cookpot-cok-b400wm-4l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tiger-cookpot-cok-b400wm-4l</guid>
-    <description>タイガー魔法瓶の電気圧力鍋「TIGER COOKPOT」の大容量サイズ（4.0Lクラス）。</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
