@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/all-products</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-iris-ohyama</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-panasonic</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/category-drinks</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3797,7 +3797,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-itoen</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4297,7 +4297,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/ranking-tea-drinks</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -19017,7 +19017,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/new-arrivals</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -26575,5 +26575,30 @@
     <loc>https://gearnote.net/product-helinox-cot-one-convertible</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-toshiba-cordless-clothes-steamer-tas-x6-l</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-panasonic-hot-mat-180x70-dc-sn20-t</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-thermos-lunch-bag-5l-rfc-005-bk</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-itoen-oiocha-premium-teabag-matcha-ryokucha-50</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
