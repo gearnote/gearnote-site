@@ -19037,7 +19037,7 @@ const RANKING_POOL = [
   },
   {
     name: "ダイキン 加湿 空気清浄機 MCK556A-W 25畳（旧基準）10年間フィルター交換不要 ストリーマ スリムタワー 2026年モデル",
-    excerpt: "ストリーマとアクティブプラズマイオンのダブル方式を採用した、スリムタワー型の加湿空気清浄機。25畳（旧基準）対応、TAFUフィルターは10年間交換不要をうたう",
+    excerpt: "ストリーマ搭載、スリムタワー型の加湿空気清浄機。ダイキン公式サイトの記載では、適用床面積25畳、加湿量500mL/時、TAFUフィルターは交換の目安10年（条件はメーカーの記載どおり）",
     img: "https://m.media-amazon.com/images/I/61G85IBqnCL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0FLWJL342?tag=hide0122-22",
     page: "product-daikin-humidifying-air-purifier-mck556a-w",
