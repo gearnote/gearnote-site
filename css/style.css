@@ -252,12 +252,12 @@ a { color: inherit; text-decoration: none; }
 .btn-amazon:hover { background: var(--amazon-dark); color: #fff; }
 /* Rakuten (maker-official shop) button: same size as .btn-amazon, placed right under it (2026-12-01) */
 .btn-rakuten {
-  background: #bf0000;
+  background: #9b1c1c; /* calmer red, user chose option A 2026-12-01 (was #bf0000) */
   color: #fff;
-  box-shadow: 0 10px 24px rgba(191, 0, 0, 0.22);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
   width: 100%;
 }
-.btn-rakuten:hover { background: #8f0000; color: #fff; }
+.btn-rakuten:hover { background: #7f1616; color: #fff; }
 .btn-sm { padding: 10px 20px; font-size: 0.85rem; }
 
 /* ---------- Hero ---------- */
