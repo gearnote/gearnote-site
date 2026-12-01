@@ -250,6 +250,14 @@ a { color: inherit; text-decoration: none; }
   width: 100%;
 }
 .btn-amazon:hover { background: var(--amazon-dark); color: #fff; }
+/* Rakuten (maker-official shop) button: same size as .btn-amazon, placed right under it (2026-12-01) */
+.btn-rakuten {
+  background: #bf0000;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(191, 0, 0, 0.22);
+  width: 100%;
+}
+.btn-rakuten:hover { background: #8f0000; color: #fff; }
 .btn-sm { padding: 10px 20px; font-size: 0.85rem; }
 
 /* ---------- Hero ---------- */
