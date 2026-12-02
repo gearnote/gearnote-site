@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/all-products</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2797,7 +2797,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-elecom</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4452,7 +4452,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/ranking-smart-home-devices</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4542,7 +4542,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-tapo</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -19017,7 +19017,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/new-arrivals</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -26473,7 +26473,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-iris-ohyama-battery-sensor-light-lsl-b1sn-400</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -26578,7 +26578,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms1</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -26624,6 +26624,21 @@
   <url>
     <loc>https://gearnote.net/product-agf-chotto-zeitaku-drip-kilimanjaro-100</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-elecom-webcam-ucam-c750fbbk</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-elecom-webcam-ucam-c520fbbk</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-tapo-c230-3k-pan-tilt-camera</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

@@ -6,7 +6,28 @@
   <atom:link href="https://gearnote.net/new-arrivals.xml" rel="self" type="application/rss+xml" />
   <description>GEARNOTEに最近追加した商品の一覧です。仕様は各商品ページで確認できます。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 02 Dec 2026 05:59:15 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 08:40:52 +0000</lastBuildDate>
+  <item>
+    <title>エレコム(ELECOM) WEBカメラ UCAM-C520FBBK 200万画素 HD</title>
+    <link>https://gearnote.net/product-elecom-webcam-ucam-c520fbbk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elecom-webcam-ucam-c520fbbk</guid>
+    <description>エレコムの「高画質HD対応200万画素Webカメラ UCAM-C520FBBK」（ブラック）です。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エレコム WEBカメラ UCAM-C750FBBK マイク内蔵 フルHD 1080p</title>
+    <link>https://gearnote.net/product-elecom-webcam-ucam-c750fbbk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elecom-webcam-ucam-c750fbbk</guid>
+    <description>エレコムの「高精細Full HD対応500万画素Webカメラ UCAM-C750FBBK」（ブラック）です。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>TP-Link 3K 5MP ネットワークWi-Fiカメラ 屋内カメラ ホームカメラ</title>
+    <link>https://gearnote.net/product-tapo-c230-3k-pan-tilt-camera</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tapo-c230-3k-pan-tilt-camera</guid>
+    <description>TP-Linkの屋内用「Tapo C230 パンチルトスマートAI Wi-Fiカメラ」です。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>AGF(エージーエフ) ちょっと贅沢な珈琲店 レギュラーコーヒー ドリップパック</title>
     <link>https://gearnote.net/product-agf-chotto-zeitaku-drip-kilimanjaro-100</link>
@@ -335,27 +356,6 @@
     <guid isPermaLink="true">https://gearnote.net/product-pilot-kirena-highlighter-5color-skiw-1-5c1</guid>
     <description>パイロットの蛍光ペン「KIRE-NA（キレーナ）」のベーシックカラー5色セット（品番SKIW-1-5C1）です。</description>
     <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エプソン A4ドキュメントスキャナー DS-C480W</title>
-    <link>https://gearnote.net/product-epson-ds-c480w-document-scanner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-epson-ds-c480w-document-scanner</guid>
-    <description>エプソンのA4シートフィード型ドキュメントスキャナー「DS-C480W」です。</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール ウェブカメラ HD 720P C270n 小型 自動光補正 国内正規品</title>
-    <link>https://gearnote.net/product-logicool-c270n-hd-webcam</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-c270n-hd-webcam</guid>
-    <description>ロジクールの小型HDウェブカメラ「C270n」です。メーカーの製品ページ（C270 HDウェブカメラ）では、最大解像度は720p/30fps、対角視野は55°。</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック 衣類スチーマー スチーム専用 ホワイト NI-GS200-W</title>
-    <link>https://gearnote.net/product-panasonic-clothes-steamer-ni-gs200-w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-clothes-steamer-ni-gs200-w</guid>
-    <description>パナソニックのスチーム専用の衣類スチーマー「NI-GS200」のホワイト（-W）です。</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
