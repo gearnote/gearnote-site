@@ -6,7 +6,14 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 02 Dec 2026 05:26:38 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 05:58:42 +0000</lastBuildDate>
+  <item>
+    <title>このサイトについて｜GEARNOTE</title>
+    <link>https://gearnote.net/about</link>
+    <guid isPermaLink="true">https://gearnote.net/about</guid>
+    <description>GEARNOTEのサイト概要、運営情報、アフィリエイト表記、プライバシーポリシーについて。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -64,6 +71,20 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>車・バイク用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
@@ -75,6 +96,48 @@
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Charger（140W, 4 Ports）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-charger-140w-4ports</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-charger-140w-4ports</guid>
+    <description>Anker Charger（140W, 4 Ports）USB-C×3・USB-A×1のGaN充電器の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ ぐるポカ パネルヒーター APH-R12B-DTの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-panel-heater-guru-poka-aph-r12b</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-panel-heater-guru-poka-aph-r12b</guid>
+    <description>アイリスオーヤマ ぐるポカ パネルヒーター APH-R12B-DTの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ オイルヒーター ストレート メカ式 IOH-1208KS-Wの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-oil-heater-ioh-1208ks-w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-oil-heater-ioh-1208ks-w</guid>
+    <description>アイリスオーヤマ オイルヒーター ストレート メカ式 IOH-1208KS-Wの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ ホットカーペット 2畳 176×176cm IHC-20-Hの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-hot-carpet-2jo-ihc-20-h</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-hot-carpet-2jo-ihc-20-h</guid>
+    <description>アイリスオーヤマ ホットカーペット 2畳 176×176cm IHC-20-Hの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ 電子レンジ 22L フラットテーブル ヘルツフリーの仕様｜サイズ・重量・電源・定格周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-microwave-22l-imb-fd2204-b</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-microwave-22l-imb-fd2204-b</guid>
+    <description>アイリスオーヤマ 電子レンジ 22L フラットテーブル ヘルツフリー タイパレンジ IMB-FD2204-B ブラックの仕様。サイズ・重量・電源・定格周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ コンパクト洗濯物干し STMX-700 ホワイトの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-compact-laundry-rack-stmx-700</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-compact-laundry-rack-stmx-700</guid>
+    <description>アイリスオーヤマ コンパクト洗濯物干し STMX-700 ホワイトの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -104,13 +167,6 @@
     <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
     <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要、運営情報、アフィリエイト表記、プライバシーポリシーについて。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>全商品一覧｜GEARNOTE</title>
@@ -299,62 +355,6 @@
     <link>https://gearnote.net/brands</link>
     <guid isPermaLink="true">https://gearnote.net/brands</guid>
     <description>イヤホン・オーディオ、生活家電、スマートホーム、美容家電、コスメ・化粧品まで、ジャンル別にブランドから商品を探せます。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>食べ物の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-food</link>
-    <guid isPermaLink="true">https://gearnote.net/category-food</guid>
-    <description>プロテインバー・栄養補助食品、おつまみ・珍味、お菓子・スイーツ、ナッツ・保存食まで、特徴をもとに厳選した食品一覧。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>飲料の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-drinks</link>
-    <guid isPermaLink="true">https://gearnote.net/category-drinks</guid>
-    <description>ミネラルウォーター・お茶・コーヒー・プロテイン飲料など、特徴をもとに厳選した飲料一覧。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゲームの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-games</link>
-    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
-    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple AirPods 5（アクティブノイズキャンセリング搭載）の仕様｜サイズ・重量・防塵（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-airpods-5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-airpods-5</guid>
-    <description>Apple AirPods 5（アクティブノイズキャンセリング搭載）の仕様。サイズ・重量・防塵はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple AirPods 5の特徴を整理。進化したアクティブノイズキャンセリング、ライブ翻訳、H2チップ、IP57防塵防水など、メリット・デメリットをまとめました。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple AirPods Max 2の仕様｜サイズ・質量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-airpods-max-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-airpods-max-2</guid>
-    <description>Apple AirPods Max 2の仕様。サイズ・質量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano Charger（45W, Display）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-charger-45w-display</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-charger-45w-display</guid>
-    <description>Anker Nano Charger（45W, Display, スイングプラグ）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano Charger（70W, 3 Ports）の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-charger-70w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-charger-70w</guid>
-    <description>Anker Nano Charger（70W, 3 Ports）ブラックの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano II 65Wの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-ii-65w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-ii-65w</guid>
-    <description>Anker Nano II 65Wの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
