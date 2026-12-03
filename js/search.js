@@ -46,7 +46,7 @@
 
   function imgUrl(i) {
     if (!i) return "";
-    return /^https?:/.test(i) ? i : "https://m.media-amazon.com/images/I/" + i + "._AC_SX300_.jpg";
+    return /^(https?:|\/)/.test(i) ? i : "https://m.media-amazon.com/images/I/" + i + "._AC_SX300_.jpg";
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
