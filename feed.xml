@@ -6,12 +6,19 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 02 Dec 2026 08:40:21 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 01:52:59 +0000</lastBuildDate>
   <item>
     <title>このサイトについて｜GEARNOTE</title>
     <link>https://gearnote.net/about</link>
     <guid isPermaLink="true">https://gearnote.net/about</guid>
     <description>GEARNOTEのサイト概要、運営情報、アフィリエイト表記、プライバシーポリシーについて。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している全商品をジャンル別に一覧表示。ガジェット・生活家電・美容・食品・ペット用品まで、特徴をもとに厳選したアイテムをまとめて検索できます。</description>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -134,6 +141,27 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>エレコムの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-elecom</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-elecom</guid>
+    <description>エレコムのマウス・キーボード・USBハブなどPC周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマートホームデバイスの比較表（掲載56商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-smart-home-devices</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-smart-home-devices</guid>
+    <description>GEARNOTEに登録しているスマートホームデバイスの56商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>TP-Link Tapo の商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-tapo</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-tapo</guid>
+    <description>TP-Link Tapo（タポ）の特徴、スマートハブ・見守りカメラ・スマートプラグまで揃う手軽に導入できるスマートホームブランドとしての強み、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Anker Charger（140W, 4 Ports）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-anker-charger-140w-4ports</link>
     <guid isPermaLink="true">https://gearnote.net/product-anker-charger-140w-4ports</guid>
@@ -253,6 +281,13 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>新着商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/new-arrivals</link>
+    <guid isPermaLink="true">https://gearnote.net/new-arrivals</guid>
+    <description>GEARNOTEに最近追加した商品を、追加日ごとに新しい順で紹介します。仕様は各商品ページで確認でき、新着商品からも探せます。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Anker USB-C ハブ (6-in-1, イーサネット) LE A8365 ブラックの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-anker-usbc-hub-6in1-ethernet-le-a8365</link>
     <guid isPermaLink="true">https://gearnote.net/product-anker-usbc-hub-6in1-ethernet-le-a8365</guid>
@@ -302,60 +337,25 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>アイリスオーヤマ 乾電池式LED防犯センサーライト LSL-B1SN-400 の仕様｜全光束・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-battery-sensor-light-lsl-b1sn-400</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-battery-sensor-light-lsl-b1sn-400</guid>
+    <description>アイリスオーヤマ 乾電池式LED防犯センサーライト LSL-B1SN-400の仕様。メーカーページでは全光束400lm、質量440g、感知距離約8m、防まつ形IP44と記載があります（確認日 2026-11-26）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ 乾電池式LEDセンサーライト BSL-MS1 の仕様｜全光束・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-battery-sensor-light-bsl-ms1</guid>
+    <description>アイリスオーヤマ 乾電池式LEDセンサーライト BSL-MS1（下方発光タイプ）の仕様。メーカーページでは全光束はON約20lm・AUTO Hi約20lm・AUTO Low約10lm、重量112g（取り付けプレート・乾電池含まず）、屋内専用と記載があります（確認日 2026-11-30）。</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>エレコム WEBカメラ UCAM-C750FBBK の仕様｜質量・撮影画角（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-elecom-webcam-ucam-c750fbbk</link>
     <guid isPermaLink="true">https://gearnote.net/product-elecom-webcam-ucam-c750fbbk</guid>
     <description>エレコム 500万画素 WEBカメラ UCAM-C750FBBK（ブラック）の仕様。メーカーページでは撮影画角は対角66度、質量は約68g（ケーブルを含む）、最大2592×1944ピクセル、内蔵マイク搭載と記載があります（確認日 2026-12-02）。</description>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム WEBカメラ UCAM-C520FBBK の仕様｜質量・撮影画角（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-webcam-ucam-c520fbbk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-webcam-ucam-c520fbbk</guid>
-    <description>エレコム 200万画素 WEBカメラ UCAM-C520FBBK（ブラック）の仕様。メーカーページでは撮影画角は対角68度、質量は約66g（ケーブルを含む）、動画は最大1600×1200ピクセル、内蔵マイク搭載と記載があります（確認日 2026-12-02）。</description>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>TP-Link Tapo C230 の仕様｜視野角・赤外線の到達距離（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-c230-3k-pan-tilt-camera</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-c230-3k-pan-tilt-camera</guid>
-    <description>TP-Link Tapo C230（パンチルトスマートAI Wi-Fiカメラ）の仕様。メーカーページでは視野角は88°（対角）／75°（水平）／41°（垂直）、赤外線（夜間撮影）は850nm IR LEDで最長12m、3K 5MP（2880×1620px）と記載があります（確認日 2026-12-02）。</description>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している全商品をジャンル別に一覧表示。ガジェット・生活家電・美容・食品・ペット用品まで、特徴をもとに厳選したアイテムをまとめて検索できます。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazonデバイスの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-amazon-echo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-amazon-echo</guid>
-    <description>Echo、Fire TV Stick、Kindle、Fireタブレットなど、Amazonデバイスのおすすめ商品をまとめています。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Ankerの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-anker</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-anker</guid>
-    <description>Anker製品の特徴、モバイルバッテリー・充電器・Bluetoothスピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Appleの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-apple</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-apple</guid>
-    <description>Apple製品の特徴、iPhoneユーザーにおすすめする理由、AirPods・iPhone・iPadの選び方をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Boseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-bose</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-bose</guid>
-    <description>Bose製品の特徴、ノイズキャンセリングヘッドホン・イヤホン・スピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
