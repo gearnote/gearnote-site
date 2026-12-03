@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 03 Dec 2026 15:59:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 16:00:15 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -19,6 +19,13 @@
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -110,6 +117,13 @@
     <link>https://gearnote.net/product-jbl-wave-beam-2</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-wave-beam-2</guid>
     <description>JBL WAVE BEAM 2 ワイヤレスイヤホンの仕様。重量・バッテリー・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善 コンパクトオーブントースターの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-compact-toaster-ytcb-c120</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-compact-toaster-ytcb-c120</guid>
+    <description>山善(YAMAZEN) トースター オーブントースター 2枚焼き コンパクト YTCB-C120の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -302,6 +316,20 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>山善 冷蔵庫 46L 右開き 1ドア 小型 静音 省エネ 製氷スペース付きの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-fridge-46l-yfr-51</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-fridge-46l-yfr-51</guid>
+    <description>山善 冷蔵庫 46L 右開き 1ドア 小型 静音 省エネ 製氷スペース付き YFR-51(W) ホワイトの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[山善] 冷風扇 冷風扇風機 冷風機 スリム 左右自動首振り 室温センサー搭載の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-evaporative-cooler-fcr-bwg405</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-evaporative-cooler-fcr-bwg405</guid>
+    <description>[山善] 冷風扇 冷風扇風機 冷風機 スリム 左右自動首振り 室温センサー搭載 風量5段階調節 切タイマー 簡単給水 水タンク着脱式 キャスター付き リモコン付き ホワイト FCR-BWG405(W)の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>タイガー魔法瓶 水筒 1.2L 保冷専用 MTA-H120WHの仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-tiger-sports-bottle-1-2l-mta-h120wh</link>
     <guid isPermaLink="true">https://gearnote.net/product-tiger-sports-bottle-1-2l-mta-h120wh</guid>
@@ -327,34 +355,6 @@
     <link>https://gearnote.net/product-logicool-pebble-keys-2-k380s</link>
     <guid isPermaLink="true">https://gearnote.net/product-logicool-pebble-keys-2-k380s</guid>
     <description>ロジクール PEBBLE KEYS 2 K380sの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ロジクール PEBBLE KEYS 2 K380s（薄型・軽量・Easy-Switch対応・日本語配列）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Logicool G Blue Yeti BM400BKの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-g-blue-yeti-bm400bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-g-blue-yeti-bm400bk</guid>
-    <description>Logicool G Blue Yeti BM400BKの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。Logicool G Blue Yeti BM400BK（USB接続・3カプセル・ミュート機能・2年保証）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール MX ERGO S MXTB2d 静音ワイヤレストラックボール グラファイトの仕様｜寸法・重量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-mx-ergo-s-mxtb2d-trackball-graphite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-mx-ergo-s-mxtb2d-trackball-graphite</guid>
-    <description>ロジクール MX ERGO S MXTB2d 静音ワイヤレストラックボール グラファイトの仕様。寸法・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ロジクール MX ERGO S MXTB2d 静音ワイヤレストラックボール グラファイト（静音クリック・Bluetooth/Logi Bolt・USB-C充電・8ボタン）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール Webカメラ C922n フルHD 1080P ストリーミング用 三脚付きの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-c922n-webcam</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-c922n-webcam</guid>
-    <description>ロジクール Webカメラ C922n フルHD 1080P ストリーミング用 三脚付きの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール ウェブカメラ Brio 100 C660GR グラファイト フルHD 1080Pの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-brio-100-webcam-c660gr</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-brio-100-webcam-c660gr</guid>
-    <description>ロジクール ウェブカメラ Brio 100 C660GR グラファイト フルHD 1080Pの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
