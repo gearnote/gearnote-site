@@ -6,7 +6,14 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 03 Dec 2026 15:34:58 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:59:02 +0000</lastBuildDate>
+  <item>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
@@ -29,10 +36,59 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>JBL GO5の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-jbl-go5</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-go5</guid>
     <description>JBL GO5 Bluetoothスピーカーの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL PartyBox Wireless Micの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-partybox-wireless-mic</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-partybox-wireless-mic</guid>
+    <description>JBL PartyBox Wireless Mic（2本セット）ワイヤレスマイクの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL QUANTUM STREAMの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-quantum-stream</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-quantum-stream</guid>
+    <description>JBL QUANTUM STREAM USBマイクの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL TOUR PRO 3の仕様｜重量・充電時間・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-tour-pro-3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-tour-pro-3</guid>
+    <description>JBL TOUR PRO 3 ワイヤレスイヤホンの仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL TUNE 305Cの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-tune-305c</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-tune-305c</guid>
+    <description>JBL TUNE 305C 有線インイヤーイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,6 +106,13 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>JBL WAVE BEAM 2の仕様｜重量・バッテリー・充電時間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-wave-beam-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-wave-beam-2</guid>
+    <description>JBL WAVE BEAM 2 ワイヤレスイヤホンの仕様。重量・バッテリー・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ファッションの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-fashion</link>
     <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
@@ -64,6 +127,13 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
@@ -71,10 +141,80 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Xiaomi REDMI Buds 8 Liteの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-redmi-buds-8-lite</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-8-lite</guid>
+    <description>Xiaomi シャオミ REDMI Buds 8 Lite ワイヤレスイヤホンの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi Redmi Buds 6 Playの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-redmi-buds-6-play</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-6-play</guid>
+    <description>Xiaomi Redmi Buds 6 Play ワイヤレスイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi REDMI Buds 8 Proの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-redmi-buds-8-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-8-pro</guid>
+    <description>Xiaomi REDMI Buds 8 Pro ワイヤレスイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi ロボット掃除機 S40Cの仕様｜寸法・重量・定格電力・電圧（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-robot-vacuum-s40c</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-robot-vacuum-s40c</guid>
+    <description>Xiaomi シャオミ ロボット掃除機 S40C 5,000Pa強力吸引の仕様。寸法・重量・定格電力・電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi 33W モバイルバッテリー 20000mAhの仕様｜サイズ・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-33w-powerbank-20000</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-33w-powerbank-20000</guid>
+    <description>Xiaomi(シャオミ) 33W Power Bank 20000mAh モバイルバッテリーの仕様。サイズ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi Redmi Pad 2の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-redmi-pad-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-pad-2</guid>
+    <description>シャオミ(Xiaomi) タブレット Redmi Pad 2 4GB+128GBの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi エアフライヤー 6.5L の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-air-fryer-65l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-air-fryer-65l</guid>
+    <description>Xiaomi エアフライヤー 6.5L大容量 家庭用の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi 体組成計 S400の仕様｜サイズ・重量・対応OS（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-body-composition-scale-s400</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-body-composition-scale-s400</guid>
+    <description>シャオミ(Xiaomi) 体組成計 体重計 S400 アプリ対応 25項目測定可能の仕様。サイズ・重量・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi ポータブルフォトプリンター 1Sの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-portable-photo-printer-1s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-portable-photo-printer-1s</guid>
+    <description>Xiaomiポータブルフォトプリンター 1S インクレス印刷の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Logicool G ゲーミングヘッドセット G335の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-logicool-g335-gaming-headset</link>
     <guid isPermaLink="true">https://gearnote.net/product-logicool-g335-gaming-headset</guid>
     <description>Logicool G ゲーミングヘッドセット G335の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Philips バリカン ヘアーカッター 5000シリーズの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-philips-hairclipper-hc5610</link>
+    <guid isPermaLink="true">https://gearnote.net/product-philips-hairclipper-hc5610</guid>
+    <description>フィリップス バリカン ヘアーカッター 5000シリーズ HC5610/60の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -106,6 +246,13 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>タイガー マイコン炊飯器 3合 JBS-A055KMの仕様｜サイズ・質量・定格電圧・周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-rice-cooker-3go-jbsa055km</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-rice-cooker-3go-jbsa055km</guid>
+    <description>タイガー マイコン炊飯器 3合 JBS-A055KMの仕様。サイズ・質量・定格電圧・周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶 炊飯器 3合 一人暮らし 遠赤黒特厚釜 低温調理 パン焼き 冷凍ご飯 早炊き マイコン マットブラック JBS-A055KMの特徴を整理。メリット・デメリットをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>JBL PartyBox Encore 2の特徴・デメリット｜選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-jbl-partybox-encore-2</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-partybox-encore-2</guid>
@@ -127,6 +274,13 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>JBL PARTYBOX ON THE GO 2の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-partybox-on-the-go-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-partybox-on-the-go-2</guid>
+    <description>JBL PARTYBOX ON THE GO 2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>JBL CLIP 5の特徴・デメリット｜選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-jbl-clip-5</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-clip-5</guid>
@@ -134,10 +288,38 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>JBL Pulse 6の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-pulse-6</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-pulse-6</guid>
+    <description>JBL Pulse 6の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>JBL GRIPの特徴・デメリット｜選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-jbl-grip</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-grip</guid>
     <description>JBL GRIPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー魔法瓶 水筒 1.2L 保冷専用 MTA-H120WHの仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-sports-bottle-1-2l-mta-h120wh</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-sports-bottle-1-2l-mta-h120wh</guid>
+    <description>タイガー魔法瓶 水筒 1.2L 保冷専用 MTA-H120WHの仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶(TIGER) 水筒 1.2リットル ワンプッシュ ステンレスボトル ハンドル付き 保冷専用 MTA-H120WHの特徴を整理。大容量ボトルの選び方、メリット・デメリット、注意点をまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー コーヒーメーカー ADF-A060KOの仕様｜サイズ・質量・定格電圧・周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-coffee-maker-hybrid-adf-a060ko</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-coffee-maker-hybrid-adf-a060ko</guid>
+    <description>タイガー コーヒーメーカー ADF-A060KOの仕様。サイズ・質量・定格電圧・周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶のコーヒーメーカーADF-A060KO（ハイブリッドブリュー）の特徴を整理。浸漬式と透過式を組み合わせた抽出方式、容量、仕様、注意点をまとめました。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー スープジャー 400ml MKL-W040WKの仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-soup-jar-400ml-mkl-w040wk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-soup-jar-400ml-mkl-w040wk</guid>
+    <description>タイガー スープジャー 400ml MKL-W040WKの仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶のスープジャー400ml MKL-W040WKの特徴を整理。パッキン一体型のらくらくキャップ、広口設計、食洗機対応など仕様と注意点をまとめました。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -174,188 +356,6 @@
     <guid isPermaLink="true">https://gearnote.net/product-logicool-brio-100-webcam-c660gr</guid>
     <description>ロジクール ウェブカメラ Brio 100 C660GR グラファイト フルHD 1080Pの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL LIVE BUDS4 ワイヤレスイヤホン ブラック JBLLIVEBUDS4BLKの仕様｜重量・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-live-buds-4-black-jbllivebuds4blk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-live-buds-4-black-jbllivebuds4blk</guid>
-    <description>JBL LIVE BUDS4 ワイヤレスイヤホン ブラック JBLLIVEBUDS4BLKの仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL LIVE 780 NC グリーン（JBLLIVE780NCGRN）の仕様｜質量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-live-780nc-green-jbllive780ncgrn</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-live-780nc-green-jbllive780ncgrn</guid>
-    <description>JBL LIVE 780 NC グリーン（JBLLIVE780NCGRN）の仕様。質量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール G PRO X3 SUPERSTRIKE G-PPD-X3-STRK-MB ワイヤレスゲーミングマウスの仕様｜寸法・重量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-g-pro-x3-superstrike-wireless-gaming-mouse-g-ppd-x3-strk-mb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-g-pro-x3-superstrike-wireless-gaming-mouse-g-ppd-x3-strk-mb</guid>
-    <description>ロジクール G PRO X3 SUPERSTRIKE G-PPD-X3-STRK-MB ワイヤレスゲーミングマウスの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール Webカメラ C270nの仕様｜質量・画角（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-c270n-hd-webcam</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-c270n-hd-webcam</guid>
-    <description>ロジクール Webカメラ C270nの仕様。メーカーページでは対角視野55°、重量75g（固定取り付けクリップ同梱）、最大解像度720p/30fpsと記載があります（確認日 2026-11-21）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要、運営情報、アフィリエイト表記、プライバシーポリシーについて。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している全商品をジャンル別に一覧表示。ガジェット・生活家電・美容・食品・ペット用品まで、特徴をもとに厳選したアイテムをまとめて検索できます。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazonデバイスの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-amazon-echo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-amazon-echo</guid>
-    <description>Echo、Fire TV Stick、Kindle、Fireタブレットなど、Amazonデバイスのおすすめ商品をまとめています。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Ankerの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-anker</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-anker</guid>
-    <description>Anker製品の特徴、モバイルバッテリー・充電器・Bluetoothスピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Appleの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-apple</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-apple</guid>
-    <description>Apple製品の特徴、iPhoneユーザーにおすすめする理由、AirPods・iPhone・iPadの選び方をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Boseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-bose</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-bose</guid>
-    <description>Bose製品の特徴、ノイズキャンセリングヘッドホン・イヤホン・スピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Braunの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-braun</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
-    <description>Braun製品の特徴、シェーバー・電動歯ブラシ・脱毛器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-delonghi</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-delonghi</guid>
-    <description>デロンギ製品の特徴、コーヒーマシン・グラインダーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>DHCの商品一覧｜ブランド特集｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-dhc</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-dhc</guid>
-    <description>DHCの特徴、クレンジングオイルやサプリメントの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dysonの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-dyson</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-dyson</guid>
-    <description>Dyson製品の特徴、掃除機・ヘアケア・空気清浄機の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Eufyの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-eufy</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-eufy</guid>
-    <description>Eufy製品の特徴、ロボット掃除機・防犯カメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Googleの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-google</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-google</guid>
-    <description>Google Pixel・Nest・Chromecast・Pixel Buds・充電器など、Googleブランドのおすすめガジェットをまとめて掲載。仕様と選び方の参考に。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アイリスオーヤマの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-iris-ohyama</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-iris-ohyama</guid>
-    <description>アイリスオーヤマ製品の特徴、生活家電・キッチン家電の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBLの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-jbl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
-    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-koizumi</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-koizumi</guid>
-    <description>コイズミの特徴、ヘアケア家電から季節家電まで幅広いラインナップの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KOSEの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kose</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kose</guid>
-    <description>KOSE製品の特徴、スキンケア・ベースメイク・ポイントメイクの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ORBISの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-orbis</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-orbis</guid>
-    <description>ORBIS製品の特徴、洗顔・化粧水・UVケアの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Panasonicの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-panasonic</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
-    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Philipsの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-philips</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-philips</guid>
-    <description>Philips製品の特徴、電動シェーバー・電動歯ブラシの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ReFaの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-refa</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-refa</guid>
-    <description>ReFaの美顔器・ドライヤー・ヘアアイロンの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SHARPの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-sharp</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-sharp</guid>
-    <description>SHARP製品の特徴、空気清浄機・調理家電・ドライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>資生堂の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-shiseido</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-shiseido</guid>
-    <description>SHISEIDO（資生堂）のスキンケア・ベースメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
