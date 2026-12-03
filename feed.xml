@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 03 Dec 2026 19:37:49 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 20:30:49 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -162,6 +162,20 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>カステルバジャック サシャ ショルダーバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-sasha-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-sasha-shoulder-bag</guid>
+    <description>カステルバジャック ショルダーバッグ サシャ 48122の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック ワンショルダーバッグ ニースの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-nice-one-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-nice-one-shoulder-bag</guid>
+    <description>CASTELBAJAC(カステルバジャック) ワンショルダーバッグ ニース 38911の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>象印 水筒 ステンレスマグ 800ml SU-DA80-BMの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-zojirushi-stainless-mug-800ml-suda80bm</link>
     <guid isPermaLink="true">https://gearnote.net/product-zojirushi-stainless-mug-800ml-suda80bm</guid>
@@ -295,6 +309,41 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>COSORI ノンフライヤー 4.7Lの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cosori-air-fryer-47l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-47l</guid>
+    <description>COSORI ノンフライヤー 4.7L 大容量 家庭用エアフライヤーの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>COSORI ノンフライヤー 2L 一人用の仕様｜サイズ・重量・定格電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cosori-air-fryer-mini-2l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-mini-2l</guid>
+    <description>COSORI ノンフライヤー 2L 一人用 ミニエアフライヤーの仕様。サイズ・重量・定格電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>COSORI ノンフライヤー 6L DCモーターの仕様｜寸法・重量・定格電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cosori-air-fryer-6l-dc</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-6l-dc</guid>
+    <description>COSORI コソリ ノンフライヤー 6L大容量 DCモーター CAF-DC601の仕様。寸法・重量・定格電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>COSORI ノンフライヤー 4.7L レッドの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cosori-air-fryer-47l-red</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-47l-red</guid>
+    <description>COSORI コソリ ノンフライヤー 4.7L 大容量 家庭用エアフライヤー レッド CAF-L501-KJPの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>COSORI ノンフライヤー 6L DCモーター ブラックの仕様｜寸法・重量・定格電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cosori-air-fryer-6l-dc-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-6l-dc-black</guid>
+    <description>COSORI コソリ ノンフライヤー 6L大容量 DCモーター CAF-DC601 ブラックの仕様。寸法・重量・定格電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ソニー サウンドバー HT-X8500の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-sony-ht-x8500-soundbar</link>
     <guid isPermaLink="true">https://gearnote.net/product-sony-ht-x8500-soundbar</guid>
@@ -306,55 +355,6 @@
     <link>https://gearnote.net/product-philips-sonicare-kids</link>
     <guid isPermaLink="true">https://gearnote.net/product-philips-sonicare-kids</guid>
     <description>Philips Sonicare for Kids 子供用電動歯ブラシ HX6322/06の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Philips バリカン ヘアーカッター 5000シリーズの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-hairclipper-hc5610</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-hairclipper-hc5610</guid>
-    <description>フィリップス バリカン ヘアーカッター 5000シリーズ HC5610/60の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール ゲーミングキーボード G213rの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-g213-gaming-keyboard</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-g213-gaming-keyboard</guid>
-    <description>Logicool G ゲーミングキーボード G213rの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール G ゲームパッド F310rの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-f310-gamepad</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-f310-gamepad</guid>
-    <description>Logicool G ゲームパッド F310r 有線ゲームコントローラーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール MX ANYWHERE 3Sの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-mx-anywhere-3s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-mx-anywhere-3s</guid>
-    <description>ロジクール MX ANYWHERE 3S MX1800GR コンパクトワイヤレスマウスの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Tapo L510E スマートLED電球の仕様｜サイズ・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-l510e-smart-bulb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-l510e-smart-bulb</guid>
-    <description>TP-Link Tapo L510E スマートLED電球の仕様。サイズ・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー ピータッチキューブ PT-P300BTの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-ptouch-cube-pt-p300bt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-ptouch-cube-pt-p300bt</guid>
-    <description>ブラザー ラベルライター ピータッチキューブ PT-P300BT の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール PEBBLE MOUSE2の仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-pebble-mouse2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-pebble-mouse2</guid>
-    <description>ロジクール PEBBLE MOUSE2の仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ロジクール PEBBLE MOUSE2（薄型・静音ワイヤレスマウス）の特徴を整理。Bluetooth/Logi Bolt対応・Easy-Switch搭載マウスのメリット・デメリット、おすすめな人をまとめました。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
