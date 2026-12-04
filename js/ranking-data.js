@@ -22902,13 +22902,6 @@ const RANKING_POOL = [
     page: "product-agf-blendy-instant-coffee-bag-200g",
   },
   {
-    name: "内堀醸造 純りんご酢 500ml",
-    excerpt: "国産りんご果汁100%使用の純りんご酢。無糖で、アップルワインのもろみから酢酸発酵させる製法の500ml瓶入り。",
-    img: "https://m.media-amazon.com/images/I/51LXIdsYTVL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0042JQSBK?tag=hide0122-22",
-    page: "product-uchibori-pure-apple-vinegar-500ml",
-  },
-  {
     name: "ラロッシュポゼ UVイデア XL プロテクショントーンアップ ローズ+",
     excerpt: "日焼け止めと化粧下地を兼ねるSPF50+・PA++++のトーンアップUV。ローズ系の色味で生ツヤの仕上がりを狙う設計。",
     img: "https://m.media-amazon.com/images/I/61M79lnExyL._AC_SX300_.jpg",
@@ -22984,27 +22977,6 @@ const RANKING_POOL = [
     img: "https://m.media-amazon.com/images/I/61zfUbSkufL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DBK6HXVH?tag=hide0122-22",
     page: "product-kao-melt-moist-conditioning-water-170ml",
-  },
-  {
-    name: "永谷園 あさげ・ひるげ・ゆうげ おみそ汁アソートBOX 30食",
-    excerpt: "「あさげ」「ひるげ」「ゆうげ」3種を詰め合わせた粉末タイプのみそ汁アソート30食。お椀にあけてお湯を注ぐだけの手軽さ。",
-    img: "https://m.media-amazon.com/images/I/61O-gtBJp7L._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B075F7GQMQ?tag=hide0122-22",
-    page: "product-nagatanien-asage-hiruge-yuuge-miso-soup-assort-30",
-  },
-  {
-    name: "内堀醸造 臨醐山黒酢 900ml",
-    excerpt: "国産玄米100%を使った内堀醸造の黒酢。一般的な米黒酢のおよそ2倍の玄米を使用し、水で3〜4倍に希釈して飲むほか料理の隠し味にも使える。",
-    img: "https://m.media-amazon.com/images/I/71VcpmqoezL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B001HYYH4S?tag=hide0122-22",
-    page: "product-uchibori-rinkozan-kurozu-900ml",
-  },
-  {
-    name: "マルちゃん 赤いきつねうどん 東 96g×12個",
-    excerpt: "鰹節と昆布のだしを利かせた東日本向けのつゆ、太めのうどん、大きな味付け油揚げが特徴のロングセラー。96g×12個入り。",
-    img: "https://m.media-amazon.com/images/I/61idxJReepL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0012Z1P0Q?tag=hide0122-22",
-    page: "product-maruchan-akai-kitsune-udon-east-12",
   },
   {
     name: "アイリスオーヤマ ホットカーペット 1畳 IHC-10-H",

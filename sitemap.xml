@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/all-products</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brands</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -167,12 +167,12 @@
   </url>
   <url>
     <loc>https://gearnote.net/category-food</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://gearnote.net/category-drinks</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2592,7 +2592,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-savas</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3742,7 +3742,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-coca-cola</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3797,7 +3797,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-itoen</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3862,7 +3862,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-kirin</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3872,7 +3872,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-asahi</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3917,7 +3917,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-suntory</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -4337,7 +4337,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/ranking-nuts-preserved-food</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -16167,7 +16167,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-glico</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -16311,11 +16311,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gearnote.net/product-uchibori-pure-apple-vinegar-500ml</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://gearnote.net/product-laroche-posay-uvidea-xl-tone-up-rose</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
@@ -16347,12 +16342,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-agf</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://gearnote.net/brand-uchibori</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -16406,21 +16396,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gearnote.net/product-nagatanien-asage-hiruge-yuuge-miso-soup-assort-30</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://gearnote.net/product-uchibori-rinkozan-kurozu-900ml</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://gearnote.net/product-maruchan-akai-kitsune-udon-east-12</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://gearnote.net/product-iris-ohyama-hot-carpet-1jo-ihc-10-h</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
@@ -16437,16 +16412,6 @@
   </url>
   <url>
     <loc>https://gearnote.net/brand-johnsons</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://gearnote.net/brand-nagatanien</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://gearnote.net/brand-maruchan</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
   </url>
@@ -18632,7 +18597,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-mitsukan-shimemade-yuzushio-nabetsuyu-750g</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -18642,7 +18607,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-knorr-cupsoup-8kinds-24</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -18652,7 +18617,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-yamaki-ryoma-nabetsuyu-jidori-shio-700g2</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -19227,7 +19192,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-acecook-soup-harusame-trip-nakkopsae-28g-6</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -19237,7 +19202,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/product-nakaura-yamato-shijimi-soup-wakame-4servings-101-6g</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -22878,7 +22843,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/guide-fruit-juice</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
