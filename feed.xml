@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:51:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:05:48 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -96,6 +96,13 @@
     <link>https://gearnote.net/product-dyson-pencilwash</link>
     <guid isPermaLink="true">https://gearnote.net/product-dyson-pencilwash</guid>
     <description>Dyson PencilWash コードレス水拭き掃除機の仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dyson Purifier Hot+Coolの特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dyson-purifier-hotcool</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dyson-purifier-hotcool</guid>
+    <description>Dyson Purifier Hot+Cool 空気清浄ファンヒーターの特徴を整理。メリット・デメリット、シャープKI-TX75・KI-TS50との比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/product-sakura-crepas-eraser-arch</link>
     <guid isPermaLink="true">https://gearnote.net/product-sakura-crepas-eraser-arch</guid>
     <description>サクラクレパス 消しゴム アーチ 小学生 学習用（5個セット）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Xiaomi REDMI Buds 8 Liteの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-buds-8-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-8-lite</guid>
-    <description>Xiaomi シャオミ REDMI Buds 8 Lite ワイヤレスイヤホンの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
