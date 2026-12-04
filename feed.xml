@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 04:39:47 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 05:09:20 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -218,6 +218,13 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ペティオ 素材そのまま さつまいもの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-petio-sweetpotato-soft-treat-260g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-petio-sweetpotato-soft-treat-260g</guid>
+    <description>ペティオ 素材そのまま さつまいも やわらか角切りタイプ 260gの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>象印 水筒 ステンレスマグ 800ml SU-DA80-BMの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-zojirushi-stainless-mug-800ml-suda80bm</link>
     <guid isPermaLink="true">https://gearnote.net/product-zojirushi-stainless-mug-800ml-suda80bm</guid>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/product-tefal-optispace-saucepan-16cm</link>
     <guid isPermaLink="true">https://gearnote.net/product-tefal-optispace-saucepan-16cm</guid>
     <description>ティファール 片手鍋 16cm オプティスペース IHステンレス マルチポットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>COSORI ノンフライヤー 4.7Lの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cosori-air-fryer-47l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-47l</guid>
-    <description>COSORI ノンフライヤー 4.7L 大容量 家庭用エアフライヤーの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
