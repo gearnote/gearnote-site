@@ -13520,13 +13520,6 @@ const RANKING_POOL = [
     page: "product-arau-baby-laundry-soap-800ml",
   },
   {
-    name: "ジョンソン ベビーオイル 125mL",
-    excerpt: "生まれたその日から使える低刺激設計の全身ベビーオイル。無香料でべたつきにくい使用感の125mLサイズ。",
-    img: "https://m.media-amazon.com/images/I/5144Ac4uKLL._AC_SY450_.jpg",
-    link: "https://www.amazon.co.jp/dp/B000FQNK92?tag=hide0122-22",
-    page: "product-johnson-baby-oil-125ml",
-  },
-  {
     name: "コンビ ベビーレーベル ネイルケアセット",
     excerpt: "赤ちゃんとママ用、6タイプのアタッチメントが付いたネイルケアセット。対象月齢は新生児から。",
     img: "https://m.media-amazon.com/images/I/71XW7YA3MkL._AC_SX425_.jpg",
@@ -22650,13 +22643,6 @@ const RANKING_POOL = [
     page: "product-laroche-posay-uvidea-xl-tone-up-rose",
   },
   {
-    name: "Neutrogena ノルウェーフォーミュラ ボディエマルジョン 超乾燥肌用 450ml",
-    excerpt: "グリセリン配合の超乾燥肌用ボディエマルジョン。無香料・無着色・パラベンフリーで、450mLの大容量ポンプボトル。",
-    img: "https://m.media-amazon.com/images/I/61IrswIviXL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B07XZ9ZRVZ?tag=hide0122-22",
-    page: "product-neutrogena-norwegian-formula-intense-repair-body-450ml",
-  },
-  {
     name: "Anker Soundcore P42i",
     excerpt: "ウルトラノイズキャンセリング3.5とLDACに対応した完全ワイヤレスイヤホン。片耳約4.4gの小型設計でIP55に対応。",
     img: "https://m.media-amazon.com/images/I/61bXdMEoojL._AC_SX300_.jpg",
@@ -22704,13 +22690,6 @@ const RANKING_POOL = [
     img: "https://m.media-amazon.com/images/I/51m1f1LkjYL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0G2SBLS4C?tag=hide0122-22",
     page: "product-owltech-semi-solid-power-bank-10000-oec-lpb10024",
-  },
-  {
-    name: "ジョンソンボディケア バイブラントラディアンス 500ml",
-    excerpt: "ナイアシンアミドとビタミンC誘導体、ベビーオイルを配合したジャスミンとホワイトリリーの香りのボディミルク。500mlの大容量ポンプタイプ。",
-    img: "https://m.media-amazon.com/images/I/610Pr9ElI1L._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0CDGWJC12?tag=hide0122-22",
-    page: "product-johnsons-body-care-vibrant-radiance-500ml",
   },
   {
     name: "melt モイストコンディショニングウォーター 170ml",
@@ -25658,13 +25637,6 @@ const RANKING_POOL = [
     img: "https://m.media-amazon.com/images/I/513q1QZ6BrL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0GL5JRKYF?tag=hide0122-22",
     page: "product-thermos-vacuum-carry-handle-mug-jow-600-smb",
-  },
-  {
-    name: "Neutrogena(ニュートロジーナ) ノルウェーフォーミュラ インテンスリペア ハンドクリーム 超乾燥肌用 無香料 単品 50g",
-    excerpt: "ニュートロジーナ ノルウェーフォーミュラ インテンスリペア ハンドクリーム 超乾燥肌用 無香料 50g。化粧品、保湿成分としてグリセリン配合、無香料・無着色・パラベンフリー、アルコールフリー。",
-    img: "https://m.media-amazon.com/images/I/61Z7+WWNxYL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B01JKV71BA?tag=hide0122-22",
-    page: "product-neutrogena-norwegian-intense-repair-hand-cream-50g",
   },
   {
     name: "メンソレータムリップ メルティクリームリップ 無香料 2.4g 保湿",
