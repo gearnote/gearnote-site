@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 01:53:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 02:25:54 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -131,6 +131,13 @@
     <link>https://gearnote.net/product-jbl-wave-beam-2</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-wave-beam-2</guid>
     <description>JBL WAVE BEAM 2 ワイヤレスイヤホンの仕様。重量・バッテリー・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ReFa ファインバブル ユー＋の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-fine-bubble</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-fine-bubble</guid>
+    <description>ReFa ファインバブル ユー＋の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/product-cosori-air-fryer-6l-dc-black</link>
     <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-6l-dc-black</guid>
     <description>COSORI コソリ ノンフライヤー 6L大容量 DCモーター CAF-DC601 ブラックの仕様。寸法・重量・定格電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム トラックボール 大玉の仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-huge-trackball</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-huge-trackball</guid>
-    <description>エレコム マウス ワイヤレス トラックボール 大玉 8ボタン チルト機能の仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
