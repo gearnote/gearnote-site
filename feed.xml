@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 16:08:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 16:19:50 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -183,10 +183,24 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>アストロボット（ASTRO BOT）-PS5 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-astro-bot-ps5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-astro-bot-ps5</guid>
+    <description>アストロボット（ASTRO BOT）-PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Horizon Forbidden West Complete Edition -PS5 の特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-horizon-forbidden-west-complete-edition-ps5</link>
     <guid isPermaLink="true">https://gearnote.net/product-horizon-forbidden-west-complete-edition-ps5</guid>
     <description>Horizon Forbidden West Complete Edition -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aqara 人感センサー P2の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-aqara-motion-sensor-p2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-aqara-motion-sensor-p2</guid>
+    <description>Aqara 人感センサー P2の特徴を整理。通信方式（Thread・Bluetooth 5.0）や検知範囲、内蔵光センサーなど、メリット・デメリットと向いている人をまとめました。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -218,10 +232,10 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（932商品）｜GEARNOTE</title>
+    <title>楽天市場でも探せる商品一覧（936商品）｜GEARNOTE</title>
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの932件を、ジャンル別にまとめた一覧です。</description>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの936件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -341,20 +355,6 @@
     <link>https://gearnote.net/product-jbl-partybox-wireless-mic</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-partybox-wireless-mic</guid>
     <description>JBL PartyBox Wireless Mic（2本セット）ワイヤレスマイクの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL QUANTUM STREAMの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-quantum-stream</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-quantum-stream</guid>
-    <description>JBL QUANTUM STREAM USBマイクの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL TOUR PRO 3の仕様｜重量・充電時間・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-tour-pro-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-tour-pro-3</guid>
-    <description>JBL TOUR PRO 3 ワイヤレスイヤホンの仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
