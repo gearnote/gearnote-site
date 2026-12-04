@@ -6,7 +6,56 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 17:20:44 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 17:32:16 +0000</lastBuildDate>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している全商品をジャンル別に一覧表示。ガジェット・生活家電・美容・食品・ペット用品まで、特徴をもとに厳選したアイテムをまとめて検索できます。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>DHCの商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-dhc</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-dhc</guid>
+    <description>DHCの特徴、クレンジングオイルやサプリメントの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KOSEの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kose</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kose</guid>
+    <description>KOSE製品の特徴、スキンケア・ベースメイク・ポイントメイクの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ORBISの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-orbis</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-orbis</guid>
+    <description>ORBIS製品の特徴、洗顔・化粧水・UVケアの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>資生堂の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-shiseido</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-shiseido</guid>
+    <description>SHISEIDO（資生堂）のスキンケア・ベースメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SK-IIの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-skii</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-skii</guid>
+    <description>SK-IIの化粧水・美容液の特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載14商品の仕様を一覧で確認できます。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>すべてのブランド｜GEARNOTE</title>
+    <link>https://gearnote.net/brands</link>
+    <guid isPermaLink="true">https://gearnote.net/brands</guid>
+    <description>イヤホン・オーディオ、生活家電、スマートホーム、美容家電、コスメ・化粧品まで、ジャンル別にブランドから商品を探せます。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -40,6 +89,20 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>食べ物の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-food</link>
+    <guid isPermaLink="true">https://gearnote.net/category-food</guid>
+    <description>プロテインバー・栄養補助食品、おつまみ・珍味、お菓子・スイーツ、ナッツ・保存食まで、特徴をもとに厳選した食品一覧。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>飲料の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-drinks</link>
+    <guid isPermaLink="true">https://gearnote.net/category-drinks</guid>
+    <description>ミネラルウォーター・お茶・コーヒー・プロテイン飲料など、特徴をもとに厳選した飲料一覧。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -92,6 +155,13 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ペット用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-pets</link>
+    <guid isPermaLink="true">https://gearnote.net/category-pets</guid>
+    <description>キャットフード・ドッグフード・トイレ用品・デンタルケアなど、特徴をもとに厳選したペット用品一覧。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
@@ -127,10 +197,24 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>歯磨き粉の比較表（掲載17商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-toothpaste</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-toothpaste</guid>
+    <description>GEARNOTEに登録している歯磨き粉の17商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ザバス ソイプロテイン100 ミルクティー風味 の特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-savas-soy-protein</link>
     <guid isPermaLink="true">https://gearnote.net/product-savas-soy-protein</guid>
     <description>ザバス(SAVAS) ソイプロテイン100 ミルクティー風味 900gの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ザバスの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-savas</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-savas</guid>
+    <description>ザバス(SAVAS)製品の特徴、目的別のプロテインの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -148,10 +232,52 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>CANMAKE（キャンメイク）の商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-canmake</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-canmake</guid>
+    <description>CANMAKE（キャンメイク）の特徴、コスメの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヒロインメイクの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-heroine-make</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-heroine-make</guid>
+    <description>ヒロインメイクのマスカラ・アイライナーの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HEAVY ROTATION（ヘビーローテーション）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-heavyrotation</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-heavyrotation</guid>
+    <description>HEAVY ROTATION（ヘビーローテーション）のアイブロウ・マスカラの特徴、高機能な理由、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>KATE ザ アイカラーの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-kate-the-eyecolor</link>
     <guid isPermaLink="true">https://gearnote.net/product-kate-the-eyecolor</guid>
     <description>KATE（ケイト）ザ アイカラー M111 ダークローズの仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kate</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
+    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>MAQuillAGE（マキアージュ）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-maquillage</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-maquillage</guid>
+    <description>マキアージュのベースメイク・ポイントメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>INTEGRATE（インテグレート）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-integrate</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-integrate</guid>
+    <description>インテグレートのアイメイク・ベースメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -169,6 +295,34 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>CEZANNE（セザンヌ）の商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-cezanne</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-cezanne</guid>
+    <description>CEZANNE（セザンヌ）の特徴、コスメの実力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>rom&amp;nd（ロムアンド）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-romand</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-romand</guid>
+    <description>rom&amp;nd（ロムアンド）製品の特徴、リップ・アイメイクの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ロート製薬の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-rohto</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-rohto</guid>
+    <description>ロート製薬（肌ラボ・メラノCC・メンソレータム）の特徴、ドクターズコスメまで幅広いブランド展開の魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>花王の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kao</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kao</guid>
+    <description>花王製品の特徴、日焼け止め・洗剤・ベビー用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ファンケル 洗顔パウダーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-fancl-face-wash-powder</link>
     <guid isPermaLink="true">https://gearnote.net/product-fancl-face-wash-powder</guid>
@@ -176,186 +330,32 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa エールブラシの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-aile-brush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-aile-brush</guid>
-    <description>ReFa AILE BRUSH（エールブラシ）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ファンケル（FANCL）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-fancl</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-fancl</guid>
+    <description>ファンケル（FANCL）製品の特徴、無添加スキンケア・サプリメントの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Nature Remo E2の仕様｜サイズ・重さ・対応OS（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-natureremo-e2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-natureremo-e2</guid>
-    <description>Nature Remo E2 スマホHEMSの仕様。サイズ・重さ・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>VT COSMETICSの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-vt-cosmetics</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-vt-cosmetics</guid>
+    <description>VT COSMETICSのCICA（シカ）ケアシリーズの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tapo T310 スマート温湿度計の仕様｜サイズ・電池・ワイヤレス（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-t310-thermo-hygrometer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-t310-thermo-hygrometer</guid>
-    <description>TP-Link Tapo T310 スマート温湿度計の仕様。サイズ・電池・ワイヤレスはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>コカ・コーラの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-coca-cola</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-coca-cola</guid>
+    <description>コカ・コーラ製品の特徴、お茶・炭酸・スポーツドリンクの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アストロボット（ASTRO BOT）-PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-astro-bot-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-astro-bot-ps5</guid>
-    <description>アストロボット（ASTRO BOT）-PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>伊藤園の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-itoen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-itoen</guid>
+    <description>伊藤園製品の特徴、お茶の種類・効能別の選び方、こんな人におすすめする理由をまとめて紹介。掲載16商品の仕様を一覧で確認できます。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Horizon Forbidden West Complete Edition -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-horizon-forbidden-west-complete-edition-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-horizon-forbidden-west-complete-edition-ps5</guid>
-    <description>Horizon Forbidden West Complete Edition -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Aqara 人感センサー P2の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aqara-motion-sensor-p2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aqara-motion-sensor-p2</guid>
-    <description>Aqara 人感センサー P2の特徴を整理。通信方式（Thread・Bluetooth 5.0）や検知範囲、内蔵光センサーなど、メリット・デメリットと向いている人をまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon eero 6+の仕様｜サイズ・保証・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-eero-6-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-eero-6-plus</guid>
-    <description>Amazon eero 6+の仕様。サイズ・保証・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Amazon eero 6+（メッシュWi-Fiルーター）の特徴を整理。AX3000・最大1Gbps・スマートホームハブ対応など、メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>亀田製菓 ソフトサラダ 20枚×12袋の仕様｜内容量・原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kameda-soft-salada-20-12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kameda-soft-salada-20-12</guid>
-    <description>亀田製菓 ソフトサラダ 20枚×12袋の仕様。内容量・原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロッテ コアラのマーチ チョコの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lotte-koala-march-chocolate-48g-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lotte-koala-march-chocolate-48g-10</guid>
-    <description>ロッテ コアラのマーチ（チョコ）48g×10個の原材料・アレルゲン表示・特徴を整理。他のビスケット菓子との違いの見方もまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Tribit XSound Goの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tribit-xsound-go</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tribit-xsound-go</guid>
-    <description>Tribit XSound Go Bluetoothスピーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KURE(呉工業) Stoner レザークリーナー 473mlの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kure-stoner-leather-cleaner-1735</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kure-stoner-leather-cleaner-1735</guid>
-    <description>KURE(呉工業) Stoner レザークリーナー 473mlの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。KURE Stoner レザークリーナー 1735の特徴を整理。石油系溶剤不使用でラノリンとミンクオイルを配合した、車の本革シートや内装用クリーナー・コンディショナー(473ml)の使い方と注意点をまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドラゴンズドグマ 2：ダークアリズン -Switch2の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-capcom-dragons-dogma-2-dark-arisen-switch2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-capcom-dragons-dogma-2-dark-arisen-switch2</guid>
-    <description>カプコン「ドラゴンズドグマ 2：ダークアリズン -Switch2」の特徴を整理。拡張コンテンツの内容、対応機種、注意点をまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LuLuLun ハイドラEXマスクの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lululun-hydra-ex-mask</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lululun-hydra-ex-mask</guid>
-    <description>LuLuLun（ルルルン）ハイドラEXマスク 28枚入りの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>楽天市場でも探せる商品一覧（939商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの939件を、ジャンル別にまとめた一覧です。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>リゲッタ R-アール- AR-169 サイドゴアショートブーツ の仕様｜サイズ表・素材（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-regetta-r-ar169-sidegore-short-boots</link>
-    <guid isPermaLink="true">https://gearnote.net/product-regetta-r-ar169-sidegore-short-boots</guid>
-    <description>リゲッタ公式ショップ限定の「R-アール-」AR-169 サイドゴアショートブーツの仕様。公式ショップの商品ページでは、ヒール3.5cm、素材は合成皮革・ゴム／合成底（ポリウレタン）、日本製と記載があります（確認日 2026-12-05）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） NA2036 Daki ダキ リングディテールウォレット（二つ折り） の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-na2036-daki-ring-detail-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-na2036-daki-ring-detail-wallet</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）NA2036「Daki リングディテールウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット10枚分、素材は合成皮革、採寸はタテ8.5・ヨコ13・マチ3と記載があります（確認日 2026-12-05）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラウン シルクエキスパート Pro5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-braun-silk-expert-pro5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-braun-silk-expert-pro5</guid>
-    <description>ブラウン 光美容器 シルクエキスパート Pro5 PL5387の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>クリーンデンタルの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-clean-dental-total-care-toothpaste-100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-clean-dental-total-care-toothpaste-100</guid>
-    <description>クリーンデンタル トータルケア 歯磨き粉の特徴を整理。メリット・デメリット、システマEX W・Ora2との比較、向き不向きをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ コーヒーグラインダー KG200JN の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-delonghi-kg200jn</link>
-    <guid isPermaLink="true">https://gearnote.net/product-delonghi-kg200jn</guid>
-    <description>デロンギ コーヒーグラインダー KG200JN カッター式の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>DHC Q10美容液シャンプーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dhc-q10-shampoo</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dhc-q10-shampoo</guid>
-    <description>DHC Q10美容液 シャンプー EX 詰め替え用の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dyson PencilVacの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dyson-pencilvac</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dyson-pencilvac</guid>
-    <description>Dyson PencilVac Fluffyconesの特徴を整理。メリット・デメリット、シャープ EC-FR9・Dyson V12 Detectとの比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dyson PencilWash 水拭き掃除機の仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dyson-pencilwash</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dyson-pencilwash</guid>
-    <description>Dyson PencilWash コードレス水拭き掃除機の仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dyson Purifier Hot+Coolの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dyson-purifier-hotcool</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dyson-purifier-hotcool</guid>
-    <description>Dyson Purifier Hot+Cool 空気清浄ファンヒーターの特徴を整理。メリット・デメリット、シャープKI-TX75・KI-TS50との比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Eufy Robot Vacuum Auto-Empty C10の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-eufy-robot-vacuum-c10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-eufy-robot-vacuum-c10</guid>
-    <description>Eufy Robot Vacuum Auto-Empty C10の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Eufy X10 Pro Omniの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-eufy-x10-pro-omni</link>
-    <guid isPermaLink="true">https://gearnote.net/product-eufy-x10-pro-omni</guid>
-    <description>Anker Eufy（ユーフィ）X10 Pro Omni ロボット掃除機の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Eufy Robot Vacuum Omni C28の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-eufy-omni-c28</link>
-    <guid isPermaLink="true">https://gearnote.net/product-eufy-omni-c28</guid>
-    <description>Anker Eufy(ユーフィ) Robot Vacuum Omni C28の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
