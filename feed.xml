@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 10:05:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:33:57 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
@@ -218,6 +218,20 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>SK-II フェイシャル トリートメント エッセンスの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-skii-facial-treatment-essence</link>
+    <guid isPermaLink="true">https://gearnote.net/product-skii-facial-treatment-essence</guid>
+    <description>SK-II フェイシャル トリートメント エッセンス 230mLの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SK-II フェイシャル トリートメント クリア ローションの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-skii-clear-lotion</link>
+    <guid isPermaLink="true">https://gearnote.net/product-skii-clear-lotion</guid>
+    <description>SK-II フェイシャル トリートメント クリア ローション 160mLの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ソニー SRS-ULT10の仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-sony-srs-ult10</link>
     <guid isPermaLink="true">https://gearnote.net/product-sony-srs-ult10</guid>
@@ -341,20 +355,6 @@
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キッチン用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-kitchen</link>
-    <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
-    <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。</description>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サクラクレパス 消しゴム アーチ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sakura-crepas-eraser-arch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sakura-crepas-eraser-arch</guid>
-    <description>サクラクレパス 消しゴム アーチ 小学生 学習用（5個セット）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
