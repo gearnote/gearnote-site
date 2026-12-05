@@ -41,15 +41,49 @@
   <div class="wrap">
     <a href="/" class="logo">GEAR<span class="dot">NOTE</span></a>
     <div class="nav-group">
-    <nav class="main-nav">
+    <nav class="main-nav" data-nav="2">
       <a href="/">ホーム</a>
-      <a href="/#ranking">ジャンル別</a>
-      <a href="/#picks">新着商品</a>
-      <a href="/#brands">ブランド</a>
-      <a href="all-products">商品検索</a>
-      <a href="favorites">♥ お気に入り<span id="nav-fav-count" class="nav-fav-count"></span></a>
+      <div class="nav-item has-sub">
+        <a href="all-products" class="nav-top">ジャンル別</a>
+        <div class="nav-sub"><div class="nav-sub-in">
+          <a href="category-home">生活家電</a>
+          <a href="category-smart">ガジェット・スマホ・PC</a>
+          <a href="new-arrivals">新着商品</a>
+        </div></div>
+      </div>
+      <div class="nav-item has-sub">
+        <a href="guides" class="nav-top">ガイド</a>
+        <div class="nav-sub"><div class="nav-sub-in">
+          <a href="words">スペック用語集</a>
+          <a href="quiz">診断クイズ</a>
+        </div></div>
+      </div>
+      <div class="nav-item has-sub">
+        <a href="compare-index" class="nav-top">違いを比較する</a>
+        <div class="nav-sub"><div class="nav-sub-in">
+          <a href="diff-index">違いを調べる</a>
+        </div></div>
+      </div>
+      <div class="nav-item has-sub">
+        <span class="nav-top nav-label" tabindex="0">悩みから選ぶ</span>
+        <div class="nav-sub"><div class="nav-sub-in">
+          <a href="guide-c-winter-dry-air">冬の乾燥・加湿</a>
+          <a href="guide-c-cold-feet">足元の寒さ対策</a>
+          <a href="guide-c-window-condensation">窓の結露</a>
+        </div></div>
+      </div>
+      <div class="nav-item has-sub">
+        <a href="data" class="nav-top">データ</a>
+        <div class="nav-sub"><div class="nav-sub-in">
+          <a href="tools">計算ツール</a>
+        </div></div>
+      </div>
+      <a href="brands">ブランド</a>
+      <a href="search">商品検索</a>
+      <a href="favorites" rel="nofollow">♥ お気に入り<span id="nav-fav-count" class="nav-fav-count"></span></a>
       <a href="about">このサイトについて</a>
     </nav>
+    <a href="search" class="nav-search-icon" aria-label="商品検索" title="商品検索">🔍</a>
     <button class="theme-toggle" id="theme-toggle" aria-label="表示モード切替" title="ライト/ダーク切替">🌙</button>
     <button class="nav-toggle" aria-label="メニュー">☰</button>
     </div>
@@ -325,7 +359,7 @@
           <li><a href="/">ホーム</a></li>
           <li><a href="/#ranking">ジャンル別</a></li>
           <li><a href="/#picks">新着商品</a></li>
-          <li><a href="/#brands">ブランド</a></li><li data-hub-links><a href="diff-index">違いを調べる</a></li><li><a href="words">スペック用語集</a></li><li><a href="tools">計算ツール</a></li>
+          <li><a href="/#brands">ブランド</a></li><li data-hub-links><a href="diff-index">違いを調べる</a></li><li><a href="words">スペック用語集</a></li><li><a href="tools">計算ツール</a></li><li data-nav-footer><a href="data">データ一覧</a></li><li><a href="data-cite">データの引用・使い方</a></li>
         </ul>
       </div>
       <div>

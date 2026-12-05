@@ -15,6 +15,13 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,411商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
     <link>https://gearnote.net/apple-guide</link>
     <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/data-power-bank</link>
     <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
     <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
-    <link>https://gearnote.net/data-spec-disclosure</link>
-    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
-    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
