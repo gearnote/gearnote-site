@@ -146,10 +146,10 @@ microSD・SDカード,https://gearnote.net/data-microsd,最大書き込み速度
 ポータブルスピーカー,https://gearnote.net/data-portable-speaker,質量（本体）,質量,g,32,28,4,87.5,集計対象
 ポータブルスピーカー,https://gearnote.net/data-portable-speaker,スピーカー最大出力,その他の性能・機能,W,32,2,30,6.2,集計対象
 ポータブルスピーカー,https://gearnote.net/data-portable-speaker,バッテリー容量（Wh表記）,容量,Wh,32,7,25,21.9,集計対象
-モバイルバッテリー,https://gearnote.net/data-power-bank,容量（メーカー表記）,容量,mAh,28,26,2,92.9,集計対象
-モバイルバッテリー,https://gearnote.net/data-power-bank,USB-Cの最大出力（1ポート使用時）,その他の性能・機能,W,28,20,8,71.4,集計対象
-モバイルバッテリー,https://gearnote.net/data-power-bank,複数の出力を同時に使うときの合計最大出力,その他の性能・機能,W,28,15,13,53.6,適用できる商品が限られるため集計から除外
-モバイルバッテリー,https://gearnote.net/data-power-bank,重量,質量,g,28,21,7,75.0,集計対象
+モバイルバッテリー,https://gearnote.net/data-power-bank,容量（メーカー表記）,容量,mAh,27,25,2,92.6,集計対象
+モバイルバッテリー,https://gearnote.net/data-power-bank,USB-Cの最大出力（1ポート使用時）,その他の性能・機能,W,27,19,8,70.4,集計対象
+モバイルバッテリー,https://gearnote.net/data-power-bank,複数の出力を同時に使うときの合計最大出力,その他の性能・機能,W,27,14,13,51.9,適用できる商品が限られるため集計から除外
+モバイルバッテリー,https://gearnote.net/data-power-bank,重量,質量,g,27,20,7,74.1,集計対象
 電源タップ・延長コード,https://gearnote.net/data-power-strip,AC差込口の数,その他の性能・機能,口,13,9,4,69.2,集計対象
 電源タップ・延長コード,https://gearnote.net/data-power-strip,電源コードの長さ,その他の性能・機能,m,13,10,3,76.9,集計対象
 電源タップ・延長コード,https://gearnote.net/data-power-strip,コンセント全体の定格（合計）,その他の性能・機能,W,13,9,4,69.2,集計対象

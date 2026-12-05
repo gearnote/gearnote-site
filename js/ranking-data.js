@@ -22363,13 +22363,6 @@ const RANKING_POOL = [
     page: "product-anker-soundcore-liberty-5",
   },
   {
-    name: "オウルテック 準固体電池モバイルバッテリー 10000mAh",
-    excerpt: "ゲル状の電解質を使った準固体電池を採用した10000mAhのモバイルバッテリー。PD30W出力、1%単位のデジタル残量表示、2台同時充電に対応。",
-    img: "https://m.media-amazon.com/images/I/51m1f1LkjYL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0G2SBLS4C?tag=hide0122-22",
-    page: "product-owltech-semi-solid-power-bank-10000-oec-lpb10024",
-  },
-  {
     name: "melt モイストコンディショニングウォーター 170ml",
     excerpt: "花王のmeltが展開する髪の化粧水タイプのヘアウォーター。ドライヤー前に使うエッセンスパック処方で、ゼラニウム＆ミュゲの香り。",
     img: "https://m.media-amazon.com/images/I/61zfUbSkufL._AC_SX300_.jpg",
