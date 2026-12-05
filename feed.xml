@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要、運営情報、アフィリエイト表記、プライバシーポリシーについて。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
@@ -22,10 +15,24 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Aulumuの商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-aulumu</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-aulumu</guid>
+    <description>Aulumu(オルム)の特徴、iPhoneケースやMagSafeアクセサリーの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,6 +57,13 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,6 +85,13 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -78,45 +99,136 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>データ一覧｜GEARNOTE掲載商品の仕様を1枚の表にまとめたデータ集｜GEARNOTE</title>
-    <link>https://gearnote.net/data</link>
-    <guid isPermaLink="true">https://gearnote.net/data</guid>
-    <description>GEARNOTEに掲載している商品の仕様表の数字を、ジャンルごとに1枚の表にまとめたデータ集です。集計（件数・最小・中央値・最大）、集計方法、CSV、引用の書き方つき。</description>
+    <title>Anker Nano Power Bank MagGo Slim 5000mAhとMagGo Plus 10000mAhの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-anker-nano-maggo-slim-5000-vs-plus-10000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-anker-nano-maggo-slim-5000-vs-plus-10000</guid>
+    <description>Anker Nano Power Bank MagGo Slim 5000mAhとMagGo Plus 10000mAhの違いを、容量・厚み・USB-C出力・ワイヤレス充電の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヒーター・ストーブの仕様一覧｜比較表【2026年12月】消費電力・暖房出力・暖房の目安畳数で並べる（掲載55台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-heater</link>
-    <guid isPermaLink="true">https://gearnote.net/data-heater</guid>
-    <description>ヒーター・ストーブを消費電力（W）・最大の暖房出力（kW）・暖房の目安の畳数（木造・コンクリート）の数字で見比べられる比較表です。GEARNOTEに掲載している55台（電気式37台／石油式18台）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき（数字の時点：2026年11月24日）。</description>
+    <title>Anker Power Bank 10000mAhと25000mAhの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-anker-power-bank-10000-vs-25000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-anker-power-bank-10000-vs-25000</guid>
+    <description>Anker Power Bank 10000mAh（22.5W）と25000mAh（巻取り式ケーブル内蔵）の違いを、容量・最大出力・ポート数・重量で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>加湿器の仕様一覧｜比較表【2026年12月】加湿量・適用畳数・消費電力で並べる（掲載33台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-humidifier</link>
-    <guid isPermaLink="true">https://gearnote.net/data-humidifier</guid>
-    <description>加湿器を加湿量（mL/h）・適用床面積の目安（畳）・消費電力（W）の数字で見比べられる比較表です。GEARNOTEに掲載している加湿器（超音波式・気化式／スチーム式・ハイブリッド式・スチームファン式）33台の、水タンク容量（L）と質量（kg）もあわせて1枚にまとめました。集計方法・CSV・引用の書き方つき（数字の時点：2026年11月21日）。</description>
+    <title>サーキュレーターと扇風機の違い｜風の届け方・適用畳数・DCモーターの読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-circulator-vs-fan</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-circulator-vs-fan</guid>
+    <description>サーキュレーターと扇風機の違いを、メーカー公式の資料で整理しました。風の届け方、適用畳数の書き方、ACモーターとDCモーター、消費電力の読み方を、GEARNOTEに掲載した31台の仕様の集計つきで説明します。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気毛布の電気代は1か月いくら？定格Wと強・中・弱の電力量から見る目安（掲載20枚）｜GEARNOTE</title>
-    <link>https://gearnote.net/power-electric-blanket</link>
-    <guid isPermaLink="true">https://gearnote.net/power-electric-blanket</guid>
-    <description>電気毛布の電気代は1か月いくら？家電公取協の目安単価31円/kWhで、1日8時間・30日の電気代を定格Wと「強で1時間○Wh」の2通りで試算しました（商品の値段ではありません）。HI・MID・LOWの電力量の違いも、GEARNOTE掲載20枚のメーカー公開情報で計算しています。</description>
+    <title>除湿機の方式の違い｜コンプレッサー式・デシカント式・ハイブリッド式と除湿能力の条件｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-dehumidifier-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-dehumidifier-types</guid>
+    <description>除湿機のコンプレッサー式・デシカント式・ハイブリッド式の違いを、メーカー公式と日本電機工業会の資料で整理しました。除湿能力の「27℃・60％」の条件、GEARNOTE掲載12台の方式別の消費電力・タンク・質量つき。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気ヒーター・ストーブの電気代は1か月いくら？消費電力（W）の読み方と目安（掲載55台）｜GEARNOTE</title>
-    <link>https://gearnote.net/power-heater</link>
-    <guid isPermaLink="true">https://gearnote.net/power-heater</guid>
-    <description>電気ヒーター・ストーブの電気代は1か月いくら？家電公取協の目安単価31円/kWhで、種類別と強弱の段階別に1日4時間・8時間の電気代を試算しました（商品の値段ではありません）。段階ごとのW、50Hz・60Hz、石油ファンヒーターの点火時のWも、GEARNOTE掲載55台のメーカー公開情報で数えました。</description>
+    <title>電気毛布の掛け・敷き・掛敷兼用の違い｜表示のルールとサイズ・表面温度の書き方、ひざ掛けとの違い（掲載20枚）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-electric-blanket-kake-vs-shiki</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-electric-blanket-kake-vs-shiki</guid>
+    <description>電気毛布の掛毛布・敷毛布・掛敷兼用毛布の違いを、消費者庁の表示ルールとメーカーの仕様で整理しました。サイズ、表面温度の測り方、ひざ掛けとの違い、NITEの使い方の注意を、掲載20枚の集計つきでまとめています。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>加湿器の電気代は1か月いくら？消費電力（W）の読み方と方式別の目安（掲載33台）｜GEARNOTE</title>
-    <link>https://gearnote.net/power-humidifier</link>
-    <guid isPermaLink="true">https://gearnote.net/power-humidifier</guid>
-    <description>加湿器の電気代は1か月いくら？家電公取協の目安単価31円/kWhで、方式別に1日8時間・30日の電気代を試算しました（商品の値段ではありません）。スチーム式の立ち上げ時と加湿時など、消費電力（W）の書き方もGEARNOTE掲載33台のメーカー公開情報で数えました。</description>
+    <title>電気毛布とホットカーペットの違い｜消費電力（W・Wh）と表面温度の測り方（掲載26台の数字つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-electric-blanket-vs-hot-carpet</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-electric-blanket-vs-hot-carpet</guid>
+    <description>電気毛布とホットカーペットの違いを、山善の取扱説明書とパナソニックの仕様表で確かめて整理しました。使う場所、就寝中の注意、消費電力（W）と1時間の消費電力量（Wh）、表面温度の測り方の違いを、掲載26台の数字で並べています。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>暖房器具の種類の違い｜石油ファンヒーター・セラミック・オイルヒーター・電気毛布・こたつの数字の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-heater-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-heater-types</guid>
+    <description>石油ファンヒーター・セラミックファンヒーター・オイルヒーター・パネルヒーター・電気毛布・ホットカーペット・こたつの違いを、消費電力・1時間のWh・目安畳数・質量の書き方から整理しました。掲載製品の集計とNITEの注意喚起つきです。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>加湿器の方式の違い｜超音波式・気化式・スチーム式・ハイブリッド式の仕組みと消費電力｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-humidifier-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-humidifier-types</guid>
+    <description>加湿器の超音波式・気化式・スチーム式・ハイブリッド式の仕組みの違いを、日本電機工業会の資料で確かめて整理しました。ハイブリッド式の組み合わせの違い、適用床面積の目安表、GEARNOTE掲載33台の方式別の消費電力の集計つきです。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>加湿器と空気清浄機の違い｜加湿空気清浄機の「2つの畳数」の読み方（掲載60台の数字つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-humidifier-vs-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-humidifier-vs-air-purifier</guid>
+    <description>加湿器と空気清浄機、加湿空気清浄機の違いを、日本電機工業会（JEMA）とシャープの公式情報で確かめて整理しました。JEM1426とJEM1467の畳数の違い、加湿しながら運転すると清浄の畳数が変わる点を、掲載60台の数字で確かめられます。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>インクジェットとレーザープリンターの違い｜印刷方式・消耗品・ppmとipmの読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-inkjet-vs-laser</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-inkjet-vs-laser</guid>
+    <description>インクジェットとレーザープリンターの違いを、メーカーの技術解説とカタログで整理しました。印刷方式、消耗品、印刷速度のipm・ppm（最速）・枚/分の違いを、掲載14台の仕様の書き方つきで説明します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気ケトルと電気ポット（電気まほうびん）の違い｜沸かす・保温・消費電力と年間消費電力量の書き方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-kettle-vs-pot</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-kettle-vs-pot</guid>
+    <description>電気ケトルと電気ポット（電気まほうびん）の違いを、消費者庁の定義・家電公取協の品目・メーカー仕様の書き方から整理しました。ケトルは1回の湯沸かし、ポットは1日の電力量（kWh）で書かれることを、掲載19台の数字で確かめています。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ポータブル電源とモバイルバッテリーの違い｜Wh・AC出力・質量・飛行機の扱い（掲載8台＋27台の数字つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-power-station-vs-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-power-station-vs-power-bank</guid>
+    <description>ポータブル電源とモバイルバッテリーの違いを、容量の単位（WhとmAh）、AC出力の有無、質量、飛行機の扱いで整理しました。国土交通省の案内と、GEARNOTE掲載のポータブル電源8台・モバイルバッテリー27台の数字を並べています。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>防災グッズ特集｜水・食料・トイレ・明かり・電源・家族別の備えを整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-bosai-goods-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-bosai-goods-2026</guid>
+    <description>防災の備えを用途別にまとめた特集。水・食料の備蓄、トイレ・衛生、明かり、乾電池・モバイルバッテリー・ポータブル電源、持ち出し品、乳幼児・介護・ペットの備え、車まわりの備えまで、選び方の考え方と安全上の注意つきで紹介します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄機の選び方｜適用畳数・フィルター・加湿機能で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-air-purifier</guid>
+    <description>空気清浄機の適用畳数や清浄時間、HEPAなどのフィルター方式、加湿機能付きの違い、運転音とお手入れの見方を、部屋や使い方別の考え方とあわせて解説します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>除湿機・衣類乾燥除湿機の選び方｜方式・除湿能力・タンク容量で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-dehumidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-dehumidifier</guid>
+    <description>コンプレッサー式・デシカント式・ハイブリッド式の除湿機の違いと、定格除湿能力・適用畳数・タンク容量・運転音・連続排水など、衣類乾燥除湿機のスペック表の見方を、部屋干しや結露対策などの使う場面別に解説します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気毛布・ホットカーペットの選び方｜サイズ・温度調節・洗濯で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-electric-blanket</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-electric-blanket</guid>
+    <description>電気毛布（掛け・敷き・兼用）とホットカーペット、こたつの違い、サイズ・温度調節・タイマー・洗濯可否といった仕様表の見方と、低温やけどなど安全に使うための注意点を解説します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>暖房器具の選び方｜方式・畳数・消費電力で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-heater</guid>
+    <description>セラミックファンヒーター・オイルヒーター・電気毛布・ホットカーペットなど電気式暖房器具の方式別の特徴、消費電力や適用畳数の見方、使うときの安全面を解説します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>加湿器の選び方｜方式・畳数・タンク容量で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-humidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-humidifier</guid>
+    <description>加湿器の4つの方式（超音波式・加熱式・気化式・ハイブリッド式）の違いと、適用畳数・加湿量・タンク容量・運転音などスペック表の見方を、置き場所別の考え方とあわせて解説します。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの選び方ガイド｜容量・出力W・機内持ち込みの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-power-bank</guid>
+    <description>モバイルバッテリーの容量（mAh・Wh）、出力W・USB PD、ケーブル一体型・マグネット式・半固体電池の違い、機内持ち込みの考え方を、仕様表の見方とあわせて解説します。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -162,6 +274,13 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Anker Power Bank（10000mAh）の仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-power-bank-10000mah</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-10000mah</guid>
+    <description>Anker Power Bank（10000mAh, 22.5W）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Anker Power Bankの仕様｜重量・容量・保証（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-anker-power-bank-20000mah-87w-builtin-usbc-cable</link>
     <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-20000mah-87w-builtin-usbc-cable</guid>
@@ -183,6 +302,13 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Anker Zolo Power Bankの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-zolo-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-zolo-power-bank</guid>
+    <description>Anker Zolo Power Bank（10K, 30W, ケーブル一体型）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>APEGG 登山用カラビナ 6個セット S字型 の特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-apegg-carabiner-6set</link>
     <guid isPermaLink="true">https://gearnote.net/product-apegg-carabiner-6set</guid>
@@ -194,6 +320,13 @@
     <link>https://gearnote.net/product-april-paperone-copy-paper-a4</link>
     <guid isPermaLink="true">https://gearnote.net/product-april-paperone-copy-paper-a4</guid>
     <description>エイプリル(April) PaperOne コピー用紙 A4 500枚の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aulumu M10 MagSafeモバイルバッテリーの仕様｜容量・ワイヤレス（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-aulumu-m10-magsafe-powerbank</link>
+    <guid isPermaLink="true">https://gearnote.net/product-aulumu-m10-magsafe-powerbank</guid>
+    <description>Aulumu M10 MagSafe モバイルバッテリー 10000mAhの仕様。容量・ワイヤレスはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -222,139 +355,6 @@
     <link>https://gearnote.net/product-bridgestone-every-lock-wire-60cm</link>
     <guid isPermaLink="true">https://gearnote.net/product-bridgestone-every-lock-wire-60cm</guid>
     <description>ブリヂストン(BRIDGESTONE) エブリロック 自転車 鍵 ワイヤーロック 盗難防止の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キャットアイ(CAT EYE) 真鍮製ベル 自転車用 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cateye-brass-bell</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cateye-brass-bell</guid>
-    <description>キャットアイ 真鍮製ベルの特徴を整理。重量・取付径・素材などの仕様、メリット・デメリットをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CIO Apple Watch充電器 SMARTCOBY DUALの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cio-applewatch-charger-smartcoby-dual</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cio-applewatch-charger-smartcoby-dual</guid>
-    <description>CIO Apple Watch充電器 モバイルバッテリー 2in1 SMARTCOBY DUALの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CIO SMARTCOBY Pro PLUGⅡの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cio-smartcoby-plug2-outlet-powerbank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cio-smartcoby-plug2-outlet-powerbank</guid>
-    <description>CIO SMARTCOBY Pro PLUGⅡ モバイルバッテリー コンセント一体型の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>COSORI 電動コーヒーミル の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cosori-electric-coffee-grinder</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cosori-electric-coffee-grinder</guid>
-    <description>COSORI コーヒーミル 電動ミルの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ホロライブオフィシャルカードゲーム スタートデッキ 白 轟はじめの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cover-hololive-ocg-startdeck-hajime-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cover-hololive-ocg-startdeck-hajime-white</guid>
-    <description>ホロライブオフィシャルカードゲーム スタートデッキ 白 轟はじめの特徴を整理。固定71枚の構成（推しホロメン1枚・メインデッキ50枚・エールデッキ20枚）をまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>DEERC ヘリコプター ラジコン 室内向け 高度維持機能付きの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-deerc-rc-helicopter</link>
-    <guid isPermaLink="true">https://gearnote.net/product-deerc-rc-helicopter</guid>
-    <description>DEERCラジコンヘリコプター(対象年齢)の特徴を整理。高度維持機能や飛行時間、技適認証の有無をまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ ダブルウォールグラス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-delonghi-double-wall-glass</link>
-    <guid isPermaLink="true">https://gearnote.net/product-delonghi-double-wall-glass</guid>
-    <description>デロンギ ダブルウォールグラス DWG2S-190（2個セット）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デオトイレ 本体セット ハーフカバー シルキーホワイト 猫用トイレ本体 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-deotoilet-body-set-halfcover</link>
-    <guid isPermaLink="true">https://gearnote.net/product-deotoilet-body-set-halfcover</guid>
-    <description>デオトイレ 本体セット ハーフカバー シルキーホワイト 猫用トイレ本体の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドコモ純正 準固体モバイルバッテリー01M（10000mAh・最大45W）の仕様｜サイズ・重量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-docomo-semi-solid-mobile-battery-01m-10000mah-45w-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-docomo-semi-solid-mobile-battery-01m-10000mah-45w-white</guid>
-    <description>ドコモ純正 準固体モバイルバッテリー01M（10000mAh・最大45W）の仕様。サイズ・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-23）。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドウシシャ すっきり収納 フリーラック ブラウン 4段 木目×スチール の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-doshisha-free-rack-ss45-4br</link>
-    <guid isPermaLink="true">https://gearnote.net/product-doshisha-free-rack-ss45-4br</guid>
-    <description>ドウシシャ すっきり収納 フリーラック ブラウン 4段 木目×スチール 幅43.5 × 奥行30 × 高さ105.5cm SS45-4BR オープンシェルフ 北欧風デザイン 省スペース収納棚 リビング・キッチン・玄関に最適 組み立て簡単の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドウシシャ ルミナス互換 スリムスチールラック 4段 幅60 奥行30 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-doshisha-slim-steel-rack-4tier-w60-m1260304bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-doshisha-slim-steel-rack-4tier-w60-m1260304bk</guid>
-    <description>ドウシシャ ルミナス互換 スリムスチールラック 4段 幅60 奥行30 高さ121cm ブラック 全体耐荷重260kg M1260304BK ポール径19mmの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム AC充電器一体型モバイルバッテリー EC-C57LMN（5000mAh・最大67W）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-ac-integrated-mobile-battery-ec-c57lmn-5000mah-67w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-ac-integrated-mobile-battery-ec-c57lmn-5000mah-67w</guid>
-    <description>エレコム AC充電器一体型モバイルバッテリー EC-C57LMN（5000mAh・最大67W）の仕様。寸法・重量・電池定格容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-23）。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム モバイルバッテリー 乾電池式 単3電池×4本付属 Type-A×1の仕様｜寸法・重量・定格出力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-battery-powered-mobile-battery-de-kd01bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-battery-powered-mobile-battery-de-kd01bk</guid>
-    <description>エレコム モバイルバッテリー 乾電池式 単3電池×4本付属 Type-A×1の仕様。寸法・重量・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。エレコム 乾電池式モバイルバッテリー DE-KD01BK 単3電池×4本付属の特徴を整理。停電・災害時のスマホ充電に使える乾電池式の特徴、選び方、注意点をまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム モバイルバッテリー 10000mAhの仕様｜寸法・重量・定格出力電流（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-mobile-battery-10000mah</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-mobile-battery-10000mah</guid>
-    <description>エレコム モバイルバッテリー 10000mAh EC-C03BKの仕様。寸法・重量・定格出力電流はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Elgato Key Light Neoの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elgato-key-light-neo</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elgato-key-light-neo</guid>
-    <description>Elgato Key Light Neoの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Elgato Key Light Neo（ビデオ通話・配信向けLEDライト）の特徴を整理。モニターマウント付きでちらつきを抑えたライトのメリット・デメリット、おすすめな人をまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ELITE(エリート) FLY TEX ボトル 750ml サイクルボトル の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elite-fly-tex-bottle-750ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elite-fly-tex-bottle-750ml</guid>
-    <description>ELITE FLY TEX ボトル 750mlの特徴を整理。容量・重量・サイズなどの仕様、メリット・デメリットをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Forthemis 自転車パンク修理キット 全31点セット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-forthemis-puncture-repair-kit-31pc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-forthemis-puncture-repair-kit-31pc</guid>
-    <description>Forthemis パンク修理キットの特徴を整理。セット内容・使い方、メリット・デメリットをまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Franklin ラバーフォーム MLBフォームバット&amp;ボールセットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-franklin-foam-bat-ball-set-blue</link>
-    <guid isPermaLink="true">https://gearnote.net/product-franklin-foam-bat-ball-set-blue</guid>
-    <description>Franklin ラバーフォーム MLBフォームバット&amp;ボールセットの特徴を整理。ソフトなフォーム素材、ボール直径約10cmの仕様をまとめました。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>fwee フェザーライクデュアルハイライターブラシの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fwee-dual-highlighter-brush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fwee-dual-highlighter-brush</guid>
-    <description>フィー(fwee) フェザーライクデュアルハイライターブラシの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>

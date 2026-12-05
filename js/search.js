@@ -46,7 +46,10 @@
 
   function imgUrl(i) {
     if (!i) return "";
-    return /^(https?:|\/)/.test(i) ? i : "https://m.media-amazon.com/images/I/" + i + "._AC_SX300_.jpg";
+    // thumbnails are shown at ~40px: ask Amazon's CDN for a 120px-long-side version (2026-12-06; URL parameter only, same as tools/ensure_img_size.py)
+    if (!/^(https?:|\/)/.test(i)) return "https://m.media-amazon.com/images/I/" + i + "._AC_SL120_.jpg";
+    var m = /^(https:\/\/m\.media-amazon\.com\/images\/I\/[^\/]+?)\._(?:AC_)?S[XYL]\d+_\.jpg$/.exec(i);
+    return m ? m[1] + "._AC_SL120_.jpg" : i;
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 

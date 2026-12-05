@@ -276,56 +276,7 @@ document.addEventListener("DOMContentLoaded", () => {
   injectFavButtons(document);
   updateFavCount();
 
-  const pdGrid = document.querySelector(".pd-grid");
-  const breadcrumbLinks = document.querySelectorAll(".breadcrumb a");
-  if (pdGrid && breadcrumbLinks.length >= 2) {
-    const categoryHref = breadcrumbLinks[1].getAttribute("href");
-    const currentFile = location.pathname.split("/").pop();
-    const loadRelated = () => fetch(categoryHref)
-      .then((res) => res.text())
-      .then((html) => {
-        const doc = new DOMParser().parseFromString(html, "text/html");
-        const items = Array.from(doc.querySelectorAll(".cat-product-item")).filter((el) => {
-          const href = el.getAttribute("href") || "";
-          return href && !href.includes(currentFile);
-        });
-        for (let i = items.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [items[i], items[j]] = [items[j], items[i]];
-        }
-        const picked = items.slice(0, 4);
-        if (!picked.length) return;
-
-        const section = document.createElement("div");
-        section.className = "related-products";
-        const title = document.createElement("p");
-        title.className = "related-products-title";
-        title.textContent = "こんな商品も見られています";
-        const row = document.createElement("div");
-        row.className = "cat-product-row";
-        picked.forEach((item) => row.appendChild(item.cloneNode(true)));
-        section.appendChild(title);
-        section.appendChild(row);
-        pdGrid.parentElement.appendChild(section);
-        injectFavButtons(row);
-      })
-      .catch(() => {});
-    // 2026-12-06: the category page is large; fetch it only when the reader nears the bottom of the product page.
-    if ("IntersectionObserver" in window) {
-      const sentinel = document.createElement("div");
-      sentinel.setAttribute("aria-hidden", "true");
-      pdGrid.parentElement.appendChild(sentinel);
-      const io = new IntersectionObserver((entries) => {
-        if (entries.some((e) => e.isIntersecting)) {
-          io.disconnect();
-          loadRelated();
-        }
-      }, { rootMargin: "800px 0px" });
-      io.observe(sentinel);
-    } else {
-      loadRelated();
-    }
-  }
+  // 2026-12-06: the related-products block is static HTML now (tools/ensure_related_static.py); the runtime category fetch (loadRelated) was removed.
 
   const favoritesListEl = document.getElementById("favorites-list");
   function renderFavorites() {
