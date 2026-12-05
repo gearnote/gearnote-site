@@ -1894,6 +1894,7 @@ th.dtt-desc::after { content: " ▼"; opacity: 1; }
   .main-nav .nav-sub a { width: auto; min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 999px; font-size: 0.86rem; }
   .main-nav .nav-sub a::after { display: none; }
   .main-nav .nav-sub a.active { color: #fff; border-color: var(--brand-light); }
+  .main-nav .nav-top::after { display: none; }   /* the 1px active underline (bottom:-6px) landed on the chip row in the hamburger panel */
 }
 
 /* OPTIONAL polish for the static related block (tools/ensure_related_static.py). NOT applied: css/style.css is owned by another group.
