@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const buildCtaHtml = (item) => {
       const detailHref = item.page || null;
       return detailHref
-        ? `<a href="${detailHref}" class="btn btn-amazon btn-sm">くわしく見る</a>`
+        ? `<a href="${detailHref}" class="btn btn-ghost btn-sm">くわしく見る</a>`
         : `<a href="${item.link}" class="btn btn-amazon btn-sm" target="_blank" rel="nofollow sponsored noopener">Amazonで最新価格を見る</a>`;
     };
 

@@ -617,6 +617,8 @@ a { color: inherit; text-decoration: none; }
   padding: 12px 48px 12px 12px;
   box-shadow: var(--shadow);
   transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  content-visibility: auto; /* 2026-12-06: skip rendering off-screen rows of the 800-5,600 item lists */
+  contain-intrinsic-size: auto 68px;
 }
 .cat-product-item:hover {
   transform: translateY(-3px);
