@@ -19,6 +19,35 @@ document.addEventListener("DOMContentLoaded", () => {
       bottomWrap.appendChild(pdCta.cloneNode(true));
       pdDeep.insertAdjacentElement("afterend", bottomWrap);
     }
+
+    // 2026-12-06: sticky purchase bar (UX review: the 2nd button sat ~15,000px down). Shown only while the top buttons are
+    // out of view and the bottom buttons are not yet in view. Clones the same links (Rakuten's <a> is cloned untouched).
+    const amzBtn = pdCta.querySelector("a.btn-amazon");
+    const rkWrap = pdCta.querySelector(".rk-wrap");
+    if ((amzBtn || rkWrap) && "IntersectionObserver" in window) {
+      const bar = document.createElement("div");
+      bar.className = "pd-sticky-cta";
+      bar.setAttribute("aria-label", "購入リンク");
+      if (amzBtn) {
+        const a = amzBtn.cloneNode(true);
+        a.classList.add("btn-sm");
+        a.textContent = "Amazonで最新価格を見る";
+        bar.appendChild(a);
+      }
+      if (rkWrap) {
+        const w = rkWrap.cloneNode(true);
+        w.classList.add("rk-sticky");
+        const link = w.querySelector("a");
+        if (link) link.textContent = "楽天市場で見る";
+        bar.appendChild(w);
+      }
+      document.body.appendChild(bar);
+      let topOut = false, bottomIn = false;
+      const upd = () => bar.classList.toggle("show", topOut && !bottomIn);
+      new IntersectionObserver((es) => { topOut = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; upd(); }).observe(pdCta);
+      const bottomWrapEl = document.querySelector(".pd-cta-bottom-wrap");
+      if (bottomWrapEl) new IntersectionObserver((es) => { bottomIn = es[0].isIntersecting; upd(); }).observe(bottomWrapEl);
+    }
   }
 
   document.querySelectorAll(".back-link").forEach((link) => {

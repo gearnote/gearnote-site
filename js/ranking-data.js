@@ -27753,20 +27753,6 @@ const RANKING_POOL = [
     page: "product-koizumi-flat-electric-warmer-kha-06262",
   },
   {
-    name: "ユアサプライムス こたつテーブル MAS-600H(WN) 60×60cm 正方形 リビングこたつ UV塗装 家具調コタツ 300W YUASA",
-    excerpt: "ユアサプライムス こたつテーブル MAS-600H(WN)（ウォールナット）。正方形（60×60cm）、約幅60×奥行60×高さ39cm、約10kg、300W石英管ヒーターと記載。",
-    img: "https://m.media-amazon.com/images/I/611mhl7jt1L._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0HMC7QXC6?tag=hide0122-22",
-    page: "product-yuasa-primus-kotatsu-table-60x60-mas-600h-wn",
-  },
-  {
-    name: "ユアサプライムス こたつテーブル MAS-860H(WN) 80×60cm 長方形 リビングこたつ UV塗装 家具調コタツ 300W YUASA",
-    excerpt: "ユアサプライムス こたつテーブル MAS-860H(WN)（ウォールナット）。長方形（80×60cm）、約幅80×奥行60×高さ39cm、約12.7kg、300W石英管ヒーターと記載。",
-    img: "https://m.media-amazon.com/images/I/61-iRgvl+RL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0HMBYR23T?tag=hide0122-22",
-    page: "product-yuasa-primus-kotatsu-table-80x60-mas-860h-wn",
-  },
-  {
     name: "【Amazon.co.jp限定】 Shark シャーク 空気の状態が「見える」 空気清浄機 HP062JGYNC BreatheClear 7畳 小型 HEPAフィルター ペット 花粉 卓上 HP062JGY グレー",
     excerpt: "Shark BreatheClear 空気清浄機 HP062JGYNC（グレー・Amazon限定）。7畳、HEPAフィルター、空気質・温度・湿度の表示、約2.6kgと記載。",
     img: "https://m.media-amazon.com/images/I/61YZCwkCVjL._AC_SX300_.jpg",
