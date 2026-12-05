@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 05 Dec 2026 04:49:46 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 05:04:47 +0000</lastBuildDate>
   <item>
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
@@ -15,10 +15,38 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>デロンギの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-delonghi</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-delonghi</guid>
+    <description>デロンギ製品の特徴、コーヒーマシン・グラインダーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>DHCの商品一覧｜ブランド特集｜GEARNOTE</title>
     <link>https://gearnote.net/brand-dhc</link>
     <guid isPermaLink="true">https://gearnote.net/brand-dhc</guid>
     <description>DHCの特徴、クレンジングオイルやサプリメントの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dysonの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-dyson</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-dyson</guid>
+    <description>Dyson製品の特徴、掃除機・ヘアケア・空気清浄機の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Eufyの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-eufy</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-eufy</guid>
+    <description>Eufy製品の特徴、ロボット掃除機・防犯カメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-iris-ohyama</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-iris-ohyama</guid>
+    <description>アイリスオーヤマ製品の特徴、生活家電・キッチン家電の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -33,6 +61,20 @@
     <link>https://gearnote.net/brand-orbis</link>
     <guid isPermaLink="true">https://gearnote.net/brand-orbis</guid>
     <description>ORBIS製品の特徴、洗顔・化粧水・UVケアの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Panasonicの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
+    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SHARPの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-sharp</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-sharp</guid>
+    <description>SHARP製品の特徴、空気清浄機・調理家電・ドライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -239,6 +281,27 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ティファールの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-tfal</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-tfal</guid>
+    <description>ティファール製品の特徴、フライパン・電気ケトル・圧力鍋の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>マキタの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-makita</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-makita</guid>
+    <description>マキタ製品の特徴、充電式工具・掃除機・アウトドア用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>COSORIの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-cosori</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-cosori</guid>
+    <description>COSORI製品の特徴、ノンフライヤーの容量別の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ザバス ソイプロテイン100 ミルクティー風味 の特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-savas-soy-protein</link>
     <guid isPermaLink="true">https://gearnote.net/product-savas-soy-protein</guid>
@@ -260,6 +323,27 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Belkinの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-belkin</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-belkin</guid>
+    <description>Belkin製品の特徴、充電器・MagSafeアクセサリー・iPhoneケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CIOの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-cio</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-cio</guid>
+    <description>CIO製品の特徴、充電器・モバイルバッテリー・ケーブルの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>UGREENの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-ugreen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-ugreen</guid>
+    <description>UGREEN製品の特徴、充電器・モバイルバッテリー・USB-Cハブの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Ring 防犯ドアホン プロ の特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-ring-doorbell-pro</link>
     <guid isPermaLink="true">https://gearnote.net/product-ring-doorbell-pro</guid>
@@ -271,90 +355,6 @@
     <link>https://gearnote.net/product-canmake-metalook-mascara</link>
     <guid isPermaLink="true">https://gearnote.net/product-canmake-metalook-mascara</guid>
     <description>キャンメイク メタルックマスカラ 01 ブラックの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CANMAKE（キャンメイク）の商品一覧｜ブランド特集｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-canmake</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-canmake</guid>
-    <description>CANMAKE（キャンメイク）の特徴、コスメの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヒロインメイクの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-heroine-make</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-heroine-make</guid>
-    <description>ヒロインメイクのマスカラ・アイライナーの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HEAVY ROTATION（ヘビーローテーション）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-heavyrotation</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-heavyrotation</guid>
-    <description>HEAVY ROTATION（ヘビーローテーション）のアイブロウ・マスカラの特徴、高機能な理由、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE ザ アイカラーの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kate-the-eyecolor</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kate-the-eyecolor</guid>
-    <description>KATE（ケイト）ザ アイカラー M111 ダークローズの仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>MAQuillAGE（マキアージュ）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-maquillage</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-maquillage</guid>
-    <description>マキアージュのベースメイク・ポイントメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>INTEGRATE（インテグレート）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-integrate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-integrate</guid>
-    <description>インテグレートのアイメイク・ベースメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セザンヌ 皮脂テカリ防止下地の仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cezanne-sebum-shine-primer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cezanne-sebum-shine-primer</guid>
-    <description>CEZANNE（セザンヌ）皮脂テカリ防止下地 ライトブルーの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セザンヌ ウォータリーティントリップ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cezanne-watery-tint-lip</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cezanne-watery-tint-lip</guid>
-    <description>CEZANNE（セザンヌ）ウォータリーティントリップ 01 ナチュラルピンクの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CEZANNE（セザンヌ）の商品一覧｜ブランド特集｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-cezanne</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-cezanne</guid>
-    <description>CEZANNE（セザンヌ）の特徴、コスメの実力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>rom&amp;nd（ロムアンド）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-romand</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-romand</guid>
-    <description>rom&amp;nd（ロムアンド）製品の特徴、リップ・アイメイクの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロート製薬の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-rohto</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-rohto</guid>
-    <description>ロート製薬（肌ラボ・メラノCC・メンソレータム）の特徴、ドクターズコスメまで幅広いブランド展開の魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
