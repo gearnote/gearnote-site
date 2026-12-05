@@ -6,7 +6,7 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 05 Dec 2026 04:13:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 04:34:40 +0000</lastBuildDate>
   <item>
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
@@ -127,6 +127,13 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ゲームの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-games</link>
+    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
+    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>デロンギ マグニフィカスタート ECAM22062Bの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-delonghi-magnifica-start-ecam22062b</link>
     <guid isPermaLink="true">https://gearnote.net/product-delonghi-magnifica-start-ecam22062b</guid>
@@ -173,6 +180,13 @@
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
     <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>本・文房具の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-books</link>
+    <guid isPermaLink="true">https://gearnote.net/category-books</guid>
+    <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -341,20 +355,6 @@
     <link>https://gearnote.net/brand-kao</link>
     <guid isPermaLink="true">https://gearnote.net/brand-kao</guid>
     <description>花王製品の特徴、日焼け止め・洗剤・ベビー用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファンケル 洗顔パウダーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-face-wash-powder</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-face-wash-powder</guid>
-    <description>FANCL（ファンケル）洗顔パウダー 50g×1本の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファンケル（FANCL）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-fancl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-fancl</guid>
-    <description>ファンケル（FANCL）製品の特徴、無添加スキンケア・サプリメントの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
