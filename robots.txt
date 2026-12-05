@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gearnote.net/sitemap.xml
+Sitemap: https://gearnote.net/sitemap-core.xml
