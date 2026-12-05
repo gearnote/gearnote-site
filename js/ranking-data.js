@@ -22685,13 +22685,6 @@ const RANKING_POOL = [
     page: "product-lion-soflan-premium-deodorant-aroma-soap-2100",
   },
   {
-    name: "KINTO ウォーターボトル 500ml スモーク",
-    excerpt: "傷がつきにくく割れにくい樹脂素材の軽量ウォーターボトル。1回転で開閉できる蓋とハンドル付きで、食洗機対応。容量500ml。",
-    img: "https://m.media-amazon.com/images/I/312wRLEk4OL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B08HV788P9?tag=hide0122-22",
-    page: "product-kinto-water-bottle-500ml-smoke-20133",
-  },
-  {
     name: "キングジム クリアファイル",
     excerpt: "0.2mm厚のしっかりしたクリアファイル100枚セット。",
     img: "https://m.media-amazon.com/images/I/51Vh++pFgeL._AC_SX300_.jpg",
@@ -25973,13 +25966,6 @@ const RANKING_POOL = [
     img: "https://m.media-amazon.com/images/I/81Wtpsd1KuL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0D5Y51VNV?tag=hide0122-22",
     page: "product-bathclin-aroma-sparkling-30x30-6scents",
-  },
-  {
-    name: "KINTO キントー KAKOMI 直火土鍋 ブラック 1.2L 25213",
-    excerpt: "KINTO KAKOMI 直火土鍋 ブラック 1.2L。本体は耐熱陶器で直火・電子レンジ・オーブン・食洗機が使用可、使い始めの目止め不要と記載。",
-    img: "https://m.media-amazon.com/images/I/51vf07ehIzL._AC_SX300_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0DW24ML1J?tag=hide0122-22",
-    page: "product-kinto-kakomi-donabe-1-2l-25213",
   },
   {
     name: "【正規品】 銀峯 花三島 汚れにくい 土鍋 IH対応 直火対応 9号 3-4人用 保温性 萬古焼 日本製 26091",
