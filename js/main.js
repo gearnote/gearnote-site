@@ -281,7 +281,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (pdGrid && breadcrumbLinks.length >= 2) {
     const categoryHref = breadcrumbLinks[1].getAttribute("href");
     const currentFile = location.pathname.split("/").pop();
-    fetch(categoryHref)
+    const loadRelated = () => fetch(categoryHref)
       .then((res) => res.text())
       .then((html) => {
         const doc = new DOMParser().parseFromString(html, "text/html");
@@ -310,6 +310,21 @@ document.addEventListener("DOMContentLoaded", () => {
         injectFavButtons(row);
       })
       .catch(() => {});
+    // 2026-12-06: the category page is large; fetch it only when the reader nears the bottom of the product page.
+    if ("IntersectionObserver" in window) {
+      const sentinel = document.createElement("div");
+      sentinel.setAttribute("aria-hidden", "true");
+      pdGrid.parentElement.appendChild(sentinel);
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          io.disconnect();
+          loadRelated();
+        }
+      }, { rootMargin: "800px 0px" });
+      io.observe(sentinel);
+    } else {
+      loadRelated();
+    }
   }
 
   const favoritesListEl = document.getElementById("favorites-list");
