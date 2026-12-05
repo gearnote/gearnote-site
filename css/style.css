@@ -1740,3 +1740,13 @@ th.dtt-desc::after { content: " ▼"; opacity: 1; }
 .pd-sticky-cta .rk-wrap { flex: 1 1 0; width: auto; }
 .pd-sticky-cta .rk-wrap a { padding: 11px 8px; font-size: 0.82rem; box-shadow: none; }
 @media (min-width: 900px) { .pd-sticky-cta { max-width: 640px; left: 50%; right: auto; width: 100%; transform: translate(-50%, 110%); border-radius: 14px 14px 0 0; } .pd-sticky-cta.show { transform: translate(-50%, 0); } }
+
+/* 2026-12-06 top hero: search + genre chips */
+.hero-search { display:flex; max-width:520px; margin:26px auto 0; border:1px solid rgba(255,255,255,0.28); border-radius:999px; overflow:hidden; background:rgba(255,255,255,0.08); }
+.hero-search input { flex:1; min-width:0; padding:13px 18px; border:0; background:transparent; color:#fff; font-size:1rem; outline:none; }
+.hero-search input::placeholder { color:rgba(255,255,255,0.55); }
+.hero-search button { padding:0 22px; border:0; background:var(--gold,#b08d57); color:#1a1a1a; font-weight:700; font-size:0.95rem; cursor:pointer; }
+.hero-search:focus-within { border-color:var(--gold,#b08d57); }
+.hero-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; max-width:640px; margin:16px auto 0; }
+.hero-chips a { padding:6px 14px; border:1px solid rgba(255,255,255,0.25); border-radius:999px; color:rgba(255,255,255,0.85); font-size:0.85rem; text-decoration:none; }
+.hero-chips a:hover { border-color:var(--gold,#b08d57); color:#fff; }
