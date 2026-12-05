@@ -2,7 +2,7 @@
 // Network-first for HTML, CSS and JS (the site redeploys every few days, so returning visitors must
 // always get the latest code); cache-first only for the app icons. Banner/card images reuse the same
 // file name when a phase changes (e.g. Prime Coming Soon -> live), so they must be network-first too.
-const CACHE = "gearnote-shell-v4";
+const CACHE = "gearnote-shell-v5";
 const SHELL = ["/", "/css/style.css", "/js/main.js", "/icon-192.png"];
 const NETWORK_FIRST_EXT = [".html", ".css", ".js", ".png", ".jpg", ".jpeg", ".webp", ".svg"];
 const CACHE_FIRST_PREFIX = ["/icon-", "/apple-touch-icon"];

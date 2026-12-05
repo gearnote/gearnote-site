@@ -1297,21 +1297,25 @@ img.cat-product-thumb {
 }
 .pd-byline a { color: var(--text-muted); text-decoration: underline; }
 .pd-byline a:hover { color: var(--brand); }
-.pd-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+/* 2026-12-06: purchase buttons own row 1 (full width); secondary buttons are outline-only so the hierarchy is clear */
+.pd-cta { display: flex; gap: 10px 12px; flex-wrap: wrap; }
+.pd-cta .btn-amazon, .pd-cta .rk-wrap { flex: 1 1 100%; }
 .pd-cta .btn-ghost {
-  flex: 1;
+  flex: 0 1 auto;
   min-width: 0;
   white-space: normal;
   text-align: center;
   line-height: 1.3;
-  background: var(--brand);
-  color: #fff;
-  border-color: var(--brand);
+  padding: 11px 18px;
+  font-size: 0.85rem;
+  background: transparent;
+  color: var(--brand-light);
+  border: 1.5px solid var(--brand-light);
+  box-shadow: none;
 }
-.pd-cta .btn-ghost:hover { background: var(--brand-light); border-color: var(--brand-light); }
-@media (max-width: 420px) {
-  .pd-cta .btn-ghost { font-size: 0.85rem; padding: 14px 12px; }
-}
+.pd-cta .btn-ghost:hover { background: rgba(176, 141, 87, 0.14); color: var(--text); }
+.pd-cta .btn-ghost.back-link, .pd-cta .btn-ghost.btn-share { color: var(--text-muted); border-color: var(--border); }
+.pd-cta .btn-ghost.back-link:hover, .pd-cta .btn-ghost.btn-share:hover { border-color: var(--text-muted); color: var(--text); }
 .pd-cta-bottom-wrap {
   margin-top: 40px;
   padding-top: 32px;
@@ -1750,3 +1754,84 @@ th.dtt-desc::after { content: " ▼"; opacity: 1; }
 .hero-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; max-width:640px; margin:16px auto 0; }
 .hero-chips a { padding:6px 14px; border:1px solid rgba(255,255,255,0.25); border-radius:999px; color:rgba(255,255,255,0.85); font-size:0.85rem; text-decoration:none; }
 .hero-chips a:hover { border-color:var(--gold,#b08d57); color:#fff; }
+
+/* ==========================================================================
+   2026-12-06 display bundle (specialist plan item 5): tables fit phones, product first screen,
+   verdict-first order, home new-arrivals 2-up, tap targets. CSS only; no HTML change.
+   ========================================================================== */
+
+/* -- Verdict first on product pages: move the 結論 block above the spec tables (needs :has; older browsers keep the old order).
+      Section numbers would read 04,01,02,03 after the move, so they are hidden on those pages. -- */
+@supports selector(:has(*)) {
+  .pd-grid ~ .pd-deep:has(> .pd-deep-section > .pd-verdict:not(.stock-notice):not(.pd-compare-link)) { display: flex; flex-direction: column; }
+  .pd-grid ~ .pd-deep:has(> .pd-deep-section > .pd-verdict:not(.stock-notice):not(.pd-compare-link)) > .pd-deep-section:has(> .pd-verdict:not(.stock-notice):not(.pd-compare-link)) { order: -1; margin-bottom: 44px; }
+  .pd-grid ~ .pd-deep:has(> .pd-deep-section > .pd-verdict:not(.stock-notice):not(.pd-compare-link)) .pd-deep-heading .num { display: none; }
+}
+
+/* -- Tap targets (invisible: padding on inline links extends the hit area without moving layout) -- */
+.nav-toggle { min-width: 44px; min-height: 44px; }
+.breadcrumb a { padding: 12px 4px; margin: 0 -4px; }
+
+/* -- Category rows: the heart (30px) and compare (24px) buttons overlapped by ~11px; stack them instead -- */
+.cat-product-item .fav-btn { top: 6px; transform: none; }
+.cat-product-item .fav-btn:hover { transform: scale(1.1); }
+
+/* -- Phones -- */
+@media (max-width: 700px) {
+  /* product first screen: smaller image, 3-line description, PR notice kept (smaller) */
+  .pd-grid { gap: 14px; }
+  .section-tight:has(.pd-grid) { padding-top: 14px; }
+  .breadcrumb { padding-top: 12px; }
+  .pd-image { height: 190px; padding: 10px; }
+  .pd-info h1 { font-size: 1.35rem; line-height: 1.4; margin: 6px 0 8px; }
+  .pd-desc { font-size: 0.92rem; line-height: 1.7; margin: 8px 0 20px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .pd-info .pr-notice { font-size: 0.8rem !important; margin: 4px 0 10px !important; }
+}
+@media (max-width: 600px) {
+  /* purchase row 1 full width, secondary buttons 2-up outline */
+  .pd-cta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pd-cta .btn-amazon, .pd-cta .rk-wrap { grid-column: 1 / -1; }
+  .pd-cta .btn-ghost { padding: 12px 8px; font-size: 0.82rem; }
+
+  /* verdict: the box padding and the inline-margin <ul> inside it ate ~86px of width */
+  .pd-verdict { padding: 16px 14px; }
+  .pd-verdict ul { padding-left: 1.1em; }
+
+  /* tables fit the screen (was min-width 480px -> second product cut off) */
+  .compare-table { min-width: 0; table-layout: fixed; background: transparent; }
+  .compare-table th, .compare-table td { padding: 10px 8px; font-size: 0.8rem; overflow-wrap: anywhere; }
+  .compare-table thead th:first-child, .compare-table tbody th { width: 24%; }
+  .compare-table.guide-table:not(:has(thead th:nth-child(4))) { min-width: 0; }
+  .compare-table.guide-table:has(thead th:nth-child(4)) { table-layout: auto; }
+  /* 4+ columns keep a horizontal scroll, with a pinned first column and edge shadows as the "more to the side" cue (data/guide tables keep their own 760px min-width and no pinned column: their first column is a checkbox) */
+  .compare-table:not(.guide-table):has(thead th:nth-child(4)) { min-width: 560px; }
+  .compare-table:not(.guide-table):has(thead th:nth-child(6)) { min-width: 720px; }
+  .compare-table-wrap {
+    background:
+      linear-gradient(to right, var(--surface) 30%, rgba(28, 25, 19, 0)) left center / 28px 100% no-repeat local,
+      linear-gradient(to left, var(--surface) 30%, rgba(28, 25, 19, 0)) right center / 28px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0)) left center / 10px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0)) right center / 10px 100% no-repeat scroll,
+      var(--surface);
+  }
+  .compare-table:not(.guide-table):has(thead th:nth-child(4)) thead th:first-child,
+  .compare-table:not(.guide-table):has(thead th:nth-child(4)) tbody tr > :first-child { position: sticky; left: 0; z-index: 1; width: 108px; box-shadow: 3px 0 5px -2px rgba(0, 0, 0, 0.45); }
+  .compare-table:not(.guide-table):has(thead th:nth-child(4)) tbody td:first-child { background: var(--surface); }
+
+  /* ranking tables (2 columns: product / note) become cards */
+  .compare-table.compare-table-full, .compare-table.compare-table-full tbody, .compare-table.compare-table-full tr, .compare-table.compare-table-full td { display: block; width: auto; }
+  .compare-table.compare-table-full thead { display: none; }
+  .compare-table.compare-table-full tr { padding: 12px 14px; border-bottom: 1px solid var(--border); }
+  .compare-table.compare-table-full tbody tr:last-child { border-bottom: none; }
+  .compare-table.compare-table-full td { padding: 0; border: 0; }
+  .compare-table.compare-table-full td.compare-row-note { margin-top: 8px; font-size: 0.84rem; line-height: 1.7; }
+  .compare-table.compare-table-full .compare-row-thumb { width: 56px; height: 56px; }
+
+  /* home: new arrivals 2-up compact cards */
+  #new-arrivals .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  #new-arrivals .product-thumb { height: 130px; }
+  #new-arrivals .product-body { padding: 12px; }
+  #new-arrivals .product-body h3 { font-size: 0.86rem; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  #new-arrivals .product-body p.excerpt { display: none; }
+  #new-arrivals .btn-sm { width: 100%; padding: 10px 6px; font-size: 0.8rem; }
+}
