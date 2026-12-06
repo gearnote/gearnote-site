@@ -8,24 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>美容・健康の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-beauty</link>
-    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
-    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,6 +36,69 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カナナプロジェクト キャリーケース アムローズTRの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kanana-project-carry-case-amrose</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-carry-case-amrose</guid>
+    <description>カナナプロジェクト コレクション キャリーケース VYG アムローズTR（Amazon商品名は22L、エース公式の同品番は26L表記）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>美容・健康の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-beauty</link>
+    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
+    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-smart</link>
     <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
@@ -57,10 +113,10 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（954商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの954件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -68,97 +124,6 @@
     <link>https://gearnote.net/product-acegene-ragrentice-backpack</link>
     <guid isPermaLink="true">https://gearnote.net/product-acegene-ragrentice-backpack</guid>
     <description>エースジーン ラグレンティス リュックサック 68322の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エルパ もてなしライト HLH-2206の仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elpa-motion-sensor-door-light-hlh2206</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elpa-motion-sensor-door-light-hlh2206</guid>
-    <description>エルパ もてなしライト HLH-2206の仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。エルパ(ELPA) もてなしライト 扉ひっかけ形 人感センサー玄関灯 屋外 防雨 電池式 ドア型 HLH-2206の特徴を整理。メリット・デメリットをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL GO5の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-go5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-go5</guid>
-    <description>JBL GO5 Bluetoothスピーカーの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL TUNE 305Cの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-tune-305c</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-tune-305c</guid>
-    <description>JBL TUNE 305C 有線インイヤーイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PUMA CLUB 2 ERA スウェードの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-puma-club2era-suede</link>
-    <guid isPermaLink="true">https://gearnote.net/product-puma-club2era-suede</guid>
-    <description>PUMA CLUB 2 ERA スウェード 400717スニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ティファール インジニオ・ネオ フライパンセット8点 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</guid>
-    <description>ティファール 取っ手のとれる 鍋 フライパンセット 8点（インジニオ・ネオ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>UGREEN Uno ロボット型充電器の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ugreen-uno-robot-charger</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ugreen-uno-robot-charger</guid>
-    <description>UGREEN Uno 65W PD 充電器 ロボット型（USB-C×2・USB-A×1）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>楽天市場でも探せる商品一覧（954商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの954件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -183,10 +148,38 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>エルパ もてなしライト HLH-2206の仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-elpa-motion-sensor-door-light-hlh2206</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elpa-motion-sensor-door-light-hlh2206</guid>
+    <description>エルパ もてなしライト HLH-2206の仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。エルパ(ELPA) もてなしライト 扉ひっかけ形 人感センサー玄関灯 屋外 防雨 電池式 ドア型 HLH-2206の特徴を整理。メリット・デメリットをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Chromecast with Google TV (4K)の特徴・デメリット｜選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-google-chromecast-with-google-tv-4k</link>
     <guid isPermaLink="true">https://gearnote.net/product-google-chromecast-with-google-tv-4k</guid>
     <description>Google Chromecast with Google TV(4Kモデル) GA01919-JPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL GO5の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-go5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-go5</guid>
+    <description>JBL GO5 Bluetoothスピーカーの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL TUNE 305Cの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-tune-305c</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-tune-305c</guid>
+    <description>JBL TUNE 305C 有線インイヤーイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PUMA CLUB 2 ERA スウェードの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-puma-club2era-suede</link>
+    <guid isPermaLink="true">https://gearnote.net/product-puma-club2era-suede</guid>
+    <description>PUMA CLUB 2 ERA スウェード 400717スニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -211,6 +204,13 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ティファール インジニオ・ネオ フライパンセット8点 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</guid>
+    <description>ティファール 取っ手のとれる 鍋 フライパンセット 8点（インジニオ・ネオ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>TORRAS LoopGo Flexの仕様｜重さ・対応機種（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-torras-loopgo-flex-strap</link>
     <guid isPermaLink="true">https://gearnote.net/product-torras-loopgo-flex-strap</guid>
@@ -222,6 +222,13 @@
     <link>https://gearnote.net/product-torras-minimag-battery</link>
     <guid isPermaLink="true">https://gearnote.net/product-torras-minimag-battery</guid>
     <description>TORRAS MiniMag モバイルバッテリー MagSafe対応 5000mAhの仕様。サイズ・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>UGREEN Uno ロボット型充電器の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ugreen-uno-robot-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ugreen-uno-robot-charger</guid>
+    <description>UGREEN Uno 65W PD 充電器 ロボット型（USB-C×2・USB-A×1）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/brand-gex</link>
     <guid isPermaLink="true">https://gearnote.net/brand-gex</guid>
     <description>GEX（ジェックス）製品の特徴、小動物・観賞魚用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Hisenseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hisense</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
-    <description>ハイセンスの冷蔵庫・洗濯機・テレビの特徴、選び方、こんな人におすすめする理由をまとめて紹介。掲載7商品の仕様を一覧で確認できます。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
