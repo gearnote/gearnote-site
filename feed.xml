@@ -8,10 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,13 +19,6 @@
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,13 +57,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-smart</link>
-    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
-    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
@@ -78,283 +64,297 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>おもちゃの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
-    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <title>ヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-hair-dryer-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-hair-dryer-iron</guid>
+    <description>GEARNOTEに載せているヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <title>空気清浄・加湿・除湿（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-air-quality</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-air-quality</guid>
+    <description>GEARNOTEに載せている空気清浄・加湿・除湿（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Braunの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-braun</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
-    <description>Braun製品の特徴、シェーバー・電動歯ブラシ・脱毛器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>充電器・モバイルバッテリー・ケーブル（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-chargers-cables</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-chargers-cables</guid>
+    <description>GEARNOTEに載せている充電器・モバイルバッテリー・ケーブル（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カプコン(CAPCOM)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-capcom</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-capcom</guid>
-    <description>カプコン(CAPCOM)のゲームソフトの特徴、対応機種・ジャンル別の選び方をまとめて紹介。掲載14商品の仕様を一覧で確認できます。</description>
+    <title>扇風機・サーキュレーター（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-fans-circulators</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-fans-circulators</guid>
+    <description>GEARNOTEに載せている扇風機・サーキュレーター（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hanesの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hanes</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hanes</guid>
-    <description>Hanes(ヘインズ)の定番ビーフィーTシャツ・赤ラベルTシャツ・ボクサーパンツ・フリースパーカーの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>掃除機（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-vacuums</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-vacuums</guid>
+    <description>GEARNOTEに載せている掃除機（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hisenseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hisense</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
-    <description>ハイセンスの冷蔵庫・洗濯機・テレビの特徴、選び方、こんな人におすすめする理由をまとめて紹介。掲載7商品の仕様を一覧で確認できます。</description>
+    <title>Anker Nano Charger（45W, Display）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-charger-45w-display</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-charger-45w-display</guid>
+    <description>Anker Nano Charger（45W, Display, スイングプラグ）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-marna</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
-    <description>マーナ(marna)のキッチン用品・生活雑貨の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>Anker Nano Charger（45W）with USB-C &amp; USB-C ケーブル ブラックの仕様｜サイズ・重さ｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-charger-45w-with-usbc-cable-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-charger-45w-with-usbc-cable-black</guid>
+    <description>Anker Nano Charger（45W）with USB-C &amp; USB-C ケーブル ブラックの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-proudmen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
-    <description>PROUDMEN.（プラウドメン）のメンズグルーミング用品の特徴と選び方。掲載13商品の仕様を一覧で確認できます。</description>
+    <title>Anker Nano Charger（70W, 3 Ports）の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-charger-70w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-charger-70w</guid>
+    <description>Anker Nano Charger（70W, 3 Ports）ブラックの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロート製薬の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-rohto</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-rohto</guid>
-    <description>ロート製薬（肌ラボ・メラノCC・メンソレータム）の特徴、ドクターズコスメまで幅広いブランド展開の魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>Anker Nano Charging Station（7-in-1, 100W）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-charging-station-7in1-100w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-charging-station-7in1-100w</guid>
+    <description>Anker Nano Charging Station（7-in-1, 100W）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Anker Nano Charging Station（7-in-1, 100W, 巻取り式USB-Cケーブル）の特徴を整理。最大7台同時充電、ディスプレイ表示、耐久ケーブルなど仕様と注意点をまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-soundpeats</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
-    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>Anker Nano II 65Wの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-ii-65w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-ii-65w</guid>
+    <description>Anker Nano II 65Wの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>掃除機の集じん容量の読み方｜集じん容積・ダストカップ・紙パックのmLとLの違い（掲載44台の記載）｜GEARNOTE</title>
-    <link>https://gearnote.net/capacity-dust</link>
-    <guid isPermaLink="true">https://gearnote.net/capacity-dust</guid>
-    <description>掃除機の「集じん容積0.15L」と「ダストボックス300mL」「紙パック3L」は、どこの容器の数字なのか。表示ルールに容量の項目がないこと、ごみすてラインと最大容量の2つの数字、ゴミ捨ての日数の条件をメーカーの仕様で確かめました。</description>
+    <title>Anker Nano Power Bank（5000mAh, MagGo, Slim）ブルーの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-blue</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-blue</guid>
+    <description>Anker Nano Power Bank（5000mAh, MagGo, Slim）ブルーの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ノンフライヤー（エアフライヤー）のお手入れ｜バスケットの洗い方・食洗機・庫内の拭き方のメーカーごとの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/care-air-fryer</link>
-    <guid isPermaLink="true">https://gearnote.net/care-air-fryer</guid>
-    <description>ノンフライヤー（エアフライヤー）のバスケット・プレート・本体のお手入れを、COSORI・アイリスオーヤマ・Ninjaの取扱説明書の記載で比べました。食洗機の可否、焦げつきの落とし方、使わないものの違いを表にしています。</description>
+    <title>Anker Nano Power Bank 5000mAh MagGo Slim（オレンジ）の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-orange</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-orange</guid>
+    <description>Anker Nano Power Bank 5000mAh MagGo Slim（オレンジ）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
+    <title>Anker Nano Power Bank (MagGo, Plus)の仕様｜サイズ・重さ・ワイヤレス（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-bank-maggo-plus-10000mah-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-maggo-plus-10000mah-black</guid>
+    <description>Anker Nano Power Bank (MagGo, Plus) 10000mAh ブラックの仕様。サイズ・重さ・ワイヤレスはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>Anker Nano Power Bank (MagGo, Plus) 10000mAh オレンジの仕様｜サイズ・重さ｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-bank-maggo-plus-10000mah-orange</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-maggo-plus-10000mah-orange</guid>
+    <description>Anker Nano Power Bank (MagGo, Plus) 10000mAh オレンジの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-06）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>有線ヘッドホンとワイヤレスヘッドホンの違い｜コーデック・遅延・インピーダンスの書き方（掲載44台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-headphone-wired-vs-wireless</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-headphone-wired-vs-wireless</guid>
-    <description>有線ヘッドホンとワイヤレス（Bluetooth）ヘッドホンの違いを、ソニーの公式ヘルプと仕様表で確かめて整理しました。コーデック、遅延、有線でも使える機種の条件、インピーダンスの書き方を、掲載44台の集計つきでまとめています。</description>
+    <title>Anker Nano Power Stripの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-strip</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-strip</guid>
+    <description>Anker Nano Power Strip（10-in-1, 70W, クランプ式）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>iPadとAndroidタブレットの違い｜OS・WhとmAh・microSD・画面サイズの書き方（掲載16台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-ipad-vs-android-tablet</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-ipad-vs-android-tablet</guid>
-    <description>iPadとAndroidタブレットの違いを、AppleとXiaomiの公式仕様で確かめて整理しました。OS、バッテリーのWhとmAh、microSDカード、画面サイズの測り方、ストレージの書き方の違いを、掲載16台の集計つきでまとめています。</description>
+    <title>Anker Nano トラベルアダプタ（5-in-1, 20W）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-travel-adapter-5in1-20w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-travel-adapter-5in1-20w</guid>
+    <description>Anker Nano トラベルアダプタ（5-in-1, 20W）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマートスピーカーとスマートリモコンの違い｜赤外線・Matter・Wi-Fiの読み方と、組み合わせ方（掲載20台の集計つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-smart-speaker-vs-remote</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-smart-speaker-vs-remote</guid>
-    <description>スマートスピーカーとスマートリモコンの違いを、Amazon・Nature・SwitchBotの公式ページで確かめて整理しました。赤外線家電を音声で動かすには何が要るか、Matterや2.4GHzの読み方、掲載20台の集計つきです。</description>
+    <title>Anker Power Bank（10000mAh）の仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-power-bank-10000mah</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-10000mah</guid>
+    <description>Anker Power Bank（10000mAh, 22.5W）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Fire TV・Chromecast（Google TV）・Apple TVの違い｜OS・給電・有線LANの書き方（掲載11台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-streaming-device-fire-google-apple</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-streaming-device-fire-google-apple</guid>
-    <description>Fire TV、Chromecast・Google TV、Apple TVの違いを、Amazon・Google・Appleの公式仕様で確かめて整理しました。OS、テレビからの給電、有線LAN、HDMIケーブルの扱いを、掲載11台の集計つきでまとめています。</description>
+    <title>Anker Power Bankの仕様｜重量・容量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-power-bank-20000mah-87w-builtin-usbc-cable</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-20000mah-87w-builtin-usbc-cable</guid>
+    <description>Anker Power Bank（20000mAh, 87W, Built-In USB-C ケーブル）ブラックの仕様。重量・容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazonプライム感謝祭特集｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-prime-appreciation-202610</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-prime-appreciation-202610</guid>
-    <description>2026年のAmazonプライム感謝祭は終了しました。家電・ガジェット・美容・日用品・食品・ベビー・ペットなど幅広いジャンルの商品の仕様紹介は、引き続きご覧いただけます。</description>
+    <title>Anker Power Bank 25000mAhの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-power-bank-25000mah</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-25000mah</guid>
+    <description>Anker Power Bank (25000mAh, Built-In &amp; 巻取り式USB-Cケーブル)の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（954商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの954件を、ジャンル別にまとめた一覧です。</description>
+    <title>Anker PowerLine III Flow ケーブルの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-powerline-iii-flow</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-powerline-iii-flow</guid>
+    <description>Anker PowerLine III Flow USB-C&amp;USB-Cケーブル 1.8mの特徴を整理。メリット・デメリットと、向いている人をまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon スマイルSale特集（11/4〜11/12）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-smile-sale-202611</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-smile-sale-202611</guid>
-    <description>2026年11月のAmazonスマイルSaleは終了しました。冬支度の家電・ガジェット・日用品・食品の仕様紹介は、引き続きご覧いただけます。</description>
+    <title>Anker Prime Charger（100W, 3 Ports, GaN）シルバーの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-prime-charger-100w-3ports-gan</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-charger-100w-3ports-gan</guid>
+    <description>Anker Prime Charger（100W, 3 Ports, GaN）シルバーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アクションカメラ・360度カメラの選び方ガイド｜画質・手ブレ補正・防水・バッテリーの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-action-camera</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-action-camera</guid>
-    <description>アクションカメラと360度カメラの違い、解像度とフレームレート、センサーサイズ、手ブレ補正、防水表記の条件、バッテリーと記録メディアといった仕様表の見方を、当サイト掲載のDJI Osmo・GoPro・Insta360の記載値とあわせて解説します。</description>
+    <title>Anker Prime Power Bank（20100mAh, 220W）ブラックの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-prime-power-bank-20100mah-220w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-power-bank-20100mah-220w</guid>
+    <description>Anker Prime Power Bank（20100mAh, 220W）ブラックの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ノンフライヤー（エアフライヤー）の選び方ガイド｜容量・温度・お手入れの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-air-fryer</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-air-fryer</guid>
-    <description>ノンフライヤー（エアフライヤー）のタイプ（バスケット式・スチーム併用・マルチクッカー型）と、容量・最高温度・調理プリセット・消費電力・サイズ・お手入れの見方を、使う人数や用途別に解説します。</description>
+    <title>Anker Prime ワイヤレス充電ステーションの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-prime-wireless-charging-station</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-wireless-charging-station</guid>
+    <description>Anker Prime Wireless Charging Station（3-in-1, MagGo, 折りたたみ式）の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>哺乳びん・消毒ケース・調乳用品の選び方ガイド｜素材・容量・乳首サイズ・消毒方法の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-baby-bottle</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-baby-bottle</guid>
-    <description>哺乳びんのプラスチック製とガラス製の違い、容量、乳首のサイズ展開、電子レンジ消毒ケースとスチーム除菌・乾燥器の仕様、哺乳瓶ブラシ、調乳ポット、母乳フリーザーパックの見方を、当サイト掲載のピジョン・コンビ・NUK・レックなどの記載値とあわせて解説します。</description>
+    <title>Anker Solix C1000 ポータブル電源の仕様｜サイズ・重量・定格出力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-solix-c1000</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-solix-c1000</guid>
+    <description>Anker ポータブル電源 1056Wh Solix C1000の仕様。サイズ・重量・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビーゲート・ベビーサークル・安全対策用品の選び方ガイド｜取り付け方式・設置幅・高さ・開閉・対象月齢の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-baby-gate</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-baby-gate</guid>
-    <description>ベビーゲートの突っ張り式・ネジ固定式・置くだけ自立式の違い、設置幅と高さ、自動で閉まる扉、対象月齢、安全規格（EN1930）の見方に加え、ベビーサークル、コンセントガード、コーナーガード、引き出しロックまで、当サイト掲載のベビーダン・カトージ・リッチェルなどの記載値とあわせて解説します。</description>
+    <title>Anker Solix C1000 Gen 2（A1763）の仕様｜電池容量・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-solix-c1000-gen2-a1763</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-solix-c1000-gen2-a1763</guid>
+    <description>Anker Solix C1000 Gen 2（A1763）の仕様。メーカーページではバッテリー容量1024Wh、重さ約11.3kg、サイズ約38.4×20.8×24.4cmと記載があります（確認日 2026-11-24）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビーカー・抱っこ紐・チャイルドシートの選び方ガイド｜対象月齢・体重・身長・固定方式・サイズ・重量の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-baby-outing-gear</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-baby-outing-gear</guid>
-    <description>ベビーカー、抱っこ紐、ベビースリング、ヒップシート、チャイルドシート、ジュニアシートと、レインカバーやフットマフなどの周辺用品の仕様の見方を、対象月齢・体重・身長の条件、固定方式、折りたたみサイズ、重量などの項目から解説します。当サイト掲載のコンビ・アップリカ・エルゴベビーなどのメーカー記載値を使っています。</description>
+    <title>Anker ポータブル電源 Solix C300 288Wh 高出力AC300Wの仕様｜サイズ・重さ・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-solix-c300-288wh</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-solix-c300-288wh</guid>
+    <description>Anker ポータブル電源 Solix C300 288Wh 高出力AC300W リン酸鉄 ダークグレーの仕様。サイズ・重さ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リュック・バックパックの選び方ガイド｜容量・PC収納・サイズ・重量・撥水・背面のつくりの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-backpack</guid>
-    <description>通勤用のビジネスリュック、小型のデイパック、2WAY、登山・スポーツ向けの大容量バックパックの違い、容量（L）・外寸・重量・PC/A4/B4収納・気室・撥水加工・背面長といった項目の見方を、当サイト掲載のPORTER・ace.GENE・Kanana project・Karrimor・Columbia・New Balanceなどの記載値とあわせて解説します。</description>
+    <title>Anker Solix S2000 ポータブル電源 AS220（2010Wh・定格出力1500W）の仕様｜サイズ・重さ｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-solix-s2000-portable-power-station-as220</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-solix-s2000-portable-power-station-as220</guid>
+    <description>Anker Solix S2000 ポータブル電源 AS220（2010Wh・定格出力1500W）の仕様。サイズ・重さ・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャワーチェア・浴槽手すり・浴槽台の選び方ガイド｜座面高さ・使用者体重・取付条件・すべり止めの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-bath-support</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-bath-support</guid>
-    <description>シャワーチェア、浴槽手すり、浴槽台、すべり止めマット、入浴用の移動いすの選び方を、座面高さ、最大使用者体重、折りたたみ寸法、取付条件、使用上の注意といった項目から解説します。当サイト掲載の山善・リッチェル・パナソニック・アロン化成・アイリスオーヤマなどのメーカー公開仕様の記載をもとにしています。</description>
+    <title>Anker Zolo Power Bankの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-zolo-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-zolo-power-bank</guid>
+    <description>Anker Zolo Power Bank（10K, 30W, ケーブル一体型）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>自転車用品の選び方ガイド｜ライト・ヘルメット・鍵・携帯工具・チェーンメンテナンス・サイクルコンピューターの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-bicycle-gear</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-bicycle-gear</guid>
-    <description>自転車用ライトのルーメンと点灯時間、ヘルメットの頭囲サイズと認証、U字ロックの内径、チューブのバルブ形式、携帯工具の六角レンチ、チェーンルブとクリーナー、サイクルコンピューターの測位方式といった項目の見方を、当サイト掲載のキャットアイ・トピーク・OGK・パナソニック・KUREなどの記載値とあわせて解説します。</description>
+    <title>Apple デュアルUSB-Cポート搭載 35Wコンパクト電源アダプタ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-35w-dual-usbc-power-adapter</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-35w-dual-usbc-power-adapter</guid>
+    <description>Apple デュアルUSB-Cポート搭載 35Wコンパクト電源アダプタの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>停電時にスマホを充電するには？備えの考え方｜モバイルバッテリー・ポータブル電源・乾電池式・手回しの仕様の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-blackout-phone</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-blackout-phone</guid>
-    <description>停電のとき、スマホは何回充電できる？ 停電前に確認したい容量（mAh・Wh）の換算、乾電池式・手回し・ポータブル電源の違い、メーカー表記の読み違いを、GEARNOTE掲載商品の仕様表の集計と筆者の計算で整理します。</description>
+    <title>Apple 60W USB-C 充電ケーブル の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-60w-usbc-cable</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-60w-usbc-cable</guid>
+    <description>Apple 60W USB-C 充電ケーブル(1m)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>料理が面倒・時間がないときの時短調理家電の選び方｜電気圧力鍋・炊飯器・ノンフライヤー・ホットプレートの仕様の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-cooking-shortcut</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-cooking-shortcut</guid>
-    <description>「料理が面倒くさい」「一人暮らしで自炊が続かない」ときに、電気圧力鍋・炊飯器・ノンフライヤー・ホットプレートの容量や予約、洗える部品、消費電力をどう読むか。GEARNOTE掲載商品の仕様表の独自集計と筆者の計算で整理します。</description>
+    <title>Apple MagSafe充電器 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-magsafe-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-magsafe-charger</guid>
+    <description>Apple純正 MagSafe充電器（最大25W）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>一人暮らしの防犯・留守中の様子確認・離れて暮らす親の見守り｜カメラ・センサー・ライトの仕様の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-home-security</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-home-security</guid>
-    <description>一人暮らしの防犯対策や留守中の様子の確認、離れて暮らす高齢の親の見守りで、カメラの解像度・保存方法・電源・画角、センサーやライトの表記をどう読むか。GEARNOTE掲載商品の仕様表を独自に集計し、録画容量の計算とあわせて整理します。</description>
+    <title>バルミューダ ザ・グリーンファン DCモーター扇風機 静音 省エネ 日本製の仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-greenfan-egf-1800-wg</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-greenfan-egf-1800-wg</guid>
+    <description>バルミューダ ザ・グリーンファン DCモーター扇風機 静音 省エネ 日本製 BALMUDA The GreenFan EGF-1800-WG (ホワイト×グレー)の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>一人暮らしの家電は何から揃える？ 狭い部屋・キッチンで置けるサイズの見方｜冷蔵庫・洗濯機・レンジ・炊飯器の寸法と同時使用Wの読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-living-alone</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-living-alone</guid>
-    <description>一人暮らし・新生活の家電で何が必要か、狭い部屋やキッチンに置けるかを、冷蔵庫・洗濯機・電子レンジ・炊飯器・ケトルの寸法と設置スペース、同時使用W数の計算で整理。GEARNOTE掲載商品の仕様表を独自に集計しました。</description>
+    <title>Belkin 45W GaN充電器の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-45w-gan-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-45w-gan-charger</guid>
+    <description>【VGP受賞】Belkin 充電器 USB-C 2ポート 45W GaN採用の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>部屋干しが乾かない・臭うときの対策｜除湿機・サーキュレーター・衣類乾燥機の仕様の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-room-drying</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-room-drying</guid>
-    <description>部屋干しが乾かない・生乾きで臭うときに、除湿機の除湿能力や畳数、サーキュレーターの風量、物干し・乾燥機・洗剤の表示をどう読むか。GEARNOTE掲載商品の仕様表を独自に集計し、筆者の計算とあわせて整理します。</description>
+    <title>Belkin 7in1充電ステーションの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-7in1-charging-station</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-7in1-charging-station</guid>
+    <description>Belkin 7 in 1 充電ステーション TÜV認証 最大70Wの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマホの充電が遅い原因の見分け方｜充電器のW・ケーブルの規格・端末の上限・ワイヤレスの条件の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-slow-charging</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-slow-charging</guid>
-    <description>スマホの充電が遅い・急に遅くなったときの原因を、充電器の出力W・PD/PPS、複数ポートの分配、ケーブルの対応W数、端末側の上限、ワイヤレス充電の条件に分けて整理。当サイト掲載商品の仕様集計と、上限の目安を出す計算例つき。</description>
+    <title>Belkin BoostCharge Pro USB-C編組ケーブル の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-boostcharge-usbc-cable</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-boostcharge-usbc-cable</guid>
+    <description>Belkin BoostCharge Pro USB-C to USB-C 編組ケーブル 60Wの特徴を整理。メリット・デメリットと、向いている人をまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>年末の大掃除を家電で短く終わらせたいときの見方｜コードレス掃除機・ロボット掃除機・水拭きの運転時間と仕様の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-year-end-cleaning</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-year-end-cleaning</guid>
-    <description>大掃除の道具を何からそろえるか、掃除を時短したいときに、コードレス掃除機・ロボット掃除機・ハンディ・水拭き・窓まわりの道具の仕様をどう読むか。GEARNOTE掲載商品の仕様表を集計し、運転時間の計算とあわせて整理します。</description>
+    <title>Belkin Cubic Charger 75W USB-C充電器 WCA017qcSA サンドホワイト の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-cubic-charger-75w-usb-c-wca017qcsa-sand-white</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-cubic-charger-75w-usb-c-wca017qcsa-sand-white</guid>
+    <description>Belkin Cubic Charger 75W USB-C充電器 WCA017qcSA サンドホワイトの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カメラ周辺機器の選び方ガイド｜交換レンズ・フィルター・バッテリー・ストロボ・三脚・お手入れ用品の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-camera-accessories</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-camera-accessories</guid>
-    <description>ミラーレスカメラ向けの交換レンズ（マウント・焦点距離・F値）、PL・NDフィルターのフィルター径、バッテリーの型番、スピードライトのガイドナンバー、三脚・ストラップ・バッグ、クリーニング用品の見方を、当サイト掲載のソニー・キヤノン・ケンコー・Godoxなどの記載値とあわせて解説します。</description>
+    <title>Belkin ワイヤレス充電スタンドの仕様｜サイズ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-magsafe-wireless-stand</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-magsafe-wireless-stand</guid>
+    <description>Belkin ワイヤレス充電スタンド MagSafe対応 Qi2公式認証の仕様。サイズ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コーヒーメーカーの選び方ガイド｜ドリップ式・ミル付き・エスプレッソの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-coffee-maker</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-coffee-maker</guid>
-    <description>コーヒーメーカーのタイプ（ドリップ式・ミル内蔵・エスプレッソ・手動）の違いと、杯数・抽出温度・蒸らし・サーバーと保温・お手入れといった仕様の見方を、使う場面別に解説します。</description>
+    <title>Belkin モバイルバッテリー 10000mAh 45W LEDライト付き（オレンジ）の仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-power-bank-10000mah-45w-led-light-orange</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-power-bank-10000mah-45w-led-light-orange</guid>
+    <description>Belkin モバイルバッテリー 10000mAh 45W LEDライト付き（オレンジ）の仕様。サイズ・容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コードレス掃除機の選び方ガイド｜吸引方式・稼働時間・重さの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-cordless-vacuum</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-cordless-vacuum</guid>
-    <description>コードレス掃除機の集じん方式（サイクロン式・紙パック式など）、稼働時間、バッテリー、重さ、ゴミ捨てやヘッドの見方を、住まい別の考え方とあわせて解説します。</description>
+    <title>Belkin モバイルバッテリー 20000mAh 45W USB-Cケーブル内蔵（ブラック）の仕様｜サイズ・容量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-power-bank-20000mah-45w-built-in-usbc-cable-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-power-bank-20000mah-45w-built-in-usbc-cable-black</guid>
+    <description>Belkin モバイルバッテリー 20000mAh 45W USB-Cケーブル内蔵（ブラック）の仕様。サイズ・容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>おむつ・おしりふき・おむつ処理グッズの選び方ガイド｜テープとパンツの違い・サイズ表示・入り数・パッケージ表記の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-diaper</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-diaper</guid>
-    <description>テープ式とパンツ式の違い、サイズ表示（新生児・S・M・ビッグ）と体重の目安、入り数とケース品、おしりふきの枚数と注意書き、おむつポットの容量表記を、当サイト掲載のメリーズ・パンパース・ムーニーマンなどの記載値とあわせて解説します。</description>
+    <title>Belkin Qi2認証 25W 3in1 ワイヤレス充電スタンド WIZ052dqBK-A ブラックの仕様｜寸法・保証｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-qi2-25w-3in1-wireless-charging-stand-wiz052-bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-qi2-25w-3in1-wireless-charging-stand-wiz052-bk</guid>
+    <description>Belkin Qi2認証 25W 3in1 ワイヤレス充電スタンド WIZ052dqBK-A ブラックの仕様。寸法・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Belkin UltraCharge GaN 45W 充電器 巻き取り式ケーブル内蔵（ホワイト） の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-ultracharge-gan-45w-retractable-cable-charger-white-b0gwmfz9jp</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-ultracharge-gan-45w-retractable-cable-charger-white-b0gwmfz9jp</guid>
+    <description>Belkin UltraCharge GaN 45W 充電器 巻き取り式ケーブル内蔵（ホワイト）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブルーエア 空気清浄機 22畳 Blue Max 3250i リビング 寝室の仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-blueair-air-purifier-blue-max-3250i</link>
+    <guid isPermaLink="true">https://gearnote.net/product-blueair-air-purifier-blue-max-3250i</guid>
+    <description>ブルーエア 空気清浄機 22畳 Blue Max 3250i リビング 寝室 センサー搭載の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
