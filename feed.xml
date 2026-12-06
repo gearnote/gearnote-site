@@ -8,10 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,234商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,6 +26,13 @@
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -57,6 +71,13 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
@@ -64,59 +85,31 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>イシガキ 吹きこぼれにくい土鍋 8号 3〜4人用 ガス火専用 4502 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ishigaki-donabe-8go-4502</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ishigaki-donabe-8go-4502</guid>
-    <description>イシガキ 吹きこぼれにくい土鍋 8号 3〜4人用 ガス火専用 4502の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マルマン(maruman) ノート リングノート B5 横罫6.5mm の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-maruman-basic-ringnote-b5-150</link>
-    <guid isPermaLink="true">https://gearnote.net/product-maruman-basic-ringnote-b5-150</guid>
-    <description>大容量150枚のリングノート。B5サイズ・横罫6.5mmで、切り取りミシン目付きです。</description>
+    <title>楽天市場でも探せる商品一覧（949商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの949件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>野田琺瑯 ココナベ KO-21BK 渋黒の仕様｜重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-noda-horo-kokonabe-ko-21bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-noda-horo-kokonabe-ko-21bk</guid>
-    <description>野田琺瑯 耐熱鍋 ホーロー IH対応 一人鍋 ラーメン うどん 個々鍋 ココナベ KO-21BKの仕様。重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SN9148 Aislin アシュリン ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-sn9148-aislin-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sn9148-aislin-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SN9148「Aislin ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ14.5・ヨコ24.5・マチ8.5、素材は合成皮革、ハンドルベルトを取り外して使える2WAY仕様と記載があります（確認日 2026-12-06）。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>化粧水の比較表（掲載6商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-facial-lotion</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-facial-lotion</guid>
-    <description>GEARNOTEに登録している化粧水の6商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>フライパンの比較表（掲載18商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-frying-pans</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-frying-pans</guid>
-    <description>GEARNOTEに登録しているフライパンの18商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ティントリップの比較表（掲載7商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-lip-tint</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-lip-tint</guid>
-    <description>GEARNOTEに登録しているティントリップの7商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Tシャツの比較表（掲載8商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-tshirts</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-tshirts</guid>
-    <description>GEARNOTEに登録しているTシャツの8商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ランキング・比較表の一覧｜ジャンル別｜GEARNOTE</title>
-    <link>https://gearnote.net/rankings</link>
-    <guid isPermaLink="true">https://gearnote.net/rankings</guid>
-    <description>GEARNOTEに掲載している商品を、ジャンル別に1枚の表へ並べた比較表・ランキングページ（86ページ）の一覧です。並び順の基準は各ページに書いています。</description>
+    <title>LOWRYS FARM（ローリーズファーム） RW2073 レースアップナップサック の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-rw2073-lace-up-knapsack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rw2073-lace-up-knapsack</guid>
+    <description>LOWRYS FARM（ローリーズファーム）RW2073「レースアップナップサック」の仕様。楽天市場の商品ページでは、サイズはFREEで高さ48・幅40.5・ショルダー（開口した状態）55、素材は表地・裏地ともナイロンと記載（色により異なる）、正面に開閉ファスナー付きと書かれています（確認日 2026-12-06）。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -124,13 +117,6 @@
     <link>https://gearnote.net/about</link>
     <guid isPermaLink="true">https://gearnote.net/about</guid>
     <description>GEARNOTEのサイト概要、運営情報、アフィリエイト表記、プライバシーポリシーについて。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,233商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -351,10 +337,24 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>本・文房具の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-books</link>
+    <guid isPermaLink="true">https://gearnote.net/category-books</guid>
+    <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>飲料の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-drinks</link>
+    <guid isPermaLink="true">https://gearnote.net/category-drinks</guid>
+    <description>ミネラルウォーター・お茶・コーヒー・プロテイン飲料など、特徴をもとに厳選した飲料一覧。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
