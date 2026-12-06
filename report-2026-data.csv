@@ -1,5 +1,6 @@
 ﻿指標,ジャンル,ジャンルのデータ一覧,使った列の見出し,単位,数字がある台数,掲載台数,最小,中央値,最大,中央値（gまたはWに換算）,データの時点
 質量,空気清浄機,https://gearnote.net/data-air-purifier,質量,kg,23,27,1.2,4.8,12,4800,2026-11-21
+質量,リュック・バックパック,https://gearnote.net/data-backpack,重量,g,12,19,490,770,1150,770,2026-10-31
 質量,ブレンダー・ミキサー,https://gearnote.net/data-blender,質量（本体）,kg,8,11,0.53,1.005,3.2,1005,2026-11-21
 質量,サーキュレーター・扇風機,https://gearnote.net/data-circulator-fan,質量（メーカー記載の本体質量）,kg,24,31,0.07,2,5.5,2000,2026-10-31
 質量,時計,https://gearnote.net/data-clock,質量（メーカーが1つの数字で記載した値）,g,11,13,170,480,3300,480,2026-10-31
@@ -18,8 +19,10 @@
 質量,オーブントースター,https://gearnote.net/data-oven-toaster,質量,kg,9,11,1.3,4.1,4.8,4100,2026-11-21
 質量,ポータブル電源,https://gearnote.net/data-portable-power-station,質量,kg,8,8,3.6,11.15,19,11150,2026-11-21
 質量,ポータブルスピーカー,https://gearnote.net/data-portable-speaker,質量（本体）,g,28,32,200,650,2220,650,2026-11-21
+質量,モバイルバッテリー,https://gearnote.net/data-power-bank,重量,g,20,27,60,209.5,595,209.5,2026-11-21
 質量,電源タップ・延長コード,https://gearnote.net/data-power-strip,質量,g,8,13,57,362,630,362,2026-10-31
 質量,炊飯器,https://gearnote.net/data-rice-cooker,質量,kg,14,18,1.4,5.4,9.5,5400,2026-11-24
+質量,ショルダーバッグ・トートバッグ・サコッシュ,https://gearnote.net/data-shoulder-bag,重量,g,18,20,140,362.5,910,362.5,2026-10-31
 質量,スマートウォッチ,https://gearnote.net/data-smartwatch,質量（ストラップ・バンドを除くと明記）,g,21,39,15.58,27.8,56,27.8,2026-11-21
 質量,サウンドバー,https://gearnote.net/data-soundbar,質量（サウンドバー本体）,kg,11,13,1.8,3,6.3,3000,2026-10-31
 質量,タブレット,https://gearnote.net/data-tablet,質量,g,9,12,464,485,620,485,2026-11-21
