@@ -8,10 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,6 +19,13 @@
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -36,13 +43,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -54,6 +54,62 @@
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dyson Zoneの仕様｜寸法・質量・充電時間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dyson-zone</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dyson-zone</guid>
+    <description>Dyson（ダイソン）Zone ノイズキャンセリングヘッドホン（空気清浄機能付き）の仕様。寸法・質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>TORRAS MiniMag モバイルバッテリーの仕様｜サイズ・重量・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-torras-minimag-battery</link>
+    <guid isPermaLink="true">https://gearnote.net/product-torras-minimag-battery</guid>
+    <description>TORRAS MiniMag モバイルバッテリー MagSafe対応 5000mAhの仕様。サイズ・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヤーマン リフトドライヤー スマートの仕様｜サイズ・質量・定格電源（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yaman-lift-dryer-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yaman-lift-dryer-smart</guid>
+    <description>ヤーマン(Ya-man) ドライヤー リフトドライヤー スマート タッピングアタッチメント付の仕様。サイズ・質量・定格電源はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,6 +127,13 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Chromecast with Google TV (4K)の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-google-chromecast-with-google-tv-4k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-google-chromecast-with-google-tv-4k</guid>
+    <description>Google Chromecast with Google TV(4Kモデル) GA01919-JPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス） NN2105 バイカラーフロントベルト 長財布 の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-samanthathavasa-nn2105-bicolor-front-belt-long-wallet</link>
     <guid isPermaLink="true">https://gearnote.net/product-samanthathavasa-nn2105-bicolor-front-belt-long-wallet</guid>
@@ -85,25 +148,60 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Chromecast with Google TV (4K)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-google-chromecast-with-google-tv-4k</link>
-    <guid isPermaLink="true">https://gearnote.net/product-google-chromecast-with-google-tv-4k</guid>
-    <description>Google Chromecast with Google TV(4Kモデル) GA01919-JPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>シャープ AQUOS 4T-C65FN1の仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-sharp-aquos-4t-c65fn1</link>
     <guid isPermaLink="true">https://gearnote.net/product-sharp-aquos-4t-c65fn1</guid>
     <description>シャープ 65V型 4K液晶テレビ AQUOS 4T-C65FN1の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エースジーン ガジェタブルR ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-gadgetable-r-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-r-backpack</guid>
+    <description>ace.GENE(エースジーン) ビジネスリュック ガジェタブルR 14.0インチPC対応の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ace.GENE ジェットエクセルの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-jetexcel-hard-suitcase</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-jetexcel-hard-suitcase</guid>
+    <description>ace.GENE スーツケース 機内持ち込み 13.3インチPC キャリーケース ジェットエクセルの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エースジーン ビジネストート スリブライトの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-slibrite-tote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-slibrite-tote</guid>
+    <description>ace.GENE(エースジーン) ビジネストート スリブライト 62521の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3475 ジップアラウンド スモールウォレット（二つ折り） の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3475-zip-around-small-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3475-zip-around-small-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3475「ジップアラウンド スモールウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット15枚、ラウンドファスナーの間仕切り付きコインポケット、素材は合成皮革と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QS6427 Chance チャンス メタリックアクセントバケットバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qs6427-chance-metallic-accent-bucket-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qs6427-chance-metallic-accent-bucket-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QS6427「Chance メタリックアクセントバケットバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ20・ヨコ23.8・マチ12.5、素材は合成皮革、取り外し可能なポーチ付きと記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PORTER(ポーター) カレント ウォレット 052-02203の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-current-wallet-052-02203</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-current-wallet-052-02203</guid>
+    <description>ポーター カレント ウォレット 052-02203の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PORTER(ポーター) タクティカル キーケース 654-07082の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-tactical-keycase-654-07082</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-tactical-keycase-654-07082</guid>
+    <description>ポーター タクティカル キーケース 654-07082の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>このサイトについて｜GEARNOTE</title>
@@ -257,104 +355,6 @@
     <link>https://gearnote.net/brand-koizumi</link>
     <guid isPermaLink="true">https://gearnote.net/brand-koizumi</guid>
     <description>コイズミの特徴、ヘアケア家電から季節家電まで幅広いラインナップの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KONG（コング）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kong</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kong</guid>
-    <description>KONG（コング）製品の特徴、天然ゴム製の知育玩具・噛むおもちゃの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ライフリーの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-lifree</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-lifree</guid>
-    <description>ライフリー製品の特徴、大人用紙パンツ・大人用紙おむつなど介護・失禁ケア用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-makita</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-makita</guid>
-    <description>マキタ製品の特徴、充電式工具・掃除機・アウトドア用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Ninjaの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-ninja</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-ninja</guid>
-    <description>Ninja（SharkNinja）製品の特徴、自動調理器・ノンフライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Panasonicの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-panasonic</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
-    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Philipsの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-philips</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-philips</guid>
-    <description>Philips製品の特徴、電動シェーバー・電動歯ブラシの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>リズム(RHYTHM)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-rhythm</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-rhythm</guid>
-    <description>リズム(RHYTHM)の目覚まし時計・電波時計の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SANEI（サンエイ）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-sanei</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-sanei</guid>
-    <description>SANEI（サンエイ）の水まわり・住宅設備パーツの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ザバスの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-savas</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-savas</guid>
-    <description>ザバス(SAVAS)製品の特徴、目的別のプロテインの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Sharkの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-shark</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-shark</guid>
-    <description>Shark（シャーク）製品の特徴、コードレス掃除機・ヘアドライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SHARPの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-sharp</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-sharp</guid>
-    <description>SHARP製品の特徴、空気清浄機・調理家電・ドライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シマノ（SHIMANO）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-shimano</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-shimano</guid>
-    <description>シマノ（SHIMANO）製品の特徴、PEラインやリール用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Sonyの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-sony</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-sony</guid>
-    <description>Sony製品の特徴、ヘッドホン・イヤホン・Vlogカメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ティファールの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-tfal</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-tfal</guid>
-    <description>ティファール製品の特徴、フライパン・電気ケトル・圧力鍋の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
