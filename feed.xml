@@ -8,62 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>生活家電の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-home</link>
-    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
-    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キッチン用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-kitchen</link>
-    <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
-    <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カナナプロジェクト キャリーケース アムローズTRの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kanana-project-carry-case-amrose</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-carry-case-amrose</guid>
-    <description>カナナプロジェクト コレクション キャリーケース VYG アムローズTR（Amazon商品名は22L、エース公式の同品番は26L表記）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -92,10 +36,38 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キッチン用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-kitchen</link>
+    <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
+    <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -106,10 +78,66 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CONVERSE オールスター【新モデル】ローカットの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-converse-allstar-newmodel-lowcut</link>
+    <guid isPermaLink="true">https://gearnote.net/product-converse-allstar-newmodel-lowcut</guid>
+    <description>コンバース スニーカー オールスター【新モデル】ローカットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル えんきんの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-enkin</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-enkin</guid>
+    <description>ファンケル えんきんの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。FANCL（ファンケル）えんきん 30日分【機能性表示食品】の特徴を整理。区分、内容量、配合成分の名称、摂取上の注意をまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL PartyBox Stage 320の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-partybox-stage-320</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-partybox-stage-320</guid>
+    <description>JBL PartyBox Stage 320 Bluetoothスピーカーの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カルカン パウチの特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kalkan-pouch-fish-meat-mix-36pack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kalkan-pouch-fish-meat-mix-36pack</guid>
+    <description>カルカン パウチ 成猫用の特徴を整理。メリット・デメリット、ピュリナワン・ニュートロとの比較、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>シャーク スチームモップ S1000Jの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shark-steam-mop-s1000j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shark-steam-mop-s1000j</guid>
+    <description>Shark(シャーク) スチームモップ S1000Jの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -173,6 +201,13 @@
     <link>https://gearnote.net/product-jbl-tune-305c</link>
     <guid isPermaLink="true">https://gearnote.net/product-jbl-tune-305c</guid>
     <description>JBL TUNE 305C 有線インイヤーイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カナナプロジェクト キャリーケース アムローズTRの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kanana-project-carry-case-amrose</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-carry-case-amrose</guid>
+    <description>カナナプロジェクト コレクション キャリーケース VYG アムローズTR（Amazon商品名は22L、エース公式の同品番は26L表記）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -320,41 +355,6 @@
     <link>https://gearnote.net/brand-delonghi</link>
     <guid isPermaLink="true">https://gearnote.net/brand-delonghi</guid>
     <description>デロンギ製品の特徴、コーヒーマシン・グラインダーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>dreameの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-dreame</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-dreame</guid>
-    <description>dreameの水拭き掃除機・掃除家電の特徴、選び方、こんな人におすすめする理由をまとめて紹介。掲載2商品の仕様を一覧で確認できます。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dysonの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-dyson</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-dyson</guid>
-    <description>Dyson製品の特徴、掃除機・ヘアケア・空気清浄機の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコムの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-elecom</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-elecom</guid>
-    <description>エレコムのマウス・キーボード・USBハブなどPC周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Eufyの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-eufy</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-eufy</guid>
-    <description>Eufy製品の特徴、ロボット掃除機・防犯カメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>GEX（ジェックス）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-gex</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-gex</guid>
-    <description>GEX（ジェックス）製品の特徴、小動物・観賞魚用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
