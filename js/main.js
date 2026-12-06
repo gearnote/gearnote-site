@@ -37,8 +37,6 @@ document.addEventListener("DOMContentLoaded", () => {
       if (rkWrap) {
         const w = rkWrap.cloneNode(true);
         w.classList.add("rk-sticky");
-        const link = w.querySelector("a");
-        if (link) link.textContent = "楽天市場で見る";
         bar.appendChild(w);
       }
       document.body.appendChild(bar);

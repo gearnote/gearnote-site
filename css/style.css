@@ -1746,7 +1746,7 @@ th.dtt-desc::after { content: " ▼"; opacity: 1; }
 .pd-sticky-cta.show { transform: translateY(0); pointer-events: auto; }
 .pd-sticky-cta .btn-amazon { flex: 1 1 0; width: auto; padding: 11px 8px; font-size: 0.82rem; box-shadow: none; }
 .pd-sticky-cta .rk-wrap { flex: 1 1 0; width: auto; }
-.pd-sticky-cta .rk-wrap a { padding: 11px 8px; font-size: 0.82rem; box-shadow: none; }
+.pd-sticky-cta .rk-wrap a { padding: 11px 8px; font-size: 0.82rem; box-shadow: none; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (min-width: 900px) { .pd-sticky-cta { max-width: 640px; left: 50%; right: auto; width: 100%; transform: translate(-50%, 110%); border-radius: 14px 14px 0 0; } .pd-sticky-cta.show { transform: translate(-50%, 0); } }
 
 /* 2026-12-06 top hero: search + genre chips */
