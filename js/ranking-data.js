@@ -18539,7 +18539,7 @@ const RANKING_POOL = [
     page: "product-toshiba-cordless-steam-iron-ta-fdx660",
   },
   {
-    name: "山善 衣類乾燥機 3.0kg 小型 工事不要 速乾コース搭載 除菌 消臭 タッチパネル操作 ホワイト YH-D30(W)",
+    name: "山善 衣類乾燥機 3.0kg 小型 工事不要 速乾コース搭載 除菌 消臭 ダイヤル操作 ホワイト YH-D30(W)",
     excerpt: "3.0kgの小型衣類乾燥機。工事不要の除湿形回転ドラム式で、6種のコースと40℃／60℃の温度切替に対応",
     img: "https://m.media-amazon.com/images/I/51WRCnnsnTL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0GWCVC8M4?tag=hide0122-22",
