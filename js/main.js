@@ -37,6 +37,9 @@ document.addEventListener("DOMContentLoaded", () => {
       if (rkWrap) {
         const w = rkWrap.cloneNode(true);
         w.classList.add("rk-sticky");
+        // 2026-12-07: the long "楽天市場で「商品名」を見る" label squeezed the Amazon button on phones. Short label in the bar only (href/attributes untouched).
+        const rkA = w.querySelector("a");
+        if (rkA && !rkA.querySelector("img")) rkA.textContent = "楽天市場で見る";
         bar.appendChild(w);
       }
       document.body.appendChild(bar);

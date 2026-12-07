@@ -8,10 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Ankerの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-anker</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-anker</guid>
-    <description>Anker製品の特徴、モバイルバッテリー・充電器・Bluetoothスピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -22,10 +22,17 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,115 +50,24 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ストレートアイロンとカールアイロン（コテ）の違い｜プレートとパイプ径・温度・海外対応の書き方（掲載14台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-hair-iron-straight-curl</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-hair-iron-straight-curl</guid>
-    <description>ストレートアイロンとカールアイロン（コテ）の違いを、パナソニックの公式説明で確かめて整理しました。プレート幅とパイプ径、設定温度の範囲、自動電源オフの時間、海外での使用の書き方を、掲載14台の数字で並べています。</description>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヘアアイロンの選び方ガイド｜プレート幅・温度設定・素材・安全機能の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-hair-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-hair-iron</guid>
-    <description>ヘアアイロンのストレートとカールの違い、プレート幅・バレル径の見方、温度設定と最大温度の表記、プレート素材、電源方式、海外対応、オートオフなどの安全機能といった仕様表の見方を、当サイト掲載のKINUJO・SALONIA・ReFa・パナソニック・Dysonなどの記載値とあわせて解説します。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モバイルバッテリーの選び方ガイド｜容量・出力W・機内持ち込みの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-power-bank</guid>
-    <description>モバイルバッテリーの容量（mAh・Wh）、出力W・USB PD、ケーブル一体型・マグネット式・半固体電池の違い、機内持ち込みの考え方を、仕様表の見方とあわせて解説します。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヘアアイロンの消費電力（W）の読み方｜18〜77W、「0〜750W」の幅表記、充電式の充電時W（掲載18台）｜GEARNOTE</title>
-    <link>https://gearnote.net/power-hair-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/power-hair-iron</guid>
-    <description>GEARNOTE掲載のヘアアイロンで、消費電力が1つの数字で書かれた8台は18〜77Wでした。メーカー公開情報から、「0〜750W」のような幅の書き方、電圧ごとの数字、充電式の充電時W、ドライヤーとの差をまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Zolo Power Bankの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-zolo-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-zolo-power-bank</guid>
-    <description>Anker Zolo Power Bank（10K, 30W, ケーブル一体型）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Beats Powerbeats Pro 2の仕様｜Bluetooth・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-beats-powerbeats-pro-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-beats-powerbeats-pro-2</guid>
-    <description>Beats Powerbeats Pro 2 ワイヤレスイヤホンの仕様。Bluetooth・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL CINEMA SB580の仕様｜寸法・重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-cinema-sb580</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-cinema-sb580</guid>
-    <description>JBL CINEMA SB580 サウンドバーの仕様。寸法・重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ 超音波式加湿器 KHM-1092の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-ultrasonic-humidifier-khm1092</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-ultrasonic-humidifier-khm1092</guid>
-    <description>コイズミ(Koizumi) 超音波式 小型加湿器 アロマ対応 KHM-1092の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>MacBook Neoの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-macbook-neo</link>
-    <guid isPermaLink="true">https://gearnote.net/product-macbook-neo</guid>
-    <description>MacBook Neo（A18 Proチップ、13インチ）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SALONIA セラミックカールヘアアイロン 19mmの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-salonia-curl-iron-19mm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-salonia-curl-iron-19mm</guid>
-    <description>SALONIA サロニア セラミック カール ヘアアイロン 19mmの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SALONIA カールアイロン 32mmの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-salonia-curl-iron-32mm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-salonia-curl-iron-32mm</guid>
-    <description>SALONIA サロニア セラミック カール ヘアアイロン 32mmの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ソニー FE 35mm F1.8の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-fe35mm-f18</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-fe35mm-f18</guid>
-    <description>ソニー(SONY) 広角単焦点レンズ フルサイズ FE 35mm F1.8 SEL35F18Fの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スーパーマリオ 3Dワールド + フューリーワールド -Switch の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-super-mario-3d-world-bowsers-fury-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-super-mario-3d-world-bowsers-fury-switch</guid>
-    <description>スーパーマリオ 3Dワールド + フューリーワールドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ティファール 衣類スチーマーの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tefal-access-steam-easy-dt7132j0</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tefal-access-steam-easy-dt7132j0</guid>
-    <description>ティファール 衣類スチーマー「アクセススチーム イージー ブラック＆ホワイト」DT7132J0【Amazon.co.jp限定】の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Xiaomi 33W モバイルバッテリー 20000mAhの仕様｜サイズ・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-33w-powerbank-20000</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-33w-powerbank-20000</guid>
-    <description>Xiaomi(シャオミ) 33W Power Bank 20000mAh モバイルバッテリーの仕様。サイズ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -166,6 +82,13 @@
     <link>https://gearnote.net/apple-guide</link>
     <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
     <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Ankerの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-anker</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-anker</guid>
+    <description>Anker製品の特徴、モバイルバッテリー・充電器・Bluetoothスピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -302,24 +225,10 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-baby</link>
     <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
     <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -330,31 +239,122 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-smart</link>
-    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
-    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
+    <title>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</guid>
+    <description>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを、グラインダー・水タンク容量・消費電力・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <title>日立 衣類乾燥機 DE-N60HVと山善 衣類乾燥機 YH-D30の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hitachi-de-n60hv-vs-yamazen-yh-d30</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hitachi-de-n60hv-vs-yamazen-yh-d30</guid>
+    <description>日立 衣類乾燥機 DE-N60HVと山善 衣類乾燥機 YH-D30の違いを、乾燥容量・乾燥方式・コース・温度・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>おもちゃの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
-    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <title>HUAWEI FreeClipとFreeClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-huawei-freeclip-vs-freeclip-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-huawei-freeclip-vs-freeclip-2</guid>
+    <description>HUAWEI FreeClipとFreeClip 2の違いを、防塵防水・再生時間・重量・Bluetoothの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</guid>
+    <description>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを、ドライバー・ノイズキャンセリング・再生時間・コーデックの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</guid>
+    <description>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを、段数・天板の高さと広さ・質量・最大使用質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ワイヤレスイヤホンの仕様一覧｜ANCオン・オフ時の連続再生時間・ケース込みの再生時間・片耳の質量（掲載64機種）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-earbuds</link>
+    <guid isPermaLink="true">https://gearnote.net/data-earbuds</guid>
+    <description>GEARNOTEに掲載しているワイヤレスイヤホン64機種の、ANCオン・オフ時のイヤホン単体の連続再生時間（時間）、ケース込みの合計再生時間（時間）、片耳の質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの仕様一覧｜容量・USB-Cの最大出力・同時使用時の合計出力・重量（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
+    <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>温湿度計の仕様一覧｜温度・湿度の測定範囲と温度の精度（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-thermo-hygrometer</link>
+    <guid isPermaLink="true">https://gearnote.net/data-thermo-hygrometer</guid>
+    <description>GEARNOTEに掲載している温湿度計12台（置き型・スマホ連携型／時計つき）の、温度の測定範囲（℃）、湿度の測定範囲（%）、温度の精度（±℃）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ストレートアイロンとカールアイロン（コテ）の違い｜プレートとパイプ径・温度・海外対応の書き方（掲載14台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-hair-iron-straight-curl</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-hair-iron-straight-curl</guid>
+    <description>ストレートアイロンとカールアイロン（コテ）の違いを、パナソニックの公式説明で確かめて整理しました。プレート幅とパイプ径、設定温度の範囲、自動電源オフの時間、海外での使用の書き方を、掲載14台の数字で並べています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>有線ヘッドホンとワイヤレスヘッドホンの違い｜コーデック・遅延・インピーダンスの書き方（掲載44台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-headphone-wired-vs-wireless</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-headphone-wired-vs-wireless</guid>
+    <description>有線ヘッドホンとワイヤレス（Bluetooth）ヘッドホンの違いを、ソニーの公式ヘルプと仕様表で確かめて整理しました。コーデック、遅延、有線でも使える機種の条件、インピーダンスの書き方を、掲載44台の集計つきでまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>iPadとAndroidタブレットの違い｜OS・WhとmAh・microSD・画面サイズの書き方（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-ipad-vs-android-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-ipad-vs-android-tablet</guid>
+    <description>iPadとAndroidタブレットの違いを、AppleとXiaomiの公式仕様で確かめて整理しました。OS、バッテリーのWhとmAh、microSDカード、画面サイズの測り方、ストレージの書き方の違いを、掲載16台の集計つきでまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>マグネット式（MagSafe・Qi2）とケーブル式モバイルバッテリーの違い｜ワイヤレス出力の条件（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-power-bank-magnetic-vs-cable</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-power-bank-magnetic-vs-cable</guid>
+    <description>マグネット式（MagSafe・Qi2）とケーブル式のモバイルバッテリーの違いを、WPC・Apple・Ankerの公式情報で確かめて整理しました。ワイヤレス出力と同時使用時の合計出力、ケーブル内蔵型の書き方を、掲載27台の集計つきでまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマートスピーカーとスマートリモコンの違い｜赤外線・Matter・Wi-Fiの読み方と、組み合わせ方（掲載20台の集計つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-smart-speaker-vs-remote</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-smart-speaker-vs-remote</guid>
+    <description>スマートスピーカーとスマートリモコンの違いを、Amazon・Nature・SwitchBotの公式ページで確かめて整理しました。赤外線家電を音声で動かすには何が要るか、Matterや2.4GHzの読み方、掲載20台の集計つきです。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Fire TV・Chromecast（Google TV）・Apple TVの違い｜OS・給電・有線LANの書き方（掲載11台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-streaming-device-fire-google-apple</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-streaming-device-fire-google-apple</guid>
+    <description>Fire TV、Chromecast・Google TV、Apple TVの違いを、Amazon・Google・Appleの公式仕様で確かめて整理しました。OS、テレビからの給電、有線LAN、HDMIケーブルの扱いを、掲載11台の集計つきでまとめています。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
