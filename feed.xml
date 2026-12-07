@@ -8,6 +8,13 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>GEX（ジェックス）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-gex</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-gex</guid>
+    <description>GEX（ジェックス）製品の特徴、小動物・観賞魚用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -50,6 +57,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,10 +85,171 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック バリカン ER-SC61-Kとテスコム バリカン TT490A-Kの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-er-sc61-vs-tescom-tt490a</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-er-sc61-vs-tescom-tt490a</guid>
+    <description>パナソニック バリカン ER-SC61-Kとテスコム バリカン TT490A-Kの違いを、長さ調整・電源と充電・重量・水洗いの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>リッチェル ベビーガード はがせる開き戸ロックRとはがせる多目的ストッパーRの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-richell-hirakido-lock-vs-multi-stopper</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-richell-hirakido-lock-vs-multi-stopper</guid>
+    <description>リッチェル ベビーガード はがせる開き戸ロックRとはがせる多目的ストッパーRの違いを、ロックできる扉の種類・サイズ・重量・素材・操作の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>除湿機の仕様一覧｜除湿能力・消費電力・タンク容量・質量（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-dehumidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/data-dehumidifier</guid>
+    <description>GEARNOTEに掲載している除湿機（コンプレッサー式／ハイブリッド式／デシカント式）12台の、除湿能力（L/日）、除湿時の消費電力（W）、タンク容量（L）、質量（kg）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>除湿機の方式の違い｜コンプレッサー式・デシカント式・ハイブリッド式と除湿能力の条件｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-dehumidifier-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-dehumidifier-types</guid>
+    <description>除湿機のコンプレッサー式・デシカント式・ハイブリッド式の違いを、メーカー公式と日本電機工業会の資料で整理しました。除湿能力の「27℃・60％」の条件、GEARNOTE掲載12台の方式別の消費電力・タンク・質量つき。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>小動物（ハムスター・うさぎ）のケージ用品の選び方ガイド｜給水器・回し車・トイレ・ハウス・サークル・ヒーターの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-small-animal-goods</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-small-animal-goods</guid>
+    <description>ハムスター・うさぎ・小鳥のケージ、給水器、回し車、トイレ、ハウス、パイプ、サークル、シートヒーター、知育玩具の仕様の見方を、当サイト掲載のジェックス・三晃商会・マルカン・TRIXIEなどのメーカー記載値とあわせて解説します。取り付け条件や対象の動物の読み方も整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>除湿機の電気代は1か月いくら？消費電力（W）の読み方と50Hz・60Hz別の目安（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/power-dehumidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/power-dehumidifier</guid>
+    <description>除湿機の電気代は1か月いくら？家電公取協の目安単価31円/kWhで、50Hz・60Hz別に1日3時間・8時間の電気代を試算しました（商品の値段ではありません）。衣類乾燥・除湿・方式別のWの読み方も、GEARNOTE掲載12台のメーカー公開情報で数えました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>デロンギ マルチダイナミックヒーター MDHU09-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-delonghi-multi-dynamic-heater-mdhu09</link>
+    <guid isPermaLink="true">https://gearnote.net/product-delonghi-multi-dynamic-heater-mdhu09</guid>
+    <description>デロンギ マルチダイナミックヒーター MDHU09-BKの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ジェックス ラビットサークルH65 モダンリビング シルバー 幅50×高さ65cm 6枚入りの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-gex-rabbit-circle-h65-modern-living-silver-6panels</link>
+    <guid isPermaLink="true">https://gearnote.net/product-gex-rabbit-circle-h65-modern-living-silver-6panels</guid>
+    <description>ジェックス ラビットサークルH65 モダンリビング シルバー 幅50×高さ65cm 6枚入りの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Google Pixel Buds Pro 2 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-google-pixel-buds-pro-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-google-pixel-buds-pro-2</guid>
+    <description>Google Pixel Buds Pro 2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ホリパッド TURBO for Nintendo Switch 2（NSX-005）の仕様｜寸法・質量・接続（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hori-horipad-turbo-switch2-wired</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hori-horipad-turbo-switch2-wired</guid>
+    <description>ホリパッド TURBO for Nintendo Switch 2（NSX-005）の仕様。寸法・質量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。ホリ ホリパッド TURBO for Nintendo Switch 2（有線）の特徴を整理。連射・連射ホールド機能やデッドゾーン調整、メリット・デメリットをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>貝印(KAI) 鼻毛カッター KQ1833の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kai-kq1833-nose-trimmer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kai-kq1833-nose-trimmer</guid>
+    <description>貝印(KAI) 鼻毛カッター KQ1833の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>メガハウス みんなでオセロの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-megahouse-othello-minnade</link>
+    <guid isPermaLink="true">https://gearnote.net/product-megahouse-othello-minnade</guid>
+    <description>メガハウス みんなでオセロの特徴を整理。プレイ人数・対象年齢とメリット・デメリットをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>三菱電機 衣類乾燥除湿機 サラリPro MJ-P180RX-Wの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-mitsubishi-dehumidifier-mj-p180rx</link>
+    <guid isPermaLink="true">https://gearnote.net/product-mitsubishi-dehumidifier-mj-p180rx</guid>
+    <description>三菱電機 衣類乾燥除湿機 サラリPro MJ-P180RX-Wの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。三菱電機 衣類乾燥除湿機 サラリPro MJ-P180RX-Wの特徴を整理。除湿能力やタンク容量などの数値は出典を明記して、メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック(Panasonic) バリカン ヘアーカッター プログレード ER-SC61-Kの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-hairclipper-prograde-ersc61</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-hairclipper-prograde-ersc61</guid>
+    <description>パナソニック(Panasonic) バリカン ヘアーカッター プログレード ER-SC61-Kの仕様。寸法・質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PUMA ランニング III BB キャップの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-puma-running3-bb-cap</link>
+    <guid isPermaLink="true">https://gearnote.net/product-puma-running3-bb-cap</guid>
+    <description>プーマ トレーニング 帽子速乾 UNISEX ランニング III BB キャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>リッチェル ベビーガード はがせる開き戸ロックRの仕様｜サイズ・重量・部品（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-babyguard-hirakido-lock-r-2pcs</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-babyguard-hirakido-lock-r-2pcs</guid>
+    <description>リッチェル ベビーガード はがせる開き戸ロックRの仕様。サイズ・重量・部品はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>リッチェル ベビーガード はがせる多目的ストッパーRの仕様｜サイズ・重量・部品（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-multi-stopper-r</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-multi-stopper-r</guid>
+    <description>リッチェル ベビーガード はがせる多目的ストッパーRの仕様。サイズ・重量・部品はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。リッチェル はがせる多目的ストッパーRの仕様を整理。対応する場所・操作方式・取り付け方式など特徴と注意点をまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タカラトミー プラレール S-01 ライト付N700A新幹線の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-takaratomy-plarail-s01-n700a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-takaratomy-plarail-s01-n700a</guid>
+    <description>タカラトミー プラレール S-01 ライト付N700A新幹線の特徴を整理。対象年齢やSTマーク表示の確認ポイント、車両本体のみの仕様をまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ポケモン キミにきめた! ぬいぐるみ ゲンガー 高さ約20cmの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-takaratomyarts-pokemon-kimini-kimeta-gengar</link>
+    <guid isPermaLink="true">https://gearnote.net/product-takaratomyarts-pokemon-kimini-kimeta-gengar</guid>
+    <description>ポケモン キミにきめた! ぬいぐるみ ゲンガーの特徴を整理。高さ約20cm、プラスチックアイ、電池不要の仕様をまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー 電気ケトル 1.2L スゴ軽 PCT-N120の仕様｜サイズ・質量・定格電圧・周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-electric-kettle-12l-pct-n120</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-electric-kettle-12l-pct-n120</guid>
+    <description>タイガー 電気ケトル 1.2L スゴ軽 PCT-N120の仕様。サイズ・質量・定格電圧・周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶の電気ケトル1.2L「スゴ軽」PCT-N120の特徴を整理。軽量コンパクト設計、蒸気セーブ機能など仕様と注意点をまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>和平フレイズ パリージュ レンジパン L 電子レンジ調理器具 RE-7532の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-wahei-freiz-parisienne-rangepan-l-re7532</link>
+    <guid isPermaLink="true">https://gearnote.net/product-wahei-freiz-parisienne-rangepan-l-re7532</guid>
+    <description>和平フレイズ パリージュ レンジパン L(RE-7532)の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -92,269 +267,94 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,238商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <title>アークライト ito(イト) ボードゲームの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-arclight-ito-board-game</link>
+    <guid isPermaLink="true">https://gearnote.net/product-arclight-ito-board-game</guid>
+    <description>アークライト ito(イト) ボードゲームの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/apple-guide</link>
-    <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
-    <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <title>ブラウン 電気シェーバー シリーズ5 52-M1200s ミントの仕様｜バッテリー・防水（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-series5-52-m1200s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-series5-52-m1200s</guid>
+    <description>ブラウン 電気シェーバー シリーズ5 52-M1200s ミントの仕様。バッテリー・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Ankerの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-anker</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-anker</guid>
-    <description>Anker製品の特徴、モバイルバッテリー・充電器・Bluetoothスピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>GEX(ジェックス) ハムスタープレミアムフード ゴールデン専用 400gの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-gex-hamster-premium-food-golden</link>
+    <guid isPermaLink="true">https://gearnote.net/product-gex-hamster-premium-food-golden</guid>
+    <description>GEX ハムスタープレミアムフード ゴールデン専用の仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ASICSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-asics</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-asics</guid>
-    <description>ASICS(アシックス)の定番ランニングシューズ・キッズバスケットシューズ・チームバックパック・トレーニングウェアの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>(ケラッタ) イブル 頭ごっつん防止ヘルメット 赤ちゃんの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kerata-ibul-head-guard-helmet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kerata-ibul-head-guard-helmet</guid>
+    <description>ケラッタ イブル 頭ごっつん防止ヘルメット 赤ちゃん の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バンダイの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-bandai</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-bandai</guid>
-    <description>バンダイ(BANDAI)製品の特徴、年齢・キャラクター別のおもちゃ・フィギュアの選び方をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>ミニマルランド バニーグレード チモシーソフト 900gの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-minimalland-bunny-grade-timothy-soft-900g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-minimalland-bunny-grade-timothy-soft-900g</guid>
+    <description>ミニマルランド バニーグレード チモシーソフト 900gの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Belkinの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-belkin</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-belkin</guid>
-    <description>Belkin製品の特徴、充電器・MagSafeアクセサリー・iPhoneケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>パナソニック ヒゲトリマー ER2405P-Kの仕様｜質量・充電時間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-beard-trimmer-er2405p-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-beard-trimmer-er2405p-k</guid>
+    <description>パナソニック ヒゲトリマー ER2405P-Kの仕様。質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Boseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-bose</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-bose</guid>
-    <description>Bose製品の特徴、ノイズキャンセリングヘッドホン・イヤホン・スピーカーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>パナソニック シェーバー ラムダッシュ 3枚刃 ES-L320W-Kの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-lamdash-3blade-es-l320w-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-lamdash-3blade-es-l320w-k</guid>
+    <description>パナソニック シェーバー ラムダッシュ 3枚刃 ES-L320W-Kの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Braunの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-braun</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
-    <description>Braun製品の特徴、シェーバー・電動歯ブラシ・脱毛器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>SANKO 広葉樹ハウス 丸太屋根 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sanko-hardwood-house-logroof</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sanko-hardwood-house-logroof</guid>
+    <description>SANKO 広葉樹ハウス 丸太屋根の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カプコン(CAPCOM)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-capcom</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-capcom</guid>
-    <description>カプコン(CAPCOM)のゲームソフトの特徴、対応機種・ジャンル別の選び方をまとめて紹介。掲載14商品の仕様を一覧で確認できます。</description>
+    <title>SANKO サイレントホイール フラット25の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sanko-silent-wheel-flat25</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sanko-silent-wheel-flat25</guid>
+    <description>SANKO U45 サイレントホイール フラット25の特徴を整理。小動物用回し車の選び方、メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル（FANCL）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-fancl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-fancl</guid>
-    <description>ファンケル（FANCL）製品の特徴、無添加スキンケア・サプリメントの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>ティファール エアココット 24cmの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-aircocotte-24cm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-aircocotte-24cm</guid>
+    <description>ティファール ココット鍋 24cm キャストライン エアココットの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hanesの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hanes</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hanes</guid>
-    <description>Hanes(ヘインズ)の定番ビーフィーTシャツ・赤ラベルTシャツ・ボクサーパンツ・フリースパーカーの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>ティファール インジニオ・ネオ フライパンセット8点 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</guid>
+    <description>ティファール 取っ手のとれる 鍋 フライパンセット 8点（インジニオ・ネオ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hisenseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hisense</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
-    <description>ハイセンスの冷蔵庫・洗濯機・テレビの特徴、選び方、こんな人におすすめする理由をまとめて紹介。掲載7商品の仕様を一覧で確認できます。</description>
+    <title>ティファール 炒め鍋28cm ウォックパンの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-wok-pan-28cm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-wok-pan-28cm</guid>
+    <description>ティファール 取っ手のとれる 炒め鍋 28cm 深型（インジニオ・ネオ ウォックパン）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カナナプロジェクトの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kanana-project</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kanana-project</guid>
-    <description>カナナプロジェクト製品の特徴、リュック・ショルダーバッグ・トートの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-marna</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
-    <description>マーナ(marna)のキッチン用品・生活雑貨の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-proudmen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
-    <description>PROUDMEN.（プラウドメン）のメンズグルーミング用品の特徴と選び方。掲載13商品の仕様を一覧で確認できます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロート製薬の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-rohto</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-rohto</guid>
-    <description>ロート製薬（肌ラボ・メラノCC・メンソレータム）の特徴、ドクターズコスメまで幅広いブランド展開の魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-soundpeats</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
-    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>TORRASの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-torras</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-torras</guid>
-    <description>TORRAS製品の特徴、iPhoneケース・保護フィルム・MagSafeアクセサリーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Xiaomiの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-xiaomi</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-xiaomi</guid>
-    <description>Xiaomi製品の特徴、スマートウォッチ・イヤホン・生活家電の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-yamazen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
-    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載34商品の仕様を一覧で確認できます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>掃除機の集じん容量の読み方｜集じん容積・ダストカップ・紙パックのmLとLの違い（掲載44台の記載）｜GEARNOTE</title>
-    <link>https://gearnote.net/capacity-dust</link>
-    <guid isPermaLink="true">https://gearnote.net/capacity-dust</guid>
-    <description>掃除機の「集じん容積0.15L」と「ダストボックス300mL」「紙パック3L」は、どこの容器の数字なのか。表示ルールに容量の項目がないこと、ごみすてラインと最大容量の2つの数字、ゴミ捨ての日数の条件をメーカーの仕様で確かめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ノンフライヤー（エアフライヤー）のお手入れ｜バスケットの洗い方・食洗機・庫内の拭き方のメーカーごとの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/care-air-fryer</link>
-    <guid isPermaLink="true">https://gearnote.net/care-air-fryer</guid>
-    <description>ノンフライヤー（エアフライヤー）のバスケット・プレート・本体のお手入れを、COSORI・アイリスオーヤマ・Ninjaの取扱説明書の記載で比べました。食洗機の可否、焦げつきの落とし方、使わないものの違いを表にしています。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</guid>
-    <description>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを、容量・モーター・定格消費電力・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</guid>
-    <description>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを、グラインダー・水タンク容量・消費電力・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Samsung Galaxy Watch Ultra (2025)とGalaxy Watch Ultra2の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-galaxy-watch-ultra-2025-vs-ultra2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-galaxy-watch-ultra-2025-vs-ultra2</guid>
-    <description>Samsung Galaxy Watch Ultra (2025)とGalaxy Watch Ultra2の違いを、ディスプレイ・バッテリー・本体サイズ・防水・Bluetoothの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日立 衣類乾燥機 DE-N60HVと山善 衣類乾燥機 YH-D30の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-hitachi-de-n60hv-vs-yamazen-yh-d30</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-hitachi-de-n60hv-vs-yamazen-yh-d30</guid>
-    <description>日立 衣類乾燥機 DE-N60HVと山善 衣類乾燥機 YH-D30の違いを、乾燥容量・乾燥方式・コース・温度・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HUAWEI FreeClipとFreeClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-huawei-freeclip-vs-freeclip-2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-huawei-freeclip-vs-freeclip-2</guid>
-    <description>HUAWEI FreeClipとFreeClip 2の違いを、防塵防水・再生時間・重量・Bluetoothの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アイリスオーヤマ ホットカーペット IHC-10-H（1畳）とIHC-20-H（2畳）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-iris-ohyama-hot-carpet-1jo-vs-2jo</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-iris-ohyama-hot-carpet-1jo-vs-2jo</guid>
-    <description>アイリスオーヤマ ホットカーペット IHC-10-H（1畳）とIHC-20-H（2畳）の違いを、サイズ・暖房面切替・温度調節・タイマー・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KIOXIA SDカード 128GBとKIOXIA SDカード 256GBの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-kioxia-sd-card-128gb-vs-256gb</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-sd-card-128gb-vs-256gb</guid>
-    <description>KIOXIA SDカード 128GBとKIOXIA SDカード 256GBの違いを、容量・速度・メーカー保証期間・型番の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Bose QuietComfort EarbudsとQuietComfort Ultra Earbuds（第2世代）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-quietcomfort-earbuds-vs-ultra-earbuds-2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-quietcomfort-earbuds-vs-ultra-earbuds-2</guid>
-    <description>Bose QuietComfort EarbudsとQuietComfort Ultra Earbuds（第2世代）の違いを、連続再生時間・イマーシブオーディオ・対応コーデック・ケースの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</guid>
-    <description>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを、ドライバー・ノイズキャンセリング・再生時間・コーデックの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>リッチェル ベビーガード はがせる開き戸ロックRとはがせる多目的ストッパーRの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-richell-hirakido-lock-vs-multi-stopper</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-richell-hirakido-lock-vs-multi-stopper</guid>
-    <description>リッチェル ベビーガード はがせる開き戸ロックRとはがせる多目的ストッパーRの違いを、ロックできる扉の種類・サイズ・重量・素材・操作の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATS Clip1・UU2・CC PearlClip Proの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-soundpeats-clip1-vs-uu2-vs-pearlclip-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-soundpeats-clip1-vs-uu2-vs-pearlclip-pro</guid>
-    <description>SOUNDPEATS Clip1・UU2・CC PearlClip Proの違いを、Bluetooth・再生時間・ドライバー・コーデック・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タイガー JBS-A055と象印 NL-BF05の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-tiger-jbs-a055-vs-zojirushi-nl-bf05</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-tiger-jbs-a055-vs-zojirushi-nl-bf05</guid>
-    <description>タイガー JBS-A055と象印 NL-BF05の違いを、内釜の厚み・消費電力・メニュー・保温の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</guid>
-    <description>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを、段数・天板の高さと広さ・質量・最大使用質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>UNO(ウノ)の特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-uno-card-game</link>
+    <guid isPermaLink="true">https://gearnote.net/product-uno-card-game</guid>
+    <description>マテルゲーム ウノ(UNO) カードゲームの特徴を整理。メリット・デメリット、ジェンガ・スタディ将棋との比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
