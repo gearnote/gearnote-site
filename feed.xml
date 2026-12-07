@@ -15,13 +15,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -36,10 +29,17 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,17 +64,17 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー JBS-A055と象印 NL-BF05の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-tiger-jbs-a055-vs-zojirushi-nl-bf05</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-tiger-jbs-a055-vs-zojirushi-nl-bf05</guid>
+    <description>タイガー JBS-A055と象印 NL-BF05の違いを、内釜の厚み・消費電力・メニュー・保温の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,94 +85,108 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ドンキーコング バナンザの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-donkey-kong-bananza</link>
-    <guid isPermaLink="true">https://gearnote.net/product-donkey-kong-bananza</guid>
-    <description>ドンキーコング バナンザ -Switch2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>炊飯器の選び方ガイド｜IH・圧力IH・マイコン式と合数の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-rice-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-rice-cooker</guid>
+    <description>炊飯器の加熱方式（マイコン式・IH式・圧力IH式）、内釜の素材と厚み、炊飯容量（合数）、保温やお手入れの見方を、人数や使い方別の考え方とあわせて解説します。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ほの暮しの庭 -PS5の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-honogurashi-no-niwa-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-honogurashi-no-niwa-ps5</guid>
-    <description>ほの暮しの庭 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Anker Soundcore P31iの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-soundcore-p31i</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-p31i</guid>
+    <description>Anker Soundcore P31i の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロッテ アーモンドチョコレート クリスプの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lotte-almond-chocolate-crisp-80g-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lotte-almond-chocolate-crisp-80g-10</guid>
-    <description>ロッテ アーモンドチョコレート（クリスプ）80g×10個の原材料・アレルゲン表示・特徴を整理。他のナッツ入りチョコとの違いの見方もまとめました。</description>
+    <title>Apple Magic Keyboard（日本語JIS）の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-magic-keyboard-jis</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-magic-keyboard-jis</guid>
+    <description>Apple Magic Keyboard（日本語JIS）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple純正Magic Keyboard（日本語JIS配列）の特徴を整理。Macと自動ペアリングできるワイヤレスキーボードのメリット・デメリット、おすすめな人をまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>森永製菓 ハイチュウ ストロベリーの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-morinaga-hi-chew-strawberry-12x12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-morinaga-hi-chew-strawberry-12x12</guid>
-    <description>森永製菓 ハイチュウ ストロベリー（12粒×12個入）の原材料・アレルゲン表示・食べるときの注意を整理。他のキャンディ・グミとの違いの見方もまとめました。</description>
+    <title>バッファロー 充電器 PD 100W USB C&amp;A 4ポート 自動分配の仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-buffalo-charger-pd100w-bsacpd10005c4bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-buffalo-charger-pd100w-bsacpd10005c4bk</guid>
+    <description>バッファロー 充電器 PD 100W USB C&amp;A 4ポート BSACPD10005C4BKの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>なとり 燻製チーズ 64g×5袋の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-natori-oishii-kunsei-cheese-64g-5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-natori-oishii-kunsei-cheese-64g-5</guid>
-    <description>なとり 一度は食べていただきたい 燻製チーズ（64g×5袋）の原材料・特徴を整理。チーズ鱈・サラミなど他のおつまみとの違いの見方もまとめました。</description>
+    <title>DJI Osmo Mobile 8P スマホ用ジンバル スタンダードコンボの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dji-osmo-mobile-8p-standard-combo</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dji-osmo-mobile-8p-standard-combo</guid>
+    <description>DJI Osmo Mobile 8P スマホ用ジンバルの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>なとり おいしいサラミ 46g×8袋の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-natori-oishii-salami-46g-8</link>
-    <guid isPermaLink="true">https://gearnote.net/product-natori-oishii-salami-46g-8</guid>
-    <description>なとり 一度は食べていただきたい おいしいサラミ（46g×8袋）の原材料・アレルゲン表示・特徴を整理。他のサラミ・おつまみとの違いの見方もまとめました。</description>
+    <title>エレコム モバイルバッテリー 10000mAhの仕様｜寸法・重量・定格出力電流（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-elecom-mobile-battery-10000mah</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elecom-mobile-battery-10000mah</guid>
+    <description>エレコム モバイルバッテリー 10000mAh EC-C03BKの仕様。寸法・重量・定格出力電流はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ニュートロ シュプレモ 小型犬用の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nutro-supremo-small-breed-dogfood</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nutro-supremo-small-breed-dogfood</guid>
-    <description>Nutro シュプレモ 小型犬用 成犬用 3kg ドライフードの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>エレコム 電源タップ 雷ガード 10個口の仕様｜寸法・質量・定格（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-elecom-power-strip-10port-surge</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elecom-power-strip-10port-surge</guid>
+    <description>エレコム 電源タップ 雷ガード 10個口 3m ほこりシャッター ECT-0103BKの仕様。寸法・質量・定格はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Pokémon LEGENDS Z-A（ポケモン レジェンズ ゼットエー） -Switch の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pokemon-legends-za-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pokemon-legends-za-switch</guid>
-    <description>Pokémon LEGENDS Z-A（ポケモン レジェンズ ゼットエー） -Switchの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>GARMIN vívosmart 5 バンド型スマートウォッチの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-garmin-vivosmart5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-garmin-vivosmart5</guid>
+    <description>GARMIN vívosmart 5 バンド型スマートウォッチの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>さらさ 液体無添加洗濯洗剤 詰め替え760g の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sarasa-liquid-detergent-760g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sarasa-liquid-detergent-760g</guid>
-    <description>さらさ 液体無添加洗濯洗剤の仕様を整理。植物由来の厳選成分・蛍光剤/漂白剤/着色料無添加など特徴とメリット・デメリットをまとめました。</description>
+    <title>アイリスオーヤマ サーキュレーター PCF-MKD15EC-Wの仕様｜サイズ・重量・定格電圧・周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-circulator-pcfmkd15ec</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-circulator-pcfmkd15ec</guid>
+    <description>アイリスオーヤマ サーキュレーター PCF-MKD15EC-Wの仕様。サイズ・重量・定格電圧・周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。アイリスオーヤマ サーキュレーター DCモーター 10畳 左右首振り PCF-MKD15EC-Wの特徴を整理。エアコンとの併用や全分解お手入れなど、メリット・デメリットをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>サントリー NOPE ギルティ炭酸 24本の仕様｜内容量・原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-suntory-nope-guilty-soda-24</link>
-    <guid isPermaLink="true">https://gearnote.net/product-suntory-nope-guilty-soda-24</guid>
-    <description>サントリー NOPE ギルティ炭酸 フルーツ&amp;スパイス炭酸飲料 600ml×24本の仕様。内容量・原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>パナソニック 衣類スチーマー NI-FS70A-Kの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-clothes-steamer-nifs70a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-clothes-steamer-nifs70a</guid>
+    <description>パナソニック 衣類スチーマー NI-FS70A-Kの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。パナソニック スチームアイロン 衣類スチーマー NI-FS70A-K カームブラック 360°パワフルスチーム 3段階温度調節 プレスもできる2WAYの特徴を整理。メリット・デメリットをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Welch&#x27;s グレープ100 800g×8本の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-welchs-grape100-800g-8</link>
-    <guid isPermaLink="true">https://gearnote.net/product-welchs-grape100-800g-8</guid>
-    <description>アサヒ飲料 Welch&#x27;s グレープ100（800g×8本）の原材料・容量・選び方を整理。飲みきりサイズのWelch&#x27;s商品との違いの見方もまとめました。</description>
+    <title>シャープ サーキュレーター PK-S1801の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sharp-pk-s1801</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sharp-pk-s1801</guid>
+    <description>シャープ サーキュレーター PK-S1801 プラズマクラスターNEXTの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ZENB ブレッド グルテンフリーパン5種10個の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zenb-bread-5kinds-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zenb-bread-5kinds-10</guid>
-    <description>ZENB（ゼンブ）ブレッド グルテンフリーパン5種10個の特徴を整理。くるみ＆レーズン・カカオなど5フレーバーの豆粉パン、糖質・食物繊維・アレルギー表示をまとめました。</description>
+    <title>タイガー マイコン炊飯器 3合 JBS-A055KMの仕様｜サイズ・質量・定格電圧・周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-rice-cooker-3go-jbsa055km</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-rice-cooker-3go-jbsa055km</guid>
+    <description>タイガー マイコン炊飯器 3合 JBS-A055KMの仕様。サイズ・質量・定格電圧・周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶 炊飯器 3合 一人暮らし 遠赤黒特厚釜 低温調理 パン焼き 冷凍ご飯 早炊き マイコン マットブラック JBS-A055KMの特徴を整理。メリット・デメリットをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ZENB ブレッド ふわもちパン プレーン9個の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zenb-bread-fuwamochi-plain-9</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zenb-bread-fuwamochi-plain-9</guid>
-    <description>ZENB（ゼンブ）ブレッド ふわもちパン プレーン スライス入り9個の特徴を整理。黄えんどう豆粉のパン（メーカー記載：グルテン濃度10ppm以下）、糖質・食物繊維、保存方法をまとめました。</description>
+    <title>タイガー 水筒500ml スクリューマグ MMZ-W050の仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-screw-mug-500ml-mmz-w050</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-screw-mug-500ml-mmz-w050</guid>
+    <description>タイガー魔法瓶 水筒 500ml スクリュー マグ ステンレスボトル 保冷 保温 パッキン一体型 食洗機対応 MMZ-W050の仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ウィルキンソン タンサンの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-wilkinson-tansan-label-less-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-wilkinson-tansan-label-less-24</guid>
+    <description>ウィルキンソン タンサン ラベルレスボトル 500ml×24本の仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>象印 ステンレスエアーポット2.2Lの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-zojirushi-stainless-air-pot-2200ml-srcc22</link>
+    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-stainless-air-pot-2200ml-srcc22</guid>
+    <description>象印マホービン ステンレスエアーポット2.2L 卓上 広口約7cm 真空断熱構造 保温・保冷 SR-CC22-XAの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -337,24 +351,10 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</guid>
-    <description>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを、容量・モーター・定格消費電力・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
