@@ -8,10 +8,24 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Belkinの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-belkin</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-belkin</guid>
+    <description>Belkin製品の特徴、充電器・MagSafeアクセサリー・iPhoneケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,13 +57,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,13 +78,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -85,10 +85,10 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</guid>
-    <description>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを、段数・天板の高さと広さ・質量・最大使用質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</guid>
+    <description>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを、グラインダー・水タンク容量・消費電力・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -99,248 +99,80 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モバイルバッテリーの仕様一覧｜容量・USB-Cの最大出力・同時使用時の合計出力・重量（掲載27台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
-    <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>USB-Cハブ・ドッキングステーションの選び方ガイド｜ポート・映像出力・給電の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-usb-c-hub</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-usb-c-hub</guid>
+    <description>USB-Cハブ、ドッキングステーション、Thunderbolt ドック、USB-Aハブの違いと、ポート構成・映像出力（4K）・PD給電・データ転送速度など、スペック表の見方を使う場面別に解説します。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マグネット式（MagSafe・Qi2）とケーブル式モバイルバッテリーの違い｜ワイヤレス出力の条件（掲載27台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-power-bank-magnetic-vs-cable</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-power-bank-magnetic-vs-cable</guid>
-    <description>マグネット式（MagSafe・Qi2）とケーブル式のモバイルバッテリーの違いを、WPC・Apple・Ankerの公式情報で確かめて整理しました。ワイヤレス出力と同時使用時の合計出力、ケーブル内蔵型の書き方を、掲載27台の集計つきでまとめています。</description>
+    <title>エースジーン ガジェタブルヘザー2の特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-gadgetable-heather2-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-heather2-backpack</guid>
+    <description>エースジーン ビジネスリュック ガジェタブルヘザー2の特徴を整理。メリット・デメリット、アヴィレックス・カナナプロジェクトとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モバイルバッテリーの選び方ガイド｜容量・出力W・機内持ち込みの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-power-bank</guid>
-    <description>モバイルバッテリーの容量（mAh・Wh）、出力W・USB PD、ケーブル一体型・マグネット式・半固体電池の違い、機内持ち込みの考え方を、仕様表の見方とあわせて解説します。</description>
+    <title>Anker 332 USB-Cハブ (5-in-1)の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-332-usbc-hub-5in1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-332-usbc-hub-5in1</guid>
+    <description>Anker 332 USB-Cハブ (5-in-1)の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker MagGo Power Bank (10000mAh, Slim)の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-maggo-power-bank-10000mah-slim-a1664</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-maggo-power-bank-10000mah-slim-a1664</guid>
-    <description>Anker MagGo Power Bank (10000mAh, Slim)の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Anker MagGo Power Bank (10000mAh, Slim)（10000mAh・Qi2対応15W・約15mmの薄型）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
+    <title>Belkin USB-C to Gigabit Ethernet 変換アダプターの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-usbc-ethernet-adapter</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-usbc-ethernet-adapter</guid>
+    <description>Belkin USB-C to Gigabit Ethernet 変換アダプター 有線LANの仕様。通信規格・ケーブル長・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-12-07）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Nano Power Bank（5000mAh, MagGo, Slim）ブルーの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-blue</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-blue</guid>
-    <description>Anker Nano Power Bank（5000mAh, MagGo, Slim）ブルーの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>セザンヌ 皮脂テカリ防止下地の仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cezanne-sebum-shine-primer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cezanne-sebum-shine-primer</guid>
+    <description>CEZANNE（セザンヌ）皮脂テカリ防止下地 ライトブルーの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Nano Power Bank (MagGo, Plus)の仕様｜サイズ・重さ・ワイヤレス（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-power-bank-maggo-plus-10000mah-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-maggo-plus-10000mah-black</guid>
-    <description>Anker Nano Power Bank (MagGo, Plus) 10000mAh ブラックの仕様。サイズ・重さ・ワイヤレスはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>デロンギ スティローザの特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-delonghi-stilrosa-ec235j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-delonghi-stilrosa-ec235j</guid>
+    <description>デロンギ エスプレッソメーカー スティローザ EC235Jの特徴を整理。メリット・デメリット、マグニフィカS・ラ・スペシャリスタとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Power Bank（10000mAh）の仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-power-bank-10000mah</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-10000mah</guid>
-    <description>Anker Power Bank（10000mAh, 22.5W）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Amazon Fire TV Stick 4K Selectの仕様｜寸法・重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fire-tv-stick-4k-select</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fire-tv-stick-4k-select</guid>
+    <description>Amazon Fire TV Stick 4K Select ストリーミングメディアプレイヤーの仕様。映像・音声・Wi-Fi・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Power Bankの仕様｜重量・容量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-power-bank-20000mah-87w-builtin-usbc-cable</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-20000mah-87w-builtin-usbc-cable</guid>
-    <description>Anker Power Bank（20000mAh, 87W, Built-In USB-C ケーブル）ブラックの仕様。重量・容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>KATE フェイスパウダーZの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kate-face-powder-z</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kate-face-powder-z</guid>
+    <description>KATE(ケイト)フェイスパウダーZ オイルブロック 6グラムの仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Power Bank 25000mAhの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-power-bank-25000mah</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-power-bank-25000mah</guid>
-    <description>Anker Power Bank (25000mAh, Built-In &amp; 巻取り式USB-Cケーブル)の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>KINUJO シルクリッチシャワーの仕様｜サイズ・重量・接続（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-silk-rich-shower</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-silk-rich-shower</guid>
+    <description>KINUJO シルクリッチシャワー シャワーヘッドの仕様。サイズ・重量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Prime Power Bank（20100mAh, 220W）ブラックの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-prime-power-bank-20100mah-220w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-power-bank-20100mah-220w</guid>
-    <description>Anker Prime Power Bank（20100mAh, 220W）ブラックの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>マーナ (marna) 傷がつきにくい まな板 Mの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-marna-scratch-resistant-cutting-board-m</link>
+    <guid isPermaLink="true">https://gearnote.net/product-marna-scratch-resistant-cutting-board-m</guid>
+    <description>マーナ (marna) 傷がつきにくい まな板 Mの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。マーナ 傷がつきにくい まな板 Mの特徴を整理。滑りにくく安定して切れるまな板のメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Zolo Power Bankの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-zolo-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-zolo-power-bank</guid>
-    <description>Anker Zolo Power Bank（10K, 30W, ケーブル一体型）の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アストロボット（ASTRO BOT）-PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-astro-bot-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-astro-bot-ps5</guid>
-    <description>アストロボット（ASTRO BOT）-PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Aulumu M10 MagSafeモバイルバッテリーの仕様｜容量・ワイヤレス（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aulumu-m10-magsafe-powerbank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aulumu-m10-magsafe-powerbank</guid>
-    <description>Aulumu M10 MagSafe モバイルバッテリー 10000mAhの仕様。容量・ワイヤレスはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-12-07）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CIO SMARTCOBY Ex02 マグネットモバイルバッテリーの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cio-smartcoby-ex02-magnetic-powerbank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cio-smartcoby-ex02-magnetic-powerbank</guid>
-    <description>CIO SMARTCOBY Ex02 マグネット ワイヤレス充電 モバイルバッテリーの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CIO SMARTCOBY Pro PLUGⅡの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cio-smartcoby-plug2-outlet-powerbank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cio-smartcoby-plug2-outlet-powerbank</guid>
-    <description>CIO SMARTCOBY Pro PLUGⅡ モバイルバッテリー コンセント一体型の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CIO SMARTCOBY Pro SLIM モバイルバッテリーの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cio-smartcoby-pro-slim-35w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cio-smartcoby-pro-slim-35w</guid>
-    <description>CIO モバイルバッテリー SMARTCOBY Pro SLIMの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Crocs バヤバンド スライドの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-crocs-bayaband-slide</link>
-    <guid isPermaLink="true">https://gearnote.net/product-crocs-bayaband-slide</guid>
-    <description>クロックス サンダル バヤバンド Bayaband スライドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドコモ純正 準固体モバイルバッテリー01M（10000mAh・最大45W）の仕様｜サイズ・重量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-docomo-semi-solid-mobile-battery-01m-10000mah-45w-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-docomo-semi-solid-mobile-battery-01m-10000mah-45w-white</guid>
-    <description>ドコモ純正 準固体モバイルバッテリー01M（10000mAh・最大45W）の仕様。サイズ・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-23）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム AC充電器一体型モバイルバッテリー EC-C57LMN（5000mAh・最大67W）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-ac-integrated-mobile-battery-ec-c57lmn-5000mah-67w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-ac-integrated-mobile-battery-ec-c57lmn-5000mah-67w</guid>
-    <description>エレコム AC充電器一体型モバイルバッテリー EC-C57LMN（5000mAh・最大67W）の仕様。寸法・重量・電池定格容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-23）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム モバイルバッテリー 10000mAhの仕様｜寸法・重量・定格出力電流（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-mobile-battery-10000mah</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-mobile-battery-10000mah</guid>
-    <description>エレコム モバイルバッテリー 10000mAh EC-C03BKの仕様。寸法・重量・定格出力電流はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム モニター台の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-monitor-stand-27inch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-monitor-stand-27inch</guid>
-    <description>エレコム モニター台 モニタースタンド ～27インチ対応 PCA-DPSW3812BKの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アイリスオーヤマ 布団乾燥機 カラリエ FK-C3-WPの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iris-ohyama-futon-dryer-fkc3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-futon-dryer-fkc3</guid>
-    <description>アイリスオーヤマ 布団乾燥機 カラリエ FK-C3-WPの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。アイリスオーヤマ 布団乾燥機 カラリエ FK-C3-WPの特徴を整理。あたため予約タイマーやくつ乾燥アタッチメントなど、メリット・デメリットをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コーナン LIFELEX 幅広アルミ踏み台 3段の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kohnan-aluminum-stepladder-3step</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kohnan-aluminum-stepladder-3step</guid>
-    <description>コーナン LIFELEX 幅広アルミ踏み台 3段の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-12-07）。コーナンオリジナル LIFELEX 幅広アルミ踏み台 3段の特徴を整理。メリット・デメリットをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シャープ ヘルシオ AX-LSX3Aの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sharp-healsio-ax-lsx3a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sharp-healsio-ax-lsx3a</guid>
-    <description>シャープ ウォーターオーブン ヘルシオ AX-LSX3Aの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>空の軌跡 the 1st 通常版 -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sora-no-kiseki-the-1st-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sora-no-kiseki-the-1st-ps5</guid>
-    <description>空の軌跡 the 1st 通常版 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SwitchBot ハブ3 スマートリモコンの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-hub3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-hub3</guid>
-    <description>SwitchBot ハブ3 スマートリモコン(Alexa対応)の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タジマ(Tajima) コンベックス 5.5m×25mm Gロック25 GL2555BL の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tajima-convex-g-lock-25-5-5m-gl2555bl</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tajima-convex-g-lock-25-5-5m-gl2555bl</guid>
-    <description>タジマ(Tajima) コンベックス 5.5m×25mm Gロック25 GL2555BLの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タニタ でか見えタイマーの仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tanita-dekamie-timer-td384</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tanita-dekamie-timer-td384</guid>
-    <description>タニタ キッチンタイマー 大画面 大音量 100分 でか見えタイマー TD-384の仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>TORRAS MiniMag モバイルバッテリーの仕様｜サイズ・重量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-torras-minimag-battery</link>
-    <guid isPermaLink="true">https://gearnote.net/product-torras-minimag-battery</guid>
-    <description>TORRAS MiniMag モバイルバッテリー MagSafe対応 5000mAhの仕様。サイズ・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>TORRAS MiniMag Pro モバイルバッテリーの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-torras-minimag-pro-battery</link>
-    <guid isPermaLink="true">https://gearnote.net/product-torras-minimag-pro-battery</guid>
-    <description>TORRAS MiniMag Pro モバイルバッテリー 半固体電池 10000mAh MagSafe対応 PD30Wの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>XPPen ペンタブ Deco mini7W V2の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xppen-deco-mini7w-v2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xppen-deco-mini7w-v2</guid>
-    <description>XPPen ペンタブ Deco mini7W V2（Bluetooth5.0ワイヤレス・8192筆圧レベル・コンパクト板タブ）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 準固体電池モバイルバッテリー YMB-A100(B)（10000mAh・PD35W・ブラック）の仕様｜サイズ・重量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-semi-solid-power-bank-10000mah-pd35w-ymb-a100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-semi-solid-power-bank-10000mah-pd35w-ymb-a100</guid>
-    <description>山善 準固体電池モバイルバッテリー YMB-A100(B)（10000mAh・PD35W・ブラック）の仕様。サイズ・重量・USB-Aの定格はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>iPhoneケース・アクセサリーの比較表（掲載53商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-iphone-accessories</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-iphone-accessories</guid>
-    <description>GEARNOTEに登録しているiPhoneケース・アクセサリーの53商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モバイルバッテリー比較表【2026年12月】容量・出力W・重さで並べる（掲載25台）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-power-banks</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-power-banks</guid>
-    <description>どれを選ぶか迷う人向けに、容量・出力W・重さの数字で見比べられる比較表です。GEARNOTE掲載のモバイルバッテリー25台の容量・USB-Cの最大出力・同時使用時の合計出力・重量を1枚の表に並べました（データ一覧の2026年11月21日時点と同じ数字。並びは容量の小さい順で、順位づけではありません）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>GEARNOTE 仕様データレポート2026｜ジャンル別の質量・消費電力の集計（CSV・引用の書き方つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/report-2026</link>
-    <guid isPermaLink="true">https://gearnote.net/report-2026</guid>
-    <description>GEARNOTEのデータ一覧から、32ジャンル・439商品のメーカー記載の質量と、18ジャンル・230商品の消費電力を、ジャンル別に集計したデータ集です。CSVのダウンロード、集計の方法と限界、引用の書き方つき。</description>
+    <title>ReFa エールブラシの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-aile-brush</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-aile-brush</guid>
+    <description>ReFa AILE BRUSH（エールブラシ）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +187,174 @@
     <link>https://gearnote.net/apple-guide</link>
     <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
     <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ASICSの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-asics</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-asics</guid>
+    <description>ASICS(アシックス)の定番ランニングシューズ・キッズバスケットシューズ・チームバックパック・トレーニングウェアの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Braunの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-braun</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
+    <description>Braun製品の特徴、シェーバー・電動歯ブラシ・脱毛器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カプコン(CAPCOM)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-capcom</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-capcom</guid>
+    <description>カプコン(CAPCOM)のゲームソフトの特徴、対応機種・ジャンル別の選び方をまとめて紹介。掲載14商品の仕様を一覧で確認できます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Hanesの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-hanes</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-hanes</guid>
+    <description>Hanes(ヘインズ)の定番ビーフィーTシャツ・赤ラベルTシャツ・ボクサーパンツ・フリースパーカーの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Hisenseの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-hisense</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
+    <description>ハイセンスの冷蔵庫・洗濯機・テレビの特徴、選び方、こんな人におすすめする理由をまとめて紹介。掲載7商品の仕様を一覧で確認できます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-marna</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
+    <description>マーナ(marna)のキッチン用品・生活雑貨の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-proudmen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
+    <description>PROUDMEN.（プラウドメン）のメンズグルーミング用品の特徴と選び方。掲載13商品の仕様を一覧で確認できます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ロート製薬の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-rohto</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-rohto</guid>
+    <description>ロート製薬（肌ラボ・メラノCC・メンソレータム）の特徴、ドクターズコスメまで幅広いブランド展開の魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-soundpeats</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
+    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomiの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-xiaomi</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-xiaomi</guid>
+    <description>Xiaomi製品の特徴、スマートウォッチ・イヤホン・生活家電の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-yamazen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
+    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載34商品の仕様を一覧で確認できます。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>掃除機の集じん容量の読み方｜集じん容積・ダストカップ・紙パックのmLとLの違い（掲載44台の記載）｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-dust</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-dust</guid>
+    <description>掃除機の「集じん容積0.15L」と「ダストボックス300mL」「紙パック3L」は、どこの容器の数字なのか。表示ルールに容量の項目がないこと、ごみすてラインと最大容量の2つの数字、ゴミ捨ての日数の条件をメーカーの仕様で確かめました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ノンフライヤー（エアフライヤー）のお手入れ｜バスケットの洗い方・食洗機・庫内の拭き方のメーカーごとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/care-air-fryer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-air-fryer</guid>
+    <description>ノンフライヤー（エアフライヤー）のバスケット・プレート・本体のお手入れを、COSORI・アイリスオーヤマ・Ninjaの取扱説明書の記載で比べました。食洗機の可否、焦げつきの落とし方、使わないものの違いを表にしています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日立 衣類乾燥機 DE-N60HVと山善 衣類乾燥機 YH-D30の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hitachi-de-n60hv-vs-yamazen-yh-d30</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hitachi-de-n60hv-vs-yamazen-yh-d30</guid>
+    <description>日立 衣類乾燥機 DE-N60HVと山善 衣類乾燥機 YH-D30の違いを、乾燥容量・乾燥方式・コース・温度・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HUAWEI FreeClipとFreeClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-huawei-freeclip-vs-freeclip-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-huawei-freeclip-vs-freeclip-2</guid>
+    <description>HUAWEI FreeClipとFreeClip 2の違いを、防塵防水・再生時間・重量・Bluetoothの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</guid>
+    <description>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを、ドライバー・ノイズキャンセリング・再生時間・コーデックの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</guid>
+    <description>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを、段数・天板の高さと広さ・質量・最大使用質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ワイヤレスイヤホンの仕様一覧｜ANCオン・オフ時の連続再生時間・ケース込みの再生時間・片耳の質量（掲載64機種）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-earbuds</link>
+    <guid isPermaLink="true">https://gearnote.net/data-earbuds</guid>
+    <description>GEARNOTEに掲載しているワイヤレスイヤホン64機種の、ANCオン・オフ時のイヤホン単体の連続再生時間（時間）、ケース込みの合計再生時間（時間）、片耳の質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの仕様一覧｜容量・USB-Cの最大出力・同時使用時の合計出力・重量（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
+    <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>有線ヘッドホンとワイヤレスヘッドホンの違い｜コーデック・遅延・インピーダンスの書き方（掲載44台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-headphone-wired-vs-wireless</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-headphone-wired-vs-wireless</guid>
+    <description>有線ヘッドホンとワイヤレス（Bluetooth）ヘッドホンの違いを、ソニーの公式ヘルプと仕様表で確かめて整理しました。コーデック、遅延、有線でも使える機種の条件、インピーダンスの書き方を、掲載44台の集計つきでまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>iPadとAndroidタブレットの違い｜OS・WhとmAh・microSD・画面サイズの書き方（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-ipad-vs-android-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-ipad-vs-android-tablet</guid>
+    <description>iPadとAndroidタブレットの違いを、AppleとXiaomiの公式仕様で確かめて整理しました。OS、バッテリーのWhとmAh、microSDカード、画面サイズの測り方、ストレージの書き方の違いを、掲載16台の集計つきでまとめています。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
