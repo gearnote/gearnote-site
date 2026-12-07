@@ -6,125 +6,90 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-baby</link>
     <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
     <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>車・バイク用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>介護用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
     <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-smart</link>
     <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
     <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Amazonブラックフライデー特集｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-black-friday-202611</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-black-friday-202611</guid>
+    <description>2026年のAmazonブラックフライデーのお買い物対象期間は終了しました。家電・ガジェット・美容・日用品の仕様紹介は、引き続きご覧いただけます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アーテック ArTecロボ ベーシック 153142の仕様｜重量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-artec-artecrobo-basic-153142</link>
-    <guid isPermaLink="true">https://gearnote.net/product-artec-artecrobo-basic-153142</guid>
-    <description>アーテック ArTecロボ ベーシック 153142の仕様。重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。アーテック ArTecロボ ベーシック 153142の特徴を整理。基本パーツのセットで様々なロボットが作れる、プログラミング対応のロボットブロックの仕様と対象年齢をまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PIGEON ピジョン magmag マグマグ 成長実感 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pigeon-magmag-seichojikkan-cup-straw-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pigeon-magmag-seichojikkan-cup-straw-set</guid>
-    <description>ピジョン マグマグ 成長実感 コップ&amp;ストローセットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サーモス まほうびんのベビーストローマグ FJT-350の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-thermos-baby-straw-mug-fjt-350</link>
-    <guid isPermaLink="true">https://gearnote.net/product-thermos-baby-straw-mug-fjt-350</guid>
-    <description>サーモス まほうびんのベビーストローマグ FJT-350の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。サーモス ベビーストローマグ FJT-350の仕様を整理。350ml・保冷専用・飲み口一体構造など特徴と注意点をまとめました。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>和平フレイズ トゥーメイ マルチパン L 1台7役 RB-2571の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-wahei-freiz-toumei-multipan-l-rb2571</link>
-    <guid isPermaLink="true">https://gearnote.net/product-wahei-freiz-toumei-multipan-l-rb2571</guid>
-    <description>和平フレイズ トゥーメイ マルチパン L(RB-2571)の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <title>特集一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/features</link>
+    <guid isPermaLink="true">https://gearnote.net/features</guid>
+    <description>GEARNOTEの特集ページ一覧。季節や用途ごとに、掲載商品を選び方のポイントと注意点つきでまとめたページを掲載しています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>全商品一覧｜GEARNOTE</title>
@@ -288,6 +253,20 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</link>
     <guid isPermaLink="true">https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</guid>
@@ -355,6 +334,27 @@
     <link>https://gearnote.net/compare-richell-hirakido-lock-vs-multi-stopper</link>
     <guid isPermaLink="true">https://gearnote.net/compare-richell-hirakido-lock-vs-multi-stopper</guid>
     <description>リッチェル ベビーガード はがせる開き戸ロックRとはがせる多目的ストッパーRの違いを、ロックできる扉の種類・サイズ・重量・素材・操作の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SOUNDPEATS Clip1・UU2・CC PearlClip Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-soundpeats-clip1-vs-uu2-vs-pearlclip-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-soundpeats-clip1-vs-uu2-vs-pearlclip-pro</guid>
+    <description>SOUNDPEATS Clip1・UU2・CC PearlClip Proの違いを、Bluetooth・再生時間・ドライバー・コーデック・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー JBS-A055と象印 NL-BF05の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-tiger-jbs-a055-vs-zojirushi-nl-bf05</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-tiger-jbs-a055-vs-zojirushi-nl-bf05</guid>
+    <description>タイガー JBS-A055と象印 NL-BF05の違いを、内釜の厚み・消費電力・メニュー・保温の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-trusco-taf2-vs-kohnan-aluminum-step-3dan</guid>
+    <description>トラスコ中山 アルミ製踏台 2段（TAF2）とコーナン アルミ3段 幅広天板の違いを、段数・天板の高さと広さ・質量・最大使用質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
