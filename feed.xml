@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Championの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-champion</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-champion</guid>
-    <description>Champion(チャンピオン)の定番パーカー・Tシャツ・スウェット・キャップの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -40,6 +33,13 @@
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -92,101 +92,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>キャップ・ニット帽・手袋・マフラーの選び方ガイド｜サイズ表記・素材（組成）・お手入れ表記・機能名の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-cap-beanie-accessories</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-cap-beanie-accessories</guid>
-    <description>ベースボールキャップ、ニット帽（ビーニー）、手袋、マフラー、ベルトの種類と、サイズ表記（フリーサイズ・調整方式）、素材の組成表示、お手入れ表記、機能名の読み方を、当サイト掲載のAVIREX・NIKE・THE NORTH FACE・Championなど22商品の仕様欄の記載とあわせて整理します。</description>
+    <title>電気毛布・ホットカーペットの選び方｜サイズ・温度調節・洗濯で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-electric-blanket</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-electric-blanket</guid>
+    <description>電気毛布（掛け・敷き・兼用）とホットカーペット、こたつの違い、サイズ・温度調節・タイマー・洗濯可否といった仕様表の見方と、低温やけどなど安全に使うための注意点を解説します。掲載している電気毛布・ホットカーペットを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゲームコントローラーの選び方ガイド｜対応機種・有線とワイヤレス・電池・振動・XInputの見方（PS5・Switch・PC）｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-game-controller</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-game-controller</guid>
-    <description>PS5・Nintendo Switch・Switch 2・パソコン・スマートフォン向けのゲームコントローラーの選び方を、対応機種、有線とワイヤレス、バッテリーと充電時間、HD振動やモーションセンサー、XInputとDirectInputの違いから解説します。当サイト掲載のソニー・任天堂・ホリ・エレコム・ロジクールの記載値を使っています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キッチンスケール・タイマーの選び方ガイド｜最小表示単位・計量範囲・風袋引き・防水・コーヒー用の機能の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-kitchen-scale</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-kitchen-scale</guid>
-    <description>キッチンスケールの選び方を、最小表示単位（1g・0.1g）、計量範囲、精度、風袋引き、防水や丸洗い、電源、コーヒー用のタイマー機能、アプリ連携といった項目から解説します。キッチンタイマーの見方もあわせて、当サイト掲載のタニタ・HARIO・COSORI・Imtykee・ドリテックの記載値を使っています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファイル・バインダー・クリアブック・スタンプ台の選び方ガイド｜穴数・収容枚数・とじ厚・インキの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-office-file</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-office-file</guid>
-    <description>2穴ファイルとクリアブック（30穴）の違い、収容枚数ととじ厚の読み方、クリアポケット・ホルダー・ボックスの選び方、スタンプ台・朱肉・スタンパーの紙との相性まで、当サイト掲載のコクヨ・キングジム・リヒトラブ・シヤチハタなどのメーカー公開仕様の記載をもとに解説します。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>クリーム・ジェル・日焼け止めの選び方ガイド｜内容量・容器タイプ・SPF/PA表示・詰替の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-skincare-cream-gel-uv-label</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-skincare-cream-gel-uv-label</guid>
-    <description>スキンケア用のクリームやジェル、日焼け止め（サンクリーム・スティック・UV表示のあるパウダー）を、内容量（g・ml）、容器・形状、SPF/PA表示、詰替用か本体かといった表示の項目から読み解く方法を、当サイト掲載のANUA・medicube・d&#x27;Alba・numbuzin・TIRTIR・NATURE REPUBLIC・セザンヌなどの記載値とあわせて整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Champion キャップ 181-019Aの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-cap-181019a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-cap-181019a</guid>
-    <description>チャンピオン キャップ 181-019Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>COSORI スマートフードキッチンスケール の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cosori-smart-kitchen-scale</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cosori-smart-kitchen-scale</guid>
-    <description>COSORI スマートフードキッチンスケール 栄養計算機付きの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コクヨ ファイル POSITY クリアファイル の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kokuyo-posity-clearfile</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kokuyo-posity-clearfile</guid>
-    <description>コクヨ ファイル クリアファイル POSITY 替紙式の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール G ゲームパッド F310rの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-f310-gamepad</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-f310-gamepad</guid>
-    <description>Logicool G ゲームパッド F310r 有線ゲームコントローラーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NATURE REPUBLIC マイルド&amp;モイスチャーアロエジェル の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-naturerepublic-aloe-gel</link>
-    <guid isPermaLink="true">https://gearnote.net/product-naturerepublic-aloe-gel</guid>
-    <description>NATURE REPUBLIC(ネイチャーリパブリック) マイルド&amp;モイスチャーアロエジェルの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Razer Kiyo X ストリーミング ウェブカメラ フルHDの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-razer-kiyo-x-webcam-rz19-04170100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-razer-kiyo-x-webcam-rz19-04170100</guid>
-    <description>Razer Kiyo X ストリーミング ウェブカメラ フルHD（1080p 30FPS・720p 60fps・オートフォーカス・USB 2.0）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セイワ(SEIWA) スノーブラシ スクレーパー 伸縮 3段階 65〜82cm の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-snow-brush-scraper-imp356</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-snow-brush-scraper-imp356</guid>
-    <description>セイワ スノーブラシ IMP356の特徴を整理。65/73/82cmの3段階伸縮、幅26cmのブラシと取り外せるスクレーパー、使い方の注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Spigen Galaxy S26 Ultra ケース オプティック・アーマー (ブラック)の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-spigen-optic-armor-galaxy-s26-ultra-case-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-spigen-optic-armor-galaxy-s26-ultra-case-black</guid>
-    <description>Spigen Galaxy S26 Ultra ケース オプティック・アーマー (ブラック)（スライド式カメラカバー・米軍MIL規格取得・ストラップホール）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バンホーテン ミルクココア スティック 18g×20本の仕様｜内容量・賞味期間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-vanhouten-milkcocoa-stick-18g20</link>
-    <guid isPermaLink="true">https://gearnote.net/product-vanhouten-milkcocoa-stick-18g20</guid>
-    <description>バンホーテン ミルクココア スティック 18g×20本の仕様。内容量・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>ホットカーペット・こたつの選び方ガイド｜畳数・消費電力・表面温度・暖房面積切替・ヒーターユニットの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-hot-carpet-kotatsu</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-hot-carpet-kotatsu</guid>
+    <description>ホットカーペットの畳数・消費電力量・表面温度・暖房面積切替・タイマー、こたつテーブルのサイズ・ヒーター出力・温度調節・安全装置の読み方を、当サイト掲載のパナソニック・アイリスオーヤマ・山善・コイズミの記載値とあわせて解説します。こたつ布団やラグとの組み合わせ方も整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -208,6 +124,13 @@
     <link>https://gearnote.net/brand-canon</link>
     <guid isPermaLink="true">https://gearnote.net/brand-canon</guid>
     <description>キヤノン(Canon)のプリンター・インクカートリッジの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Championの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-champion</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-champion</guid>
+    <description>Champion(チャンピオン)の定番パーカー・Tシャツ・スウェット・キャップの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -295,13 +218,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
@@ -355,6 +271,90 @@
     <link>https://gearnote.net/compare-coleman-tasman-mummy-l15-vs-logos-cool-inner-sleeping-bag</link>
     <guid isPermaLink="true">https://gearnote.net/compare-coleman-tasman-mummy-l15-vs-logos-cool-inner-sleeping-bag</guid>
     <description>コールマン タスマンキャンピングマミー L-15とロゴス 冷感・吸汗 インナーシュラフの違いを、使用可能温度・サイズ・重量・収納サイズ・素材の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コンビ スゴカルR ZA・アップリカ カルーンエアーメッシュ AC・カトージ TOBERUの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-combi-sugocal-r-vs-aprica-karoon-vs-katoji-toberu</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-combi-sugocal-r-vs-aprica-karoon-vs-katoji-toberu</guid>
+    <description>コンビ スゴカルR ZA・アップリカ カルーンエアーメッシュ AC・カトージ TOBERUの違いを、対象年齢・重量・サイズ・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ニューゲームズオーダー コヨーテ 日本語版とオインクゲームズ ナインタイルの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-coyote-vs-oink-nine-tiles</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-coyote-vs-oink-nine-tiles</guid>
+    <description>ニューゲームズオーダー コヨーテ 日本語版とオインクゲームズ ナインタイルの違いを、プレイ人数・プレイ時間・対象年齢・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ダイニチ EF-H1200H-Wとシャープ HX-TK12-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-dainichi-ef-h1200h-vs-sharp-hx-tk12</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-dainichi-ef-h1200h-vs-sharp-hx-tk12</guid>
+    <description>ダイニチ EF-H1200H-Wとシャープ HX-TK12-Wの違いを、暖房の目安・加湿の適用床面積・タンク容量・タイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>デロンギ ヴェルティカルド RHJ21F1015とマルチダイナミックヒーター MDHU09の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-delonghi-rhj21f1015-vs-mdhu09</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-rhj21f1015-vs-mdhu09</guid>
+    <description>デロンギ ヴェルティカルド RHJ21F1015とマルチダイナミックヒーター MDHU09の違いを、暖房方式・広さの目安・消費電力・サイズと重量・タイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</guid>
+    <description>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを、グラインダー・水タンク容量・消費電力・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun ClipとClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-clip-vs-clip-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-clip-vs-clip-2</guid>
+    <description>EarFun ClipとClip 2の違いを、ドライバー・再生時間・通話マイク・操作方法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ECOVACS DEEBOT N50 OMNI・T50S OMNI・T90 OMNI 2026の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-ecovacs-deebot-n50-vs-t50s-vs-t90-omni</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-ecovacs-deebot-n50-vs-t50s-vs-t90-omni</guid>
+    <description>ECOVACS DEEBOT N50 OMNI・T50S OMNI・T90 OMNI 2026の違いを、吸引力・モップ・ステーション機能・段差の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エレコム WRC-BE36GS-BA・TP-Link Deco BE22・ASUS RT-BE3600J PROの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-elecom-wrc-be36gs-vs-tp-link-deco-be22-vs-asus-rt-be3600j-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-elecom-wrc-be36gs-vs-tp-link-deco-be22-vs-asus-rt-be3600j-pro</guid>
+    <description>エレコム WRC-BE36GS-BA・TP-Link Deco BE22・ASUS RT-BE3600J PROの違いを、有線ポートの速度・メッシュ対応・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>final A3000・A4000・A5000の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-final-a3000-vs-a4000-vs-a5000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-final-a3000-vs-a4000-vs-a5000</guid>
+    <description>final A3000・A4000・A5000の違いを、ケーブル素材・質量・感度・コード長の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ジェックス グラスハーモニー360プラスとグラスハーモニー450Nの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-gex-glasscage-360plus-vs-450n</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-gex-glasscage-360plus-vs-450n</guid>
+    <description>ジェックス グラスハーモニー360プラスとグラスハーモニー450Nの違いを、ケージサイズ・重量・セット内容・機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日立 ふとん乾燥機 アッとドライ HFK-CV1B AHとHFK-VS5000 Cの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hitachi-hfk-cv1b-vs-hfk-vs5000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hitachi-hfk-cv1b-vs-hfk-vs5000</guid>
+    <description>日立 ふとん乾燥機 アッとドライ HFK-CV1B AHとHFK-VS5000 Cの違いを、乾燥・暖め・ダニ対策の所要時間、サイズ・重量、運転音の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ホリパッド TURBO（有線）・ワイヤレスホリパッド TURBO・ホリパッド TURBO ミニの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hori-horipad-turbo-wired-vs-wireless-vs-mini</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hori-horipad-turbo-wired-vs-wireless-vs-mini</guid>
+    <description>ホリパッド TURBO（有線）・ワイヤレスホリパッド TURBO・ホリパッド TURBO ミニの違いを、接続方式・サイズと質量・対応機種・搭載機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
