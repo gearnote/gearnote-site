@@ -32,7 +32,7 @@
 質量,水筒・タンブラー,https://gearnote.net/data-vacuum-bottle,質量（メーカー表示）,kg,8,12,0.17,0.23,0.47,230,2026-10-31
 質量,財布・カードケース・キーケース,https://gearnote.net/data-wallet,質量,g,12,17,40,95,190,95,2026-10-31
 消費電力,ノンフライヤー（エアフライヤー）,https://gearnote.net/data-air-fryer,定格消費電力,W,6,12,900,1215,1500,1215,2026-11-21
-消費電力,空気清浄機,https://gearnote.net/data-air-purifier,消費電力（メーカー表記の最大値）,W,18,27,10,42.5,76,42.5,2026-11-21
+消費電力,空気清浄機,https://gearnote.net/data-air-purifier,消費電力（メーカー表記の最大値）,W,19,27,10,39,76,39,2026-11-21
 消費電力,ブレンダー・ミキサー,https://gearnote.net/data-blender,消費電力,W,5,11,200,255,400,255,2026-11-21
 消費電力,サーキュレーター・扇風機,https://gearnote.net/data-circulator-fan,消費電力（メーカー表記の数字。幅のある機種は最大側、50/60Hzで違う機種は50Hz）,W,18,31,1.8,20.5,35,20.5,2026-10-31
 消費電力,コーヒーメーカー,https://gearnote.net/data-coffee-maker,消費電力,W,12,15,550,909.5,1450,909.5,2026-11-21
