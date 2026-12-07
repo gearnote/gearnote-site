@@ -8,20 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>HUAWEIの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-huawei</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
-    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kerata</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
-    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -57,6 +43,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -78,6 +71,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -85,31 +85,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeBuds 5とFreeBuds 6の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-huawei-freebuds-5-vs-freebuds-6</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-huawei-freebuds-5-vs-freebuds-6</guid>
-    <description>HUAWEI FreeBuds 5とFreeBuds 6の違いを、ドライバー・再生時間・重量・急速充電の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>BRUNO BOE139-LGRとアイリスオーヤマ UHM-280S-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bruno-boe139-vs-iris-uhm-280s-ultrasonic-humidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bruno-boe139-vs-iris-uhm-280s-ultrasonic-humidifier</guid>
+    <description>BRUNO BOE139-LGRとアイリスオーヤマ UHM-280S-Wの違いを、タンク容量・加湿量・連続運転時間・湿度設定とタイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeBuds 5iとFreeBuds SE 4 ANCの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-huawei-freebuds-5i-vs-se-4-anc</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-huawei-freebuds-5i-vs-se-4-anc</guid>
-    <description>HUAWEI FreeBuds 5iとFreeBuds SE 4 ANCの違いを、再生時間・Bluetooth・充電・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL PartyBox 310とPartyBox 330の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-jbl-partybox-310-vs-330</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-jbl-partybox-310-vs-330</guid>
-    <description>JBL PartyBox 310とPartyBox 330の違いを、最大出力・入力端子・移動のしやすさ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</guid>
-    <description>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを、ディスプレイ・プロセッサー・メモリ・バッテリー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>山善 セラミックファンヒーター YKDSF-VD121と無印良品 MJ-SCH1の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-yamazen-ykdsf-vd121-vs-muji-mj-sch1-fan-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-yamazen-ykdsf-vd121-vs-muji-mj-sch1-fan-heater</guid>
+    <description>山善 セラミックファンヒーター YKDSF-VD121と無印良品 MJ-SCH1の違いを、消費電力・センサー・タイマー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -120,94 +106,115 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマホの充電が遅い原因の見分け方｜充電器のW・ケーブルの規格・端末の上限・ワイヤレスの条件の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-slow-charging</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-slow-charging</guid>
-    <description>スマホの充電が遅い・急に遅くなったときの原因を、充電器の出力W・PD/PPS、複数ポートの分配、ケーブルの対応W数、端末側の上限、ワイヤレス充電の条件に分けて整理。当サイト掲載商品の仕様集計と、上限の目安を出す計算例つき。</description>
+    <title>電気毛布とホットカーペットの違い｜消費電力（W・Wh）と表面温度の測り方（掲載26台の数字つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-electric-blanket-vs-hot-carpet</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-electric-blanket-vs-hot-carpet</guid>
+    <description>電気毛布とホットカーペットの違いを、山善の取扱説明書とパナソニックの仕様表で確かめて整理しました。使う場所、就寝中の注意、消費電力（W）と1時間の消費電力量（Wh）、表面温度の測り方の違いを、掲載26台の数字で並べています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>FUJIFILM X-M5 ボディの仕様｜サイズ・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fujifilm-x-m5-body</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fujifilm-x-m5-body</guid>
-    <description>富士フイルム APS-Cミラーレス一眼カメラ X-M5 ボディ（レンズなし）の仕様。サイズ・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>暖房器具の種類の違い｜石油ファンヒーター・セラミック・オイルヒーター・電気毛布・こたつの数字の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-heater-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-heater-types</guid>
+    <description>石油ファンヒーター・セラミックファンヒーター・オイルヒーター・パネルヒーター・電気毛布・ホットカーペット・こたつの違いを、消費電力・1時間のWh・目安畳数・質量の書き方から整理しました。掲載製品の集計とNITEの注意喚起つきです。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeBuds 5の仕様｜サイズ・重さ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-huawei-freebuds-5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-huawei-freebuds-5</guid>
-    <description>HUAWEI FreeBuds 5の仕様。サイズ・重さ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeBuds 5（インナーイヤー型ワイヤレスイヤホン）の特徴を整理。優雅な曲線デザイン、マグネットダイナミックドライバー、ハイレゾ認証、IP54準拠など仕様と注意点をまとめました。</description>
+    <title>足元が寒い・在宅ワークや一人暮らしの部屋の寒さ対策｜ホットカーペット・小型ヒーター・サーキュレーター・窓まわりの仕様の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-cold-feet</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-cold-feet</guid>
+    <description>足元が寒い、在宅ワークや一人暮らしの部屋が寒いときの原因を整理し、ホットカーペット・小型ヒーター・電気毛布・サーキュレーター・窓の断熱シートの消費電力や表面温度、暖房の目安畳数の読み方を、当サイト掲載商品の仕様表の集計とあわせて解説します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeBuds SE 4 ANCの仕様｜重量・バッテリー・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-huawei-freebuds-se-4-anc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-huawei-freebuds-se-4-anc</guid>
-    <description>HUAWEI FreeBuds SE 4 ANCの仕様。重量・バッテリー・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeBuds SE 4 ANC（カナル型ワイヤレスイヤホン）の特徴を整理。アクティブノイズキャンセリング、ケース併用約35時間（ANCオン）／約50時間（オフ）、Bluetooth 5.4など仕様と注意点をまとめました。</description>
+    <title>電気毛布・ホットカーペットの選び方｜サイズ・温度調節・洗濯で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-electric-blanket</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-electric-blanket</guid>
+    <description>電気毛布（掛け・敷き・兼用）とホットカーペット、こたつの違い、サイズ・温度調節・タイマー・洗濯可否といった仕様表の見方と、低温やけどなど安全に使うための注意点を解説します。掲載している電気毛布・ホットカーペットを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>JBL PartyBox 310の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jbl-partybox-310</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jbl-partybox-310</guid>
-    <description>JBL PartyBox 310の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ホットカーペット・こたつの選び方ガイド｜畳数・消費電力・表面温度・暖房面積切替・ヒーターユニットの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-hot-carpet-kotatsu</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-hot-carpet-kotatsu</guid>
+    <description>ホットカーペットの畳数・消費電力量・表面温度・暖房面積切替・タイマー、こたつテーブルのサイズ・ヒーター出力・温度調節・安全装置の読み方を、当サイト掲載のパナソニック・アイリスオーヤマ・山善・コイズミの記載値とあわせて解説します。こたつ布団やラグとの組み合わせ方も整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ケラッタ イブル ベビーネスト ベッドインベッド 新生児 添い寝の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kerata-baby-nest-bed-in-bed</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kerata-baby-nest-bed-in-bed</guid>
-    <description>ケラッタ イブル ベビーネスト ベッドインベッドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>AXE(アックス) フレグランス ボディスプレー キロ 60g×3個 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-axe-kilo-bodyspray-60g-3set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-axe-kilo-bodyspray-60g-3set</guid>
+    <description>AXE(アックス) フレグランス ボディスプレー キロ 60g×3個 リーフレット付きの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ルービックキューブ 3×3 ver.3.0の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-megahouse-rubiks-cube</link>
-    <guid isPermaLink="true">https://gearnote.net/product-megahouse-rubiks-cube</guid>
-    <description>メガハウス ルービックキューブ 3×3 ver.3.0の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>BRUNO 超音波式加湿器 4L おまかせミスト BOE139（ライトグリーン）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bruno-ultrasonic-humidifier-4l-boe139-lgr</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bruno-ultrasonic-humidifier-4l-boe139-lgr</guid>
+    <description>BRUNO 超音波式加湿器 4L おまかせミスト BOE139（ライトグリーン）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リッチェル ベビーガード はがせるコーナークッションR 4個入りの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-richell-babyguard-corner-cushion-r-4pcs</link>
-    <guid isPermaLink="true">https://gearnote.net/product-richell-babyguard-corner-cushion-r-4pcs</guid>
-    <description>リッチェル ベビーガード はがせるコーナークッションR 4個入りの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Narwal（ナーワル）Freo S ロボット掃除機の仕様｜サイズ・重量・定格電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-narwal-freo-s-robot-vacuum-white</link>
+    <guid isPermaLink="true">https://gearnote.net/product-narwal-freo-s-robot-vacuum-white</guid>
+    <description>Narwal（ナーワル）Freo S ロボット掃除機 水拭き両用・小型・自動ゴミ収集（ホワイト）の仕様。サイズ・重量・定格電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>三晃商会 SANKO バードケージ30の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sanko-birdcage30</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sanko-birdcage30</guid>
-    <description>三晃商会 SANKO バードケージ30の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>パイプユニッシュ プロ パイプクリーナーの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-pipe-unish-pro-cleaner-3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-pipe-unish-pro-cleaner-3</guid>
+    <description>パイプユニッシュ プロ パイプクリーナー 濃縮タイプ 400グラム×3の仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SK-II フェイシャル トリートメント クリア ローションの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-skii-clear-lotion</link>
-    <guid isPermaLink="true">https://gearnote.net/product-skii-clear-lotion</guid>
-    <description>SK-II フェイシャル トリートメント クリア ローション 160mLの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
+    <title>PLATZ PET SUPPLISES&amp;FUN(プラッツ) 犬用おもちゃ 小型犬の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-platz-caterpillar-jr-dog-toy</link>
+    <guid isPermaLink="true">https://gearnote.net/product-platz-caterpillar-jr-dog-toy</guid>
+    <description>PLATZ PET SUPPLISES&amp;FUN(プラッツ) 犬用おもちゃ 小型犬 キャタピー Jr.の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi POCO F9 Ultra 16GB+512GB 日本語版 ブラックの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-poco-f9-ultra-16gb-512gb-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-poco-f9-ultra-16gb-512gb-black</guid>
-    <description>Xiaomi POCO F9 Ultra 16GB+512GB 日本語版 ブラックの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>roborock Qrevo L Pro ロボット掃除機の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-roborock-qrevo-l-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-roborock-qrevo-l-pro</guid>
+    <description>roborock Qrevo L Pro ロボット掃除機の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>象印マホービン(ZOJIRUSHI) タンブラー 450ml ふたつきの仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zojirushi-lidded-tumbler-450ml-sxfa45</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-lidded-tumbler-450ml-sxfa45</guid>
-    <description>象印マホービン(ZOJIRUSHI) タンブラー 450ml ふたつき 回転開閉ふた SX-FA45-PZの仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SOUNDPEATS Air6 Pro ワイヤレスイヤホン ノイズキャンセリングの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-soundpeats-air6-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-soundpeats-air6-pro</guid>
+    <description>SOUNDPEATS Air6 Pro ワイヤレスイヤホンの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>知育・パズル・ブロックの比較表（掲載27商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-educational-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-educational-toys</guid>
-    <description>GEARNOTEに登録している知育・パズル・ブロックの27商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>VITURE x 8BitDo Ultimate モバイルゲームコントローラーの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-viture-8bitdo-ultimate-controller</link>
+    <guid isPermaLink="true">https://gearnote.net/product-viture-8bitdo-ultimate-controller</guid>
+    <description>VITURE x 8BitDo Ultimate モバイルゲームコントローラーの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善 セラミックファンヒーター YKDSF-VD121(C)（人感・温度Wセンサー）の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-ceramic-fan-heater-ykdsf-vd121-c-dual-sensor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-ceramic-fan-heater-ykdsf-vd121-c-dual-sensor</guid>
+    <description>山善 セラミックファンヒーター YKDSF-VD121(C)（人感・温度Wセンサー）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善 ホットカーペット YWC-182F(GG)E（洗える・180×80cm）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-hot-carpet-ywc-182f-gg-e-washable-180x80</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-hot-carpet-ywc-182f-gg-e-washable-180x80</guid>
+    <description>山善 ホットカーペット YWC-182F(GG)E（洗える・180×80cm）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善の数字まとめ｜ヒーター・ストーブ・加湿器・ホットカーペット・こたつなどの、メーカー公開仕様（掲載42台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-yamazen</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-yamazen</guid>
+    <description>GEARNOTEに掲載している山善のサーキュレーター・扇風機、コーヒーメーカー、クーラーボックス・保冷バッグ・ポータブル冷蔵庫、電気毛布、電気ケトル、ヒーター・ストーブなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -236,6 +243,20 @@
     <link>https://gearnote.net/brand-hori</link>
     <guid isPermaLink="true">https://gearnote.net/brand-hori</guid>
     <description>ホリ（HORI）のゲーム機用コントローラー・ケースなど周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HUAWEIの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-huawei</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
+    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kerata</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
+    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -271,20 +292,6 @@
     <link>https://gearnote.net/category-baby</link>
     <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
     <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/compare-delonghi-rhj21f1015-vs-mdhu09</link>
     <guid isPermaLink="true">https://gearnote.net/compare-delonghi-rhj21f1015-vs-mdhu09</guid>
     <description>デロンギ ヴェルティカルド RHJ21F1015とマルチダイナミックヒーター MDHU09の違いを、暖房方式・広さの目安・消費電力・サイズと重量・タイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</guid>
-    <description>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを、グラインダー・水タンク容量・消費電力・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
