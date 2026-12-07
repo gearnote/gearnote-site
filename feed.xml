@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>SwitchBotの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-switchbot</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-switchbot</guid>
-    <description>SwitchBot製品の特徴、スマートホーム機器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -36,17 +29,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,6 +64,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -78,10 +78,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</guid>
-    <description>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを、洗濯容量・標準使用水量・コース・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>キャプテンスタッグ 両手スキレット UG-3032とココット ダッチオーブン UG-3040の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-captainstag-ug3032-skillet-vs-ug3040-cocotte</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-captainstag-ug3032-skillet-vs-ug3040-cocotte</guid>
+    <description>キャプテンスタッグ 両手スキレット UG-3032とココット ダッチオーブン UG-3040の違いを、対応熱源・IHの記載・重量・シーズニングの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi REDMI Buds 6 PlayとREDMI Buds 8の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-redmi-buds-6-play-vs-redmi-buds-8</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-redmi-buds-6-play-vs-redmi-buds-8</guid>
+    <description>Xiaomi REDMI Buds 6 PlayとREDMI Buds 8の違いを、ノイズキャンセリング・コーデック・再生時間・防塵防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -92,122 +99,136 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>洗濯機が臭い・洗濯槽のにおいが気になるときの対策｜洗濯槽クリーナーの表示・槽洗浄・乾燥機能・排水まわりの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-washer-odor</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-washer-odor</guid>
-    <description>洗濯機が臭い・洗濯槽のにおいが気になる・洗濯物が生乾き臭いときに、においの原因と仕様・表示の見方を整理。GEARNOTE掲載の洗濯機15台と洗濯槽クリーナー6商品を独自集計し、使い方や「混ぜない」注意も原文で引用します。</description>
+    <title>カメラ（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-cameras</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-cameras</guid>
+    <description>GEARNOTEに載せているカメラ（ガジェット・スマホ・PC）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>サーキュレーター・扇風機の選び方ガイド｜適用畳数・モーター・首振りの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-circulator-fan</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-circulator-fan</guid>
-    <description>サーキュレーターと扇風機の違い、適用畳数・DCモーターとACモーター・風量段階・首振り・運転音といったスペック表の見方を、部屋干しや冷暖房との併用など使う場面別に解説します。</description>
+    <title>シャワーチェア・浴槽手すり・浴槽台の選び方ガイド｜座面高さ・使用者体重・取付条件・すべり止めの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-bath-support</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-bath-support</guid>
+    <description>シャワーチェア、浴槽手すり、浴槽台、すべり止めマット、入浴用の移動いすの選び方を、座面高さ、最大使用者体重、折りたたみ寸法、取付条件、使用上の注意といった項目から解説します。当サイト掲載の山善・リッチェル・パナソニック・アロン化成・アイリスオーヤマなどのメーカー公開仕様の記載をもとにしています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>洗濯機の選び方ガイド｜容量・縦型とドラム式・設置条件の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-washing-machine</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-washing-machine</guid>
-    <description>洗濯機の容量（kg）の考え方、縦型・二槽式・ドラム式洗濯乾燥機の違い、防水パンやサイズなど設置条件、運転音・使用水量・コースといった仕様表の見方を、当サイト掲載の機種の記載値とあわせて解説します。</description>
+    <title>土鍋・せいろ・ココット鍋の選び方ガイド｜号数と容量・対応熱源・素材・お手入れの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-donabe</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-donabe</guid>
+    <description>土鍋の号数と人数の目安、直火・IH・電子レンジ・オーブンといった対応熱源の読み方、耐熱陶器・ホーロー・鋳物・木製せいろの素材の違い、サイズと重さ、お手入れの注意点を、当サイト掲載の銀峯・イシガキ・和平フレイズ・ケユカ・富士ホーロー・キャプテンスタッグなどの記載値とあわせて解説します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ブラウン マルチクイック7 ハンドブレンダー の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-braun-multiquick7-hand-blender</link>
-    <guid isPermaLink="true">https://gearnote.net/product-braun-multiquick7-hand-blender</guid>
-    <description>ブラウン(Braun) ハンドブレンダー マルチクイック7 MQ735の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>アガツマ アンパンマン カラフルおでかけ砂場セット【2025】の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-agatsuma-anpanman-colorful-sunaba-set-2025</link>
+    <guid isPermaLink="true">https://gearnote.net/product-agatsuma-anpanman-colorful-sunaba-set-2025</guid>
+    <description>アガツマ アンパンマン カラフルおでかけ砂場セット【2025】の特徴を整理。セット内容（バケツ・フルイ・砂型など）と対象年齢3歳以上の仕様をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>final ZE300 完全ワイヤレスイヤホンの仕様｜重量・充電時間・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-final-ze300-wireless-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-final-ze300-wireless-earbuds</guid>
-    <description>final ZE300 完全ワイヤレスイヤホンの仕様。重量・充電時間・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。final「ZE300」の特徴を整理。片側4gの超小型軽量設計、ノイズキャンセリング、IPX4防水、注意点をまとめました。</description>
+    <title>Amazon Fire TV Stick 4K（新しいFire TVリモコン付属） の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amazon-fire-tv-stick-4k-new-remote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-tv-stick-4k-new-remote</guid>
+    <description>Amazon Fire TV Stick 4K（新しいFire TVリモコン付属）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイリスオーヤマ ぐるポカ パネルヒーター APH-R12B-DTの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iris-ohyama-panel-heater-guru-poka-aph-r12b</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-panel-heater-guru-poka-aph-r12b</guid>
-    <description>アイリスオーヤマ ぐるポカ パネルヒーター APH-R12B-DTの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>アロン化成 安寿 高さ調節付浴槽手すり UST-130の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-aron-anju-bathtub-handrail-ust-130</link>
+    <guid isPermaLink="true">https://gearnote.net/product-aron-anju-bathtub-handrail-ust-130</guid>
+    <description>アロン化成 安寿 高さ調節付浴槽手すり UST-130の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイリスオーヤマ 洗濯機 6.0kgの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iris-ohyama-washing-machine-6kg</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-washing-machine-6kg</guid>
-    <description>アイリスオーヤマ 洗濯機 6.0kg IAW-T606の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>キャプテンスタッグ(CAPTAIN STAG) クッカーセット UH-4121の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-captainstag-cooker-set-uh4121</link>
+    <guid isPermaLink="true">https://gearnote.net/product-captainstag-cooker-set-uh4121</guid>
+    <description>キャプテンスタッグ(CAPTAIN STAG) クッカーセット UH-4121の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。キャプテンスタッグ クッカーセット UH-4121の特徴を整理。サイズ・素材などの仕様、メリット・デメリットをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KIOXIA USBフラッシュメモリ 32GBの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-usb-flash-32gb-klu202a032gl</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-usb-flash-32gb-klu202a032gl</guid>
-    <description>KIOXIA USBフラッシュメモリ 32GBの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>キャプテンスタッグ 両手スキレット18cm UG-3032の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-captainstag-skillet-18cm-two-handle-ug3032</link>
+    <guid isPermaLink="true">https://gearnote.net/product-captainstag-skillet-18cm-two-handle-ug3032</guid>
+    <description>キャプテンスタッグ(CAPTAIN STAG) キッチン用品 両手 スキレット フライパン 18cm UG-3032の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Levoit 加湿器 Dual150 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-levoit-humidifier-dual150</link>
-    <guid isPermaLink="true">https://gearnote.net/product-levoit-humidifier-dual150</guid>
-    <description>Levoit（レボイト）加湿器 アロマ 卓上 大容量 3L 17畳 超音波式 静音 Dual150 ホワイトの特徴を整理。上部給水やナイトライト、メリット・デメリットをまとめました。</description>
+    <title>Google Nest Wifi ルーターの仕様｜サイズ・重量・接続（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-google-nest-wifi-router</link>
+    <guid isPermaLink="true">https://gearnote.net/product-google-nest-wifi-router</guid>
+    <description>Google Nest Wifi ルーター（メッシュネットワーク対応）の仕様。サイズ・重量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック エネループ 単3形の仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-eneloop-aa-4</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-eneloop-aa-4</guid>
-    <description>パナソニック エネループ 単3形 スタンダードモデル 充電池 4本パックの仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>アイリスオーヤマ 電気ケトル 800mlの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iris-ohyama-electric-kettle-800ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-electric-kettle-800ml</guid>
+    <description>アイリスオーヤマ 電気ケトル 800ml IKEB800Wの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Philips Sonicare for Kids HX6322/06の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-sonicare-kids</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-sonicare-kids</guid>
-    <description>Philips Sonicare for Kids 子供用電動歯ブラシ HX6322/06の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ロジクール MX MECHANICAL MINI KX850CLの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-logicool-mx-mechanical-mini-kx850cl-red</link>
+    <guid isPermaLink="true">https://gearnote.net/product-logicool-mx-mechanical-mini-kx850cl-red</guid>
+    <description>ロジクール MX MECHANICAL MINI KX850CL ワイヤレスメカニカルキーボード 赤軸（リニア）テンキーレス グラファイトの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー MOMENTUM True Wireless 3 ワイヤレスイヤホンの仕様｜重量・Bluetooth｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-momentum-true-wireless-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-momentum-true-wireless-3</guid>
-    <description>ゼンハイザー MOMENTUM True Wireless 3の仕様。重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>パナソニック LUMIX G100D 標準ズームキットの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-lumix-g100d</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-lumix-g100d</guid>
+    <description>パナソニック 小型・軽量ミラーレス一眼カメラ ルミックス G100D 標準ズームレンズキットの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シヤチハタ ビジネススタンパー A型 非複写タイプ 原本 X-ANF0001の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shachihata-business-stamper-anf0001</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shachihata-business-stamper-anf0001</guid>
-    <description>シヤチハタ ビジネススタンパー A型 非複写タイプ 原本 X-ANF0001の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。書類に「原本」と押すスタンプ。印影は目で見え、白黒コピーには写らない非複写タイプです（カラーコピー・スキャナーには写ります）。</description>
+    <title>ピジョン 母乳フリーザーパック 80ml 50枚の仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-pigeon-bonyu-freezer-pack-80ml-50</link>
+    <guid isPermaLink="true">https://gearnote.net/product-pigeon-bonyu-freezer-pack-80ml-50</guid>
+    <description>ピジョン 母乳フリーザーパック 80ml 50枚の仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SOUNDPEATS Space Pro ワイヤレスヘッドホン ノイズキャンセリングの仕様｜重さ・接続・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-soundpeats-space-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-soundpeats-space-pro</guid>
-    <description>SOUNDPEATS Space Pro ワイヤレスヘッドホンの仕様。重さ・接続・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>PORTER(ポーター) カレント カードケース 052-02207の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-current-cardcase-052-02207</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-current-cardcase-052-02207</guid>
+    <description>ポーター カレント カードケース 052-02207の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SwitchBot サーキュレーター Lite DCモーター 首振りの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-circulator-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-circulator-lite</guid>
-    <description>SwitchBot サーキュレーター Lite DCモーター 首振り ホワイトの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>PORTER(ポーター) ユニオン リュックサック 782-08692の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-union-rucksack-782-08692</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-union-rucksack-782-08692</guid>
+    <description>ポーター ユニオン リュックサック 782-08692の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>竹虎 ヒューゴステッキ 一本杖 SGマーク取得 12段階調節 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-takeko-hugo-stick-104752</link>
-    <guid isPermaLink="true">https://gearnote.net/product-takeko-hugo-stick-104752</guid>
-    <description>竹虎 ヒューゴステッキ 一本杖 SGマーク取得 12段階調節の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>リッチェル お掃除簡単ステップトレー ワイド アイボリーの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-step-tray-wide-ivory</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-step-tray-wide-ivory</guid>
+    <description>リッチェル お掃除簡単ステップトレー ワイド アイボリーの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ツインバード サーキュレーター KJ-D783W ホワイト（首振りなし・角度調整）の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-twinbird-circulator-kj-d783w-8jo</link>
-    <guid isPermaLink="true">https://gearnote.net/product-twinbird-circulator-kj-d783w-8jo</guid>
-    <description>ツインバード サーキュレーター KJ-D783W ホワイト（首振りなし・角度調整）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-28）。</description>
+    <title>サーモス 真空断熱ケータイマグ キャリーハンドル付き 600ml JOW-600 SMBの仕様｜寸法・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-thermos-vacuum-carry-handle-mug-jow-600-smb</link>
+    <guid isPermaLink="true">https://gearnote.net/product-thermos-vacuum-carry-handle-mug-jow-600-smb</guid>
+    <description>サーモス 真空断熱ケータイマグ キャリーハンドル付き 600ml JOW-600 SMBの仕様。寸法・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Xiaomi Redmi Buds 6 Playの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-xiaomi-redmi-buds-6-play</link>
+    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-6-play</guid>
+    <description>Xiaomi Redmi Buds 6 Play ワイヤレスイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アクション・アウトドアトイの比較表（掲載15商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-action-outdoor-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-action-outdoor-toys</guid>
+    <description>GEARNOTEに登録しているアクション・アウトドアトイの15商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -218,6 +239,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>SwitchBotの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-switchbot</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-switchbot</guid>
+    <description>SwitchBot製品の特徴、スマートホーム機器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-baby</link>
     <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
@@ -225,17 +253,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
+    <title>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</guid>
+    <description>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを、洗濯容量・標準使用水量・コース・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -288,6 +316,20 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>洗濯機が臭い・洗濯槽のにおいが気になるときの対策｜洗濯槽クリーナーの表示・槽洗浄・乾燥機能・排水まわりの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-washer-odor</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-washer-odor</guid>
+    <description>洗濯機が臭い・洗濯槽のにおいが気になる・洗濯物が生乾き臭いときに、においの原因と仕様・表示の見方を整理。GEARNOTE掲載の洗濯機15台と洗濯槽クリーナー6商品を独自集計し、使い方や「混ぜない」注意も原文で引用します。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>サーキュレーター・扇風機の選び方ガイド｜適用畳数・モーター・首振りの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-circulator-fan</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-circulator-fan</guid>
+    <description>サーキュレーターと扇風機の違い、適用畳数・DCモーターとACモーター・風量段階・首振り・運転音といったスペック表の見方を、部屋干しや冷暖房との併用など使う場面別に解説します。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>メンズ電動シェーバーの選び方ガイド｜往復式・回転式・刃数・防水の見方｜GEARNOTE</title>
     <link>https://gearnote.net/guide-mens-shaver</link>
     <guid isPermaLink="true">https://gearnote.net/guide-mens-shaver</guid>
@@ -302,59 +344,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>洗濯機の選び方ガイド｜容量・縦型とドラム式・設置条件の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-washing-machine</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-washing-machine</guid>
+    <description>洗濯機の容量（kg）の考え方、縦型・二槽式・ドラム式洗濯乾燥機の違い、防水パンやサイズなど設置条件、運転音・使用水量・コースといった仕様表の見方を、当サイト掲載の機種の記載値とあわせて解説します。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>除湿機の電気代は1か月いくら？消費電力（W）の読み方と50Hz・60Hz別の目安（掲載12台）｜GEARNOTE</title>
     <link>https://gearnote.net/power-dehumidifier</link>
     <guid isPermaLink="true">https://gearnote.net/power-dehumidifier</guid>
     <description>除湿機の電気代は1か月いくら？家電公取協の目安単価31円/kWhで、50Hz・60Hz別に1日3時間・8時間の電気代を試算しました（商品の値段ではありません）。衣類乾燥・除湿・方式別のWの読み方も、GEARNOTE掲載12台のメーカー公開情報で数えました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon Echo Show 15の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-echo-show-15</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-echo-show-15</guid>
-    <description>Amazon Echo Show 15の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Amazon Echo Show 15 第2世代（2024年発売）の特徴を整理。15.6インチディスプレイ・Fire TV機能搭載など、メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エーモン(amon) タイヤストッパー 折りたたみ式 輪止め 8835 軽自動車専用 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amon-tire-stopper-8835</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amon-tire-stopper-8835</guid>
-    <description>エーモン タイヤストッパー 8835の特徴を整理。軽自動車専用の折りたたみ式輪止めの仕様、使い方、補助具としての注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エーモン USB電源ポート Type-C 27W 2ポート 4841 USB差込口増設 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amon-usb-power-port-type-c-4841</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amon-usb-power-port-type-c-4841</guid>
-    <description>エーモン USB電源ポート 4841の特徴を整理。Type-C 27W×2ポートでPD3.0・PPSに対応し、合計54Wを出力できる仕様と、取り付け時の注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker 332 USB-Cハブ (5-in-1)の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-332-usbc-hub-5in1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-332-usbc-hub-5in1</guid>
-    <description>Anker 332 USB-Cハブ (5-in-1)の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker MagGo Power Bank (10000mAh, Slim)の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-maggo-power-bank-10000mah-slim-a1664</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-maggo-power-bank-10000mah-slim-a1664</guid>
-    <description>Anker MagGo Power Bank (10000mAh, Slim)の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Anker MagGo Power Bank (10000mAh, Slim)（10000mAh・Qi2対応15W・約15mmの薄型）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano USB-C ハブ (8-in-1, Dual Display) A210B グレーの仕様｜サイズ・重さ｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-usbc-hub-8in1-dual-display-a210b</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-usbc-hub-8in1-dual-display-a210b</guid>
-    <description>Anker Nano USB-C ハブ (8-in-1, Dual Display) A210B グレーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Prime ドッキングステーション 14-in-1の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-prime-docking-station-14in1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-docking-station-14in1</guid>
-    <description>Anker Prime ドッキングステーション（14-in-1, 8K, Thunderbolt 5）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
