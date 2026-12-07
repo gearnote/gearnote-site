@@ -8,24 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>ファンケル（FANCL）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-fancl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-fancl</guid>
-    <description>ファンケル（FANCL）製品の特徴、無添加スキンケア・サプリメントの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>TORRASの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-torras</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-torras</guid>
-    <description>TORRAS製品の特徴、iPhoneケース・保護フィルム・MagSafeアクセサリーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -47,6 +40,13 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,94 +78,101 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（948商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの948件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon eero 6+の仕様｜サイズ・保証・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-eero-6-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-eero-6-plus</guid>
-    <description>Amazon eero 6+の仕様。サイズ・保証・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Amazon eero 6+（メッシュWi-Fiルーター）の特徴を整理。AX3000・最大1Gbps・スマートホームハブ対応など、メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>バルミューダ ザ・ブリュー コーヒーメーカー K06A-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-brew-k06a-bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-brew-k06a-bk</guid>
+    <description>バルミューダ ザ・ブリュー コーヒーメーカー K06A-BKの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エーモン(amon) 電動エアポンプ 4875 オートストップの仕様｜サイズ・バッテリー・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amon-electric-air-pump-4875</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amon-electric-air-pump-4875</guid>
-    <description>エーモン(amon) 電動エアポンプ 4875 オートストップの仕様。サイズ・バッテリー・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。エーモン 電動エアポンプ 4875の特徴を整理。USB充電式で車・バイク・自転車・ボールに使える仕様、充填可能圧力、リチウムイオン電池の取り扱い注意をまとめました。</description>
+    <title>バルミューダ ザ・トースター 2026年モデル ブラック KTT02JP-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-bk</guid>
+    <description>バルミューダ ザ・トースター 2026年モデル ブラック KTT02JP-BKの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>キャンメイク メタルックマスカラの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-canmake-metalook-mascara</link>
-    <guid isPermaLink="true">https://gearnote.net/product-canmake-metalook-mascara</guid>
-    <description>キャンメイク メタルックマスカラ 01 ブラックの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>バルミューダ ザ・トースター 2026年モデル ホワイト KTT02JP-WHの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-wh</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-wh</guid>
+    <description>バルミューダ ザ・トースター 2026年モデル ホワイト KTT02JP-WHの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル アクネケア 化粧液の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-acne-care-lotion</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-acne-care-lotion</guid>
-    <description>ファンケル アクネケア 化粧液の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。ファンケル FANCL 化粧液 30mL（医薬部外品）の仕様を整理。内容量・肌タイプ・無添加処方・成分表・使い方・注意点をまとめました。</description>
+    <title>バルミューダ ザ・トースター プロ 2026年モデル KTT03JPの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-toaster-pro-2026-ktt03jp</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-toaster-pro-2026-ktt03jp</guid>
+    <description>バルミューダ ザ・トースター プロ 2026年モデル KTT03JPの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル ブライトニング化粧液の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-brightening-lotion</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-brightening-lotion</guid>
-    <description>ファンケル ブライトニング化粧液の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。ファンケル 化粧液 II しっとり 30mLの仕様を整理。区分・成分・無添加処方・全成分表・使い方・注意点をまとめました。</description>
+    <title>バルミューダ ザ・トースター プロ 2026年モデル ホワイト KTT03JP-WHの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-toaster-pro-2026-ktt03jp-wh</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-toaster-pro-2026-ktt03jp-wh</guid>
+    <description>バルミューダ ザ・トースター プロ 2026年モデル ホワイト KTT03JP-WHの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Focusrite Scarlett Solo 第4世代の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-focusrite-scarlett-solo-4th-gen</link>
-    <guid isPermaLink="true">https://gearnote.net/product-focusrite-scarlett-solo-4th-gen</guid>
-    <description>Focusrite Scarlett Solo 第4世代の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Calvin Klein コットン ストレッチ ボクサーパンツ3枚パックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-calvinklein-boxer-3pack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-calvinklein-boxer-3pack</guid>
+    <description>カルバンクライン コットン ストレッチ ボクサーパンツ 3枚パック U2664の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハビナース 自助具 すくいやすいスプーン 介護用 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-habinurse-sukuiyasui-spoon</link>
-    <guid isPermaLink="true">https://gearnote.net/product-habinurse-sukuiyasui-spoon</guid>
-    <description>ハビナース 自助具 すくいやすいスプーン 介護用の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Dickies WD42283 ワークショーツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dickies-42283-workshorts</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dickies-42283-workshorts</guid>
+    <description>ディッキーズ WD42283 13インチポケットワークショーツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KATE スキンカバーフィルターファンデーションの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kate-skincover-filter-foundation</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kate-skincover-filter-foundation</guid>
-    <description>KATE（ケイト）スキンカバーフィルターファンデーション 02 標準的な肌の仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>メデラ 乳頭ケアクリーム ピュアレーン 37gの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-medela-purelan-37g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-medela-purelan-37g</guid>
+    <description>メデラ 乳頭ケアクリーム ピュアレーン 37g 授乳前に拭き取り不要 天然ラノリン100%の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KATE ザ アイカラーの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kate-the-eyecolor</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kate-the-eyecolor</guid>
-    <description>KATE（ケイト）ザ アイカラー M111 ダークローズの仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>MOFT iPhone 18 Pro ケース MOVASレザーの仕様｜サイズ・質量・対応機種（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-moft-movas-iphone18pro-case</link>
+    <guid isPermaLink="true">https://gearnote.net/product-moft-movas-iphone18pro-case</guid>
+    <description>MOFTiPhone 18 Pro ケース MagSafe対応 MOVASレザーケース 超薄型・軽量（ジェットブラック）の仕様。サイズ・質量・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コクヨ 蛍光ペン マークタス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kokuyo-marktus-highlighter</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kokuyo-marktus-highlighter</guid>
-    <description>コクヨ 蛍光ペン マークタス 5本セットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ラッセルホブス ティーケトル プラス 7107JP-BK（600mL・7段階の温度調整・ブラック）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-russell-hobbs-tea-kettle-plus-7107jp-bk-600ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-russell-hobbs-tea-kettle-plus-7107jp-bk-600ml</guid>
+    <description>ラッセルホブス ティーケトル プラス 7107JP-BK（600mL・7段階の温度調整・ブラック）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ぺんてる アイン シャープ芯の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pentel-ain-lead-05mm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pentel-ain-lead-05mm</guid>
-    <description>ぺんてる シャープ芯 アイン 0.5mm HB 3個セットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>コーヒーマシン・コーヒー器具の比較表（掲載44商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-coffee-machines</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-coffee-machines</guid>
+    <description>GEARNOTEに登録しているコーヒーマシン・コーヒー器具の44商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>TORRAS MiniMag Pro モバイルバッテリーの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-torras-minimag-pro-battery</link>
-    <guid isPermaLink="true">https://gearnote.net/product-torras-minimag-pro-battery</guid>
-    <description>TORRAS MiniMag Pro モバイルバッテリー 半固体電池 10000mAh MagSafe対応 PD30Wの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>調理家電の比較表（掲載86商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-cooking-appliances</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-cooking-appliances</guid>
+    <description>GEARNOTEに登録している調理家電の86商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キッチン家電の比較表（掲載52商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-kitchen-appliances</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-kitchen-appliances</guid>
+    <description>GEARNOTEに登録しているキッチン家電の52商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -211,6 +218,13 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファンケル（FANCL）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-fancl</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-fancl</guid>
+    <description>ファンケル（FANCL）製品の特徴、無添加スキンケア・サプリメントの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Hanesの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/brand-hanes</link>
     <guid isPermaLink="true">https://gearnote.net/brand-hanes</guid>
@@ -253,6 +267,13 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>TORRASの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-torras</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-torras</guid>
+    <description>TORRAS製品の特徴、iPhoneケース・保護フィルム・MagSafeアクセサリーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Xiaomiの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/brand-xiaomi</link>
     <guid isPermaLink="true">https://gearnote.net/brand-xiaomi</guid>
@@ -278,20 +299,6 @@
     <link>https://gearnote.net/care-air-fryer</link>
     <guid isPermaLink="true">https://gearnote.net/care-air-fryer</guid>
     <description>ノンフライヤー（エアフライヤー）のバスケット・プレート・本体のお手入れを、COSORI・アイリスオーヤマ・Ninjaの取扱説明書の記載で比べました。食洗機の可否、焦げつきの落とし方、使わないものの違いを表にしています。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -344,17 +351,10 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ワイヤレスイヤホンの仕様一覧｜ANCオン・オフ時の連続再生時間・ケース込みの再生時間・片耳の質量（掲載64機種）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/data-earbuds</guid>
-    <description>GEARNOTEに掲載しているワイヤレスイヤホン64機種の、ANCオン・オフ時のイヤホン単体の連続再生時間（時間）、ケース込みの合計再生時間（時間）、片耳の質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モバイルバッテリーの仕様一覧｜容量・USB-Cの最大出力・同時使用時の合計出力・重量（掲載27台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
-    <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
