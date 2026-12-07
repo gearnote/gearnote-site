@@ -47,7 +47,7 @@
 ドキュメントスキャナー,https://gearnote.net/data-document-scanner,質量,質量,kg,13,13,0,100.0,集計対象
 ドキュメントスキャナー,https://gearnote.net/data-document-scanner,消費電力（スリープ時を除く。メーカーが「W以下」と書いた上限値）,消費電力,W,13,9,4,69.2,集計対象
 ワイヤレスイヤホン,https://gearnote.net/data-earbuds,ANCオン時のイヤホン単体の連続再生時間,連続使用時間・充電時間,時間,64,30,34,46.9,適用できる商品が限られるため集計から除外
-ワイヤレスイヤホン,https://gearnote.net/data-earbuds,ANCオフ時のイヤホン単体の連続再生時間,連続使用時間・充電時間,時間,64,25,39,39.1,適用できる商品が限られるため集計から除外
+ワイヤレスイヤホン,https://gearnote.net/data-earbuds,ANCオフ時のイヤホン単体の連続再生時間,連続使用時間・充電時間,時間,64,27,37,42.2,適用できる商品が限られるため集計から除外
 ワイヤレスイヤホン,https://gearnote.net/data-earbuds,ANCオン時のケース込みの合計再生時間,その他の性能・機能,時間,64,19,45,29.7,適用できる商品が限られるため集計から除外
 ワイヤレスイヤホン,https://gearnote.net/data-earbuds,イヤホン片耳の質量（イヤーピースの有無の記載がない値）,質量,g,64,38,26,59.4,集計対象
 電気毛布,https://gearnote.net/data-electric-blanket,定格消費電力,消費電力,W,20,18,2,90.0,集計対象

@@ -8,10 +8,24 @@
   <language>ja</language>
   <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/apple-guide</link>
+    <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
+    <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,13 +57,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,13 +78,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。</description>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -85,276 +85,276 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セガフェイブ プリちぃビーンズ アンパンマンの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anpanman-purichi-beans-plush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anpanman-purichi-beans-plush</guid>
-    <description>セガフェイブ(SEGA FAVE) プリちぃ ビーンズ コレクション アンパンマンの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>エースジーンの数字まとめ｜ショルダーバッグ・トートバッグ・サコッシュ・リュック・バックパックの、メーカー公開仕様（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-acegene</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-acegene</guid>
+    <description>GEARNOTEに掲載しているエースジーンのリュック・バックパック、ショルダーバッグ・トートバッグ・サコッシュの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バンダイ 名探偵プリキュア おしゃべりポチタン の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bandai-purikyua-ochitan-plush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bandai-purikyua-ochitan-plush</guid>
-    <description>バンダイ 名探偵プリキュア！おでかけしよ♪お世話して、かわいがって？おしゃべりポチタンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Ankerの数字まとめ｜充電・電源・オーディオ・カメラなどの、メーカー公開仕様（掲載48台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-anker</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-anker</guid>
+    <description>GEARNOTEに掲載しているAnkerのUSB充電器、モバイルバッテリー、ワイヤレス充電器、USB-Cケーブル、ポータブル電源、電源タップ・延長コードなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>キャンメイク カラーミキシングコンシーラー の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-canmake-color-mixing-concealer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-canmake-color-mixing-concealer</guid>
-    <description>CANMAKE（キャンメイク）カラーミキシングコンシーラー 04 レッドベージュの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Belkinの数字まとめ｜充電器・モバイルバッテリー・ケーブルなどの、メーカー公開仕様（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-belkin</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-belkin</guid>
+    <description>GEARNOTEに掲載しているBelkinのUSB充電器、モバイルバッテリー、ワイヤレス充電器、USB-Cケーブル、USBハブ・ドッキングステーションの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hanes タンクトップ2枚組の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hanes-tanktop-2pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hanes-tanktop-2pack</guid>
-    <description>ヘインズ タンクトップ(2枚組) 綿100% ノースリーブ HM2-K701の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>BenQの数字まとめ｜モニターなどの、メーカー公開仕様（掲載6台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-benq</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-benq</guid>
+    <description>GEARNOTEに掲載しているBenQのモニターの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カナナプロジェクト PJ8-3rd フリーウェイリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kanana-project-pj8-3rd-freeway-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-pj8-3rd-freeway-backpack</guid>
-    <description>Kanana project リュックサック B5 長財布収納可 PJ8-3rd フリーウェイリュック 62101 8Lの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>Boseの数字まとめ｜ポータブルスピーカー・ワイヤレスイヤホン・ヘッドホンなどの、メーカー公開仕様（掲載15台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-bose</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-bose</guid>
+    <description>GEARNOTEに掲載しているBoseのワイヤレスイヤホン、ヘッドホン、ポータブルスピーカー、スマートスピーカー、サウンドバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>キリン LOVES SPORTSの仕様｜容量・原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kirin-loves-sports-24</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kirin-loves-sports-24</guid>
-    <description>キリンビバレッジ キリン ラブズ スポーツ 555mlPET×24本の仕様。容量・原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Braunの数字まとめ｜電動歯ブラシ・メンズ電気シェーバー・ブレンダー・ミキサーの、メーカー公開仕様（掲載14台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-braun</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-braun</guid>
+    <description>GEARNOTEに掲載しているBraunのブレンダー・ミキサー、電動歯ブラシ、メンズ電気シェーバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マキアージュ ダブルブロークリエーターの仕様｜サイズ・内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-maquillage-double-brow-creator</link>
-    <guid isPermaLink="true">https://gearnote.net/product-maquillage-double-brow-creator</guid>
-    <description>MAQuillAGE（マキアージュ）ダブルブロークリエーター BR711の仕様。サイズ・内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>ブラザーの数字まとめ｜プリンター・スキャナーの、メーカー公開仕様（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-brother</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-brother</guid>
+    <description>GEARNOTEに掲載しているブラザーのドキュメントスキャナー、プリンター・ラベルライターの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>nanoblock ナノブロック ピカチュウの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nanoblock-pikachu</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nanoblock-pikachu</guid>
-    <description>nanoblockナノブロック ポケットモンスター ピカチュウ NBPM-001の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>BUFFALOの数字まとめ｜Wi-Fiルーター・外付けストレージ・キーボード・マウス・充電器などの、メーカー公開仕様（掲載17台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-buffalo</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-buffalo</guid>
+    <description>GEARNOTEに掲載しているBUFFALOのキーボード、ワイヤレスマウス、外付けストレージ、Wi-Fiルーター・中継機、USB充電器、USB-Cケーブルなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ペティオ 素材そのまま さつまいもの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-petio-sweetpotato-soft-treat-260g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-petio-sweetpotato-soft-treat-260g</guid>
-    <description>ペティオ 素材そのまま さつまいも やわらか角切りタイプ 260gの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>CIOの数字まとめ｜充電器・モバイルバッテリー・ケーブルなどの、メーカー公開仕様（掲載11台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-cio</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-cio</guid>
+    <description>GEARNOTEに掲載しているCIOのUSB充電器、モバイルバッテリー、USB-Cケーブル、電源タップ・延長コードの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PORTER(ポーター) クリップ 2WAYブリーフケース 550-08961の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-clip-2way-briefcase-550-08961</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-clip-2way-briefcase-550-08961</guid>
-    <description>ポーター クリップ 2WAYブリーフケース 550-08961の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>COMFEE&#x27;の数字まとめ｜洗濯機・ノンフライヤー（エアフライヤー）・サーキュレーター・扇風機などの、メーカー公開仕様（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-comfee</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-comfee</guid>
+    <description>GEARNOTEに掲載しているCOMFEE&#x27;のノンフライヤー（エアフライヤー）、サーキュレーター・扇風機、加湿器、電子レンジ・オーブンレンジ、オーブントースター、冷蔵庫などの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>タカラトミー ポケットモンスター ポケなで モンスターボールの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-takaratomy-pokemon-ponade-monsterball</link>
-    <guid isPermaLink="true">https://gearnote.net/product-takaratomy-pokemon-ponade-monsterball</guid>
-    <description>タカラトミー ポケットモンスター ポケなで モンスターボールの特徴を整理。なでると反応するモンスターボール型の液晶トイで、157匹のポケモンが収録され、対象年齢4歳以上の仕様をまとめました。</description>
+    <title>同じ名前でも条件が違う仕様の数字｜質量・消費電力・畳数の台帳｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-condition-ledger</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-condition-ledger</guid>
+    <description>仕様表の質量・消費電力・運転音・連続使用時間・適用畳数が、商品ごとにどんな条件で書かれているかを、63ジャンルのデータ一覧から集めて並べた台帳です。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tapo RV20 Max Plusの仕様｜サイズ・容量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-rv20-max-plus-robot-vacuum</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-rv20-max-plus-robot-vacuum</guid>
-    <description>Tapo RV20 Max Plus（薄型ロボット掃除機&amp;自動ゴミ収集機）の仕様。サイズ・容量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>COSORIの数字まとめ｜ノンフライヤー（エアフライヤー）・電気ケトルの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-cosori</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-cosori</guid>
+    <description>GEARNOTEに掲載しているCOSORIのノンフライヤー（エアフライヤー）、電気ケトルの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi サウンドポケットの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-sound-pocket-speaker</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-sound-pocket-speaker</guid>
-    <description>Xiaomi サウンドポケット Bluetoothスピーカー ポータブルスピーカーの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>デロンギの数字まとめ｜コーヒーメーカー・ヒーター・ストーブ・電気ケトルの、メーカー公開仕様（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-delonghi</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-delonghi</guid>
+    <description>GEARNOTEに掲載しているデロンギのコーヒーメーカー、電気ケトル、ヒーター・ストーブの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,236商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。</description>
+    <title>DJIの数字まとめ｜アクションカメラ・360度カメラ・マイク・ポータブル電源の、メーカー公開仕様（掲載14台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-dji</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-dji</guid>
+    <description>GEARNOTEに掲載しているDJIのアクションカメラ・360度カメラ、マイク、ポータブル電源の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ASICSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-asics</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-asics</guid>
-    <description>ASICS(アシックス)の定番ランニングシューズ・キッズバスケットシューズ・チームバックパック・トレーニングウェアの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>Dysonの数字まとめ｜空気清浄機・コードレス掃除機・ヒーター・ストーブなどの、メーカー公開仕様（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-dyson</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-dyson</guid>
+    <description>GEARNOTEに掲載しているDysonの空気清浄機、サーキュレーター・扇風機、コードレス掃除機、ハンディクリーナー・布団クリーナー・スチームモップ、ヘッドホン、ヒーター・ストーブなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Braunの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-braun</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
-    <description>Braun製品の特徴、シェーバー・電動歯ブラシ・脱毛器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>EarFunの数字まとめ｜ワイヤレスイヤホン・ヘッドホン・ポータブルスピーカーの、メーカー公開仕様（掲載13台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-earfun</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-earfun</guid>
+    <description>GEARNOTEに掲載しているEarFunのワイヤレスイヤホン、ヘッドホン、ポータブルスピーカーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カプコン(CAPCOM)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-capcom</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-capcom</guid>
-    <description>カプコン(CAPCOM)のゲームソフトの特徴、対応機種・ジャンル別の選び方をまとめて紹介。掲載14商品の仕様を一覧で確認できます。</description>
+    <title>エレコムの数字まとめ｜充電器・ケーブル・キーボード・マウス・ストレージなどの、メーカー公開仕様（掲載29台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-elecom</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-elecom</guid>
+    <description>GEARNOTEに掲載しているエレコムのUSB充電器、モバイルバッテリー、USB-Cケーブル、電源タップ・延長コード、USBハブ・ドッキングステーション、キーボードなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hanesの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hanes</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hanes</guid>
-    <description>Hanes(ヘインズ)の定番ビーフィーTシャツ・赤ラベルTシャツ・ボクサーパンツ・フリースパーカーの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>世代差ログ｜同じシリーズで型番が進むと、仕様の数字はどう変わる？｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-generation-log</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-generation-log</guid>
+    <description>GEARNOTEのデータ一覧から、同じシリーズで型番や世代が進んだ商品の仕様の数字を並べて、変わった数字・同じだった数字・小さくなった数字をまとめたログです。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Hisenseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hisense</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
-    <description>ハイセンスの冷蔵庫・洗濯機・テレビの特徴、選び方、こんな人におすすめする理由をまとめて紹介。掲載7商品の仕様を一覧で確認できます。</description>
+    <title>Googleの数字まとめ｜スマートウォッチ・ストリーミングデバイス・ワイヤレスイヤホンなどの、メーカー公開仕様（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-google</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-google</guid>
+    <description>GEARNOTEに掲載しているGoogleのワイヤレスイヤホン、スマートスピーカー、スマートウォッチ、ストリーミングデバイス、Wi-Fiルーター・中継機の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-marna</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
-    <description>マーナ(marna)のキッチン用品・生活雑貨の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>Hisenseの数字まとめ｜冷蔵庫・テレビ・洗濯機の、メーカー公開仕様（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-hisense</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-hisense</guid>
+    <description>GEARNOTEに掲載しているHisenseの冷蔵庫、テレビ、洗濯機の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-proudmen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
-    <description>PROUDMEN.（プラウドメン）のメンズグルーミング用品の特徴と選び方。掲載13商品の仕様を一覧で確認できます。</description>
+    <title>HORIの数字まとめ｜ゲームコントローラー・周辺機器の、メーカー公開仕様（掲載5台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-hori</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-hori</guid>
+    <description>GEARNOTEに掲載しているHORIのゲームコントローラーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロート製薬の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-rohto</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-rohto</guid>
-    <description>ロート製薬（肌ラボ・メラノCC・メンソレータム）の特徴、ドクターズコスメまで幅広いブランド展開の魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>HUAWEIの数字まとめ｜ワイヤレスイヤホン・スマートウォッチ・Wi-Fiルーター・中継機の、メーカー公開仕様（掲載19台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-huawei</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-huawei</guid>
+    <description>GEARNOTEに掲載しているHUAWEIのワイヤレスイヤホン、スマートウォッチ、Wi-Fiルーター・中継機の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-soundpeats</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
-    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>Insta360の数字まとめ｜アクションカメラ・360度カメラ・Webカメラの、メーカー公開仕様（掲載10台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-insta360</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-insta360</guid>
+    <description>GEARNOTEに掲載しているInsta360のアクションカメラ・360度カメラ、Webカメラの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomiの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-xiaomi</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-xiaomi</guid>
-    <description>Xiaomi製品の特徴、スマートウォッチ・イヤホン・生活家電の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>JBLの数字まとめ｜ポータブルスピーカー・ワイヤレスイヤホン・ヘッドホンなどの、メーカー公開仕様（掲載19台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-jbl</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-jbl</guid>
+    <description>GEARNOTEに掲載しているJBLのワイヤレスイヤホン、ヘッドホン、マイク、ポータブルスピーカー、サウンドバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>掃除機の集じん容量の読み方｜集じん容積・ダストカップ・紙パックのmLとLの違い（掲載44台の記載）｜GEARNOTE</title>
-    <link>https://gearnote.net/capacity-dust</link>
-    <guid isPermaLink="true">https://gearnote.net/capacity-dust</guid>
-    <description>掃除機の「集じん容積0.15L」と「ダストボックス300mL」「紙パック3L」は、どこの容器の数字なのか。表示ルールに容量の項目がないこと、ごみすてラインと最大容量の2つの数字、ゴミ捨ての日数の条件をメーカーの仕様で確かめました。</description>
+    <title>KINUJO（キヌージョ）の数字まとめ｜ヘアアイロン・ヘアドライヤーの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-kinujo</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-kinujo</guid>
+    <description>GEARNOTEに掲載しているKINUJO（キヌージョ）のヘアドライヤー、ヘアアイロンの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ノンフライヤー（エアフライヤー）のお手入れ｜バスケットの洗い方・食洗機・庫内の拭き方のメーカーごとの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/care-air-fryer</link>
-    <guid isPermaLink="true">https://gearnote.net/care-air-fryer</guid>
-    <description>ノンフライヤー（エアフライヤー）のバスケット・プレート・本体のお手入れを、COSORI・アイリスオーヤマ・Ninjaの取扱説明書の記載で比べました。食洗機の可否、焦げつきの落とし方、使わないものの違いを表にしています。</description>
+    <title>KIOXIAの数字まとめ｜外付けストレージ・microSDカードの、メーカー公開仕様（掲載13台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-kioxia</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-kioxia</guid>
+    <description>GEARNOTEに掲載しているKIOXIAの外付けストレージ、microSD・SDカードの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。</description>
+    <title>コイズミの数字まとめ｜電気毛布・ヒーター・ストーブ・サーキュレーター・扇風機などの、メーカー公開仕様（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-koizumi</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-koizumi</guid>
+    <description>GEARNOTEに掲載しているコイズミのサーキュレーター・扇風機、電気毛布、ヘアドライヤー、ヘアアイロン、ヒーター・ストーブ、ホットカーペット・こたつなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-redmi-buds-8-pro-vs-8-lite</guid>
-    <description>Xiaomi REDMI Buds 8 ProとREDMI Buds 8 Liteの違いを、ドライバー・ノイズキャンセリング・再生時間・コーデックの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>ロジクールの数字まとめ｜キーボード・マウス・ウェブカメラなどの、メーカー公開仕様（掲載30台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-logicool</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-logicool</guid>
+    <description>GEARNOTEに掲載しているロジクールのキーボード、ワイヤレスマウス、ウェブカメラ、マイク、ゲームコントローラーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ワイヤレスイヤホンの仕様一覧｜ANCオン・オフ時の連続再生時間・ケース込みの再生時間・片耳の質量（掲載64機種）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/data-earbuds</guid>
-    <description>GEARNOTEに掲載しているワイヤレスイヤホン64機種の、ANCオン・オフ時のイヤホン単体の連続再生時間（時間）、ケース込みの合計再生時間（時間）、片耳の質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>質量（重さ）早見表｜ジャンル別の最小・中央値・最大｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-mass-table</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-mass-table</guid>
+    <description>GEARNOTEのデータ一覧から、32ジャンル・438商品のメーカー記載の質量を、ジャンル別の最小・中央値・最大で集計した早見表です。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>有線ヘッドホンとワイヤレスヘッドホンの違い｜コーデック・遅延・インピーダンスの書き方（掲載44台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-headphone-wired-vs-wireless</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-headphone-wired-vs-wireless</guid>
-    <description>有線ヘッドホンとワイヤレス（Bluetooth）ヘッドホンの違いを、ソニーの公式ヘルプと仕様表で確かめて整理しました。コーデック、遅延、有線でも使える機種の条件、インピーダンスの書き方を、掲載44台の集計つきでまとめています。</description>
+    <title>Panasonicの数字まとめ｜メンズ電気シェーバー・電気毛布・電動歯ブラシなどの、メーカー公開仕様（掲載53台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-panasonic</guid>
+    <description>GEARNOTEに掲載しているPanasonicの空気清浄機、ブレンダー・ミキサー、コーヒーメーカー、コードレス掃除機、除湿機、ワイヤレスイヤホンなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>iPadとAndroidタブレットの違い｜OS・WhとmAh・microSD・画面サイズの書き方（掲載16台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-ipad-vs-android-tablet</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-ipad-vs-android-tablet</guid>
-    <description>iPadとAndroidタブレットの違いを、AppleとXiaomiの公式仕様で確かめて整理しました。OS、バッテリーのWhとmAh、microSDカード、画面サイズの測り方、ストレージの書き方の違いを、掲載16台の集計つきでまとめています。</description>
+    <title>Philipsの数字まとめ｜電動歯ブラシ・メンズ電気シェーバー・空気清浄機などの、メーカー公開仕様（掲載17台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-philips</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-philips</guid>
+    <description>GEARNOTEに掲載しているPhilipsのノンフライヤー（エアフライヤー）、空気清浄機、コーヒーメーカー、電動歯ブラシ、ヘッドホン、メンズ電気シェーバーなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマートスピーカーとスマートリモコンの違い｜赤外線・Matter・Wi-Fiの読み方と、組み合わせ方（掲載20台の集計つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-smart-speaker-vs-remote</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-smart-speaker-vs-remote</guid>
-    <description>スマートスピーカーとスマートリモコンの違いを、Amazon・Nature・SwitchBotの公式ページで確かめて整理しました。赤外線家電を音声で動かすには何が要るか、Matterや2.4GHzの読み方、掲載20台の集計つきです。</description>
+    <title>PORTER（吉田カバン）の数字まとめ｜財布・カードケース・キーケース・ショルダーバッグ・トートバッグ・サコッシュ・リュック・バックパックの、メーカー公開仕様（掲載25台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-porter</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-porter</guid>
+    <description>GEARNOTEに掲載しているPORTER（吉田カバン）のリュック・バックパック、ショルダーバッグ・トートバッグ・サコッシュ、財布・カードケース・キーケースの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Fire TV・Chromecast（Google TV）・Apple TVの違い｜OS・給電・有線LANの書き方（掲載11台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-streaming-device-fire-google-apple</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-streaming-device-fire-google-apple</guid>
-    <description>Fire TV、Chromecast・Google TV、Apple TVの違いを、Amazon・Google・Appleの公式仕様で確かめて整理しました。OS、テレビからの給電、有線LAN、HDMIケーブルの扱いを、掲載11台の集計つきでまとめています。</description>
+    <title>家電の消費電力 早見表｜ジャンル別の最小・中央値・最大｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-power-table</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-power-table</guid>
+    <description>GEARNOTEのデータ一覧から、18ジャンル・230商品のメーカー記載の消費電力を、ジャンル別の最小・中央値・最大で集計した早見表です。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazonプライム感謝祭特集｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-prime-appreciation-202610</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-prime-appreciation-202610</guid>
-    <description>2026年のAmazonプライム感謝祭は終了しました。家電・ガジェット・美容・日用品・食品・ベビー・ペットなど幅広いジャンルの商品の仕様紹介は、引き続きご覧いただけます。</description>
+    <title>ReFaの数字まとめ｜ヘアドライヤー・ヘアアイロンの、メーカー公開仕様（掲載6台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-refa</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-refa</guid>
+    <description>GEARNOTEに掲載しているReFaのヘアドライヤー、ヘアアイロンの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（954商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの954件を、ジャンル別にまとめた一覧です。</description>
+    <title>リズム(RHYTHM)の数字まとめ｜時計・加湿器・温湿度計などの、メーカー公開仕様（掲載17台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-rhythm</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-rhythm</guid>
+    <description>GEARNOTEに掲載しているリズム(RHYTHM)のサーキュレーター・扇風機、時計、加湿器、温湿度計の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon スマイルSale特集（11/4〜11/12）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-smile-sale-202611</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-smile-sale-202611</guid>
-    <description>2026年11月のAmazonスマイルSaleは終了しました。冬支度の家電・ガジェット・日用品・食品の仕様紹介は、引き続きご覧いただけます。</description>
+    <title>SALONIAの数字まとめ｜ヘアアイロン・ヘアドライヤーの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-salonia</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-salonia</guid>
+    <description>GEARNOTEに掲載しているSALONIAのヘアドライヤー、ヘアアイロンの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PC・ホームシアター機器（イヤホン・オーディオ）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-audio-pc-home-theater</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-audio-pc-home-theater</guid>
-    <description>GEARNOTEに載せているPC・ホームシアター機器（イヤホン・オーディオ）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ScanSnapの数字まとめ｜ドキュメントスキャナーの、メーカー公開仕様（掲載11台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-scansnap</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-scansnap</guid>
+    <description>GEARNOTEに掲載しているScanSnapのドキュメントスキャナーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品（ベビー・キッズ用品）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-baby-baby-kids-goods</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-baby-baby-kids-goods</guid>
-    <description>GEARNOTEに載せているベビー・キッズ用品（ベビー・キッズ用品）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>Sennheiserの数字まとめ｜ヘッドホン・ワイヤレスイヤホン・マイクなどの、メーカー公開仕様（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-sennheiser</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-sennheiser</guid>
+    <description>GEARNOTEに掲載しているSennheiserのワイヤレスイヤホン、ヘッドホン、マイク、サウンドバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
