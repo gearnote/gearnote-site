@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>コイズミの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-koizumi</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-koizumi</guid>
-    <description>コイズミの特徴、ヘアケア家電から季節家電まで幅広いラインナップの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -50,6 +43,20 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,6 +78,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -78,10 +92,24 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</guid>
-    <description>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを、機能・庫内容量・サイズと質量・高周波出力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>コイズミ 電気敷毛布 KDS-40261とKDS-L506の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-koizumi-shiki-blanket-kds-40261-vs-kds-l506</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-shiki-blanket-kds-40261-vs-kds-l506</guid>
+    <description>コイズミ 電気敷毛布 KDS-40261とKDS-L506の違いを、サイズ・消費電力・室温センサー・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ストレートヘアアイロン ナノケア EH-HN50-WとEH-HS9J-Kの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-eh-hn50-vs-eh-hs9j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-eh-hn50-vs-eh-hs9j</guid>
+    <description>パナソニック ストレートヘアアイロン ナノケア EH-HN50-WとEH-HS9J-Kの違いを、プレート・本体寸法と質量・海外対応の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ゼンハイザー ACCENTUM OpenとACCENTUM True Wirelessの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sennheiser-accentum-open-vs-true-wireless</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sennheiser-accentum-open-vs-true-wireless</guid>
+    <description>ゼンハイザー ACCENTUM OpenとACCENTUM True Wirelessの違いを、装着方式・ノイズ制御・防滴等級・再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -92,122 +120,94 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気毛布の仕様一覧｜定格消費電力・1時間の消費電力量・表面温度・質量（掲載20枚）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-electric-blanket</link>
-    <guid isPermaLink="true">https://gearnote.net/data-electric-blanket</guid>
-    <description>GEARNOTEに掲載している電気毛布（掛け・掛敷き・ひざ掛け／敷き）20枚の、定格消費電力（W）、強で1時間使ったときの消費電力量（Wh）、強の表面温度（℃）、質量（kg）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>ファイル・バインダー・クリアブック・スタンプ台の選び方ガイド｜穴数・収容枚数・とじ厚・インキの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-office-file</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-office-file</guid>
+    <description>2穴ファイルとクリアブック（30穴）の違い、収容枚数ととじ厚の読み方、クリアポケット・ホルダー・ボックスの選び方、スタンプ台・朱肉・スタンパーの紙との相性まで、当サイト掲載のコクヨ・キングジム・リヒトラブ・シヤチハタなどのメーカー公開仕様の記載をもとに解説します。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気毛布の掛け・敷き・掛敷兼用の違い｜表示のルールとサイズ・表面温度の書き方、ひざ掛けとの違い（掲載20枚）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-electric-blanket-kake-vs-shiki</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-electric-blanket-kake-vs-shiki</guid>
-    <description>電気毛布の掛毛布・敷毛布・掛敷兼用毛布の違いを、消費者庁の表示ルールとメーカーの仕様で整理しました。サイズ、表面温度の測り方、ひざ掛けとの違い、NITEの使い方の注意を、掲載20枚の集計つきでまとめています。</description>
+    <title>Bose Portable Smart Speakerの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bose-portable-smart-speaker</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bose-portable-smart-speaker</guid>
+    <description>Bose Portable Smart Speaker（ポータブルスマートスピーカー）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気毛布・ホットカーペットの選び方｜サイズ・温度調節・洗濯で絞る【2026年12月】｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-electric-blanket</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-electric-blanket</guid>
-    <description>電気毛布（掛け・敷き・兼用）とホットカーペット、こたつの違い、サイズ・温度調節・タイマー・洗濯可否といった仕様表の見方と、低温やけどなど安全に使うための注意点を解説します。掲載している電気毛布・ホットカーペットを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>HARIO 耐熱ガラス保存容器3個セットの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-heat-glass-storage-3set-mst3018</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-heat-glass-storage-3set-mst3018</guid>
+    <description>HARIO(ハリオ) 耐熱ガラス製 保存容器 丸 S/M/L 3個セット MST-3018-OWの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電子レンジ・オーブンレンジの選び方ガイド｜容量・機能・庫内サイズの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-microwave-oven</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-microwave-oven</guid>
-    <description>単機能の電子レンジ、オーブンレンジ、スチームオーブンレンジの違い、庫内容量と庫内サイズの見方、東日本・西日本の周波数（ヘルツ）、出力（W）とオーブン温度といった仕様表の読み方を解説します。掲載している電子レンジ・オーブンレンジを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>HUAWEI FreeClipの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-huawei-freeclip</link>
+    <guid isPermaLink="true">https://gearnote.net/product-huawei-freeclip</guid>
+    <description>HUAWEI FreeClipの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeClip（オープンイヤー イヤーカフ型ワイヤレスイヤホン）の特徴を整理。3段階音量調整、軽量約5.6g、36時間再生、IP54防塵防滴など仕様と注意点をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Soundcore Liberty 5 Proの仕様｜重さ・保証・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-liberty-5-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-liberty-5-pro</guid>
-    <description>Anker Soundcore Liberty 5 Pro 完全ワイヤレスイヤホンの仕様。重さ・保証・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>キングジム 名刺ホルダー ショットドックス コンパクトタイプ 120ポケット 黒 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kingjim-shotdocs-cardholder-42sd-bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kingjim-shotdocs-cardholder-42sd-bk</guid>
+    <description>机の引き出しに収まるコンパクトな名刺ホルダー。1列3段、120枚収納のキングジム ショットドックスです。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハイセンス 冷蔵庫 幅47.5cm 87L 右開き HR-B91HW ホワイトの仕様｜寸法・質量・定格電圧（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hisense-fridge-87l-hr-b91hw</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hisense-fridge-87l-hr-b91hw</guid>
-    <description>ハイセンス 冷蔵庫 幅47.5cm 87L 右開き HR-B91HW ホワイト 2ドア スリム 小型 コンパクト 一人暮らしの仕様。寸法・質量・定格電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>コイズミ 電気敷毛布 130×80cm KDS-40261の仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-koizumi-electric-shiki-blanket-kds-40261</link>
+    <guid isPermaLink="true">https://gearnote.net/product-koizumi-electric-shiki-blanket-kds-40261</guid>
+    <description>コイズミ 電気敷毛布 130×80cm KDS-40261の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハイセンス 洗濯機 8kg 全自動 インバーター ナイトコース HW-KD80Lの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hisense-washing-machine-8kg-hw-kd80l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hisense-washing-machine-8kg-hw-kd80l</guid>
-    <description>ハイセンス 洗濯機 8kg 全自動 インバーター ナイトコース HW-KD80Lの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>パナソニック ラムダッシュ パームイン 5枚刃 マットブラック ES-NP5D0U-Kの仕様｜サイズ・質量・防水（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-lamdash-palm-in-es-np5d0u-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-lamdash-palm-in-es-np5d0u-k</guid>
+    <description>パナソニック ラムダッシュ パームイン 5枚刃 マットブラック ES-NP5D0U-Kの仕様。サイズ・質量・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コイズミ 電気掛敷毛布 188×120cm KDK-60261の仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-kake-shiki-electric-blanket-kdk-60261</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-kake-shiki-electric-blanket-kdk-60261</guid>
-    <description>コイズミ 電気掛敷毛布 188×120cm KDK-60261の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>パナソニック ストレートヘアアイロン ナノケアの仕様｜質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-straight-iron-nanocare-eh-hn50-w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-straight-iron-nanocare-eh-hn50-w</guid>
+    <description>パナソニック ストレートヘアアイロン ナノケア 高浸透ナノイー&amp;ミネラル搭載 EH-HN50-W ウォームホワイトの仕様。質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロジクール ワイヤレスマウス Signature M750の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-signature-m750-wireless-mouse</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-signature-m750-wireless-mouse</guid>
-    <description>ロジクール ワイヤレスマウス Signature M750の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ReFa パワーストレートアイロン プロの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-power-straight-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-power-straight-iron</guid>
+    <description>ReFa POWER STRAIGHT IRON PRO（アイボリー）の仕様を整理。プレート温度120〜200℃の5段階、AC100〜240V対応、約425g（コード含む）。お手入れと保管の注意もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック 口腔洗浄器 ジェットウォッシャー ドルツ EW-DJ55-Wの仕様｜寸法・質量・定格電圧（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-doltz-jetwasher-dj55-w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-doltz-jetwasher-dj55-w</guid>
-    <description>パナソニック 口腔洗浄器 ジェットウォッシャー ドルツ EW-DJ55-Wの仕様。寸法・質量・定格電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。パナソニック 口腔洗浄器 ジェットウォッシャー ドルツ EW-DJ55-Wの特徴を整理。超音波水流・コードレス・防水設計のメリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ゼンハイザー ACCENTUM True Wireless ワイヤレスイヤホンの仕様｜質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sennheiser-accentum-true-wireless</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-accentum-true-wireless</guid>
+    <description>ゼンハイザー ACCENTUM True Wirelessの仕様。質量・バッテリー・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャープ ヘアドライヤー IB-P801の仕様｜質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sharp-ib-p801</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sharp-ib-p801</guid>
-    <description>シャープ ヘアドライヤー IB-P801-B プラズマクラスター 速乾エアロフォルムの仕様。質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ツインバード 衣類スチーマー SA-4097VOの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-twinbird-handy-steamer-sa4097vo</link>
+    <guid isPermaLink="true">https://gearnote.net/product-twinbird-handy-steamer-sa4097vo</guid>
+    <description>ツインバード 衣類スチーマー SA-4097VOの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。TWINBIRD 衣類スチーマー ハンディアイロン スチームアイロン アイボリー SA-4097VOの特徴を整理。メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャープ オーブンレンジ 16L ターンテーブル トースト機能 ホワイト RE-M16A-Wの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sharp-microwave-oven-re-m16a-w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sharp-microwave-oven-re-m16a-w</guid>
-    <description>シャープ オーブンレンジ 16L ターンテーブル トースト機能 ホワイト RE-M16A-Wの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>山善 ホットプレート 焼き肉グリル XGRILL TRIPLEの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-xgrill-triple-hotplate-yhp-tx130-b</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-xgrill-triple-hotplate-yhp-tx130-b</guid>
+    <description>山善 ホットプレート 焼き肉グリル XGRILL TRIPLE YHP-TX130(B)（焼肉・たこ焼き・平面の3枚）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シロカ 3Dサーキュレーター Japandi SF-15A221(TR) 煤色（モカブラウン）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-siroca-3d-circulator-japandi-sf-15a221-tr</link>
-    <guid isPermaLink="true">https://gearnote.net/product-siroca-3d-circulator-japandi-sf-15a221-tr</guid>
-    <description>シロカ 3Dサーキュレーター Japandi SF-15A221(TR) 煤色（モカブラウン）の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 遠赤外線カーボンヒーター 900W/450W 自動首振り DC-S097(B)の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-carbon-heater-dc-s097</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-carbon-heater-dc-s097</guid>
-    <description>山善 遠赤外線カーボンヒーター 900W/450W 自動首振り DC-S097(B)の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 電気敷毛布 130×80cm シングル 洗える YMS-18の仕様｜サイズ・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-electric-shiki-blanket-yms-18</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-electric-shiki-blanket-yms-18</guid>
-    <description>山善 電気敷毛布 130×80cm シングル 洗える YMS-18の仕様。サイズ・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>象印 ホットプレート やきやき 3枚タイプ EA-KK30AM-BAの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zojirushi-hotplate-yakiyaki-ea-kk30am-ba</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-hotplate-yakiyaki-ea-kk30am-ba</guid>
-    <description>象印 ホットプレート やきやき 3枚タイプ EA-KK30AM-BA ブラック（深型・焼肉・たこ焼き）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>調理家電の比較表（掲載86商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-cooking-appliances</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-cooking-appliances</guid>
-    <description>GEARNOTEに登録している調理家電の86商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>ファイル・印鑑の比較表（掲載16商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-office-file-supplies</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-office-file-supplies</guid>
+    <description>GEARNOTEに登録しているファイル・印鑑の16商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -225,6 +225,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>コイズミの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-koizumi</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-koizumi</guid>
+    <description>コイズミの特徴、ヘアケア家電から季節家電まで幅広いラインナップの魅力、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ペティオ（Petio）の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/brand-petio</link>
     <guid isPermaLink="true">https://gearnote.net/brand-petio</guid>
@@ -236,27 +243,6 @@
     <link>https://gearnote.net/brand-popmart</link>
     <guid isPermaLink="true">https://gearnote.net/brand-popmart</guid>
     <description>POP MART(ポップマート)のブラインドボックスフィギュア・コレクターズグッズの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -323,6 +309,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</guid>
+    <description>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを、機能・庫内容量・サイズと質量・高周波出力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Jabra Elite 10とGalaxy Buds4 Proの違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</link>
     <guid isPermaLink="true">https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</guid>
@@ -355,6 +348,13 @@
     <link>https://gearnote.net/compare-panasonic-ni-fs70c-vs-ni-fs70a</link>
     <guid isPermaLink="true">https://gearnote.net/compare-panasonic-ni-fs70c-vs-ni-fs70a</guid>
     <description>パナソニック 衣類スチーマー NI-FS70C-KとNI-FS70A-Kの違いを、本体質量・スチーム仕様・モデル年度の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>シャープ 衣類乾燥除湿機 CV-T71-W・CM-T100-W・CV-TH150-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sharp-cv-t71-vs-cm-t100-w-vs-cv-th150-w</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sharp-cv-t71-vs-cm-t100-w-vs-cv-th150-w</guid>
+    <description>シャープ 衣類乾燥除湿機 CV-T71-W・CM-T100-W・CV-TH150-Wの違いを、方式・定格除湿能力・除湿可能面積・衣類乾燥時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
