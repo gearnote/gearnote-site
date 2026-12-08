@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kerata</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
-    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,10 +43,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,10 +71,24 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BRUNO ガラスエアフライヤー BOE122-GRGとCOMFEE&#x27; ノンフライヤー 4Lの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bruno-boe122-vs-comfee-air-fryer-4l</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bruno-boe122-vs-comfee-air-fryer-4l</guid>
+    <description>BRUNO ガラスエアフライヤー BOE122-GRGとCOMFEE&#x27; ノンフライヤー 4Lの違いを、容量・サイズ・重量・プリセットメニュー数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,59 +99,87 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アガツマ アンパンマンと楽しくおそうじ 2WAYおしゃべりそうじきの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-agatsuma-anpanman-2way-osoji</link>
-    <guid isPermaLink="true">https://gearnote.net/product-agatsuma-anpanman-2way-osoji</guid>
-    <description>アガツマ アンパンマンと楽しくおそうじ 2WAYおしゃべりそうじきの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。アガツマ アンパンマンと楽しくおそうじ！２WAYおしゃべりそうじきの特徴を整理。おしゃべり7ワードとメロディ3曲、対象年齢3歳以上の仕様をまとめました。</description>
+    <title>Anker Soundcore Sleep A30 ライトパープルの仕様｜重さ・保証・充電時間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-soundcore-sleep-a30-light-purple</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-sleep-a30-light-purple</guid>
+    <description>Anker Soundcore Sleep A30 ライトパープルの仕様。重さ・保証・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Aqara スマートリモコン M3ハブ Matter over Thread対応の仕様｜サイズ・Bluetooth｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aqara-m3-hub-matter-thread-ir-remote</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aqara-m3-hub-matter-thread-ir-remote</guid>
-    <description>Aqara スマートリモコン M3ハブ Matter over Thread対応 赤外線家電 ブラックの仕様。サイズ・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>Apple MagSafe対応 iPhone 18 Pro Max クリアケース の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-iphone-18-pro-max-clear-case-magsafe</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-iphone-18-pro-max-clear-case-magsafe</guid>
+    <description>Apple MagSafe対応 iPhone 18 Pro Max クリアケースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック 長財布ジェルマンの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-germain-long-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-germain-long-wallet</guid>
-    <description>カステルバジャック 長財布 ラウンドファスナー 本革 ジェルマンの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>BRUNO ガラスエアフライヤー BOE122-GRG（グレージュ・スパイスミル ブラックセット）の仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bruno-glass-air-fryer-boe122-grg-spice-mill-set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bruno-glass-air-fryer-boe122-grg-spice-mill-set</guid>
+    <description>BRUNO ガラスエアフライヤー BOE122-GRG（グレージュ・スパイスミル ブラックセット）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック サシャ ショルダーバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-sasha-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-sasha-shoulder-bag</guid>
-    <description>カステルバジャック ショルダーバッグ サシャ 48122の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>FASIO ウルトラWPマスカラの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fasio-ultra-wp-mascara</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fasio-ultra-wp-mascara</guid>
+    <description>KOSE（コーセー）FASIO（ファシオ）ウルトラ WP マスカラ（ボリューム）01 ブラックの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ケラッタ イブル スリーパー ガーゼ 4重/6重 寝たまま着せられるの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kerata-sleeper-gauze</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kerata-sleeper-gauze</guid>
-    <description>ケラッタ イブル スリーパー ガーゼの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>FUNLOGY Soundbarの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-funlogy-soundbar</link>
+    <guid isPermaLink="true">https://gearnote.net/product-funlogy-soundbar</guid>
+    <description>FUNLOGY Soundbar（2.1ch サウンドバー）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>サンリオ サンリオキャラクターズ シール&amp;ケースセット 401650 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sanrio-characters-seal-case-set-401650</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sanrio-characters-seal-case-set-401650</guid>
-    <description>サンリオ サンリオキャラクターズ シール&amp;ケースセット 401650の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>国分 K&amp;K 缶つま つぶ貝燻製油漬けの特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kokubu-kantsuma-tsubugai-smoked-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kokubu-kantsuma-tsubugai-smoked-2</guid>
+    <description>国分 K&amp;K 缶つま 北海道産 つぶ貝燻製油漬け（2個）の原材料・食感の特徴・開缶後の注意を整理。缶詰おつまみの選び方もまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビーケア・バス用品の比較表（掲載40商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-baby-care</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-baby-care</guid>
-    <description>GEARNOTEに登録しているベビーケア・バス用品の41商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>ペティオ (Petio) ベーシックプラス ロンバスハーネス レッド 大型犬用 L サイズの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-petio-basicplus-rhombus-harness-l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-petio-basicplus-rhombus-harness-l</guid>
+    <description>ペティオ (Petio) ベーシックプラス ロンバスハーネス レッド 大型犬用 L サイズの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <title>西海陶器(Saikaitoki) 波佐見焼 お茶碗 5点セット 藍玉柄 19863の仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-saikaitoki-hasami-chawan-5set-aidama</link>
+    <guid isPermaLink="true">https://gearnote.net/product-saikaitoki-hasami-chawan-5set-aidama</guid>
+    <description>西海陶器(Saikaitoki) 波佐見焼 お茶碗 5点セット 藍玉柄 19863の仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>幸和製作所 テイコブ ポータブルトイレ PT06-BE ベージュの仕様｜寸法・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tacaof-portable-toilet-pt06</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tacaof-portable-toilet-pt06</guid>
+    <description>幸和製作所 テイコブ ポータブルトイレ PT06-BE ベージュ の仕様。寸法・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善 電気ストーブ DS-SD084(AB) 障害物センサー搭載 小型の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-electric-stove-ds-sd084-ab-compact-obstacle-sensor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-electric-stove-ds-sd084-ab-compact-obstacle-sensor</guid>
+    <description>山善 電気ストーブ DS-SD084(AB) 障害物センサー搭載 小型の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kerata</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
+    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -204,6 +246,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>アガツマ アンパンマンと楽しくおそうじ 2WAYおしゃべりそうじきの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-agatsuma-anpanman-2way-osoji</link>
+    <guid isPermaLink="true">https://gearnote.net/product-agatsuma-anpanman-2way-osoji</guid>
+    <description>アガツマ アンパンマンと楽しくおそうじ 2WAYおしゃべりそうじきの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。アガツマ アンパンマンと楽しくおそうじ！２WAYおしゃべりそうじきの特徴を整理。おしゃべり7ワードとメロディ3曲、対象年齢3歳以上の仕様をまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Amazon Fire HD 10 タブレットの特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-amazon-fire-hd-10</link>
     <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-hd-10</guid>
@@ -215,6 +264,13 @@
     <link>https://gearnote.net/product-amazon-fire-tv-cube</link>
     <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-tv-cube</guid>
     <description>Amazon Fire TV Cube（キューブ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aqara スマートリモコン M3ハブ Matter over Thread対応の仕様｜サイズ・Bluetooth｜GEARNOTE</title>
+    <link>https://gearnote.net/product-aqara-m3-hub-matter-thread-ir-remote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-aqara-m3-hub-matter-thread-ir-remote</guid>
+    <description>Aqara スマートリモコン M3ハブ Matter over Thread対応 赤外線家電 ブラックの仕様。サイズ・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -274,6 +330,20 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>カステルバジャック 長財布ジェルマンの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-germain-long-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-germain-long-wallet</guid>
+    <description>カステルバジャック 長財布 ラウンドファスナー 本革 ジェルマンの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック サシャ ショルダーバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-sasha-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-sasha-shoulder-bag</guid>
+    <description>カステルバジャック ショルダーバッグ サシャ 48122の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>デノン AVR-X580BTの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-denon-avr-x580bt</link>
     <guid isPermaLink="true">https://gearnote.net/product-denon-avr-x580bt</guid>
@@ -285,76 +355,6 @@
     <link>https://gearnote.net/product-doggyman-cotton-boloop-m-3set</link>
     <guid isPermaLink="true">https://gearnote.net/product-doggyman-cotton-boloop-m-3set</guid>
     <description>ドギーマン コットンボーループ M 3個セットの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドンキーコング バナンザの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-donkey-kong-bananza</link>
-    <guid isPermaLink="true">https://gearnote.net/product-donkey-kong-bananza</guid>
-    <description>ドンキーコング バナンザ -Switch2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ケラッタ イブル 沐浴ガーゼ ハンカチタオル くすみカラー 6枚セットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kerata-mokuyoku-gauze-handkerchief-6set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kerata-mokuyoku-gauze-handkerchief-6set</guid>
-    <description>ケラッタ イブル 沐浴ガーゼ ハンカチタオル 6枚セットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>レック 激落ちくんの重曹 粉末タイプ 1kgの仕様｜サイズ・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lec-gekiochikun-baking-soda-powder-1kg</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lec-gekiochikun-baking-soda-powder-1kg</guid>
-    <description>レック 激落ちくんの重曹 粉末タイプ 1kgの仕様。サイズ・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。激落ちくんの重曹 粉末タイプ 1kgの仕様を整理。成分、使い方、用途と注意点などをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ライフリー 紙パンツ用尿取りパッド ズレずに安心パッド 8回吸収 1200cc 22枚 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lifree-zurezu-anshin-pad-8kai-1200cc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lifree-zurezu-anshin-pad-8kai-1200cc</guid>
-    <description>ライフリー ズレずに安心パッド 8回吸収の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキアージュ ドラマティックパウダリー EXの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-maquillage-dramatic-powdery-ex</link>
-    <guid isPermaLink="true">https://gearnote.net/product-maquillage-dramatic-powdery-ex</guid>
-    <description>MAQuillAGE（マキアージュ）ドラマティックパウダリー EX オークル10 レフィルの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モトローラ motorola razr fold 12GB/256GB ブラッケンドブルー PBAX0070JPの仕様｜サイズ・重さ｜GEARNOTE</title>
-    <link>https://gearnote.net/product-motorola-razr-fold-12gb-256gb-blackened-blue-pbax0070jp</link>
-    <guid isPermaLink="true">https://gearnote.net/product-motorola-razr-fold-12gb-256gb-blackened-blue-pbax0070jp</guid>
-    <description>モトローラ motorola razr fold 12GB/256GB ブラッケンドブルー PBAX0070JPの仕様。サイズ・重さ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ORBIS ドライスキンジェルローションの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-orbis-dryskin-gel-lotion</link>
-    <guid isPermaLink="true">https://gearnote.net/product-orbis-dryskin-gel-lotion</guid>
-    <description>ORBIS(オルビス) ドライスキンジェルローションの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ポケットモンスター スカーレット -Switchの仕様｜容量・対応機種（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pokemon-scarlet-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pokemon-scarlet-switch</guid>
-    <description>ポケットモンスター スカーレット -Switchの仕様。容量・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ポケットモンスター バイオレットの仕様｜容量・対応機種（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pokemon-violet-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pokemon-violet-switch</guid>
-    <description>ポケットモンスター バイオレット -Switchの仕様。容量・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>プラウドメン 練り香水 グルーミングバーム 40gの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-proudmen-groomingbalm-citrus-40g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-proudmen-groomingbalm-citrus-40g</guid>
-    <description>プラウドメン 練り香水 メンズ グルーミングバーム 40g (グルーミング・シトラスの香り) 香水・フレグランスクリームの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
