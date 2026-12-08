@@ -8,24 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Amazonデバイスの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-amazon-echo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-amazon-echo</guid>
-    <description>Echo、Fire TV Stick、Kindle、Fireタブレットなど、Amazonデバイスのおすすめ商品をまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,10 +36,10 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,13 +64,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -92,24 +71,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Echo Dot MaxとEcho Studioの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-echo-dot-max-vs-echo-studio</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-echo-dot-max-vs-echo-studio</guid>
-    <description>Echo Dot MaxとEcho Studioの違いを、スピーカー構成・サイズと重量・プロセッサの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Galaxy Z Fold8・Galaxy Z Fold8 Ultra・Galaxy Z Flip8の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-galaxy-z-fold8-vs-fold8-ultra-vs-flip8</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-galaxy-z-fold8-vs-fold8-ultra-vs-flip8</guid>
+    <description>Galaxy Z Fold8・Galaxy Z Fold8 Ultra・Galaxy Z Flip8の違いを、ディスプレイ・カメラ・バッテリー・重量・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Kindle・Paperwhite・シグニチャーエディションの違いを比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-kindle-vs-paperwhite-vs-signature</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-kindle-vs-paperwhite-vs-signature</guid>
-    <description>Kindle・Kindle Paperwhite・Paperwhite シグニチャーエディションの違いを、画面サイズ・ストレージ・防水・バッテリーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニックのシャワーチェア ユクリア3機種（PN-L41831A・PN-L41421D・PN-L42021D）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-yukuria-shower-chair-air-vs-compact-vs-mid-koshiate</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-yukuria-shower-chair-air-vs-compact-vs-mid-koshiate</guid>
-    <description>パナソニックのシャワーチェア ユクリア3機種（PN-L41831A・PN-L41421D・PN-L42021D）の違いを、サイズ・重量・耐荷重・防カビ加工の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Synology DS223jとDS225+の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-synology-ds223j-vs-ds225plus</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-synology-ds223j-vs-ds225plus</guid>
+    <description>Synology DS223jとDS225+の違いを、CPU・メモリ・LANポート・サイズ・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -120,115 +92,66 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>防災グッズ特集｜水・食料・トイレ・明かり・電源・家族別の備えを整理｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-bosai-goods-2026</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-bosai-goods-2026</guid>
-    <description>防災の備えを用途別にまとめた特集。水・食料の備蓄、トイレ・衛生、明かり、乾電池・モバイルバッテリー・ポータブル電源、持ち出し品、乳幼児・介護・ペットの備え、車まわりの備えまで、選び方の考え方と安全上の注意つきで紹介します。</description>
+    <title>キヤノン純正インクカートリッジ BCI-371+370/6MPの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canon-bci-371-370-6mp-ink</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canon-bci-371-370-6mp-ink</guid>
+    <description>キヤノン純正インクカートリッジ BCI-371+370/6MPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ジャンプスターター・車載空気入れの選び方ガイド｜バッテリー上がり・タイヤ空気圧への備え｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-car-battery-tire</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-car-battery-tire</guid>
-    <description>バッテリー上がりへの備え（ジャンプスターター・ブースターケーブル・充電器・バッテリーテスター）と、タイヤ空気圧の管理（電動エアポンプ・エアコンプレッサー・タイヤゲージ・パンク修理キット）を、当サイト掲載のエーモン・BAL・メルテック・TOPDONなどの仕様表の記載値とあわせて解説します。</description>
+    <title>FINAL FANTASY XVI -PS5 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-final-fantasy-16-ps5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-final-fantasy-16-ps5</guid>
+    <description>FINAL FANTASY XVI（ファイナルファンタジー16） -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマートスピーカー・スマートディスプレイの選び方ガイド｜画面の有無・音・スマートホーム対応・サイズの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-smart-speaker</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-smart-speaker</guid>
-    <description>画面なしのスマートスピーカーと画面付きのスマートディスプレイの違い、スピーカー構成と立体音響、Matter・Zigbee・Threadなどスマートホーム機能、マイクとカメラのオフ機能、サイズと重さの読み方を、当サイト掲載のAmazon Echo・Sonos Eraシリーズの記載値とあわせて解説します。</description>
+    <title>POP MART THE MONSTERS Wacky Martシリーズ イヤホンケースの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-popmart-wackymart-earphone-case</link>
+    <guid isPermaLink="true">https://gearnote.net/product-popmart-wackymart-earphone-case</guid>
+    <description>POP MART THE MONSTERS Wacky Martシリーズ イヤホンケースの特徴を整理。サイズ・素材、メリット・デメリットをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon Echo Dot Max の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-echo-dot-max</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-echo-dot-max</guid>
-    <description>Amazon Echo Dot Max（2025年発売）の特徴を整理。スマートホームハブ内蔵、部屋を満たすサウンドなど、メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Ringke iPhone 18 Pro Max 対応 フュージョン（クリア） の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ringke-fusion-iphone18promax-case-clear</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ringke-fusion-iphone18promax-case-clear</guid>
+    <description>Ringke iPhone 18 Pro Max 対応 フュージョン（クリア）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon Echo Studio の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-echo-studio</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-echo-studio</guid>
-    <description>Amazon Echo Studio（2025年発売）の特徴を整理。空間オーディオ・Dolby Atmos・スマートホームハブ内蔵など、メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Samsung Galaxy Z Fold8 Ultra 256GB クリーム（SIMフリー）の仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-samsung-galaxy-z-fold8-ultra-256gb-cream</link>
+    <guid isPermaLink="true">https://gearnote.net/product-samsung-galaxy-z-fold8-ultra-256gb-cream</guid>
+    <description>Samsung Galaxy Z Fold8 Ultra 256GB クリーム（SIMフリー）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon Kindle 32GB 最新モデル アルミニウムデザイン 6インチの仕様｜容量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-kindle-32gb-aluminum-alpine-sky-blue</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-32gb-aluminum-alpine-sky-blue</guid>
-    <description>Amazon Kindle 32GB 最新モデル アルミニウムデザイン 6インチ アルペンスカイブルーの仕様。容量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>サンワサプライ HDMIポート付 USB 10Gbps Type-Cハブ（8K対応）USB-10TCHPS39Sの仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sanwa-usbc-hub-hdmi-8k-usb-10tchps39s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sanwa-usbc-hub-hdmi-8k-usb-10tchps39s</guid>
+    <description>サンワサプライ HDMIポート付 USB 10Gbps Type-Cハブ（8K対応）USB-10TCHPS39Sの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon Kindle Paperwhite シグニチャーエディション 32GBの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-kindle-paperwhite-signature</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-paperwhite-signature</guid>
-    <description>Amazon Kindle Paperwhite シグニチャーエディション 32GBの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Amazon Kindle Paperwhite シグニチャーエディション（32GB）の特徴を整理。7インチ、明るさ自動調整、ワイヤレス充電、IPX8防水、標準モデルとの違いと選び方をまとめました。</description>
+    <title>SUUNTO RUNの仕様｜サイズ・重さ・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-suunto-run</link>
+    <guid isPermaLink="true">https://gearnote.net/product-suunto-run</guid>
+    <description>SUUNTO RUNの仕様。サイズ・重さ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エーモン 非常信号灯の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amon-emergency-signal-light</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amon-emergency-signal-light</guid>
-    <description>エーモン 非常信号灯 車検対応 ON/OFFスイッチタイプの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Synology DiskStation DS225+ 2ベイ NASキットの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-synology-ds225plus-nas-kit-2bay</link>
+    <guid isPermaLink="true">https://gearnote.net/product-synology-ds225plus-nas-kit-2bay</guid>
+    <description>Synology DiskStation DS225+ 2ベイ NASキットの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。Synology DiskStation DS225+ 2ベイ NASキット（2ベイ・Intel Celeron 4コア・2GBメモリ・2.5GbE対応）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エーモン(amon) 三角停止板 国家公安委員会認定品 6640 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amon-sankaku-teishihan-6640</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amon-sankaku-teishihan-6640</guid>
-    <description>エーモン 三角停止板6640の特徴を整理。国家公安委員会認定品の意味や、風速試験など仕様、選び方のポイントをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>BenQ GV50 天井モバイルプロジェクターの仕様｜寸法・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-benq-gv50-ceiling-projector</link>
-    <guid isPermaLink="true">https://gearnote.net/product-benq-gv50-ceiling-projector</guid>
-    <description>BenQ GV50 天井モバイルプロジェクターの仕様。寸法・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。BenQ GV50 天井モバイルプロジェクターの特徴を整理。バッテリー内蔵やGoogle TV対応、自動補正機能、メリット・デメリットをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キヤノン純正インクカートリッジ BCI-331+330/6MPの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-canon-bci-331-330-6mp-ink</link>
-    <guid isPermaLink="true">https://gearnote.net/product-canon-bci-331-330-6mp-ink</guid>
-    <description>キヤノン純正インクカートリッジ BCI-331+330/6MPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ケイト ネイルカラーリムーバーNの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kate-nail-color-remover-n</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kate-nail-color-remover-n</guid>
-    <description>ケイト ネイルカラーリムーバーN の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ セラミックヒーター Cube KPH-1226C/W ホワイトの仕様｜サイズ・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-ceramic-heater-cube-kph-1226c-w-tower-oscillating</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-ceramic-heater-cube-kph-1226c-w-tower-oscillating</guid>
-    <description>コイズミ セラミックヒーター Cube KPH-1226C/W ホワイトの仕様。サイズ・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック シャワーチェア ユクリア ミドルSP腰当付おりたたみNの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-yukuria-mid-koshiate-shower-chair-pn-l42021d</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-yukuria-mid-koshiate-shower-chair-pn-l42021d</guid>
-    <description>パナソニック シャワーチェア ユクリア ミドルSP腰当付おりたたみN PN-L42021D オレンジ の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Philips バリカン ヘアーカッター 5000シリーズの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-hairclipper-hc5610</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-hairclipper-hc5610</guid>
-    <description>フィリップス バリカン ヘアーカッター 5000シリーズ HC5610/60の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カーパーツ・整備・安全用品の比較表（掲載22商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-car-parts-safety</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-car-parts-safety</guid>
-    <description>GEARNOTEに登録しているカーパーツ・整備・安全用品の22商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>トランパラン 蚊帳生地 台ふきん3枚セットの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-transparan-kaya-fukin-3set-magokoro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-transparan-kaya-fukin-3set-magokoro</guid>
+    <description>トランパラン 日本製 蚊帳生地 台ふきん 3枚セット まごころふきん 真しかく 7枚重ね 奈良県産の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -236,6 +159,13 @@
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
     <description>GEARNOTEに掲載している5,240商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Amazonデバイスの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-amazon-echo</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-amazon-echo</guid>
+    <description>Echo、Fire TV Stick、Kindle、Fireタブレットなど、Amazonデバイスのおすすめ商品をまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +285,76 @@
     <link>https://gearnote.net/brand-jbl</link>
     <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
     <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kate</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
+    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kerata</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
+    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ライオンの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-lion</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-lion</guid>
+    <description>ライオン製品の特徴、洗濯・オーラルケア・お風呂用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>MAQuillAGE（マキアージュ）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-maquillage</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-maquillage</guid>
+    <description>マキアージュのベースメイク・ポイントメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-marna</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
+    <description>マーナ（marna）のキッチン用品・収納用品・バス用品など生活雑貨の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>New Balanceの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-newbalance</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-newbalance</guid>
+    <description>New Balance(ニューバランス)の定番スニーカー996・574やランニングシューズ、キャップ・バッグの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>NIKEの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-nike</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-nike</guid>
+    <description>NIKE(ナイキ)の定番スニーカー エアフォース1・エアマックスやバックパック・アパレルの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Ninjaの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-ninja</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-ninja</guid>
+    <description>Ninja（SharkNinja）製品の特徴、自動調理器・ノンフライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Panasonicの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
+    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PIGEON（ピジョン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-pigeon</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-pigeon</guid>
+    <description>PIGEON（ピジョン）製品の特徴、哺乳びん・おしゃぶり・鼻吸い器など育児用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
