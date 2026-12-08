@@ -6,7 +6,224 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>美容・健康の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-beauty</link>
+    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
+    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キッチン用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-kitchen</link>
+    <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
+    <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラザー HL-L2460DWとHL-L3240CDWの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</guid>
+    <description>ブラザー HL-L2460DWとHL-L3240CDWの違いを、印刷方式・プリント速度・解像度・サイズ・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Jabra Elite 10とGalaxy Buds4 Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</guid>
+    <description>Jabra Elite 10とGalaxy Buds4 Proの違いを、再生時間・Bluetooth・空間オーディオとAI機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</guid>
+    <description>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを、ディスプレイ・プロセッサー・メモリ・バッテリー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>一人暮らしの家電は何から揃える？ 狭い部屋・キッチンで置けるサイズの見方｜冷蔵庫・洗濯機・レンジ・炊飯器の寸法と同時使用Wの読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-living-alone</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-living-alone</guid>
+    <description>一人暮らし・新生活の家電で何が必要か、狭い部屋やキッチンに置けるかを、冷蔵庫・洗濯機・電子レンジ・炊飯器・ケトルの寸法と設置スペース、同時使用W数の計算で整理。GEARNOTE掲載商品の仕様表を独自に集計しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマホの充電が遅い原因の見分け方｜充電器のW・ケーブルの規格・端末の上限・ワイヤレスの条件の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-slow-charging</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-slow-charging</guid>
+    <description>スマホの充電が遅い・急に遅くなったときの原因を、充電器の出力W・PD/PPS、複数ポートの分配、ケーブルの対応W数、端末側の上限、ワイヤレス充電の条件に分けて整理。当サイト掲載商品の仕様集計と、上限の目安を出す計算例つき。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LEDシーリングライト・デスクライトの選び方ガイド｜適用畳数・光束(lm)・調光調色・演色性Ra・取り付け方式の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-led-light</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-led-light</guid>
+    <description>LEDシーリングライトの適用畳数・光束・調光調色・取り付け方式、デスクライトの照度・演色性・クランプ式や置き型の違い、スマートなフロアライトの見方を、当サイト掲載のパナソニック・アイリスオーヤマ・ホタルクス・BenQ・山田照明などの記載値とあわせて解説します。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマートリモコン・スマートホームハブの選び方ガイド｜赤外線・Matter・Wi-Fi帯域・対応家電の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-smart-remote</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-smart-remote</guid>
+    <description>スマートリモコンとスマートホームハブの違い、赤外線リモコンの対応範囲、Wi-Fiの周波数帯、Matter・Thread・Zigbeeといった規格、ハブが必要になる条件といった仕様表の見方を、当サイト掲載のSwitchBot・Aqara・Nature Remo・Tapo・Echo Dot Maxなどの記載値とあわせて解説します。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Amazon Fire HD 10 タブレットの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amazon-fire-hd-10</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-hd-10</guid>
+    <description>Amazon Fire HD 10 インチ タブレット 32GBの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Amazon Fire TV Cube の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amazon-fire-tv-cube</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-tv-cube</guid>
+    <description>Amazon Fire TV Cube（キューブ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BODUM ボダム CANTEEN キャンティーン ダブルウォールグラスの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-canteen-doublewall-glass-400ml-2set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-canteen-doublewall-glass-400ml-2set</guid>
+    <description>BODUM CANTEEN ダブルウォールグラス 400ml 2個セットの仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-hl-l2460dw-mono-laser</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-hl-l2460dw-mono-laser</guid>
+    <description>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー HL-L2460DW A4モノクロレーザープリンターの特徴を整理。無線・有線LAN対応の両面印刷プリンターのメリット・デメリットをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラザー工業 A4カラーLEDプリンター HL-L3240CDWの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-hl-l3240cdw-color-laser</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-hl-l3240cdw-color-laser</guid>
+    <description>ブラザー工業 A4カラーLEDプリンター HL-L3240CDWの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー HL-L3240CDW A4カラーLEDプリンターの特徴を整理。無線・有線LAN対応の両面印刷プリンターのメリット・デメリットをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キャンメイク むにゅっとハイライター の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-munyutto-highlighter</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-munyutto-highlighter</guid>
+    <description>CANMAKE（キャンメイク）クリーム むにゅっとハイライター 01 ムーンライトジェムの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キャンメイク クイックラッシュカーラー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-quick-lash-curler</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-quick-lash-curler</guid>
+    <description>CANMAKE（キャンメイク）クイックラッシュカーラー マスカラ下地・トップコートの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ドンキーコング バナンザの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-donkey-kong-bananza</link>
+    <guid isPermaLink="true">https://gearnote.net/product-donkey-kong-bananza</guid>
+    <description>ドンキーコング バナンザ -Switch2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>レック 激落ちくんの重曹 粉末タイプ 1kgの仕様｜サイズ・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lec-gekiochikun-baking-soda-powder-1kg</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lec-gekiochikun-baking-soda-powder-1kg</guid>
+    <description>レック 激落ちくんの重曹 粉末タイプ 1kgの仕様。サイズ・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。激落ちくんの重曹 粉末タイプ 1kgの仕様を整理。成分、使い方、用途と注意点などをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モトローラ motorola razr fold 12GB/256GB ブラッケンドブルー PBAX0070JPの仕様｜サイズ・重さ｜GEARNOTE</title>
+    <link>https://gearnote.net/product-motorola-razr-fold-12gb-256gb-blackened-blue-pbax0070jp</link>
+    <guid isPermaLink="true">https://gearnote.net/product-motorola-razr-fold-12gb-256gb-blackened-blue-pbax0070jp</guid>
+    <description>モトローラ motorola razr fold 12GB/256GB ブラッケンドブルー PBAX0070JPの仕様。サイズ・重さ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Samsung Galaxy Buds4 Pro（ブラック）完全ワイヤレスイヤホン SM-R640NZKAXJPの仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-samsung-galaxy-buds4-pro-black-sm-r640nzkaxjp</link>
+    <guid isPermaLink="true">https://gearnote.net/product-samsung-galaxy-buds4-pro-black-sm-r640nzkaxjp</guid>
+    <description>Samsung Galaxy Buds4 Pro（ブラック）完全ワイヤレスイヤホン SM-R640NZKAXJPの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SwitchBot LEDシーリングライトプロの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-switchbot-ceiling-light-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-switchbot-ceiling-light-pro</guid>
+    <description>SwitchBot LEDシーリングライトプロ 8畳の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>VT シカ CICA ノーセバムパウダーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-vt-cica-nosebum-powder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-vt-cica-nosebum-powder</guid>
+    <description>VTCOSMETICS シカ CICA ノーセバム パウダー 5g（マイルドパウダー）の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマートホームデバイスの比較表（掲載79商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-smart-home-devices</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-smart-home-devices</guid>
+    <description>GEARNOTEに登録しているスマートホームデバイスの79商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
@@ -138,223 +355,6 @@
     <link>https://gearnote.net/brand-hori</link>
     <guid isPermaLink="true">https://gearnote.net/brand-hori</guid>
     <description>ホリ（HORI）のゲーム機用コントローラー・ケースなど周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HUAWEIの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-huawei</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
-    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBLの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-jbl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
-    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kerata</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
-    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ライオンの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-lion</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-lion</guid>
-    <description>ライオン製品の特徴、洗濯・オーラルケア・お風呂用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>MAQuillAGE（マキアージュ）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-maquillage</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-maquillage</guid>
-    <description>マキアージュのベースメイク・ポイントメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-marna</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
-    <description>マーナ（marna）のキッチン用品・収納用品・バス用品など生活雑貨の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Nature Remo（ネイチャーリモ）の商品一覧｜ブランド特集｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-natureremo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-natureremo</guid>
-    <description>Nature Remo（ネイチャーリモ）の特徴、赤外線リモコンをスマホ1台にまとめるスマートリモコンとしての強み、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balanceの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-newbalance</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-newbalance</guid>
-    <description>New Balance(ニューバランス)の定番スニーカー996・574やランニングシューズ、キャップ・バッグの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKEの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-nike</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-nike</guid>
-    <description>NIKE(ナイキ)の定番スニーカー エアフォース1・エアマックスやバックパック・アパレルの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Ninjaの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-ninja</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-ninja</guid>
-    <description>Ninja（SharkNinja）製品の特徴、自動調理器・ノンフライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Panasonicの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-panasonic</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
-    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PIGEON（ピジョン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-pigeon</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-pigeon</guid>
-    <description>PIGEON（ピジョン）製品の特徴、哺乳びん・おしゃぶり・鼻吸い器など育児用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SALONIAの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-salonia</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-salonia</guid>
-    <description>SALONIA（サロニア）製品の特徴、ヘアアイロン・ドライヤー・美顔器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Sonyの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-sony</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-sony</guid>
-    <description>Sony製品の特徴、ヘッドホン・イヤホン・Vlogカメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-soundpeats</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
-    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンとヘッドホンの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SwitchBotの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-switchbot</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-switchbot</guid>
-    <description>SwitchBot製品の特徴、スマートホーム機器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タミヤ（TAMIYA）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-tamiya</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-tamiya</guid>
-    <description>タミヤ(TAMIYA)のプラモデル用工具・塗装用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タイガー魔法瓶(TIGER)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-tiger</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-tiger</guid>
-    <description>タイガー魔法瓶(TIGER)製品の特徴、炊飯器・コーヒーメーカー・水筒・ケトルの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>TORRASの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-torras</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-torras</guid>
-    <description>TORRAS製品の特徴、iPhoneケース・保護フィルム・MagSafeアクセサリーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>トラスコ中山(TRUSCO)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-trusco</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-trusco</guid>
-    <description>トラスコ中山(TRUSCO)の収納ボックス・工具用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>VITUREの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-viture</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-viture</guid>
-    <description>VITUREのXRグラス（スマートグラス）の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>和平フレイズの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-wahei-freiz</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-wahei-freiz</guid>
-    <description>和平フレイズのホットサンドメーカー・調理器具の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>YA-MANの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-ya-man</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-ya-man</guid>
-    <description>YA-MANの美顔器・脱毛器・ヘアケア家電の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-yamazen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
-    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載34商品の仕様を一覧で確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>空気清浄機のフィルター掃除の頻度は？水洗いできる・できないのメーカー別の書き方（掲載21台）｜GEARNOTE</title>
-    <link>https://gearnote.net/care-air-purifier</link>
-    <guid isPermaLink="true">https://gearnote.net/care-air-purifier</guid>
-    <description>空気清浄機のフィルターの掃除の頻度、水洗いできるかどうか、交換後のリセット操作は、メーカーごとに書き方が違います。掲載21台の取扱説明書の記載と、ダイキン・シャープの公式ページを引用して比べました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>美容・健康の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-beauty</link>
-    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
-    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
