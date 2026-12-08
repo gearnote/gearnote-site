@@ -8,10 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>YA-MANの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-ya-man</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-ya-man</guid>
-    <description>YA-MANの美顔器・脱毛器・ヘアケア家電の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kate</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
+    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>MAQuillAGE（マキアージュ）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-maquillage</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-maquillage</guid>
+    <description>マキアージュのベースメイク・ポイントメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -57,13 +64,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -85,13 +85,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -106,13 +99,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>掛け時計・置き時計・目覚まし時計の選び方ガイド｜電波時計・秒針・電池・アラーム・温湿度表示の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-clock</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-clock</guid>
-    <description>掛け時計・置き時計・目覚まし時計の選び方を、電波時計とクオーツの違い、連続秒針とステップ秒針、電池の種類と寿命、アラームの音とスヌーズ、温度・湿度表示、暗所の照明といった項目から解説します。当サイト掲載のリズム・カシオ・セイコーの記載値を使っています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>アイライナー・アイシャドウの選び方ガイド｜形状・色番号・内容量・パレット表示の読み方｜GEARNOTE</title>
     <link>https://gearnote.net/guide-eyeliner-eyeshadow</link>
     <guid isPermaLink="true">https://gearnote.net/guide-eyeliner-eyeshadow</guid>
@@ -120,59 +106,52 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>キャンメイク クリーミータッチライナーの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-canmake-creamy-touch-liner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-canmake-creamy-touch-liner</guid>
-    <description>キャンメイク ジェル クリーミータッチライナー02 ミディアムブラウンの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>化粧下地・コンシーラーの選び方ガイド｜形状・内容量・SPF/PA・カラー表記の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-makeup-base-concealer</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-makeup-base-concealer</guid>
+    <description>化粧下地・プライマー・コンシーラーの形状（クリーム・ジェル・スティック・パレット）、内容量（gとmL）、SPFとPAの表記、色名と色番号の見方を、当サイト掲載のKATE・マキアージュ・セザンヌ・キャンメイク・FANCL・SHISEIDOなどのラベル記載とあわせて整理します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ドギーマン 無添加良品 牛皮とささみのカミカミデンタル 110g の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-doggyman-mutenka-gyuhi-sasami-kamikami-dental-110g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-doggyman-mutenka-gyuhi-sasami-kamikami-dental-110g</guid>
-    <description>ドギーマン 無添加良品 牛皮とささみのカミカミデンタル 110gの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>GB KENT ベビー用ヘアブラシ&amp;コームセット BA30 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-gbkent-baby-hairbrush-comb-ba30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-gbkent-baby-hairbrush-comb-ba30</guid>
+    <description>GB KENT ベビー用ヘアブラシ&amp;コームセットの仕様を整理。ソフト豚毛・生まれてすぐから使える設計など特徴とメリット・デメリットをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モンスターハンターワイルズ -PS5の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-monster-hunter-wilds-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-monster-hunter-wilds-ps5</guid>
-    <description>【PS5】モンスターハンターワイルズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>KATE スーパーシャープライナーの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kate-super-sharp-liner</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kate-super-sharp-liner</guid>
+    <description>KATE(ケイト) スーパーシャープライナーEX4.0 BK-1の仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リズム(RHYTHM) 目覚まし時計 日本野鳥の会 共同開発の仕様｜サイズ・重さ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rhythm-wildbird-alarm-clock</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rhythm-wildbird-alarm-clock</guid>
-    <description>リズム(RHYTHM) 目覚まし時計 日本野鳥の会 共同開発の仕様。サイズ・重さ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。リズム(RHYTHM) 日本野鳥の会共同開発の目覚まし時計の特徴を整理。16種類の鳥のさえずりアラームや連続秒針など、メリット・デメリットをまとめました。</description>
+    <title>(ケラッタ) プレイマット シームレス 折りたたみ 1級防音 防水の仕様｜サイズ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kerata-playmat-seamless</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kerata-playmat-seamless</guid>
+    <description>(ケラッタ) プレイマット シームレス 折りたたみ 1級防音 防水の仕様。サイズ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。ケラッタ プレイマット シームレスの特徴を整理。1級防音やすき間のない構造など、メリット・デメリットをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SANKO 広葉樹ハウス 丸太屋根 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sanko-hardwood-house-logroof</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sanko-hardwood-house-logroof</guid>
-    <description>SANKO 広葉樹ハウス 丸太屋根の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>マキアージュ ドラマティックスキンセンサーベースの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-maquillage-skin-sensor-base</link>
+    <guid isPermaLink="true">https://gearnote.net/product-maquillage-skin-sensor-base</guid>
+    <description>マキアージュ ドラマティックスキンセンサーベース NEO ヌーディーベージュの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>VT リードルショット100の仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-vt-reedle-shot-100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-vt-reedle-shot-100</guid>
-    <description>VT COSMETICS（ブイティコスメテックス）リードルショット100 美容液・導入液の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>ラングスジャパン ドッヂビー 235 クロスビームの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-rangs-dodgebee-235-crossbeam</link>
+    <guid isPermaLink="true">https://gearnote.net/product-rangs-dodgebee-235-crossbeam</guid>
+    <description>ラングスジャパン ドッヂビー 235 クロスビームの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。ラングスジャパン ドッヂビー 235 クロスビームの特徴を整理。直径235mm・重量45gのやわらかいフライングディスクの仕様をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤーマン 振動マシン スイングビートの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-swing-beat-vibration-machine</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-swing-beat-vibration-machine</guid>
-    <description>ヤーマン 振動マシン スイングビート AYS35Rの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>美顔器・ボディケア家電の比較表（掲載10商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-body-care-devices</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-body-care-devices</guid>
-    <description>GEARNOTEに登録している美顔器・ボディケア家電の10商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>SK-II フェイシャル トリートメント エッセンスの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-skii-facial-treatment-essence</link>
+    <guid isPermaLink="true">https://gearnote.net/product-skii-facial-treatment-essence</guid>
+    <description>SK-II フェイシャル トリートメント エッセンス 230mLの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +334,27 @@
     <link>https://gearnote.net/brand-switchbot</link>
     <guid isPermaLink="true">https://gearnote.net/brand-switchbot</guid>
     <description>SwitchBot製品の特徴、スマートホーム機器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タミヤ（TAMIYA）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-tamiya</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-tamiya</guid>
+    <description>タミヤ(TAMIYA)のプラモデル用工具・塗装用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー魔法瓶(TIGER)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-tiger</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-tiger</guid>
+    <description>タイガー魔法瓶(TIGER)製品の特徴、炊飯器・コーヒーメーカー・水筒・ケトルの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>トラスコ中山(TRUSCO)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-trusco</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-trusco</guid>
+    <description>トラスコ中山(TRUSCO)の収納ボックス・工具用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
