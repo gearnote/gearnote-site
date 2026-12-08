@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>POP MART（ポップマート）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-popmart</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-popmart</guid>
-    <description>POP MART(ポップマート)のブラインドボックスフィギュア・コレクターズグッズの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -40,6 +40,13 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,13 +92,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Keychron B1 ProとKeychron B6 Proの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</guid>
-    <description>Keychron B1 ProとKeychron B6 Proの違いを、キー数・サイズ・重量・レイアウトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
     <link>https://gearnote.net/corrections-log</link>
     <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
@@ -99,87 +99,94 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ボードゲーム・カードゲームの選び方ガイド｜プレイ人数・プレイ時間・対象年齢・ジャンルの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-board-game</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-board-game</guid>
-    <description>ボードゲーム・カードゲームの選び方を、プレイ人数、プレイ時間、メーカー記載の対象年齢、協力型・パーティー・推理・2人用といったジャンル、内容物と版の違いから解説します。当サイトに掲載しているアークライト・すごろくや・ホビージャパン・マテルなどの記載値を使っています。</description>
+    <title>シール・スタンプ・工作キット・コレクション玩具の選び方ガイド｜ピース数・サイズ・対象年齢・ブラインドボックスの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-craft-collectible-toy</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-craft-collectible-toy</guid>
+    <description>シール、スタンプ、お手紙セット、工作キット、ビーズ、ブロック、ヨーヨー、ブラインドボックスのぬいぐるみ、食玩のプラモデルの選び方を、ピース数・サイズ・材質・対象年齢の記載の読み方から解説します。当サイト掲載のサンリオ・タカラトミー・バンダイ・POP MARTなどの記載値を使っています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マテルゲーム(Mattel Game) ブロックス(Blokus) ブロックス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-blokus-board-game</link>
-    <guid isPermaLink="true">https://gearnote.net/product-blokus-board-game</guid>
-    <description>マテルゲーム ブロックス(Blokus) ボードゲームの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>DualSense 充電スタンド (CFI-ZDS1J) の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dualsense-charging-station-cfi-zds1j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dualsense-charging-station-cfi-zds1j</guid>
+    <description>DualSense 充電スタンドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>フランドリー (FLaundry) 洗濯ハンガー 干し分け角ハンガー 52ピンチの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-daiya-flaundry-square-hanger-52pinch-058111</link>
-    <guid isPermaLink="true">https://gearnote.net/product-daiya-flaundry-square-hanger-52pinch-058111</guid>
-    <description>フランドリー (FLaundry) 洗濯ハンガー 干し分け角ハンガー 52ピンチの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。ダイヤ フランドリー 干し分け角ハンガー 52ピンチ 058111の特徴を整理。3種類のピンチで干し分けられる角ハンガーの特徴、選び方、向き不向きをまとめました。</description>
+    <title>マイクカバー for Nintendo Switch（NSW-083）の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hori-mic-cover-switch</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hori-mic-cover-switch</guid>
+    <description>ホリ マイクカバー for Nintendo Switchの特徴を整理。防音の仕様や対応マイク、メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ダイヤゴルフ(DAIYA GOLF) パター練習マット TR-260 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-daiyagolf-putting-mat-tr260</link>
-    <guid isPermaLink="true">https://gearnote.net/product-daiyagolf-putting-mat-tr260</guid>
-    <description>ダイヤゴルフ パター練習マット TR-260の特徴を整理。サイズ・機能などの仕様、メリット・デメリットをまとめました。</description>
+    <title>KOKUBO(コクボ) カワーク トイレブラシ ケース付 ホワイト の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kokubo-kawork-toilet-brush-case-white</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kokubo-kawork-toilet-brush-case-white</guid>
+    <description>KOKUBO(コクボ) カワーク トイレブラシ ケース付 ホワイトの仕様を整理。ブラシの形状、ケースの特徴、材質、サイズなどをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Fitbit Inspire 3の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fitbit-inspire3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fitbit-inspire3</guid>
-    <description>Fitbit Inspire 3（フィットネストラッカー）の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>レック(Lec) トイレポット ホワイト 140×150×165mmの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lec-corron-toilet-pot-white</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lec-corron-toilet-pot-white</guid>
+    <description>レック CORRON トイレポット ホワイトの特徴を整理。片手で開けられるつまみ付きのスクエアタイプのサニタリーボックスの特徴、向き不向きをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゴブレットゴブラーズの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-goblet-gobblers</link>
-    <guid isPermaLink="true">https://gearnote.net/product-goblet-gobblers</guid>
-    <description>すごろくや ゴブレットゴブラーズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>レック KAKU トイレブラシ ケース付き (ホワイト)の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lec-kaku-toilet-brush-case-white</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lec-kaku-toilet-brush-case-white</guid>
+    <description>レック KAKU トイレブラシ ケース付き ホワイトの特徴を整理。角形のケース付きブラシの特徴、向き不向き、手入れの注意点をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイ・オー・データ Wi-Fi 7 ルーター 10Gbps×2 トライバンド WN-7T100XXRの仕様｜寸法・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iodata-wifi7-router-10g-wn-7t100xxr-ue</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iodata-wifi7-router-10g-wn-7t100xxr-ue</guid>
-    <description>アイ・オー・データ Wi-Fi 7 ルーター 10Gbps×2 トライバンド WN-7T100XXRの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>MIYOSHI 無添加 お肌のための洗濯用せっけん 1.1Lの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-miyoshi-mutenka-senzai-1100</link>
+    <guid isPermaLink="true">https://gearnote.net/product-miyoshi-mutenka-senzai-1100</guid>
+    <description>ミヨシ石鹸 MIYOSHI 無添加 お肌のための洗濯用せっけん 1.1Lの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Keychron B1 Pro ウルトラスリム キーボードの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-keychron-b1-pro-ultraslim-jis-silver</link>
-    <guid isPermaLink="true">https://gearnote.net/product-keychron-b1-pro-ultraslim-jis-silver</guid>
-    <description>Keychron B1 Pro ウルトラスリム キーボードの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Keychron B1 Pro（2.4GHz/Bluetooth 5.2/有線・商品名はJISレイアウト表記）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
+    <title>ニトムズ コロコロ 本体 強力すじ コンパクト C4607 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nitoms-korokoro-compact-c4607</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nitoms-korokoro-compact-c4607</guid>
+    <description>ニトムズ コロコロ 本体 強力すじ コンパクト カーペット対応 60周 C4607の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Keychron B6 Pro ウルトラスリム ワイヤレスキーボード フルサイズの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-keychron-b6-pro-ultraslim-fullsize-space-gray-us</link>
-    <guid isPermaLink="true">https://gearnote.net/product-keychron-b6-pro-ultraslim-fullsize-space-gray-us</guid>
-    <description>Keychron B6 Pro ウルトラスリム ワイヤレスキーボード フルサイズ スペースグレー（USレイアウト）【国内正規品】の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>NONIO 舌クリーナー+ジェルの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nonio-tongue-cleaner-gel-set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nonio-tongue-cleaner-gel-set</guid>
+    <description>NONIO 舌クリーナー+ジェルの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。NONIO(ノニオ) 舌クリーナー＋舌専用クリーニングジェルセットの特徴を整理。メリット・デメリット、使い方、こんな人におすすめかをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>OGK KABUTO 自転車ヘルメット RECT（レクト）M/L 57-60cm JCF公認の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ogk-kabuto-rect-bicycle-helmet-ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ogk-kabuto-rect-bicycle-helmet-ml</guid>
-    <description>OGK KABUTO 自転車ヘルメット RECT（レクト）M/L 57-60cm JCF公認の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>POP MART THE MONSTERS Big into Energy ROCK THE UNIVERSEぬいぐるみの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-popmart-bigintoenergy-rocktheuniverse-plush</link>
+    <guid isPermaLink="true">https://gearnote.net/product-popmart-bigintoenergy-rocktheuniverse-plush</guid>
+    <description>POP MART THE MONSTERS Big into Energy ROCK THE UNIVERSE ぬいぐるみの特徴を整理。サイズや素材、メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>POP MART THE MONSTERS 10th ZIMOMOぬいぐるみの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-popmart-10thanniversary-zimomo-plush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-popmart-10thanniversary-zimomo-plush</guid>
-    <description>POP MART THE MONSTERS 10th Anniversaryシリーズ ZIMOMOぬいぐるみの特徴を整理。サイズや素材、メリット・デメリットをまとめました。</description>
+    <title>POP MART SpongeBob Bikini Bottomの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-popmart-spongebob-bikinibottom-plush</link>
+    <guid isPermaLink="true">https://gearnote.net/product-popmart-spongebob-bikinibottom-plush</guid>
+    <description>POP MART SpongeBob Bikini Bottom Buddiesシリーズ2 ぬいぐるみの特徴を整理。ブラインドボックス形式やサイズ、メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>タニタ スティック温度計 TT-508Nの仕様｜寸法・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tanita-cooking-thermometer-tt508n-wh</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tanita-cooking-thermometer-tt508n-wh</guid>
-    <description>タニタ 温度計 料理 調理 IPX7 防水 ホワイト TT-508N WH はかった温度を記憶 スティック温度計の仕様。寸法・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>セガフェイブ アンパンマン おさつスイスイ セルフでピピッ レジスターの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-segafave-anpanman-self-register</link>
+    <guid isPermaLink="true">https://gearnote.net/product-segafave-anpanman-self-register</guid>
+    <description>セガフェイブ アンパンマン おさつスイスイ セルフでピピッ レジスターの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。セガフェイブ アンパンマン セルフでピピッ レジスターの特徴を整理。18か月以上、4つの学習モード、ハンドスキャナーとスター型のセンサーの2種類のスキャン方法などの仕様をまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山崎産業 結露取りワイパー S 332519 ボトル容量200ml 日本製 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazaki-sangyo-condensation-wiper-s-332519</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-sangyo-condensation-wiper-s-332519</guid>
+    <description>山崎産業 結露取りワイパー S 332519 ボトル容量200ml 日本製の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -190,17 +197,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>POP MART（ポップマート）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-popmart</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-popmart</guid>
+    <description>POP MART(ポップマート)のブラインドボックスフィギュア・コレクターズグッズの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -239,10 +239,24 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Keychron B1 ProとKeychron B6 Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</guid>
+    <description>Keychron B1 ProとKeychron B6 Proの違いを、キー数・サイズ・重量・レイアウトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</link>
     <guid isPermaLink="true">https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</guid>
     <description>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを、ディスプレイ・プロセッサー・メモリ・バッテリー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ボードゲーム・カードゲームの選び方ガイド｜プレイ人数・プレイ時間・対象年齢・ジャンルの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-board-game</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-board-game</guid>
+    <description>ボードゲーム・カードゲームの選び方を、プレイ人数、プレイ時間、メーカー記載の対象年齢、協力型・パーティー・推理・2人用といったジャンル、内容物と版の違いから解説します。当サイトに掲載しているアークライト・すごろくや・ホビージャパン・マテルなどの記載値を使っています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -316,6 +330,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>マテルゲーム(Mattel Game) ブロックス(Blokus) ブロックス の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-blokus-board-game</link>
+    <guid isPermaLink="true">https://gearnote.net/product-blokus-board-game</guid>
+    <description>マテルゲーム ブロックス(Blokus) ボードゲームの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>BODUM ボダム CANTEEN キャンティーン ダブルウォールグラスの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-bodum-canteen-doublewall-glass-400ml-2set</link>
     <guid isPermaLink="true">https://gearnote.net/product-bodum-canteen-doublewall-glass-400ml-2set</guid>
@@ -334,27 +355,6 @@
     <link>https://gearnote.net/product-boniq-3-0-low-temp-cooker-body-only</link>
     <guid isPermaLink="true">https://gearnote.net/product-boniq-3-0-low-temp-cooker-body-only</guid>
     <description>BONIQ 3.0 低温調理器 日本メーカー 専用アプリ 防水 レシピ付きガイドブック ハイパワー クリップ ブラックの仕様。寸法・重量・項目内容 定格はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-hl-l2460dw-mono-laser</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-hl-l2460dw-mono-laser</guid>
-    <description>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー HL-L2460DW A4モノクロレーザープリンターの特徴を整理。無線・有線LAN対応の両面印刷プリンターのメリット・デメリットをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー工業 A4カラーLEDプリンター HL-L3240CDWの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-hl-l3240cdw-color-laser</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-hl-l3240cdw-color-laser</guid>
-    <description>ブラザー工業 A4カラーLEDプリンター HL-L3240CDWの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー HL-L3240CDW A4カラーLEDプリンターの特徴を整理。無線・有線LAN対応の両面印刷プリンターのメリット・デメリットをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー工業(Brother Industries) プリンターの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-mfc-j6983cdw-a3-printer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-mfc-j6983cdw-a3-printer</guid>
-    <description>ブラザー工業(Brother Industries) プリンターの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー MFC-J6983CDW A3インクジェット複合機の特徴を整理。FAX・ADF・両面印刷対応のメリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
