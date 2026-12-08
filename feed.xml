@@ -8,10 +8,31 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Columbiaの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-columbia</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-columbia</guid>
+    <description>Columbia(コロンビア)の定番ハイキングシューズ・バックパック・フリースジャケット・スポーツサンダルの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Panasonicの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
+    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -29,17 +50,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <title>飲料の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-drinks</link>
+    <guid isPermaLink="true">https://gearnote.net/category-drinks</guid>
+    <description>ミネラルウォーター・お茶・コーヒー・プロテイン飲料など、特徴をもとに厳選した飲料一覧。各商品ページでは内容量などの仕様と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,10 +85,52 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バルミューダ ザ・トースター K05A・2026年モデルKTT02JP・Pro 2026年モデルKTT03JPの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-balmuda-toaster-k05a-vs-ktt02jp-vs-ktt03jp</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-balmuda-toaster-k05a-vs-ktt02jp-vs-ktt03jp</guid>
+    <description>バルミューダ ザ・トースター K05A・2026年モデルKTT02JP・Pro 2026年モデルKTT03JPの違いを、運転モード・サラマンダーモード・本体寸法・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Belkin Qi2 25W 3in1 折りたたみ式とWIZ052スタンドの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-belkin-qi2-foldable-3in1-vs-wiz052-stand</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-belkin-qi2-foldable-3in1-vs-wiz052-stand</guid>
+    <description>Belkin Qi2 25W 3in1 折りたたみ式とWIZ052スタンドの違いを、構造・ウォッチ充電・対応端末・入力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ビストロ NE-BS5E・NE-BS6E・NE-FS3Eの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-ne-bs5e-vs-ne-bs6e-vs-ne-fs3e</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-ne-bs5e-vs-ne-bs6e-vs-ne-fs3e</guid>
+    <description>パナソニック ビストロ NE-BS5E・NE-BS6E・NE-FS3Eの違いを、容量・操作方法・スチーム・センサー・本体サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ソニー WH-CH520とソニー WH-CH720Nの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sony-wh-ch520-vs-ch720n</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sony-wh-ch520-vs-ch720n</guid>
+    <description>ソニーのワイヤレスヘッドホンWH-CH520とWH-CH720Nの違いを、ノイズキャンセリング・重量・連続再生時間で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ソニー WH-CH720NとWH-CH730Nの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sony-wh-ch720n-vs-ch730n</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sony-wh-ch720n-vs-ch730n</guid>
+    <description>ソニー WH-CH720NとWH-CH730Nの違いを、連続再生時間・重量・ノイズキャンセリング・急速充電の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,66 +141,129 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマホの充電が遅い原因の見分け方｜充電器のW・ケーブルの規格・端末の上限・ワイヤレスの条件の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-slow-charging</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-slow-charging</guid>
-    <description>スマホの充電が遅い・急に遅くなったときの原因を、充電器の出力W・PD/PPS、複数ポートの分配、ケーブルの対応W数、端末側の上限、ワイヤレス充電の条件に分けて整理。当サイト掲載商品の仕様集計と、上限の目安を出す計算例つき。</description>
+    <title>自転車用品の選び方ガイド｜ライト・ヘルメット・鍵・携帯工具・チェーンメンテナンス・サイクルコンピューターの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-bicycle-gear</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-bicycle-gear</guid>
+    <description>自転車用ライトのルーメンと点灯時間、ヘルメットの頭囲サイズと認証、U字ロックの内径、チューブのバルブ形式、携帯工具の六角レンチ、チェーンルブとクリーナー、サイクルコンピューターの測位方式といった項目の見方を、当サイト掲載のキャットアイ・トピーク・OGK・パナソニック・KUREなどの記載値とあわせて解説します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker USB-C &amp; ライトニング ケーブル の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-usbc-lightning-cable-60w-nylon-18m</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-usbc-lightning-cable-60w-nylon-18m</guid>
-    <description>Anker USB-C &amp; ライトニング ケーブル (60W, 高耐久ナイロン) 1.8m ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>電子レンジ・オーブンレンジの選び方ガイド｜容量・機能・庫内サイズの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-microwave-oven</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-microwave-oven</guid>
+    <description>単機能の電子レンジ、オーブンレンジ、スチームオーブンレンジの違い、庫内容量と庫内サイズの見方、東日本・西日本の周波数（ヘルツ）、出力（W）とオーブン温度といった仕様表の読み方を解説します。掲載している電子レンジ・オーブンレンジを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Eufy SmartTrack Linkの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-eufy-smarttrack-link</link>
-    <guid isPermaLink="true">https://gearnote.net/product-eufy-smarttrack-link</guid>
-    <description>Eufy SmartTrack Link（キーホルダー型紛失防止タグ）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>オーブントースターの選び方ガイド｜庫内サイズ・ヒーター・温度調節・消費電力の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-oven-toaster</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-oven-toaster</guid>
+    <description>オーブントースターの種類（標準タイプ・スチーム付き・ポップアップ）、焼ける枚数と庫内サイズ、ヒーター構成、温度調節とタイマー、消費電力、お手入れといった仕様表の見方を、当サイト掲載のバルミューダ・BRUNO・アイリスオーヤマ・タイガー・コイズミなどの記載値とあわせて解説します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI WATCH FIT 4（ブラック）の仕様｜サイズ・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-huawei-watch-fit-4-sapphire-glass-black-sya-b19</link>
-    <guid isPermaLink="true">https://gearnote.net/product-huawei-watch-fit-4-sapphire-glass-black-sya-b19</guid>
-    <description>HUAWEI WATCH FIT 4（ブラック）の仕様。サイズ・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-06）。</description>
+    <title>野菜ジュース・トマトジュース・スムージーの選び方ガイド｜内容量(g・ml)・入数・容器・表記の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-vegetable-juice</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-vegetable-juice</guid>
+    <description>紙パック、カートカン、缶、ボトルで売られる野菜ジュース、トマトジュース、スムージーを選ぶときの、内容量のg表記とml表記、入数、容器の種類、種類・風味の表記、アレルゲン表示の読み方を、当サイト掲載18商品の商品ページの記載とあわせて整理します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>[ムーンバット] マジカルテック 超軽量 折りたたみ傘 65g 手開き 無地 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-moonbat-magical-tech-65g-folding-umbrella</link>
-    <guid isPermaLink="true">https://gearnote.net/product-moonbat-magical-tech-65g-folding-umbrella</guid>
-    <description>ムーンバット マジカルテック 超軽量折りたたみ傘の特徴を整理。親骨50cmで約65g、カーボンファイバー骨や手開き式などの仕様、メリット・デメリット、向いている人をまとめました。</description>
+    <title>Anker Prime Charger（100W, 3 Ports, GaN）シルバーの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-prime-charger-100w-3ports-gan</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-charger-100w-3ports-gan</guid>
+    <description>Anker Prime Charger（100W, 3 Ports, GaN）シルバーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ピップ プリーツガード 保湿快適 ぬれキープマスク 16枚入り 加湿フィルター の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pip-pleats-guard-moist-keep-mask-16-h292</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pip-pleats-guard-moist-keep-mask-16-h292</guid>
-    <description>ピップ プリーツガード 保湿快適 ぬれキープマスク 16枚入り 加湿フィルター 無香タイプ H292の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>アサヒ おいしい水 天然水 長期保存水(防災備蓄用) 500ml×24本の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asahi-oishii-mizu-long-storage-500-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asahi-oishii-mizu-long-storage-500-24</guid>
+    <description>アサヒ おいしい水 天然水 長期保存水(防災備蓄用) 500ml×24本の仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SwitchBot LED電球 スマートライト（2個パック）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-led-bulb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-led-bulb</guid>
-    <description>SwitchBot LED電球 スマートライト（2個パック）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>バルミューダ ザ・トースター 2026年モデル ブラック KTT02JP-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-bk</guid>
+    <description>BALMUDA The Toaster 2026年モデル（KTT02JP-BK）の仕様を整理。トーストなど4つの専用モードとスチームデリモード、2枚焼き、消費電力1300W、タイマー15分です。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>象印 電気ケトル CK-JA08AM-WZ（0.8L・エクリュ・蒸気レス構造）の仕様｜寸法・質量・定格容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zojirushi-electric-kettle-ck-ja08am-wz-ecru-08l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-electric-kettle-ck-ja08am-wz-ecru-08l</guid>
-    <description>象印 電気ケトル CK-JA08AM-WZ（0.8L・エクリュ・蒸気レス構造）の仕様。寸法・質量・定格容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。</description>
+    <title>Belkin Qi2認証 25W 3in1 ワイヤレス充電スタンド WIZ052dqBK-A ブラックの仕様｜寸法・保証｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-qi2-25w-3in1-wireless-charging-stand-wiz052-bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-qi2-25w-3in1-wireless-charging-stand-wiz052-bk</guid>
+    <description>Belkin Qi2認証 25W 3in1 ワイヤレス充電スタンド WIZ052dqBK-A ブラックの仕様。寸法・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>iPhoneケース・アクセサリーの比較表（掲載53商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-iphone-accessories</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-iphone-accessories</guid>
-    <description>GEARNOTEに登録しているiPhoneケース・アクセサリーの53商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>Columbia ナパロック パンツ XE3308 メンズ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-columbia-napa-rock-pants-xe3308</link>
+    <guid isPermaLink="true">https://gearnote.net/product-columbia-napa-rock-pants-xe3308</guid>
+    <description>コロンビア ナパロック パンツ XE3308 メンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エレコム トラックボール 大玉の仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-elecom-huge-trackball</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elecom-huge-trackball</guid>
+    <description>エレコム マウス ワイヤレス トラックボール 大玉 8ボタン チルト機能の仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エレコム USB-Cドッキングステーション 6in1 スリムタイプ PD100Wの仕様｜寸法・保証・対応OS（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-elecom-usbc-dock-6in1-slim-dst-w09</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elecom-usbc-dock-6in1-slim-dst-w09</guid>
+    <description>エレコム USB-Cドッキングステーション 6in1 スリムタイプ PD100W 4K60Hz DST-W09の仕様。寸法・保証・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ELITE(エリート) FLY TEX ボトル 750ml サイクルボトル の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-elite-fly-tex-bottle-750ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-elite-fly-tex-bottle-750ml</guid>
+    <description>ELITE FLY TEX ボトル 750mlの特徴を整理。容量・重量・サイズなどの仕様、メリット・デメリットをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>江崎グリコ 牧場しぼり ミルク 120ml×24個の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-glico-bokujoshibori-milk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-glico-bokujoshibori-milk</guid>
+    <description>江崎グリコ 牧場しぼり ミルク 120ml×24個の仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。江崎グリコ 牧場しぼり ミルク 120ml×24個（冷凍アイス）の特徴を整理。内容量、味わい、保存方法、メリット・デメリットをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>小岩井 無添加野菜 31種の野菜100% 190g×30缶の特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kirin-koiwai-mutenka-yasai-31-190g-30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kirin-koiwai-mutenka-yasai-31-190g-30</guid>
+    <description>キリン 小岩井 無添加野菜 31種の野菜100%（190g缶×30本）の原材料・特徴・選び方を整理。カゴメ・伊藤園など他の野菜ジュースとの違いの見方もまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック オーブンレンジ 23L コンパクトモデル NE-FS3E-W ホワイトの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-oven-range-23l-ne-fs3e-w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-oven-range-23l-ne-fs3e-w</guid>
+    <description>パナソニック オーブンレンジ 23L コンパクトモデル NE-FS3E-W ホワイトの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ソニー WH-CH720Nの仕様｜質量・充電時間・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sony-wh-ch720n</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sony-wh-ch720n</guid>
+    <description>ソニー WH-CH720N ワイヤレスノイズキャンセリングヘッドホンの仕様。質量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ZENB ミール10食（オートミール代替）の仕様｜原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-zenb-meal-oatmeal-alt-10</link>
+    <guid isPermaLink="true">https://gearnote.net/product-zenb-meal-oatmeal-alt-10</guid>
+    <description>ZENB ミール10食（オートミール代替）の仕様。原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。ZENB（ゼンブ）ミール10食の特徴を整理。黄えんどう豆100%の主食代替食品（メーカー記載：グルテン濃度10ppm以下）、オートミールとの栄養比較や調理方法をまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>調理家電の比較表（掲載86商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-cooking-appliances</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-cooking-appliances</guid>
+    <description>GEARNOTEに登録している調理家電の86商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -229,132 +355,6 @@
     <link>https://gearnote.net/brand-elecom</link>
     <guid isPermaLink="true">https://gearnote.net/brand-elecom</guid>
     <description>エレコムのマウス・キーボード・USBハブなどPC周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>フィアンセ（井田ラボラトリーズ）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-fiance</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-fiance</guid>
-    <description>フィアンセ（井田ラボラトリーズ）のボディミスト・フレグランス用品の特徴と選び方。掲載14商品の仕様を一覧で確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>GEX（ジェックス）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-gex</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-gex</guid>
-    <description>GEX（ジェックス）製品の特徴、小動物・観賞魚用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HARIO(ハリオ)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hario</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hario</guid>
-    <description>HARIO（ハリオ）の耐熱ガラス製品・コーヒー器具・ドリンクウェアの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ホリ（HORI）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hori</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hori</guid>
-    <description>ホリ（HORI）のゲーム機用コントローラー・ケースなど周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HUAWEIの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-huawei</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
-    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBLの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-jbl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
-    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kerata</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
-    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ライオンの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-lion</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-lion</guid>
-    <description>ライオン製品の特徴、洗濯・オーラルケア・お風呂用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>MAQuillAGE（マキアージュ）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-maquillage</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-maquillage</guid>
-    <description>マキアージュのベースメイク・ポイントメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-marna</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
-    <description>マーナ（marna）のキッチン用品・収納用品・バス用品など生活雑貨の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balanceの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-newbalance</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-newbalance</guid>
-    <description>New Balance(ニューバランス)の定番スニーカー996・574やランニングシューズ、キャップ・バッグの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKEの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-nike</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-nike</guid>
-    <description>NIKE(ナイキ)の定番スニーカー エアフォース1・エアマックスやバックパック・アパレルの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Ninjaの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-ninja</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-ninja</guid>
-    <description>Ninja（SharkNinja）製品の特徴、自動調理器・ノンフライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Panasonicの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-panasonic</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
-    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PIGEON（ピジョン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-pigeon</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-pigeon</guid>
-    <description>PIGEON（ピジョン）製品の特徴、哺乳びん・おしゃぶり・鼻吸い器など育児用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SALONIAの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-salonia</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-salonia</guid>
-    <description>SALONIA（サロニア）製品の特徴、ヘアアイロン・ドライヤー・美顔器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Sonyの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-sony</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-sony</guid>
-    <description>Sony製品の特徴、ヘッドホン・イヤホン・Vlogカメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
