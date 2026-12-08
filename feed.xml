@@ -8,10 +8,24 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>final(ファイナル)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-final</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-final</guid>
+    <description>final(ファイナル)のイヤホンの特徴、選び方をまとめて紹介。掲載14商品の仕様を一覧で確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -29,17 +43,10 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,6 +71,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -71,24 +85,31 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハイセンスの冷蔵庫 HR-A45S（45L）・HR-B91HW（87L）・HR-D1701S（175L）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-hisense-fridge-45l-vs-87l-vs-175l</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-hisense-fridge-45l-vs-87l-vs-175l</guid>
-    <description>ハイセンスの冷蔵庫 HR-A45S（45L）・HR-B91HW（87L）・HR-D1701S（175L）の違いを、容量・ドア数・寸法・質量・霜取り・運転音の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>デロンギ マグニフィカSとマグニフィカスタートの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-delonghi-magnifica-s-vs-magnifica-start-ecam22062b</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-magnifica-s-vs-magnifica-start-ecam22062b</guid>
+    <description>デロンギ マグニフィカSとマグニフィカスタートの違いを、メニュー数・ミルクメニュー・操作方式・寸法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロジクール G PRO X SUPERLIGHT 2とSteelSeries Aerox 3 WL Gen 2の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-logicool-g-pro-x-superlight-2-vs-steelseries-aerox-3-wl-gen2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-logicool-g-pro-x-superlight-2-vs-steelseries-aerox-3-wl-gen2</guid>
-    <description>ロジクール G PRO X SUPERLIGHT 2とSteelSeries Aerox 3 WL Gen 2の違いを、重量・ポーリングレート・センサー・接続方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>DJI Osmo Pocket 3とOsmo Pocket 4Pの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-dji-osmo-pocket-3-vs-pocket-4p</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-dji-osmo-pocket-3-vs-pocket-4p</guid>
+    <description>DJI Osmo Pocket 3とOsmo Pocket 4Pの違いを、カメラ構成・動画仕様・ダイナミックレンジ・記録先の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shokz OpenRunとOpenRun Air 2の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-shokz-openrun-vs-openrun-air-2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-shokz-openrun-vs-openrun-air-2</guid>
-    <description>Shokz OpenRunとOpenRun Air 2の違いを、再生時間・急速充電・Bluetooth・サウンド技術の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>タイガー魔法瓶 MMZ-W050・MKA-K060・MKR-V35NPの水筒の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-tiger-mmz-w050-vs-mka-k060-vs-mkr-v35np</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-tiger-mmz-w050-vs-mka-k060-vs-mkr-v35np</guid>
+    <description>タイガー魔法瓶 MMZ-W050・MKA-K060・MKR-V35NPの水筒の違いを、容量・サイズ・重量・せんの種類・食洗機の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー ステンレスボトル MTA-H120WH（1.2L）と象印 スクリューマグ SU-AA48（480ml）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-tiger-mta-h120wh-vs-zojirushi-su-aa48</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-tiger-mta-h120wh-vs-zojirushi-su-aa48</guid>
+    <description>タイガー ステンレスボトル MTA-H120WH（1.2L）と象印 スクリューマグ SU-AA48（480ml）の違いを、容量・保冷保温の記載・せんの形・洗いやすさの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -99,101 +120,122 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>冷蔵庫の選び方ガイド｜容量・幅・ドア数・設置の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-refrigerator</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-refrigerator</guid>
-    <description>一人暮らし向けの小型冷蔵庫を中心に、容量（定格内容積）、サイズ、ドア数と開き方、霜取り方式、年間消費電力量といった仕様表の見方と、搬入経路や放熱スペースなど設置前に確認したい点を解説します。掲載している冷蔵庫を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>コーヒーメーカーの選び方ガイド｜ドリップ式・ミル付き・エスプレッソの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-coffee-maker</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-coffee-maker</guid>
+    <description>コーヒーメーカーのタイプ（ドリップ式・ミル内蔵・エスプレッソ・手動）の違いと、杯数・抽出温度・蒸らし・サーバーと保温・お手入れといった仕様の見方を、使う場面別に解説します。掲載しているコーヒーメーカーを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Eufy SmartTrack Card E40（超薄型・カード型紛失防止トラッカー）の仕様｜サイズ・重さ｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-eufy-smarttrack-card-e40</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-eufy-smarttrack-card-e40</guid>
-    <description>Anker Eufy SmartTrack Card E40（超薄型・カード型紛失防止トラッカー）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>土鍋・せいろ・ココット鍋の選び方ガイド｜号数と容量・対応熱源・素材・お手入れの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-donabe</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-donabe</guid>
+    <description>土鍋の号数と人数の目安、直火・IH・電子レンジ・オーブンといった対応熱源の読み方、耐熱陶器・ホーロー・鋳物・木製せいろの素材の違い、サイズと重さ、お手入れの注意点を、当サイト掲載の銀峯・イシガキ・和平フレイズ・ケユカ・富士ホーロー・キャプテンスタッグなどの記載値とあわせて解説します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Apple AirPods Pro 3の仕様｜サイズ・重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-airpods-pro-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-airpods-pro-3</guid>
-    <description>Apple AirPods Pro 3 ワイヤレスイヤホンの仕様。サイズ・重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ポータブル電源の選び方ガイド｜容量Wh・出力W・ポート・電池の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-portable-power-station</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-portable-power-station</guid>
+    <description>ポータブル電源の容量（Wh）と定格出力（W）の読み方、電池の種類、ポート構成、充電方法といった仕様表の見方と、家電の消費電力との照合のしかた、保管や使用時の注意点を解説します。掲載しているポータブル電源を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー ポータブルSSD 1.0TBの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-buffalo-portable-ssd-1tb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-buffalo-portable-ssd-1tb</guid>
-    <description>バッファロー ポータブルSSD 1.0TBの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>スマートリモコン・スマートホームハブの選び方ガイド｜赤外線・Matter・Wi-Fi帯域・対応家電の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-smart-remote</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-smart-remote</guid>
+    <description>スマートリモコンとスマートホームハブの違い、赤外線リモコンの対応範囲、Wi-Fiの周波数帯、Matter・Thread・Zigbeeといった規格、ハブが必要になる条件といった仕様表の見方を、当サイト掲載のSwitchBot・Aqara・Nature Remo・Tapo・Echo Dot Maxなどの記載値とあわせて解説します。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エレコム カードリーダー USB Type-C &amp; USB-A 両対応 SD/microSD MR3C-D21EBKの仕様｜寸法・重量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-card-reader-usb-c-a-sd-microsd-mr3c-d21ebk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-card-reader-usb-c-a-sd-microsd-mr3c-d21ebk</guid>
-    <description>エレコム カードリーダー USB Type-C &amp; USB-A 両対応 SD/microSD MR3C-D21EBKの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Anker Solix C1000 ポータブル電源の仕様｜サイズ・重量・定格出力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-solix-c1000</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-solix-c1000</guid>
+    <description>Anker ポータブル電源 1056Wh Solix C1000の仕様。サイズ・重量・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Eufy SmartTrack Card E30の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-eufy-smarttrack-card-e30</link>
-    <guid isPermaLink="true">https://gearnote.net/product-eufy-smarttrack-card-e30</guid>
-    <description>Eufy SmartTrack Card E30（充電式紛失防止トラッカー）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>バッファロー USBメモリ 64GB ノックスライド式 USB3.2Gen1の仕様｜寸法・質量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-buffalo-usb-memory-64gb-knockslide</link>
+    <guid isPermaLink="true">https://gearnote.net/product-buffalo-usb-memory-64gb-knockslide</guid>
+    <description>バッファロー USBメモリ 64GB ノックスライド式の仕様。寸法・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HARIO V60 ドリップスケール VSTN-2000Bの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hario-v60-drip-scale-vstn2000b</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hario-v60-drip-scale-vstn2000b</guid>
-    <description>HARIO V60 ドリップスケール VSTN-2000Bの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HARIO(ハリオ) V60ドリップスケール ブラック コーヒースケール 計量 プレゼント ギフト 贈り物 VSTN-2000Bの特徴を整理。メリット・デメリットをまとめました。</description>
+    <title>デロンギ マグニフィカSの特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-delonghi-magnifica-s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-delonghi-magnifica-s</guid>
+    <description>デロンギ 全自動コーヒーマシン マグニフィカSの特徴を整理。メリット・デメリット、スティローザ・ラ・スペシャリスタとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハイセンス 冷蔵庫 幅49cm 175L 右開き HR-D1701S シルバー 2ドアの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hisense-fridge-175l-hr-d1701s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hisense-fridge-175l-hr-d1701s</guid>
-    <description>ハイセンス 冷蔵庫 幅49cm 175L 右開き HR-D1701S シルバー 2ドアの仕様。寸法・質量・全定格内容積はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>DJI Neo 小型ドローン 4K UHDカメラ搭載の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dji-neo-drone</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dji-neo-drone</guid>
+    <description>DJI Neoの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ホリ スリムハードポーチ プラス for Nintendo Switchの仕様｜寸法・質量・対応機種（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hori-slim-hard-pouch-plus-switch2-nsx-076</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hori-slim-hard-pouch-plus-switch2-nsx-076</guid>
-    <description>ホリ スリムハードポーチ プラス for Nintendo Switch 2（NSX-076）インディゴブルーの仕様。寸法・質量・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>DJI Osmo Pocket 4P Vlogコンボの仕様｜寸法・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dji-osmo-pocket-4p-vlog-combo</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dji-osmo-pocket-4p-vlog-combo</guid>
+    <description>DJI Osmo Pocket 4P Vlogコンボの仕様。寸法・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。DJI Osmo Pocket 4P Vlogコンボ（デュアルレンズ・1インチCMOS・4K/240fps）の特徴を整理。ズーム性能、ダイナミックレンジ、付属品、注意点をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロジクール G PRO X SUPERLIGHT 2の仕様｜重量・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-g-pro-x-superlight-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-g-pro-x-superlight-2</guid>
-    <description>ロジクール G PRO X SUPERLIGHT 2 ワイヤレスゲーミングマウスの仕様。重量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>final VR3000 for Gaming の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-final-vr3000-gaming-earphone</link>
+    <guid isPermaLink="true">https://gearnote.net/product-final-vr3000-gaming-earphone</guid>
+    <description>final「VR3000 for Gaming」の特徴を整理。バイノーラル3Dサラウンド、ゲーム向けのチューニング、メーカー公開仕様、注意点をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Nature Remo mini 2の仕様｜サイズ・重さ・対応OS（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-natureremo-mini2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-natureremo-mini2</guid>
-    <description>Nature Remo mini 2(ネイチャーリモ ミニ2) スマートリモコンの仕様。サイズ・重さ・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
+    <title>final ZE3000 完全ワイヤレスイヤホンの仕様｜バッテリー・充電時間・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-final-ze3000-wireless-earbuds</link>
+    <guid isPermaLink="true">https://gearnote.net/product-final-ze3000-wireless-earbuds</guid>
+    <description>final ZE3000 完全ワイヤレスイヤホンの仕様。バッテリー・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。final「ZE3000」の特徴を整理。Bluetooth 5.2、aptX Adaptive対応、IPX4防水、装着感、注意点をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shokz OpenRun Air 2 骨伝導イヤホン（ブラック）の仕様｜重量・Bluetooth・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shokz-openrun-air-2-bone-conduction-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shokz-openrun-air-2-bone-conduction-black</guid>
-    <description>Shokz OpenRun Air 2 骨伝導イヤホン（ブラック）の仕様。重量・Bluetooth・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>HUAWEI Band 11 スマートウォッチ ブラック（約1.62インチ AMOLED）の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-huawei-band-11-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-huawei-band-11-black</guid>
+    <description>HUAWEI Band 11 スマートウォッチ ブラック（約1.62インチ AMOLED）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SwitchBot AIマインドクリップ（ウェアラブルAIレコーダー）の仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-ai-mind-clip</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-ai-mind-clip</guid>
-    <description>SwitchBot AIマインドクリップ（ウェアラブルAIレコーダー）の仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>貝印 フリーサイズ蒸し器 DH8070の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kai-freesize-steamer-dh8070</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kai-freesize-steamer-dh8070</guid>
+    <description>貝印 KAI ステンレス 大型 フリーサイズ蒸し器 18〜28cm用 DH8070の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ワイヤレスマウスの仕様比較表（掲載27個）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-wireless-mouse</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-wireless-mouse</guid>
-    <description>GEARNOTE掲載のワイヤレスマウス27個のボタン数・電池寿命・DPI・質量を1枚の表に並べました。データ一覧（2026年10月31日時点）の表と同じ数字で、並びはボタン数の小さい順です。順位づけではありません。</description>
+    <title>キングジム キング ファイル スーパードッチ 脱・着 イージー 500枚収納 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kingjim-kingfile-superdocchi-2475a-b</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kingjim-kingfile-superdocchi-2475a-b</guid>
+    <description>左右両開き式で、とじ具を取り外せる厚型ファイル キングファイル スーパードッチ。A4タテ・500枚収納のブルーです。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Nature Remo nanoの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-natureremo-nano</link>
+    <guid isPermaLink="true">https://gearnote.net/product-natureremo-nano</guid>
+    <description>Nature Remo nano(ネイチャーリモ ナノ) スマートリモコンの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー魔法瓶 ワンプッシュ ステンレスボトル 350ml ピンク MKR-V35NPの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-one-push-bottle-350ml-mkr-v35np-pink</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-one-push-bottle-350ml-mkr-v35np-pink</guid>
+    <description>タイガー魔法瓶 ワンプッシュ ステンレスボトル 350ml ピンク MKR-V35NPの仕様。メーカー公式サイトにこの型番の記載はなく、同じ350mLの真空断熱ボトル MKR-V035 の公開仕様を参考として載せています（確認日 2026-11-16）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タイガー魔法瓶 水筒 1.2L 保冷専用 MTA-H120WHの仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-sports-bottle-1-2l-mta-h120wh</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-sports-bottle-1-2l-mta-h120wh</guid>
+    <description>タイガー魔法瓶 水筒 1.2L 保冷専用 MTA-H120WHの仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。タイガー魔法瓶(TIGER) 水筒 1.2リットル ワンプッシュ ステンレスボトル ハンドル付き 保冷専用 MTA-H120WHの特徴を整理。大容量ボトルの選び方、メリット・デメリット、注意点をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -313,48 +355,6 @@
     <link>https://gearnote.net/brand-hario</link>
     <guid isPermaLink="true">https://gearnote.net/brand-hario</guid>
     <description>HARIO（ハリオ）の耐熱ガラス製品・コーヒー器具・ドリンクウェアの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ホリ（HORI）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hori</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hori</guid>
-    <description>ホリ（HORI）のゲーム機用コントローラー・ケースなど周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HUAWEIの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-huawei</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
-    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBLの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-jbl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
-    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kerata</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
-    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ライオンの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-lion</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-lion</guid>
-    <description>ライオン製品の特徴、洗濯・オーラルケア・お風呂用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
