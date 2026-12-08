@@ -8,24 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Aulumuの商品一覧｜ブランド特集｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-aulumu</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-aulumu</guid>
-    <description>Aulumu（オルム）のiPhoneケース・MagSafe対応アクセサリー・スタンドの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ペティオ（Petio）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-petio</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-petio</guid>
-    <description>ペティオ（Petio）製品の特徴、犬用おやつ・リードなどペット用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,6 +43,20 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,24 +78,17 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Aulumu G05 AirとG09の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-aulumu-g05-air-vs-g09</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-aulumu-g05-air-vs-g09</guid>
-    <description>Aulumu G05 AirとG09の違いを、材質・可動範囲・MagSafe対応・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ショーワグローブ No.846（ポリエチレン）とマツヨシ ニトリルグローブの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-showa-no846-pe-glove-vs-matsuyoshi-nitrile-glove</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-showa-no846-pe-glove-vs-matsuyoshi-nitrile-glove</guid>
-    <description>ショーワグローブ No.846（ポリエチレン）とマツヨシ ニトリルグローブの違いを、材質・色・パウダーフリー・サイズ表記の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -99,80 +99,101 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Aulumu G05 Air スマホスタンドの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aulumu-g05-air-stand</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aulumu-g05-air-stand</guid>
-    <description>Aulumu G05 Air スマホスタンド 360°回転・セラミックブレード内蔵の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
+    <title>車載スマホホルダーの選び方ガイド｜固定方式・マグネット・ワイヤレス充電・対応サイズの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-car-phone-holder</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-car-phone-holder</guid>
+    <description>車載スマホホルダーの固定方式（エアコン吹き出し口・吸盤・マグネット）、MagSafe・Qi2.2とワイヤレス充電の出力、対応するスマホの幅や厚み、吹き出し口の形状との相性の見方を、当サイト掲載のACMEZING・Belkin・ESR・カシムラなどの記載値とあわせて解説します。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>クレセル 健康湯温計 AP-01の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cresel-yuonkei-ap01</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cresel-yuonkei-ap01</guid>
-    <description>クレセル 健康湯温計 AP-01の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
+    <title>ポータブル電源の選び方ガイド｜容量Wh・出力W・ポート・電池の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-portable-power-station</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-portable-power-station</guid>
+    <description>ポータブル電源の容量（Wh）と定格出力（W）の読み方、電池の種類、ポート構成、充電方法といった仕様表の見方と、家電の消費電力との照合のしかた、保管や使用時の注意点を解説します。掲載しているポータブル電源を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スーパーアリの巣コロリ 2.1g×2個入の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earth-super-ari-no-su-corori-2p</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earth-super-ari-no-su-corori-2p</guid>
-    <description>スーパーアリの巣コロリ 2.1g×2個入の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。アース製薬 スーパーアリの巣コロリ 2.1g×2個入の特徴を整理。設置型アリ駆除剤の選び方、メリット・デメリット、使用上の注意と安全上の注意をまとめました。</description>
+    <title>CIO NovaWave 車載ワイヤレス充電器の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cio-novawave-car-mount-fan</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cio-novawave-car-mount-fan</guid>
+    <description>CIO NovaWave Car Mount Built in Fan 車載ワイヤレス充電器の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ネピア 鼻セレブ ティシュ 400枚(200組)×10箱【ハーフケース品】 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nepia-hanacelebu-tissue-400-10box-half-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nepia-hanacelebu-tissue-400-10box-half-case</guid>
-    <description>ネピア 鼻セレブ ティシュ 400枚(200組)×10箱 ハーフケース品の仕様を整理。保湿成分、素材、保管の注意などをまとめました。</description>
+    <title>FIFINE BM88 マイクアームの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fifine-bm88-mic-arm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fifine-bm88-mic-arm</guid>
+    <description>FIFINE ブームアーム マイクスタンド BM88の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ペティオ ずっとね おむつパッドK 小型犬用 Mサイズの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-petio-zuttone-diaper-pad-m</link>
-    <guid isPermaLink="true">https://gearnote.net/product-petio-zuttone-diaper-pad-m</guid>
-    <description>ペティオ（Petio）ずっとね おむつパッドK Mサイズの特徴を整理。おもらし対策用の犬用おむつパッドの特徴、使い方、向き不向きをまとめました。</description>
+    <title>日立(HITACHI) 往復式メンズシェーバー エスブレード RMH-F850B TDの仕様｜質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hitachi-rmh-f850b-shaver</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hitachi-rmh-f850b-shaver</guid>
+    <description>日立(HITACHI) 往復式メンズシェーバー エスブレード RMH-F850B TDの仕様。質量・消費電力・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>フィリップス オールインワントリマー 3000シリーズ MG3921/15 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-allinone-trimmer-mg3921</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-allinone-trimmer-mg3921</guid>
-    <description>フィリップス オールインワントリマー 3000シリーズ MG3921/15の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>iiyama G-MASTER GB2591HSU-B1JA（24.5インチ フルHD・最大320Hz ゲーミングモニター）の仕様｜寸法・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iiyama-g-master-gb2591hsu-b1ja-24-5-fhd-320hz-gaming-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iiyama-g-master-gb2591hsu-b1ja-24-5-fhd-320hz-gaming-monitor</guid>
+    <description>iiyama G-MASTER GB2591HSU-B1JA（24.5インチ フルHD・最大320Hz ゲーミングモニター）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>プラレール S-07 ドクターイエローの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-plarail-s07-doctor-yellow</link>
-    <guid isPermaLink="true">https://gearnote.net/product-plarail-s07-doctor-yellow</guid>
-    <description>タカラトミー プラレール S-07 ライト付923形 ドクターイエローT4編成の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Jackery(ジャクリ) ポータブル電源 240 New 256Whの仕様｜サイズ・重量・定格出力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jackery-portable-power-240</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jackery-portable-power-240</guid>
+    <description>Jackery(ジャクリ) ポータブル電源 240 New 256Whの仕様。サイズ・重量・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。Jackery ポータブル電源 240 New 256Whの特徴を整理。容量・出力などの仕様、メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スクラビングバブル 流せるトイレブラシ 除菌消臭プラス ホワイトブロッサムの香り の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-scrubbing-bubbles-flushable-toilet-brush-refill-whiteblossom-36</link>
-    <guid isPermaLink="true">https://gearnote.net/product-scrubbing-bubbles-flushable-toilet-brush-refill-whiteblossom-36</guid>
-    <description>スクラビングバブル 流せるトイレブラシ 除菌消臭プラス ホワイトブロッサムの香り 付け替え用 36個の仕様を整理。内容、成分、専用ハンドルの有無、使い方と廃棄方法などをまとめました。</description>
+    <title>キーパー技研(KeePer技研) コーティング専門店のカーシャンプー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-keeper-car-shampoo-i01-700ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-keeper-car-shampoo-i01-700ml</guid>
+    <description>KeePer技研 カーシャンプー I-01の特徴を整理。中性で全塗装色とコーティング車に対応する700mL(約15回分)の洗車シャンプーの使い方と注意点をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セイワ フィットダイレクトソケット2 F318の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-cigar-socket-splitter-f318</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-cigar-socket-splitter-f318</guid>
-    <description>セイワ(SEIWA) 車内用品 フィットダイレクトソケット2 ダイレクトタイプ F318（合計7Aまで）の特徴を整理。プラグ抜け防止構造やドライブレコーダー電源としての使い方をまとめました。</description>
+    <title>三菱電機 ふとん乾燥機 布団乾燥機 靴乾燥 ダニ対策 乾燥マット付 夏冬モードの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-mitsubishi-futon-dryer-ad-x50-w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-mitsubishi-futon-dryer-ad-x50-w</guid>
+    <description>三菱電機 ふとん乾燥機 布団乾燥機 靴乾燥 ダニ対策 乾燥マット付 夏冬モード ホワイト AD-X50-Wの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>山善(YAMAZEN) 立ち上がり補助 歩行器の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-kfw16-walker</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-kfw16-walker</guid>
-    <description>山善(YAMAZEN) 立ち上がり補助 歩行器の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。山善(YAMAZEN) 立ち上がり補助 歩行器 8段階高さ調節 折りたたみ 軽量 室内 杖 手すり 高齢者 ブロンズ KFW-16(BZ)の特徴を整理。メリット・デメリットや選び方をまとめました。</description>
+    <title>ラッセルホブス ティーケトル プラス 7107JP-BK（600mL・7段階の温度調整・ブラック）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-russell-hobbs-tea-kettle-plus-7107jp-bk-600ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-russell-hobbs-tea-kettle-plus-7107jp-bk-600ml</guid>
+    <description>ラッセルホブス ティーケトル プラス 7107JP-BK（600mL・7段階の温度調整・ブラック）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ごっこ遊び・乗り物おもちゃの比較表（掲載19商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-pretend-play-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-pretend-play-toys</guid>
-    <description>GEARNOTEに登録しているごっこ遊び・乗り物おもちゃの19商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>ゼンハイザー HD 280 Pro 密閉型ヘッドホンの仕様｜質量・保証・接続（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sennheiser-hd-280-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-hd-280-pro</guid>
+    <description>ゼンハイザー HD 280 Proの仕様。質量・保証・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>サーモス ステンレスポット 1L TTH-1000（ホワイトサンド・食洗機対応）の仕様｜寸法・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-thermos-stainless-pot-1l-tth-1000-whsd</link>
+    <guid isPermaLink="true">https://gearnote.net/product-thermos-stainless-pot-1l-tth-1000-whsd</guid>
+    <description>サーモス ステンレスポット 1L TTH-1000（ホワイトサンド・食洗機対応）の仕様。寸法・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善 エアコン室外機カバー 風が通る ひさし付き 幅84×奥行60cm YVMA-8460Hの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-outdoor-unit-cover-yvma-8460h</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-outdoor-unit-cover-yvma-8460h</guid>
+    <description>山善 エアコン室外機カバー 風が通る ひさし付き 幅84×奥行60cm YVMA-8460Hの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aulumuの商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-aulumu</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-aulumu</guid>
+    <description>Aulumu（オルム）のiPhoneケース・MagSafe対応アクセサリー・スタンドの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -183,6 +204,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ペティオ（Petio）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-petio</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-petio</guid>
+    <description>ペティオ（Petio）製品の特徴、犬用おやつ・リードなどペット用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>POP MART（ポップマート）の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/brand-popmart</link>
     <guid isPermaLink="true">https://gearnote.net/brand-popmart</guid>
@@ -190,31 +218,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>Aulumu G05 AirとG09の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-aulumu-g05-air-vs-g09</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-aulumu-g05-air-vs-g09</guid>
+    <description>Aulumu G05 AirとG09の違いを、材質・可動範囲・MagSafe対応・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -271,6 +278,13 @@
     <link>https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</link>
     <guid isPermaLink="true">https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</guid>
     <description>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを、ディスプレイ・プロセッサー・メモリ・バッテリー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショーワグローブ No.846（ポリエチレン）とマツヨシ ニトリルグローブの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-showa-no846-pe-glove-vs-matsuyoshi-nitrile-glove</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-showa-no846-pe-glove-vs-matsuyoshi-nitrile-glove</guid>
+    <description>ショーワグローブ No.846（ポリエチレン）とマツヨシ ニトリルグローブの違いを、材質・色・パウダーフリー・サイズ表記の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -341,20 +355,6 @@
     <link>https://gearnote.net/product-amazon-fire-hd-10</link>
     <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-hd-10</guid>
     <description>Amazon Fire HD 10 インチ タブレット 32GBの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon Fire TV Cube の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-fire-tv-cube</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-fire-tv-cube</guid>
-    <description>Amazon Fire TV Cube（キューブ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Soundcore Sleep A30 ライトパープルの仕様｜重さ・保証・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-sleep-a30-light-purple</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-sleep-a30-light-purple</guid>
-    <description>Anker Soundcore Sleep A30 ライトパープルの仕様。重さ・保証・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
