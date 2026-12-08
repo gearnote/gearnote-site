@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>VITUREの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-viture</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-viture</guid>
-    <description>VITUREのXRグラス（スマートグラス）の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -57,6 +50,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -78,17 +78,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 LEDシーリングファン ATLFL-06とアイリスオーヤマ ペンダントライト PL6DL-YA2（6畳）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-yamazen-ceiling-fan-light-atlfl06-vs-iris-ohyama-pendant-light-pl6dl</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-yamazen-ceiling-fan-light-atlfl06-vs-iris-ohyama-pendant-light-pl6dl</guid>
-    <description>山善 LEDシーリングファン ATLFL-06とアイリスオーヤマ ペンダントライト PL6DL-YA2（6畳）の違いを、光束・調光調色・サイズ・取り付け方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -99,206 +99,52 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>XR/ARグラスの選び方ガイド｜視野角・輝度・視度調整・接続方法・ドックとアダプターの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-xr-glasses</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-xr-glasses</guid>
-    <description>XR/ARグラスの選び方を、視野角（50°・52°・58°）、仮想画面のインチ数、Micro-OLEDの解像度とリフレッシュレート、輝度（ニト）、視度調整とIPD、重量、USB-C接続とドック・ネックバンド・アダプターの使い分けから解説します。当サイト掲載のVITURE各製品の記載値を使っています。</description>
+    <title>三ツ矢 実りの洋梨mix 500ml×24本 アサヒ飲料の仕様｜原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asahi-mitsuya-minori-yonashi-mix-500ml-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asahi-mitsuya-minori-yonashi-mix-500ml-24</guid>
+    <description>三ツ矢 実りの洋梨mix 500ml×24本 アサヒ飲料の仕様。原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アストロボット（ASTRO BOT）-PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-astro-bot-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-astro-bot-ps5</guid>
-    <description>アストロボット（ASTRO BOT）-PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>チャオ だしスープ まぐろ・ささみバラエティ 40g×24個 猫用の仕様｜内容量・原材料・賞味期限（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ciao-dashi-soup-maguro-sasami-40g24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ciao-dashi-soup-maguro-sasami-40g24</guid>
+    <description>チャオ だしスープ まぐろ・ささみバラエティ 40g×24個 猫用の仕様。内容量・原材料・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BRUNO スチーム＆ベイクトースター BOE067-WHの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bruno-steam-bake-toaster-boe067-wh</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bruno-steam-bake-toaster-boe067-wh</guid>
-    <description>BRUNO スチーム＆ベイクトースター BOE067-WHの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>ファンタ グレープ 500ml缶×24本 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-coca-cola-fanta-grape-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-coca-cola-fanta-grape-24</guid>
+    <description>コカ・コーラ ファンタ グレープ 500ml缶×24本の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ドラゴンボール Sparking! ZERO -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dragon-ball-sparking-zero-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dragon-ball-sparking-zero-ps5</guid>
-    <description>ドラゴンボール Sparking! ZEROの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>三菱鉛筆 プロパスウインドウ 5色セットの仕様｜色数・色名（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-uni-propus-window-5color-pus-102t-5c</link>
+    <guid isPermaLink="true">https://gearnote.net/product-uni-propus-window-5color-pus-102t-5c</guid>
+    <description>三菱鉛筆 蛍光ペン プロパスウインドウ 5色セット（PUS-102T.5C）の仕様。メーカーページでは5色セットは色数5（桃、橙、黄、緑、空色）と記載があります（確認日 2026-11-21）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ドラゴンクエストIII そして伝説へ… -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dragon-quest-iii-hd2d-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dragon-quest-iii-hd2d-ps5</guid>
-    <description>ドラゴンクエストIII そして伝説へ…の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>WHOOP 5.0 ヘルス&amp;フィットネスウェアラブルの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-whoop-5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-whoop-5</guid>
+    <description>WHOOP 5.0 ヘルス&amp;フィットネスウェアラブルの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ELDEN RING NIGHTREIGN -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elden-ring-nightreign-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elden-ring-nightreign-ps5</guid>
-    <description>ELDEN RING NIGHTREIGN -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>炭酸・エナジー・スポーツドリンクの比較表（掲載31商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-soda-sports-drinks</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-soda-sports-drinks</guid>
+    <description>GEARNOTEに登録している炭酸・エナジー・スポーツドリンクの31商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>グランツーリスモ7 -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-gran-turismo-7-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-gran-turismo-7-ps5</guid>
-    <description>グランツーリスモ7 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ほの暮しの庭 -PS5の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-honogurashi-no-niwa-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-honogurashi-no-niwa-ps5</guid>
-    <description>ほの暮しの庭 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Horizon Forbidden West Complete Edition -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-horizon-forbidden-west-complete-edition-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-horizon-forbidden-west-complete-edition-ps5</guid>
-    <description>Horizon Forbidden West Complete Edition -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Horizon Zero Dawn Remastered -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-horizon-zero-dawn-remastered-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-horizon-zero-dawn-remastered-ps5</guid>
-    <description>Horizon Zero Dawn Remasteredの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>龍が如く8外伝 Pirates in Hawaiiの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-like-a-dragon-8-gaiden-pirates-hawaii-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-like-a-dragon-8-gaiden-pirates-hawaii-ps5</guid>
-    <description>龍が如く8外伝 Pirates in Hawaii -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Marvel&#x27;s Spider-Man 2 -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-marvels-spider-man-2-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-marvels-spider-man-2-ps5</guid>
-    <description>Marvel&#x27;s Spider-Man 2 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>メタファー：リファンタジオ -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-metaphor-refantazio-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-metaphor-refantazio-ps5</guid>
-    <description>メタファー：リファンタジオの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モンスターハンターワイルズ -PS5の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-monster-hunter-wilds-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-monster-hunter-wilds-ps5</guid>
-    <description>【PS5】モンスターハンターワイルズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ペルソナ３ リロード -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-persona3-reload-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-persona3-reload-ps5</guid>
-    <description>ペルソナ３ リロードの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ペルソナ５ タクティカ -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-persona5-tactica-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-persona5-tactica-ps5</guid>
-    <description>ペルソナ５ タクティカの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>プロ野球スピリッツ2024-2025 -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pro-yakyu-spirits-2024-2025-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pro-yakyu-spirits-2024-2025-ps5</guid>
-    <description>プロ野球スピリッツ2024-2025 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>【純正品】ディスクドライブ(CFI-ZDD1J) PlayStation 5の仕様｜寸法・質量・電気定格（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ps5-disc-drive-cfi-zdd1j</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ps5-disc-drive-cfi-zdd1j</guid>
-    <description>【純正品】ディスクドライブ(CFI-ZDD1J) PlayStation 5の仕様。寸法・質量・電気定格はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PS5 メディアリモコン (CFI-ZMR1J) の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ps5-media-remote-cfi-zmr1j</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ps5-media-remote-cfi-zmr1j</guid>
-    <description>PS5 メディアリモコンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ぷよぷよテトリス2 スペシャルプライス -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-puyo-puyo-tetris-2-special-price-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-puyo-puyo-tetris-2-special-price-ps5</guid>
-    <description>ぷよぷよテトリス2 スペシャルプライス -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>roborock Qrevo L の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-roborock-qrevo-l-robot-vacuum</link>
-    <guid isPermaLink="true">https://gearnote.net/product-roborock-qrevo-l-robot-vacuum</guid>
-    <description>roborock Qrevo L ロボット掃除機（4WAYドック・水拭き両用）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ソニック × シャドウ ジェネレーションズ -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sonic-x-shadow-generations-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sonic-x-shadow-generations-ps5</guid>
-    <description>ソニック × シャドウ ジェネレーションズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Marvel&#x27;s Spider-Man: Miles Morales -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-spider-man-miles-morales-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-spider-man-miles-morales-ps5</guid>
-    <description>Marvel&#x27;s Spider-Man: Miles Moralesの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Split Fiction スプリットフィクション -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-split-fiction-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-split-fiction-ps5</guid>
-    <description>Split Fiction スプリットフィクションの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ストリートファイター6 -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-street-fighter-6-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-street-fighter-6-ps5</guid>
-    <description>ストリートファイター6 -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>UGREEN 卓上急速充電器 300W 5ポート（USB-C×4／USB-A×1）の仕様｜サイズ・対応機種（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ugreen-nexode-300w-desktop-charger</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ugreen-nexode-300w-desktop-charger</guid>
-    <description>UGREEN 卓上急速充電器 5ポートの仕様。サイズ・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>VITURE HDMI XR アダプター iPhone 14&amp;以前モデル対応の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-viture-hdmi-xr-adapter</link>
-    <guid isPermaLink="true">https://gearnote.net/product-viture-hdmi-xr-adapter</guid>
-    <description>VITURE HDMI XR アダプターの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 LEDシーリングファン ATLFL-06 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-ceiling-fan-light-atlfl06</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-ceiling-fan-light-atlfl06</guid>
-    <description>山善(YAMAZEN) LEDシーリングファン 6畳 3600lm 調光 調色 風量4段階 正転逆転機能 切タイマー 天井穴あけ不要 ATLFL-06の特徴を整理。メリット・デメリットをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[山善] 冷風扇 冷風扇風機 冷風機 スリム 左右自動首振り 室温センサー搭載の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-evaporative-cooler-fcr-bwg405</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-evaporative-cooler-fcr-bwg405</guid>
-    <description>[山善] 冷風扇 冷風扇風機 冷風機 スリム 左右自動首振り 室温センサー搭載 風量5段階調節 切タイマー 簡単給水 水タンク着脱式 キャスター付き リモコン付き ホワイト FCR-BWG405(W)の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>文房具の比較表（掲載28商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-stationery</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-stationery</guid>
+    <description>GEARNOTEに登録している文房具の28商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +201,160 @@
     <link>https://gearnote.net/brand-dji</link>
     <guid isPermaLink="true">https://gearnote.net/brand-dji</guid>
     <description>DJIのスマホ用ジンバル・ワイヤレスマイクなど撮影機材の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>フィアンセ（井田ラボラトリーズ）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-fiance</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-fiance</guid>
+    <description>フィアンセ（井田ラボラトリーズ）のボディミスト・フレグランス用品の特徴と選び方。掲載14商品の仕様を一覧で確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>GEX（ジェックス）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-gex</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-gex</guid>
+    <description>GEX（ジェックス）製品の特徴、小動物・観賞魚用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ホリ（HORI）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-hori</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-hori</guid>
+    <description>ホリ（HORI）のゲーム機用コントローラー・ケースなど周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HUAWEIの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-huawei</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
+    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBLの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-jbl</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
+    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ケラッタ（Kerata）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kerata</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kerata</guid>
+    <description>ケラッタ（Kerata）製品の特徴、イブルガーゼのベビータオルやヘッドガードなど赤ちゃん用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>New Balanceの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-newbalance</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-newbalance</guid>
+    <description>New Balance(ニューバランス)の定番スニーカー996・574やランニングシューズ、キャップ・バッグの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>NIKEの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-nike</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-nike</guid>
+    <description>NIKE(ナイキ)の定番スニーカー エアフォース1・エアマックスやバックパック・アパレルの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Panasonicの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
+    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PIGEON（ピジョン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-pigeon</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-pigeon</guid>
+    <description>PIGEON（ピジョン）製品の特徴、哺乳びん・おしゃぶり・鼻吸い器など育児用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Sonyの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-sony</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-sony</guid>
+    <description>Sony製品の特徴、ヘッドホン・イヤホン・Vlogカメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SwitchBotの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-switchbot</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-switchbot</guid>
+    <description>SwitchBot製品の特徴、スマートホーム機器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タミヤ（TAMIYA）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-tamiya</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-tamiya</guid>
+    <description>タミヤ(TAMIYA)のプラモデル用工具・塗装用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>トラスコ中山(TRUSCO)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-trusco</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-trusco</guid>
+    <description>トラスコ中山(TRUSCO)の収納ボックス・工具用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>VITUREの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-viture</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-viture</guid>
+    <description>VITUREのXRグラス（スマートグラス）の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>和平フレイズの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-wahei-freiz</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-wahei-freiz</guid>
+    <description>和平フレイズのホットサンドメーカー・調理器具の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-yamazen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
+    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載34商品の仕様を一覧で確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄機のフィルター掃除の頻度は？水洗いできる・できないのメーカー別の書き方（掲載21台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-air-purifier</guid>
+    <description>空気清浄機のフィルターの掃除の頻度、水洗いできるかどうか、交換後のリセット操作は、メーカーごとに書き方が違います。掲載21台の取扱説明書の記載と、ダイキン・シャープの公式ページを引用して比べました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Power Bank 10000mAhと25000mAhの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-anker-power-bank-10000-vs-25000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-anker-power-bank-10000-vs-25000</guid>
+    <description>Anker Power Bank 10000mAh（22.5W）と25000mAh（巻取り式ケーブル内蔵）の違いを、容量・最大出力・ポート数・重量で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple Magic Mouse（USB-C）とMagic Trackpad（USB-C）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-apple-magic-mouse-vs-magic-trackpad</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-apple-magic-mouse-vs-magic-trackpad</guid>
+    <description>Apple Magic Mouse（USB-C）とMagic Trackpad（USB-C）の違いを、操作面・Multi-Touch・感圧タッチ・Vision Pro連係の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aulumu G05 AirとG09の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-aulumu-g05-air-vs-g09</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-aulumu-g05-air-vs-g09</guid>
+    <description>Aulumu G05 AirとG09の違いを、材質・可動範囲・MagSafe対応・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バトルスピリッツ エントリーデッキ 赫焔ノ風牙・デュエル・マスターズ DM25-SD2・フュージョンワールド スタートデッキ FS06の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bandai-bs-entry-26rsd01-vs-dm25-sd2-vs-fusionworld-fs06</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bandai-bs-entry-26rsd01-vs-dm25-sd2-vs-fusionworld-fs06</guid>
+    <description>バトルスピリッツ エントリーデッキ 赫焔ノ風牙・デュエル・マスターズ DM25-SD2・フュージョンワールド スタートデッキ FS06の違いを、デッキ枚数・付属品・対象年齢・発売時期の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
