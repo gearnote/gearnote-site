@@ -15,13 +15,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -40,6 +33,13 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,108 +71,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Dyson HushJet shizuka（SP01）とShark BreatheClear（HP062JGYNC）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-dyson-hushjet-sp01-vs-shark-breatheclear-hp062j</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-dyson-hushjet-sp01-vs-shark-breatheclear-hp062j</guid>
-    <description>Dyson HushJet shizuka（SP01）とShark BreatheClear（HP062JGYNC）の違いを、適用畳数・フィルター・表示と操作・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>電気ケトルの選び方ガイド｜容量・温度調節・素材・安全機能の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-electric-kettle</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-electric-kettle</guid>
+    <description>電気ケトルの容量、温度調節・保温機能、素材（樹脂・ステンレス）、蒸気レス構造、転倒お湯もれ防止などの安全機能、電気ポットとの違いを、仕様表の見方と使う場面別にわかりやすく解説します。掲載している電気ケトルを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>サンディスク エクストリーム microSD 128GBとウルトラ microSD 256GBの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-sandisk-extreme-microsd-128gb-vs-ultra-microsd-256gb</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-sandisk-extreme-microsd-128gb-vs-ultra-microsd-256gb</guid>
-    <description>サンディスク エクストリーム microSD 128GBとウルトラ microSD 256GBの違いを、容量・読み出し/書き込み速度・規格・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>高耐久microSDと通常のmicroSDの違い｜ドラレコ・防犯カメラ用の「累積録画時間」の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-microsd-high-endurance</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-microsd-high-endurance</guid>
-    <description>高耐久microSDと通常のmicroSDの違いを、KIOXIAとSanDiskの公式情報で確かめて整理しました。累積録画時間の意味と条件、保証期間の違い、V30の読み方を、掲載microSD 8枚の数字とGEARNOTE運営の計算つきでまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>フライパンの選び方ガイド｜サイズ・素材・コーティング・IH対応・重さの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-frying-pan</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-frying-pan</guid>
-    <description>フライパンの素材（アルミ・鉄・鋳鉄）とコーティングの違い、サイズと深さ、IH・ガス火の対応熱源、取っ手の種類、重さ、食洗機の可否といった仕様表の見方を、当サイト掲載のティファール・サーモス・貝印・リバーライト・グリーンパンなどの記載値とあわせて解説します。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Belkin Thunderbolt 4 ドッキングステーション 5-in-1の仕様｜重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</guid>
-    <description>Belkin Thunderbolt 4 ドッキングステーション 5-in-1 40Gbps超高速データ転送 96W PD給電の仕様。重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>貝印 軽いフライパンの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-light-frying-pan-26cm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-light-frying-pan-26cm</guid>
-    <description>貝印(KAI) 軽いフライパン 26cmの特徴を整理。メリット・デメリット、ティファール・サーモスとの比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Nature Remo E2 liteの仕様｜サイズ・重さ・対応OS（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-natureremo-e2-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-natureremo-e2-lite</guid>
-    <description>Nature Remo E2 lite 電力モニタリングシステムの仕様。サイズ・重さ・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サンディスク エクストリーム microSD 128GB SDSQXH9-128G-GHQMA の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sandisk-extreme-microsd-128gb-sdsqxh9-128g-ghqma</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sandisk-extreme-microsd-128gb-sdsqxh9-128g-ghqma</guid>
-    <description>サンディスク エクストリーム microSD 128GB SDSQXH9-128G-GHQMAの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SanDisk Ultra microSD UHS-Iカード 256GB SDSQUJQ-256G-GH3MA（Amazon.co.jp限定）の仕様｜質量・保証｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sandisk-ultra-microsd-256gb-sdsqujq-256g-gh3ma</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sandisk-ultra-microsd-256gb-sdsqujq-256g-gh3ma</guid>
-    <description>SanDisk Ultra microSD UHS-Iカード 256GB SDSQUJQ-256G-GH3MA（Amazon.co.jp限定）の仕様。質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</guid>
-    <description>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</guid>
-    <description>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山崎実業 冷蔵庫中 缶ストッカー S tower ホワイト 1479の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazaki-can-stocker-s-1479</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-can-stocker-s-1479</guid>
-    <description>山崎実業 冷蔵庫中 缶ストッカー S tower ホワイト 1479の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山崎実業 towerラップケース マグネット30cmの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazaki-tower-wrap-case-magnet-30cm-3248</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-tower-wrap-case-magnet-30cm-3248</guid>
-    <description>山崎実業 ラップケース マグネット ラップケース 30cm用 タワー ブラック 3248の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 電気毛布 掛け敷き兼用 188×130cm フランネル YMK-FK45KK(RO)の仕様｜サイズ・消費電力｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamazen-electric-blanket-kake-shiki-188x130-ymk-fk45kk-ro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamazen-electric-blanket-kake-shiki-188x130-ymk-fk45kk-ro</guid>
-    <description>山善 電気毛布 掛け敷き兼用 188×130cm フランネル YMK-FK45KK(RO)の仕様。サイズ・消費電力・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>キッチン家電の比較表（掲載52商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-kitchen-appliances</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-kitchen-appliances</guid>
+    <description>GEARNOTEに登録しているキッチン家電の52商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +264,97 @@
     <link>https://gearnote.net/brand-trusco</link>
     <guid isPermaLink="true">https://gearnote.net/brand-trusco</guid>
     <description>トラスコ中山(TRUSCO)の収納ボックス・工具用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>VITUREの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-viture</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-viture</guid>
+    <description>VITUREのXRグラス（スマートグラス）の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>和平フレイズの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-wahei-freiz</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-wahei-freiz</guid>
+    <description>和平フレイズのホットサンドメーカー・調理器具の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>山善の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-yamazen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
+    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載34商品の仕様を一覧で確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄機のフィルター掃除の頻度は？水洗いできる・できないのメーカー別の書き方（掲載21台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-air-purifier</guid>
+    <description>空気清浄機のフィルターの掃除の頻度、水洗いできるかどうか、交換後のリセット操作は、メーカーごとに書き方が違います。掲載21台の取扱説明書の記載と、ダイキン・シャープの公式ページを引用して比べました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Power Bank 10000mAhと25000mAhの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-anker-power-bank-10000-vs-25000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-anker-power-bank-10000-vs-25000</guid>
+    <description>Anker Power Bank 10000mAh（22.5W）と25000mAh（巻取り式ケーブル内蔵）の違いを、容量・最大出力・ポート数・重量で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple Magic Mouse（USB-C）とMagic Trackpad（USB-C）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-apple-magic-mouse-vs-magic-trackpad</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-apple-magic-mouse-vs-magic-trackpad</guid>
+    <description>Apple Magic Mouse（USB-C）とMagic Trackpad（USB-C）の違いを、操作面・Multi-Touch・感圧タッチ・Vision Pro連係の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aulumu G05 AirとG09の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-aulumu-g05-air-vs-g09</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-aulumu-g05-air-vs-g09</guid>
+    <description>Aulumu G05 AirとG09の違いを、材質・可動範囲・MagSafe対応・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バトルスピリッツ エントリーデッキ 赫焔ノ風牙・デュエル・マスターズ DM25-SD2・フュージョンワールド スタートデッキ FS06の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bandai-bs-entry-26rsd01-vs-dm25-sd2-vs-fusionworld-fs06</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bandai-bs-entry-26rsd01-vs-dm25-sd2-vs-fusionworld-fs06</guid>
+    <description>バトルスピリッツ エントリーデッキ 赫焔ノ風牙・デュエル・マスターズ DM25-SD2・フュージョンワールド スタートデッキ FS06の違いを、デッキ枚数・付属品・対象年齢・発売時期の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バンダイのスタートデッキ ガンダムカードゲームST02・デジモンカードゲームST-24・UNION ARENA UA37STの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bandai-gundam-st02-vs-digimon-st24-vs-union-arena-ua37st</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bandai-gundam-st02-vs-digimon-st24-vs-union-arena-ua37st</guid>
+    <description>バンダイのスタートデッキ ガンダムカードゲームST02・デジモンカードゲームST-24・UNION ARENA UA37STの違いを、デッキ枚数・同梱物・発売年・対象年齢の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BRUNO BOE139-LGRとアイリスオーヤマ UHM-280S-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bruno-boe139-vs-iris-uhm-280s-ultrasonic-humidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bruno-boe139-vs-iris-uhm-280s-ultrasonic-humidifier</guid>
+    <description>BRUNO BOE139-LGRとアイリスオーヤマ UHM-280S-Wの違いを、タンク容量・加湿量・連続運転時間・湿度設定とタイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
