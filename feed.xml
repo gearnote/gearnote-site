@@ -8,10 +8,31 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>HARIO(ハリオ)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-hario</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-hario</guid>
+    <description>HARIO（ハリオ）の耐熱ガラス製品・コーヒー器具・ドリンクウェアの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-soundpeats</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
+    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンとヘッドホンの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -33,13 +54,6 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,10 +85,10 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エレコム 電源タップ T-ST02N-2320WHとT-KTR05WH（3個口）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-elecom-power-strip-t-st02n-vs-t-ktr05wh</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-elecom-power-strip-t-st02n-vs-t-ktr05wh</guid>
-    <description>エレコム 電源タップ T-ST02N-2320WHとT-KTR05WH（3個口）の違いを、ケーブル長・雷サージ対策・定格・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>SOUNDPEATS C30とH3の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-soundpeats-c30-vs-h3</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-soundpeats-c30-vs-h3</guid>
+    <description>SOUNDPEATS C30とH3の違いを、ノイズキャンセリング・ドライバー構成・コーデック・Bluetooth・防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,80 +99,87 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電源タップと延長コードの違い｜NITEの分類・1500Wの考え方・雷ガード（掲載13台の定格・口数・コード長）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-power-strip-vs-extension</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-power-strip-vs-extension</guid>
-    <description>電源タップ（テーブルタップ）と延長コードの違いを、NITEの製品分類で整理しました。壁のコンセントの合計1500W、定格、トラッキング現象、雷ガードの範囲と、GEARNOTE掲載13台の定格・口数・コード長つきです。</description>
+    <title>ヘアアイロンの仕様一覧｜最高・最低温度・消費電力・コードの長さ・自動電源オフ・質量（掲載18台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/data-hair-iron</guid>
+    <description>GEARNOTEに掲載しているヘアアイロン（ストレート／カール／2WAY・ミニ・フィンガーほか）18台の、設定できる最高・最低温度（℃）、消費電力（W）、電源コードの長さ（m）、自動で電源が切れるまでの時間（分）、質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気毛布・ホットカーペットの選び方｜サイズ・温度調節・洗濯で絞る【2026年12月】｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-electric-blanket</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-electric-blanket</guid>
-    <description>電気毛布（掛け・敷き・兼用）とホットカーペット、こたつの違い、サイズ・温度調節・タイマー・洗濯可否といった仕様表の見方と、低温やけどなど安全に使うための注意点を解説します。掲載している電気毛布・ホットカーペットを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>BenQ BSH01 モニターアーム シングル ブラックの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-bsh01-monitor-arm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-bsh01-monitor-arm</guid>
+    <description>BenQ BSH01 モニターアーム シングル ブラックの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。BenQ BSH01 モニターアームの特徴を整理。対応モニター重量やVESA規格、メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電源タップ・延長コードの選び方ガイド｜定格容量・口数・コード長・雷ガード・USBポートの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-power-strip</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-power-strip</guid>
-    <description>電源タップと延長コードの選び方を、定格容量（15A・1500W）、口数と配置、コード長、スイングプラグとホコリシャッター、雷ガード、個別スイッチ、USBポートの出力といった項目から解説します。当サイト掲載のエレコム・サンワサプライ・Anker・CIO・UGREEN・エルパ・Tapoの記載値を使っています。</description>
+    <title>BenQ MOBIUZ EX251 24.5インチ ゲーミングモニター の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-mobiuz-ex251-gaming-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-mobiuz-ex251-gaming-monitor</guid>
+    <description>BenQ MOBIUZ EX251 ゲーミングモニターの特徴を整理。220Hz・1msの応答速度やDisplayHDR 400、メリット・デメリットをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>オーディオテクニカ ATH-M50xBT2 ワイヤレスヘッドホン（モニターヘッドホン）ブラックの仕様｜質量・充電時間｜GEARNOTE</title>
-    <link>https://gearnote.net/product-audio-technica-ath-m50xbt2-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-audio-technica-ath-m50xbt2-black</guid>
-    <description>オーディオテクニカ ATH-M50xBT2 ワイヤレスヘッドホン（モニターヘッドホン）ブラックの仕様。質量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Anker Eufy X10 Pro Omniの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-eufy-x10-pro-omni</link>
+    <guid isPermaLink="true">https://gearnote.net/product-eufy-x10-pro-omni</guid>
+    <description>Anker Eufy（ユーフィ）X10 Pro Omni ロボット掃除機の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エレコム NESTOUT 電熱ヒーター ホットマット PAD-1 OD-NESTHP1GYの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-nestout-heater-pad-od-nesthp1gy</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-nestout-heater-pad-od-nesthp1gy</guid>
-    <description>エレコム NESTOUT 電熱ヒーター ホットマット PAD-1 OD-NESTHP1GYの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>HARIO リーフティーポット ピュア700mlの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-leaf-teapot-pure-700ml-chen70t</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-leaf-teapot-pure-700ml-chen70t</guid>
+    <description>HARIO(ハリオ) リーフティーポット ピュア 実用容量700ml 耐熱ガラス CHEN-70Tの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エレコム 電源タップ 3個口 雷ガード ほこり防止シャッター 難燃性 ユリア樹脂の仕様｜寸法・質量・定格（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-power-strip-3port-surge-t-ktr05wh</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-power-strip-3port-surge-t-ktr05wh</guid>
-    <description>エレコム 電源タップ 3個口 雷ガード ほこり防止シャッター 難燃性 ユリア樹脂の仕様。寸法・質量・定格はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。エレコム 電源タップ 3個口 雷ガード T-KTR05WHの仕様を整理。定格、雷サージ吸収素子、サイズ、使い方の注意などをまとめました。</description>
+    <title>KINUJO カールアイロン 32mmの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-curl-iron-32mm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-curl-iron-32mm</guid>
+    <description>KINUJO(キヌージョ) カールアイロン 絹女 32mmの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック 食器洗い乾燥機 SOLOTA NP-TML1-Wの仕様｜寸法・質量・消費電力量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-solota-dishwasher-np-tml1-w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-solota-dishwasher-np-tml1-w</guid>
-    <description>パナソニック 食器洗い乾燥機 SOLOTA NP-TML1-W タンク式 工事不要 コンパクトタイプ パーソナル食洗機 ホワイトの仕様。寸法・質量・消費電力量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>KINUJO カールアイロン 38mmの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-curl-iron-38mm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-curl-iron-38mm</guid>
+    <description>KINUJO(キヌージョ) カールアイロン 絹女 38mmの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tapo L510E スマートLED電球の仕様｜サイズ・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-l510e-smart-bulb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-l510e-smart-bulb</guid>
-    <description>TP-Link Tapo L510E スマートLED電球の仕様。サイズ・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ロジクール ワイヤレスマウス M220の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-logicool-m220-silent-mouse</link>
+    <guid isPermaLink="true">https://gearnote.net/product-logicool-m220-silent-mouse</guid>
+    <description>ロジクール ワイヤレスマウス 静音 無線 M220CGの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tapo P300 スマートWi-Fi電源タップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-p300-smart-power-strip</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-p300-smart-power-strip</guid>
-    <description>TP-Link Tapo スマートWi-Fi電源タップ P300/Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>SOUNDPEATS C30 ノイズキャンセリング ワイヤレスイヤホンの仕様｜重量・保証・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-soundpeats-c30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-soundpeats-c30</guid>
+    <description>SOUNDPEATS C30 ノイズキャンセリング ワイヤレスイヤホンの仕様。重量・保証・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>象印 ホットプレート STAN. EA-FA10-BAの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zojirushi-stan-hot-plate-ea-fa10-ba</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-stan-hot-plate-ea-fa10-ba</guid>
-    <description>象印 ホットプレート STAN. EA-FA10-BAの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ワイヤレスマウスの仕様比較表（掲載27個）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-wireless-mouse</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-wireless-mouse</guid>
+    <description>GEARNOTE掲載のワイヤレスマウス27個のボタン数・電池寿命・DPI・質量を1枚の表に並べました。データ一覧（2026年10月31日時点）の表と同じ数字で、並びはボタン数の小さい順です。順位づけではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>雷ガード（雷サージ）とは｜電源タップの「最大サージ電圧12,500V」の読み方と、誘導雷・直撃雷の違い（掲載13台の記載つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/words-lightning-surge</link>
-    <guid isPermaLink="true">https://gearnote.net/words-lightning-surge</guid>
-    <description>電源タップの「雷ガード」は、雷サージを吸収素子で減らす機能です。サンワサプライの公式解説で、誘導雷・侵入雷・直撃雷の違い、バリスタの仕組み、最大サージ電圧が規格で変わる点を確かめ、GEARNOTE掲載13台の書き方を集計しました。</description>
+    <title>KINUJO（キヌージョ）の数字まとめ｜ヘアアイロン・ヘアドライヤーの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-kinujo</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-kinujo</guid>
+    <description>GEARNOTEに掲載しているKINUJO（キヌージョ）のヘアドライヤー、ヘアアイロンの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアアイロンの重さの読み方｜電源コード込み・本体のみ・色で変わる数字｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-hair-iron</guid>
+    <description>ヘアアイロンの質量は、電源コードを含むか、キャップを付けた状態か、さらに色によっても数字が変わります。掲載18台のメーカー公開仕様の書き方を数え、キャップや色、バレル径による重さの差をGEARNOTE運営が計算しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -334,27 +355,6 @@
     <link>https://gearnote.net/brand-wahei-freiz</link>
     <guid isPermaLink="true">https://gearnote.net/brand-wahei-freiz</guid>
     <description>和平フレイズのホットサンドメーカー・調理器具の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-yamazen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
-    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載34商品の仕様を一覧で確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>空気清浄機のフィルター掃除の頻度は？水洗いできる・できないのメーカー別の書き方（掲載21台）｜GEARNOTE</title>
-    <link>https://gearnote.net/care-air-purifier</link>
-    <guid isPermaLink="true">https://gearnote.net/care-air-purifier</guid>
-    <description>空気清浄機のフィルターの掃除の頻度、水洗いできるかどうか、交換後のリセット操作は、メーカーごとに書き方が違います。掲載21台の取扱説明書の記載と、ダイキン・シャープの公式ページを引用して比べました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
