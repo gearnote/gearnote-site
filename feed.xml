@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-marna</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
-    <description>マーナ（marna）のキッチン用品・収納用品・バス用品など生活雑貨の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,24 +71,17 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>貝印 軽量フライパン20cm DW5628とリバーライト 極JAPAN 鉄の炒め鍋28cm J1428の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-kai-light-frying-pan-20cm-dw5628-vs-riverlight-kiwami-iron-wok-j1428</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-kai-light-frying-pan-20cm-dw5628-vs-riverlight-kiwami-iron-wok-j1428</guid>
-    <description>貝印 軽量フライパン20cm DW5628とリバーライト 極JAPAN 鉄の炒め鍋28cm J1428の違いを、サイズ・重量・素材・対応熱源・お手入れの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Dyson HushJet shizuka（SP01）とShark BreatheClear（HP062JGYNC）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-dyson-hushjet-sp01-vs-shark-breatheclear-hp062j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-dyson-hushjet-sp01-vs-shark-breatheclear-hp062j</guid>
+    <description>Dyson HushJet shizuka（SP01）とShark BreatheClear（HP062JGYNC）の違いを、適用畳数・フィルター・表示と操作・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Soundcore Boom 2とBoom 2 Proの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-soundcore-boom-2-vs-boom-2-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-soundcore-boom-2-vs-boom-2-pro</guid>
-    <description>Anker Soundcore Boom 2とBoom 2 Proの違いを、最大出力・防水防塵・連続再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サーモス 保冷缶ホルダー（JDU-351 SL）とアトラス ペットボトルホルダー（ABIB-EBK）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-thermos-jdu351-vs-atlas-abib-ebk</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-thermos-jdu351-vs-atlas-abib-ebk</guid>
-    <description>サーモス 保冷缶ホルダー（JDU-351 SL）とアトラス ペットボトルホルダー（ABIB-EBK）の違いを、対応する缶・ペットボトル・サイズ・重量・材質の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>サンディスク エクストリーム microSD 128GBとウルトラ microSD 256GBの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sandisk-extreme-microsd-128gb-vs-ultra-microsd-256gb</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sandisk-extreme-microsd-128gb-vs-ultra-microsd-256gb</guid>
+    <description>サンディスク エクストリーム microSD 128GBとウルトラ microSD 256GBの違いを、容量・読み出し/書き込み速度・規格・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -99,6 +92,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>高耐久microSDと通常のmicroSDの違い｜ドラレコ・防犯カメラ用の「累積録画時間」の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-microsd-high-endurance</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-microsd-high-endurance</guid>
+    <description>高耐久microSDと通常のmicroSDの違いを、KIOXIAとSanDiskの公式情報で確かめて整理しました。累積録画時間の意味と条件、保証期間の違い、V30の読み方を、掲載microSD 8枚の数字とGEARNOTE運営の計算つきでまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>フライパンの選び方ガイド｜サイズ・素材・コーティング・IH対応・重さの見方｜GEARNOTE</title>
     <link>https://gearnote.net/guide-frying-pan</link>
     <guid isPermaLink="true">https://gearnote.net/guide-frying-pan</guid>
@@ -106,87 +106,73 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Nano トラベルアダプタ（5-in-1, 20W）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-travel-adapter-5in1-20w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-travel-adapter-5in1-20w</guid>
-    <description>Anker Nano トラベルアダプタ（5-in-1, 20W）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Belkin Thunderbolt 4 ドッキングステーション 5-in-1の仕様｜重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</guid>
+    <description>Belkin Thunderbolt 4 ドッキングステーション 5-in-1 40Gbps超高速データ転送 96W PD給電の仕様。重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Soundcore Boom 2の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-boom-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-boom-2</guid>
-    <description>Anker Soundcore Boom 2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>貝印 軽いフライパンの特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kai-light-frying-pan-26cm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kai-light-frying-pan-26cm</guid>
+    <description>貝印(KAI) 軽いフライパン 26cmの特徴を整理。メリット・デメリット、ティファール・サーモスとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Soundcore Boom 2 Proの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-boom-2-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-boom-2-pro</guid>
-    <description>Anker Soundcore Boom 2 Proの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Nature Remo E2 liteの仕様｜サイズ・重さ・対応OS（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-natureremo-e2-lite</link>
+    <guid isPermaLink="true">https://gearnote.net/product-natureremo-e2-lite</guid>
+    <description>Nature Remo E2 lite 電力モニタリングシステムの仕様。サイズ・重さ・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Soundcore Motion X600の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-motion-x600</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-motion-x600</guid>
-    <description>Anker Soundcore Motion X600の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>サンディスク エクストリーム microSD 128GB SDSQXH9-128G-GHQMA の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sandisk-extreme-microsd-128gb-sdsqxh9-128g-ghqma</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sandisk-extreme-microsd-128gb-sdsqxh9-128g-ghqma</guid>
+    <description>サンディスク エクストリーム microSD 128GB SDSQXH9-128G-GHQMAの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Soundcore Select 4 Go（ベージュ）コンパクトBluetoothスピーカー A31X1の仕様｜サイズ・重さ｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-select-4-go-beige-a31x1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-select-4-go-beige-a31x1</guid>
-    <description>Anker Soundcore Select 4 Go（ベージュ）コンパクトBluetoothスピーカー A31X1の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SanDisk Ultra microSD UHS-Iカード 256GB SDSQUJQ-256G-GH3MA（Amazon.co.jp限定）の仕様｜質量・保証｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sandisk-ultra-microsd-256gb-sdsqujq-256g-gh3ma</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sandisk-ultra-microsd-256gb-sdsqujq-256g-gh3ma</guid>
+    <description>SanDisk Ultra microSD UHS-Iカード 256GB SDSQUJQ-256G-GH3MA（Amazon.co.jp限定）の仕様。質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>貝印 軽いフライパン20cmの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-light-frying-pan-20cm-dw5628</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-light-frying-pan-20cm-dw5628</guid>
-    <description>貝印 KAI 軽い 軽量 高熱効率 フライパン 20cm IH対応 KHS DW5628の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</guid>
+    <description>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マーナ (marna) 差しこみやすいターナーの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-marna-easy-insert-turner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-marna-easy-insert-turner</guid>
-    <description>マーナ (marna) 差しこみやすいターナーの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。マーナ 差しこみやすいターナーの特徴を整理。角度を選ばず差しこめるシリコン製フライ返しのメリット・デメリットをまとめました。</description>
+    <title>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</guid>
+    <description>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>【純正品】シャープ 糸くずフィルター 抗菌・防カビ仕様 ES-LP3の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sharp-es-lp3-lint-filter</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sharp-es-lp3-lint-filter</guid>
-    <description>【純正品】シャープ 糸くずフィルター 抗菌・防カビ仕様 ES-LP3 (ES-LP1/ES-LP2後継品)の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>山崎実業 冷蔵庫中 缶ストッカー S tower ホワイト 1479の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazaki-can-stocker-s-1479</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-can-stocker-s-1479</guid>
+    <description>山崎実業 冷蔵庫中 缶ストッカー S tower ホワイト 1479の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ソニー ULT FIELD 3の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-srs-ult30-ult-field-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-srs-ult30-ult-field-3</guid>
-    <description>ソニー ULT FIELD 3（SRS-ULT30）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>山崎実業 towerラップケース マグネット30cmの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazaki-tower-wrap-case-magnet-30cm-3248</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-tower-wrap-case-magnet-30cm-3248</guid>
+    <description>山崎実業 ラップケース マグネット ラップケース 30cm用 タワー ブラック 3248の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ソニー ULT TOWER 9（SRS-ULT900）の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-srs-ult900-ult-tower-9</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-srs-ult900-ult-tower-9</guid>
-    <description>ソニー ULT TOWER 9（SRS-ULT900）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サーモス 保冷缶ホルダー350ml JDU-351の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-thermos-can-holder-350ml-jdu351</link>
-    <guid isPermaLink="true">https://gearnote.net/product-thermos-can-holder-350ml-jdu351</guid>
-    <description>サーモス 保冷缶ホルダー 350ml缶用 2wayタイプ シルバー JDU-351 SLの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ツインバード コードレススティッククリーナー ETC-EA87GY（グレー）の仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-twinbird-cordless-cleaner-etc-ea87gy</link>
-    <guid isPermaLink="true">https://gearnote.net/product-twinbird-cordless-cleaner-etc-ea87gy</guid>
-    <description>ツインバード コードレススティッククリーナー ETC-EA87GY（グレー）の仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>山善 電気毛布 掛け敷き兼用 188×130cm フランネル YMK-FK45KK(RO)の仕様｜サイズ・消費電力｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazen-electric-blanket-kake-shiki-188x130-ymk-fk45kk-ro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazen-electric-blanket-kake-shiki-188x130-ymk-fk45kk-ro</guid>
+    <description>山善 電気毛布 掛け敷き兼用 188×130cm フランネル YMK-FK45KK(RO)の仕様。サイズ・消費電力・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -295,6 +281,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>マーナ(marna)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-marna</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-marna</guid>
+    <description>マーナ（marna）のキッチン用品・収納用品・バス用品など生活雑貨の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>New Balanceの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/brand-newbalance</link>
     <guid isPermaLink="true">https://gearnote.net/brand-newbalance</guid>
@@ -355,6 +348,13 @@
     <link>https://gearnote.net/brand-tiger</link>
     <guid isPermaLink="true">https://gearnote.net/brand-tiger</guid>
     <description>タイガー魔法瓶(TIGER)製品の特徴、炊飯器・コーヒーメーカー・水筒・ケトルの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>トラスコ中山(TRUSCO)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-trusco</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-trusco</guid>
+    <description>トラスコ中山(TRUSCO)の収納ボックス・工具用品の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
