@@ -43,13 +43,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,13 +64,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -85,52 +71,73 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ブラザー DCP-J916NとMFC-J6983CDWの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-brother-dcp-j916n-vs-mfc-j6983cdw</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-brother-dcp-j916n-vs-mfc-j6983cdw</guid>
-    <description>ブラザー DCP-J916NとMFC-J6983CDWの違いを、用紙サイズ・FAX・ADF・給紙・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>COWAY AIRMEGA 150とAIRMEGA 300の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-coway-airmega-150-vs-airmega-300</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-coway-airmega-150-vs-airmega-300</guid>
-    <description>COWAY AIRMEGA 150とAIRMEGA 300の違いを、適用床面積・清浄時間・フィルター構成・本体サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>スマホの充電が遅い原因の見分け方｜充電器のW・ケーブルの規格・端末の上限・ワイヤレスの条件の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-slow-charging</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-slow-charging</guid>
+    <description>スマホの充電が遅い・急に遅くなったときの原因を、充電器の出力W・PD/PPS、複数ポートの分配、ケーブルの対応W数、端末側の上限、ワイヤレス充電の条件に分けて整理。当サイト掲載商品の仕様集計と、上限の目安を出す計算例つき。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Echo Show 5（第3世代）とEcho Show 8（第3世代）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-echo-show-5-vs-echo-show-8</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-echo-show-5-vs-echo-show-8</guid>
-    <description>Amazon Echo Show 5（第3世代）とEcho Show 8（第3世代）の違いを、ディスプレイ・カメラ・スピーカー・スマートホームハブで比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Anker USB-C &amp; ライトニング ケーブル の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-usbc-lightning-cable-60w-nylon-18m</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-usbc-lightning-cable-60w-nylon-18m</guid>
+    <description>Anker USB-C &amp; ライトニング ケーブル (60W, 高耐久ナイロン) 1.8m ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハイセンスの冷蔵庫 HR-A45S（45L）・HR-B91HW（87L）・HR-D1701S（175L）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-hisense-fridge-45l-vs-87l-vs-175l</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-hisense-fridge-45l-vs-87l-vs-175l</guid>
-    <description>ハイセンスの冷蔵庫 HR-A45S（45L）・HR-B91HW（87L）・HR-D1701S（175L）の違いを、容量・ドア数・寸法・質量・霜取り・運転音の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Eufy SmartTrack Linkの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-eufy-smarttrack-link</link>
+    <guid isPermaLink="true">https://gearnote.net/product-eufy-smarttrack-link</guid>
+    <description>Eufy SmartTrack Link（キーホルダー型紛失防止タグ）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャープ 衣類乾燥除湿機 CV-T71-W・CM-T100-W・CV-TH150-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-sharp-cv-t71-vs-cm-t100-w-vs-cv-th150-w</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-sharp-cv-t71-vs-cm-t100-w-vs-cv-th150-w</guid>
-    <description>シャープ 衣類乾燥除湿機 CV-T71-W・CM-T100-W・CV-TH150-Wの違いを、方式・定格除湿能力・除湿可能面積・衣類乾燥時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>HUAWEI WATCH FIT 4（ブラック）の仕様｜サイズ・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-huawei-watch-fit-4-sapphire-glass-black-sya-b19</link>
+    <guid isPermaLink="true">https://gearnote.net/product-huawei-watch-fit-4-sapphire-glass-black-sya-b19</guid>
+    <description>HUAWEI WATCH FIT 4（ブラック）の仕様。サイズ・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-06）。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャープ空気清浄機 KI-TS50とKI-TX75の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-sharp-ki-ts50-vs-ki-tx75</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-sharp-ki-ts50-vs-ki-tx75</guid>
-    <description>シャープ空気清浄機 KI-TS50とKI-TX75の違いを、適用畳数・加湿量・本体サイズ・運転音・搭載機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>[ムーンバット] マジカルテック 超軽量 折りたたみ傘 65g 手開き 無地 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-moonbat-magical-tech-65g-folding-umbrella</link>
+    <guid isPermaLink="true">https://gearnote.net/product-moonbat-magical-tech-65g-folding-umbrella</guid>
+    <description>ムーンバット マジカルテック 超軽量折りたたみ傘の特徴を整理。親骨50cmで約65g、カーボンファイバー骨や手開き式などの仕様、メリット・デメリット、向いている人をまとめました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>タイガー 圧力IH炊飯器 JPV-X180KO（一升炊き）とJPV-X100WO（5.5合炊き）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-tiger-jpv-x180-vs-jpv-x100</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-tiger-jpv-x180-vs-jpv-x100</guid>
-    <description>タイガー 圧力IH炊飯器 JPV-X180KO（一升炊き）とJPV-X100WO（5.5合炊き）の違いを、炊飯容量・消費電力・サイズと重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>ピップ プリーツガード 保湿快適 ぬれキープマスク 16枚入り 加湿フィルター の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-pip-pleats-guard-moist-keep-mask-16-h292</link>
+    <guid isPermaLink="true">https://gearnote.net/product-pip-pleats-guard-moist-keep-mask-16-h292</guid>
+    <description>ピップ プリーツガード 保湿快適 ぬれキープマスク 16枚入り 加湿フィルター 無香タイプ H292の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SwitchBot LED電球 スマートライト（2個パック）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-switchbot-led-bulb</link>
+    <guid isPermaLink="true">https://gearnote.net/product-switchbot-led-bulb</guid>
+    <description>SwitchBot LED電球 スマートライト（2個パック）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>象印 電気ケトル CK-JA08AM-WZ（0.8L・エクリュ・蒸気レス構造）の仕様｜寸法・質量・定格容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-zojirushi-electric-kettle-ck-ja08am-wz-ecru-08l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-electric-kettle-ck-ja08am-wz-ecru-08l</guid>
+    <description>象印 電気ケトル CK-JA08AM-WZ（0.8L・エクリュ・蒸気レス構造）の仕様。寸法・質量・定格容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>iPhoneケース・アクセサリーの比較表（掲載53商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-iphone-accessories</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-iphone-accessories</guid>
+    <description>GEARNOTEに登録しているiPhoneケース・アクセサリーの53商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/brand-sony</link>
     <guid isPermaLink="true">https://gearnote.net/brand-sony</guid>
     <description>Sony製品の特徴、ヘッドホン・イヤホン・Vlogカメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-soundpeats</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
-    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンとヘッドホンの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
