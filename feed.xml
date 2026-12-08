@@ -15,13 +15,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -54,6 +47,13 @@
     <link>https://gearnote.net/category-fashion</link>
     <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
     <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ゲームの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-games</link>
+    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
+    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。対応ハードの確認、年齢区分の見方、購入前の確認リスト、AとBの違いを並べた比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -92,10 +92,17 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</guid>
-    <description>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを、スチーム量・重量・消費電力・水タンクの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>EarFun Air Pro 4とAir Pro 4+の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</guid>
+    <description>EarFun Air Pro 4とAir Pro 4+の違いを、ドライバー構成・Bluetooth・コーデック・再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL Live Beam 4とJBL Wave Buds 3の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-jbl-live-beam-4-vs-wave-buds-3</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-jbl-live-beam-4-vs-wave-buds-3</guid>
+    <description>JBL Live Beam 4とJBL Wave Buds 3の違いを、形状・ノイズキャンセリング・再生時間・防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -106,122 +113,87 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>クーラーボックスと保冷バッグの違い｜断熱材・容量(L)・保冷力の書き方（掲載12点の数字つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-cooler-box-vs-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-cooler-box-vs-bag</guid>
-    <description>クーラーボックス（ハード）と保冷バッグ（ソフト）、電源で冷やすポータブル冷蔵庫の違いを、断熱材・容量(L)・質量・保冷時間の書き方から整理しました。シマノ公式のI-CE値と、GEARNOTE掲載12点の容量・質量の計算つきです。</description>
+    <title>スマートスピーカーとBluetoothスピーカーの違い｜Wi-Fiと電源・防水の書き方（掲載44台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-smart-speaker-vs-bluetooth-speaker</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-smart-speaker-vs-bluetooth-speaker</guid>
+    <description>スマートスピーカーとBluetoothスピーカーの違いを、Googleの公式ヘルプとソニーの仕様表で確かめて整理しました。Wi-FiとBluetoothのつなぎ方、電源、防水の書き方の違いを、掲載44台の集計つきでまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>クーラーボックス・保冷バッグ・ポータブル冷蔵庫の選び方ガイド｜容量・保冷時間・断熱構造・電源・温度設定の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-cooler-box</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-cooler-box</guid>
-    <description>ハードタイプのクーラーボックス、折りたたみのソフトクーラー、保冷剤、コンプレッサー式のポータブル冷蔵庫の違いと、容量(L)・I-CE値・断熱構造・電源・温度設定・運転音といった仕様表の見方を、当サイト掲載のコールマン・シマノ・サーモス・キャプテンスタッグ・Alpicool・アイリスオーヤマなどの記載値とあわせて解説します。</description>
+    <title>EarFun Air Pro 4 ワイヤレスイヤホン Bluetooth 5.4の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-earfun-airpro4</link>
+    <guid isPermaLink="true">https://gearnote.net/product-earfun-airpro4</guid>
+    <description>EarFun Air Pro 4 ワイヤレスイヤホン Bluetooth 5.4の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。EarFun Air Pro 4 ワイヤレスイヤホンの特徴を整理。ハイブリッドANC・LDAC対応・最大52時間再生などのスペックとメリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>衣類スチーマー・スチームアイロンの選び方ガイド｜タイプ・スチーム量・立ち上がり・タンク容量・重さの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-garment-steamer</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-garment-steamer</guid>
-    <description>ハンディ型の衣類スチーマー、コードレススチームアイロン、置き型（ハンガー式）スチーマーの違い、スチーム量（g/分）、立ち上がり時間、連続運転時間、タンク容量、重さ、温度設定の読み方を、当サイト掲載のパナソニック・ティファール・スチームワン・ツインバードの記載値とあわせて解説します。</description>
+    <title>ハイセンス 全自動洗濯機 5.5kg HW-K55Bの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hisense-washing-machine-55kg-hw-k55b</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hisense-washing-machine-55kg-hw-k55b</guid>
+    <description>ハイセンス 全自動洗濯機 5.5kg HW-K55Bの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ハイセンス 全自動洗濯機 5.5kg HW-K55Bの特徴を整理。スリム設計、最短14分洗濯、風乾燥、予約機能、設置サイズや注意点をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マイクの選び方ガイド｜USB・XLR・ワイヤレス・オンカメラの違いと指向特性・ファントム電源・周波数特性の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-microphone</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-microphone</guid>
-    <description>USBマイクとXLRマイク、ダイナミックとコンデンサー、ワイヤレスのピンマイクとオンカメラマイクの違い、指向特性・周波数特性・感度・ファントム電源・伝送距離の読み方を、当サイト掲載のオーディオテクニカ・SHURE・DJI・RODEなどの記載値とあわせて解説します。</description>
+    <title>JBL Live Beam 4 ワイヤレスイヤホン（サンド・スマートディスプレイ付きケース）の仕様｜重量・充電時間｜GEARNOTE</title>
+    <link>https://gearnote.net/product-jbl-live-beam-4-sand-anc-earbuds</link>
+    <guid isPermaLink="true">https://gearnote.net/product-jbl-live-beam-4-sand-anc-earbuds</guid>
+    <description>JBL Live Beam 4 ワイヤレスイヤホン（サンド・スマートディスプレイ付きケース）の仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Webカメラ・マイクの選び方ガイド｜解像度・画角・マイク性能・接続の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-webcam</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-webcam</guid>
-    <description>Webカメラの解像度とフレームレート、画角、オートフォーカス、内蔵マイクと外付けマイクの違い、マイクの指向性、USB接続とXLR接続といった仕様表の見方を、当サイト掲載のロジクール・Anker・Insta360・FIFINE・SHUREなどの記載値とあわせて解説します。</description>
+    <title>Marshall Emberton IIの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-marshall-emberton-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-marshall-emberton-2</guid>
+    <description>Marshall ワイヤレスポータブル防水スピーカー Emberton IIの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker MagGo Wireless Charging Stationの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-maggo-3in1-dock-stand-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-maggo-3in1-dock-stand-white</guid>
-    <description>Anker MagGo Wireless Charging Stationの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Anker MagGo Wireless Charging Station (3-in-1, Dock Stand)（Qi2最大15W・3台同時充電・角度調整）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
+    <title>Ninja Blast Max コードレスミキサー BC251JGYの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ninja-blast-max-blender-bc251j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ninja-blast-max-blender-bc251j</guid>
+    <description>Ninja Blast Max コードレスミキサー BC251JGYの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Ninja Blast Max コードレスミキサー BC251JGY（3つのAuto-iQプログラム搭載の持ち運べるブレンダー）の特徴を整理。容量、刃の仕様、充電時間など注意点をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー 有線LANアダプター Giga Type-Aの仕様｜寸法・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-buffalo-lan-adapter-lua6-u3-agte</link>
-    <guid isPermaLink="true">https://gearnote.net/product-buffalo-lan-adapter-lua6-u3-agte</guid>
-    <description>バッファロー 有線LANアダプター Giga Type-A LUA6-U3-AGTE-NBKの仕様。寸法・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SanDisk Extreme PRO ポータブルSSD E83 2TB（USB4・SDSSDE83-2T00-G25）の仕様｜容量・型番｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sandisk-extreme-pro-portable-ssd-e83-2tb-sdssde83</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sandisk-extreme-pro-portable-ssd-e83-2tb-sdssde83</guid>
+    <description>SanDisk Extreme PRO ポータブルSSD E83 2TB（USB4・SDSSDE83-2T00-G25）の仕様。容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>DJI Mic Mini 2S（1TX+1RX+ケース）の仕様｜質量・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dji-mic-mini-2s-1tx-1rx-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dji-mic-mini-2s-1tx-1rx-case</guid>
-    <description>DJI Mic Mini 2S（1TX+1RX+ケース）の仕様。質量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。DJI Mic Mini 2S（1TX+1モバイルRX+充電ケース）の特徴を整理。32-bitフロート収録、AIノイズキャンセリング、充電ケース付属など仕様と注意点をまとめました。</description>
+    <title>SanDisk microSD Express Card 256GB forの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sandisk-microsd-express-256gb-switch2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sandisk-microsd-express-256gb-switch2</guid>
+    <description>【任天堂ライセンス商品】SanDisk microSD Express Card 256GB for Nintendo Switch 2の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>GARMIN Forerunner 70 Blackの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-garmin-forerunner-70-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-garmin-forerunner-70-black</guid>
-    <description>GARMIN Forerunner 70 Black ランニングウォッチ（AMOLED 1.2インチ）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>シロカ DC 扇風機 リビング サーキュレーター SF-C151の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-siroca-dc-fan-circulator-sf-c151</link>
+    <guid isPermaLink="true">https://gearnote.net/product-siroca-dc-fan-circulator-sf-c151</guid>
+    <description>シロカ DC 扇風機 リビング サーキュレーター SF-C151 ホワイト[アロマ/リモコン付き/逆回転モード/風量8段階/省エネ]の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KINUJO 2WAY IRONの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kinujo-2way-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kinujo-2way-iron</guid>
-    <description>KINUJO(キヌージョ) 2WAY IRON 32mmの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Sonos Roam 2の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sonos-roam-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sonos-roam-2</guid>
+    <description>Sonos Roam 2の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KIOXIA EXCERIA PRO SDカードの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-exceria-pro-sd-uhs2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-exceria-pro-sd-uhs2</guid>
-    <description>KIOXIA EXCERIA PRO SDXC UHS-II メモリカード 128GBの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
+    <title>山崎実業 tower まな板&amp;包丁スタンドの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazaki-tower-cutting-board-knife-stand-6775</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-tower-cutting-board-knife-stand-6775</guid>
+    <description>山崎実業(Yamazaki) tower カッティングボード&amp;ナイフスタンド ホワイト 6775の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Logicool G ゲーミングヘッドセット G335の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-g335-gaming-headset</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-g335-gaming-headset</guid>
-    <description>Logicool G ゲーミングヘッドセット G335の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マーナ (marna) キッチンペーパーホルダー Lの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-marna-kitchen-paper-holder-l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-marna-kitchen-paper-holder-l</guid>
-    <description>マーナ キッチンペーパーホルダー Lの特徴を整理。大判サイズ対応・片手で切れる吸盤式ホルダーのメリット・デメリットをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SONY 純正バッテリー NP-FW50の仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-np-fw50-genuine-battery</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-np-fw50-genuine-battery</guid>
-    <description>SONY 純正バッテリー NP-FW50の仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。SONY純正バッテリーNP-FW50の特徴を整理。対応機種やインフォリチウム機能、純正品と互換品の違いをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ティファール コードレススチームアイロン フリームーブ ミニ FV6111J0の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tefal-cordless-steam-iron-free-move-mini-fv6111j0</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tefal-cordless-steam-iron-free-move-mini-fv6111j0</guid>
-    <description>ティファール コードレススチームアイロン フリームーブ ミニ FV6111J0 ジェットスチーム最大80g/分 立ち上がり約30秒 セラミックかけ面の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サーモス ソフトクーラー 15L 保冷バッグ 5層断熱構造 折りたためるの仕様｜寸法・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-thermos-soft-cooler-rfd-15l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-thermos-soft-cooler-rfd-15l</guid>
-    <description>サーモス ソフトクーラー 15L 保冷バッグ 5層断熱構造 折りたためる はっ水加工 ボックス型 RFD-0151 オールブラックの仕様。寸法・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼブラ(ZEBRA) ジェルボールペン サラサクリップ 0.5mmの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zebra-sarasa-clip-05-color5set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zebra-sarasa-clip-05-color5set</guid>
-    <description>ゼブラ(ZEBRA) ジェルボールペン サラサクリップ 0.5mmの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。コバルトブルー・ライトブルー・ライトグリーン・オレンジ・ピンクの5色セット。水性顔料ジェルインクで、なめらかな書き味です。</description>
+    <title>山崎実業(Yamazaki) ダンベルラック タワー tower ブラックの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yamazaki-tower-dumbbell-rack-1964</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yamazaki-tower-dumbbell-rack-1964</guid>
+    <description>山崎実業(Yamazaki) ダンベルラック タワー tower ブラックの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。山崎実業 ダンベルラック タワー 1964の特徴を整理。サイズ・耐荷重・素材などの仕様、メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -257,6 +229,13 @@
     <link>https://gearnote.net/brand-popmart</link>
     <guid isPermaLink="true">https://gearnote.net/brand-popmart</guid>
     <description>POP MART(ポップマート)のブラインドボックスフィギュア・コレクターズグッズの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -299,6 +278,13 @@
     <link>https://gearnote.net/compare-bruno-boe122-vs-comfee-air-fryer-4l</link>
     <guid isPermaLink="true">https://gearnote.net/compare-bruno-boe122-vs-comfee-air-fryer-4l</guid>
     <description>BRUNO ガラスエアフライヤー BOE122-GRGとCOMFEE&#x27; ノンフライヤー 4Lの違いを、容量・サイズ・重量・プリセットメニュー数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</guid>
+    <description>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを、スチーム量・重量・消費電力・水タンクの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +341,20 @@
     <link>https://gearnote.net/compare-logicool-mx-ergo-s-vs-elecom-ist-plus-vs-buffalo-bstbb700</link>
     <guid isPermaLink="true">https://gearnote.net/compare-logicool-mx-ergo-s-vs-elecom-ist-plus-vs-buffalo-bstbb700</guid>
     <description>親指操作トラックボール ロジクール MX ERGO S・エレコム IST PLUS・バッファロー BSTBB700の違いを、接続方式・ボタン数・電源・センサー感度・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-motorola-razr-fold-vs-xiaomi-poco-f9-ultra</guid>
+    <description>モトローラ motorola razr fold（12GB/256GB）とXiaomi POCO F9 Ultra（16GB/512GB）の違いを、ディスプレイ・プロセッサー・メモリ・バッテリー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ストレートヘアアイロン ナノケア EH-HN50-WとEH-HS9J-Kの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-eh-hn50-vs-eh-hs9j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-eh-hn50-vs-eh-hs9j</guid>
+    <description>パナソニック ストレートヘアアイロン ナノケア EH-HN50-WとEH-HS9J-Kの違いを、プレート・本体寸法と質量・海外対応の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
