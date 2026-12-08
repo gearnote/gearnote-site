@@ -8,31 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>CIOの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-cio</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-cio</guid>
-    <description>CIO製品の特徴、充電器・モバイルバッテリー・ケーブルの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-soundpeats</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
-    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンとヘッドホンの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,6 +43,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -85,6 +71,13 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -92,94 +85,52 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>ブラザー DCP-J916NとMFC-J6983CDWの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-brother-dcp-j916n-vs-mfc-j6983cdw</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-brother-dcp-j916n-vs-mfc-j6983cdw</guid>
+    <description>ブラザー DCP-J916NとMFC-J6983CDWの違いを、用紙サイズ・FAX・ADF・給紙・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>機内持ち込みできるモバイルバッテリーの容量(Wh)はいくつまで？｜mAhからの換算・160Wh・2個の見方と表記の読み違い｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-flight-power-bank</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-flight-power-bank</guid>
-    <description>機内持ち込みのモバイルバッテリーは、国土交通省の案内で160Whまで・2個まで（確認日 2026年10月28日）。mAhからWhへの換算式、当サイト掲載26品の換算一覧、メーカーごとの容量表記の違いを整理します。</description>
+    <title>COWAY AIRMEGA 150とAIRMEGA 300の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-coway-airmega-150-vs-airmega-300</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-coway-airmega-150-vs-airmega-300</guid>
+    <description>COWAY AIRMEGA 150とAIRMEGA 300の違いを、適用床面積・清浄時間・フィルター構成・本体サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ワイヤレスイヤホンの選び方ガイド｜ノイズキャンセリング・装着タイプ・再生時間の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-earbuds</guid>
-    <description>ワイヤレスイヤホンの装着タイプ（カナル型・オープンイヤー型）とノイズキャンセリング、接続方式・コーデック、再生時間・防水等級の見方を、使う場面別に解説します。掲載しているワイヤレスイヤホンを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>Echo Show 5（第3世代）とEcho Show 8（第3世代）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-echo-show-5-vs-echo-show-8</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-echo-show-5-vs-echo-show-8</guid>
+    <description>Amazon Echo Show 5（第3世代）とEcho Show 8（第3世代）の違いを、ディスプレイ・カメラ・スピーカー・スマートホームハブで比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ブラウン 電気シェーバー シリーズ8 8560ccの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-braun-series8-8560cc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-braun-series8-8560cc</guid>
-    <description>ブラウン 電気シェーバー シリーズ8 8560ccの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ハイセンスの冷蔵庫 HR-A45S（45L）・HR-B91HW（87L）・HR-D1701S（175L）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hisense-fridge-45l-vs-87l-vs-175l</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hisense-fridge-45l-vs-87l-vs-175l</guid>
+    <description>ハイセンスの冷蔵庫 HR-A45S（45L）・HR-B91HW（87L）・HR-D1701S（175L）の違いを、容量・ドア数・寸法・質量・霜取り・運転音の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CIO SMARTCOBY Ex02 マグネットモバイルバッテリーの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cio-smartcoby-ex02-magnetic-powerbank</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cio-smartcoby-ex02-magnetic-powerbank</guid>
-    <description>CIO SMARTCOBY Ex02 マグネット ワイヤレス充電 モバイルバッテリーの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>シャープ 衣類乾燥除湿機 CV-T71-W・CM-T100-W・CV-TH150-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sharp-cv-t71-vs-cm-t100-w-vs-cv-th150-w</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sharp-cv-t71-vs-cm-t100-w-vs-cv-th150-w</guid>
+    <description>シャープ 衣類乾燥除湿機 CV-T71-W・CM-T100-W・CV-TH150-Wの違いを、方式・定格除湿能力・除湿可能面積・衣類乾燥時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>GUM(ガム) プラスデンタルリンス 低刺激ノンアルコールタイプ 900ml×2本の商品情報｜GEARNOTE</title>
-    <link>https://gearnote.net/product-gum-plus-dental-rinse-nonalcohol-900x2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-gum-plus-dental-rinse-nonalcohol-900x2</guid>
-    <description>サンスター GUM プラスデンタルリンス ノンアルコール 900ml×2本の商品情報。区分、薬用成分の名称、内容量、使い方、使用上の注意をまとめました。</description>
+    <title>シャープ空気清浄機 KI-TS50とKI-TX75の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sharp-ki-ts50-vs-ki-tx75</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sharp-ki-ts50-vs-ki-tx75</guid>
+    <description>シャープ空気清浄機 KI-TS50とKI-TX75の違いを、適用畳数・加湿量・本体サイズ・運転音・搭載機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>貝印 KAI 軽い まな板 M 310×215mm ベージュ AP5343の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-light-cutting-board-m-ap5343</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-light-cutting-board-m-ap5343</guid>
-    <description>貝印 KAI 軽い まな板 M 310×215mm ベージュ AP5343の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。貝印 KAI 軽いまな板M AP5343の特徴を整理。片手で持てる軽さ・すべり止め付き・くぼみ構造などのスペックとメリット・デメリットをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>フィリップス(PHILIPS) ボディグルーマー 3000シリーズ BG3470/15 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-bodygroomer-bg3470</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-bodygroomer-bg3470</guid>
-    <description>フィリップス(PHILIPS) ボディグルーマー 3000シリーズ BG3470/15の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セイワ(SEIWA) 車内用品 コンパクトキャッチクリップ 2個セット IMP151 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-compact-catch-clip-2p-imp151</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-compact-catch-clip-2p-imp151</guid>
-    <description>セイワ コンパクトキャッチクリップ IMP151の特徴を整理。駐車券やカードを挟めるシリコンヒゲ式クリップ2個セットの使い方と、取り付け時の注意点をまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATS Air5 Pro ワイヤレスイヤホン 55dBノイズキャンセリングの仕様｜質量・Bluetooth｜GEARNOTE</title>
-    <link>https://gearnote.net/product-soundpeats-air5-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-soundpeats-air5-pro</guid>
-    <description>SOUNDPEATS Air5 Pro ワイヤレスイヤホンの仕様。質量・Bluetooth・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤマキ 龍馬鍋つゆ 地鶏だし塩 700g×2の仕様｜内容量・原材料・賞味期限（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamaki-ryoma-nabetsuyu-jidori-shio-700g2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamaki-ryoma-nabetsuyu-jidori-shio-700g2</guid>
-    <description>ヤマキ 龍馬鍋つゆ 地鶏だし塩 700g×2の仕様。内容量・原材料・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ジップロック イージージッパー M 透明 40枚入【大容量】 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ziploc-easy-zipper-m-40</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ziploc-easy-zipper-m-40</guid>
-    <description>ジップロック イージージッパー M 40枚入の仕様を整理。袋サイズ、冷凍や電子レンジ解凍の注意などをまとめました。</description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ナッツ・保存食の比較表（掲載41商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-nuts-preserved-food</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-nuts-preserved-food</guid>
-    <description>GEARNOTEに登録しているナッツ・保存食の43商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>タイガー 圧力IH炊飯器 JPV-X180KO（一升炊き）とJPV-X100WO（5.5合炊き）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-tiger-jpv-x180-vs-jpv-x100</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-tiger-jpv-x180-vs-jpv-x100</guid>
+    <description>タイガー 圧力IH炊飯器 JPV-X180KO（一升炊き）とJPV-X100WO（5.5合炊き）の違いを、炊飯容量・消費電力・サイズと重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -243,6 +194,13 @@
     <link>https://gearnote.net/brand-champion</link>
     <guid isPermaLink="true">https://gearnote.net/brand-champion</guid>
     <description>Champion(チャンピオン)の定番パーカー・Tシャツ・スウェット・キャップの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CIOの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-cio</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-cio</guid>
+    <description>CIO製品の特徴、充電器・モバイルバッテリー・ケーブルの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +313,48 @@
     <link>https://gearnote.net/brand-nike</link>
     <guid isPermaLink="true">https://gearnote.net/brand-nike</guid>
     <description>NIKE(ナイキ)の定番スニーカー エアフォース1・エアマックスやバックパック・アパレルの特徴、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Ninjaの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-ninja</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-ninja</guid>
+    <description>Ninja（SharkNinja）製品の特徴、自動調理器・ノンフライヤーの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Panasonicの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-panasonic</guid>
+    <description>Panasonic製品の特徴、シェーバー・ドライヤー・電池の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PIGEON（ピジョン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-pigeon</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-pigeon</guid>
+    <description>PIGEON（ピジョン）製品の特徴、哺乳びん・おしゃぶり・鼻吸い器など育児用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SALONIAの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-salonia</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-salonia</guid>
+    <description>SALONIA（サロニア）製品の特徴、ヘアアイロン・ドライヤー・美顔器の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Sonyの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-sony</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-sony</guid>
+    <description>Sony製品の特徴、ヘッドホン・イヤホン・Vlogカメラの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SOUNDPEATSの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-soundpeats</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-soundpeats</guid>
+    <description>SOUNDPEATS（サウンドピーツ）の完全ワイヤレスイヤホンとヘッドホンの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
