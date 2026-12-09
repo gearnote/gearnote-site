@@ -18868,8 +18868,8 @@ const RANKING_POOL = [
     page: "product-fujiboeki-acacia-lunch-plate-4-divided-30151",
   },
   {
-    name: "西海陶器 波佐見焼 カレー・パスタ皿21cm 13306",
-    excerpt: "径21.5cm・容量600mlの波佐見焼のカレー・パスタ皿。藍丸紋5柄セットで、食洗機・電子レンジ対応と記載された日本製の磁器。",
+    name: "西海陶器 カレー・パスタ皿21cm 13306",
+    excerpt: "径21.5cm・容量425mlの磁器のカレー・パスタ皿（メーカー表記の生産地は美濃）。藍丸紋5柄セットで、食洗機・電子レンジ対応と記載された日本製の磁器。",
     img: "https://m.media-amazon.com/images/I/81uHxjpZsIL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B00LHPW2IU?tag=hide0122-22",
     page: "product-saikaitoki-hasami-curry-pasta-plate-21cm-13306",
