@@ -15,6 +15,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -43,10 +50,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゲームの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-games</link>
-    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
-    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。対応ハードの確認、年齢区分の見方、購入前の確認リスト、AとBの違いを並べた比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,6 +78,13 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -85,73 +99,45 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazonプライム感謝祭特集｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-prime-appreciation-202610</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-prime-appreciation-202610</guid>
-    <description>2026年のAmazonプライム感謝祭は終了しました。家電・ガジェット・美容・日用品・食品・ベビー・ペットなど幅広いジャンルの商品の仕様紹介は、引き続きご覧いただけます。公式発表の内容と、次のセールまでにやっておくと良いこともまとめています。</description>
+    <title>冷蔵庫の選び方ガイド｜容量・幅・ドア数・設置の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-refrigerator</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-refrigerator</guid>
+    <description>一人暮らし向けの小型冷蔵庫を中心に、容量（定格内容積）、サイズ、ドア数と開き方、霜取り方式、年間消費電力量といった仕様表の見方と、搬入経路や放熱スペースなど設置前に確認したい点を解説します。掲載している冷蔵庫を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゲーム機周辺機器（Switch 2・PS5）の選び方ガイド｜ケース・充電・カメラ・ヘッドセット・リモートプレーヤーの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-game-accessories</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-game-accessories</guid>
-    <description>Nintendo Switch 2とPS5まわりの周辺機器を、対応機種、収納できるゲームカードの枚数、充電グリップとACアダプターの出力、カメラの画角、ヘッドセットの仕様、PlayStation Portalの通信環境といった項目から解説します。当サイト掲載の任天堂・HORI・PowerA・ソニー・エレコムなどの記載値を使っています。</description>
+    <title>[AMVEL]アンベル 折りたたみ傘カバー アンブレラケース 驚きの吸水力の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amvel-a8438-umbrella-cover</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amvel-a8438-umbrella-cover</guid>
+    <description>[AMVEL]アンベル 折りたたみ傘カバー アンブレラケース 驚きの吸水力の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。AMVEL（アンベル）折りたたみ傘カバー A8438の特徴を整理。吸水マイクロファイバー、耐水度12,000mm以上のPUコーティング、約50g、ダブルファスナーなどの仕様、メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ジョイパレット アンパンマン 光でひけちゃう! 育脳キーボードの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-joypalette-anpanman-keyboard</link>
-    <guid isPermaLink="true">https://gearnote.net/product-joypalette-anpanman-keyboard</guid>
-    <description>ジョイパレット アンパンマン 光でひけちゃう! 育脳キーボードの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。アンパンマン育脳キーボード(対象年齢3歳以上)の特徴を整理。3ステップレッスン機能や電池仕様をまとめました。</description>
+    <title>コロンブス アメダス 防水・防汚スプレーの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-columbus-amedas-waterproof-spray-420ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-columbus-amedas-waterproof-spray-420ml</guid>
+    <description>コロンブス アメダス 防水・防汚スプレーの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。コロンブス アメダス 防水・防汚スプレー 420mL 靴・バッグ・衣類用の特徴を整理。メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>奇跡の歯ブラシ 3本セットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kiseki-toothbrush-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kiseki-toothbrush-3</guid>
-    <description>奇跡の歯ブラシ [ふつう] クリアブラック 3本セット おとな用の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>TOYGER デュアルデッキケースの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-toyger-dual-deck-case</link>
+    <guid isPermaLink="true">https://gearnote.net/product-toyger-dual-deck-case</guid>
+    <description>TOYGER デュアルデッキケースの特徴を整理。入れ子式の構造やスリーブ厚さ別の収納枚数、使い方の注意点をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モンダミン プレミアムケアの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mondamin-premiumcare-goldmint-mouthwash-1000</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mondamin-premiumcare-goldmint-mouthwash-1000</guid>
-    <description>モンダミン プレミアムケアの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。モンダミン プレミアムケア ゴールドミント 1000mLの仕様を整理。区分・刺激の強さ・風味・公式の成分表・使い方・注意点をまとめました。</description>
+    <title>ベッセル ドライバーセット ファミドラ8 TD-800 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-vessel-famidora8-screwdriver-set-td800</link>
+    <guid isPermaLink="true">https://gearnote.net/product-vessel-famidora8-screwdriver-set-td800</guid>
+    <description>ベッセル(VESSEL) ドライバーセット ファミドラ8 (差替軸:+0,+1,+2,-2.5,-4,-6,角キリ,ピン抜き) TD-800の特徴を整理。メリット・デメリットをまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PlayStation Portal リモートプレーヤー(CFIJ-18000)の仕様｜質量・電池・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-playstation-portal-cfij-18000</link>
-    <guid isPermaLink="true">https://gearnote.net/product-playstation-portal-cfij-18000</guid>
-    <description>PlayStation Portal リモートプレーヤーの仕様。質量・電池・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ぷよぷよテトリス2 スペシャルプライス -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-puyo-puyo-tetris-2-special-price-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-puyo-puyo-tetris-2-special-price-ps5</guid>
-    <description>ぷよぷよテトリス2 スペシャルプライス -PS5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>RIMINA ポケモンカード BOXローダー 保管用ケース(レギュラーBOX 10個)の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rimina-pokemon-card-box-loader-regular-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rimina-pokemon-card-box-loader-regular-10</guid>
-    <description>RIMINAのポケモンカードBOXローダーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セキグチ ドラえもん ぬいぐるみ M 695393の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sekiguchi-doraemon-plush-m-695393</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sekiguchi-doraemon-plush-m-695393</guid>
-    <description>セキグチ ドラえもん ぬいぐるみ M 695393の特徴を整理。H24×W18×D16cmのMサイズで、対象年齢3歳以上の仕様をまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タカギ ロケット機体セットII A401 ペットボトルロケット部品セットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-takagi-pet-bottle-rocket-body-set2-a401</link>
-    <guid isPermaLink="true">https://gearnote.net/product-takagi-pet-bottle-rocket-body-set2-a401</guid>
-    <description>タカギ ロケット機体セットII A401の特徴を整理。500mlと1.5Lのペットボトルロケットが作れる部品セットで、必要なペットボトルや発射台などの仕様をまとめました。</description>
+    <title>Wpc. Classic 長傘 CS01-001-001 耐風 グラスファイバーの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-wpc-classic-long-umbrella</link>
+    <guid isPermaLink="true">https://gearnote.net/product-wpc-classic-long-umbrella</guid>
+    <description>Wpc. Classic 長傘 CS01-001-001 耐風 グラスファイバーの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。Wpc. Classic 長傘の特徴を整理。耐風15m/sのジャンプ式などの仕様、メリット・デメリット、向いている人をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -246,24 +232,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>ゲームの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-games</link>
+    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
+    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。対応ハードの確認、年齢区分の見方、購入前の確認リスト、AとBの違いを並べた比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +327,34 @@
     <link>https://gearnote.net/compare-dainichi-hd-rx325-w-vs-hd-c300h-w</link>
     <guid isPermaLink="true">https://gearnote.net/compare-dainichi-hd-rx325-w-vs-hd-c300h-w</guid>
     <description>ダイニチ ハイブリッド式加湿器 HD-RX325-WとHD-C300H-Wの違いを、タンク容量・運転モード・連続加湿時間・運転音・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dyson V8 Slim Fluffy SV10K EXT BKとパナソニック MC-NX700K-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-dyson-v8-slim-fluffy-vs-panasonic-mc-nx700k</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-dyson-v8-slim-fluffy-vs-panasonic-mc-nx700k</guid>
+    <description>Dyson V8 Slim Fluffy SV10K EXT BKとパナソニック MC-NX700K-Wの違いを、集じん方式・運転時間・使用場所・クリーンドックの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun Air Pro 4とAir Pro 4+の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</guid>
+    <description>EarFun Air Pro 4とAir Pro 4+の違いを、ドライバー構成・Bluetooth・コーデック・再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun ClipとClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-clip-vs-clip-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-clip-vs-clip-2</guid>
+    <description>EarFun ClipとClip 2の違いを、ドライバー・再生時間・通話マイク・操作方法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun UBOOM L・Harman Kardon Luna 2・Victor SP-C100BTの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-uboom-l-vs-harman-kardon-luna-2-vs-victor-sp-c100bt</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-uboom-l-vs-harman-kardon-luna-2-vs-victor-sp-c100bt</guid>
+    <description>EarFun UBOOM L・Harman Kardon Luna 2・Victor SP-C100BTの違いを、出力・再生時間・Bluetooth・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
