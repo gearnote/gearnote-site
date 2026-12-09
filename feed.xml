@@ -8,24 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>カステルバジャックの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-castelbajac</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-castelbajac</guid>
-    <description>カステルバジャック製品の特徴、バッグ・財布・小物の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <title>山善の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-yamazen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
+    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載58商品の仕様を一覧で確認できます。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヒロインメイクの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-heroine-make</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-heroine-make</guid>
-    <description>ヒロインメイクのマスカラ・アイライナーの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -33,6 +26,13 @@
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -57,10 +57,24 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,115 +85,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バッグの選び方ガイド｜ボディバッグ・ウエストバッグ・トート・リュック・スーツケースのサイズ・容量・素材表記の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-bag-spec</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-bag-spec</guid>
-    <description>バッグの仕様表にある「横×縦×マチ」のサイズ表記、容量（L）、重量、素材（ポリエステル・ナイロン・帆布・牛革など）、気室とポケット、肩ひもの長さ、スーツケースのTSAロックや拡張マチの見方を、当サイト掲載のバッグの記載値とあわせて解説します。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シール・スタンプ・工作キット・コレクション玩具の選び方ガイド｜ピース数・サイズ・対象年齢・ブラインドボックスの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-craft-collectible-toy</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-craft-collectible-toy</guid>
-    <description>シール、スタンプ、お手紙セット、工作キット、ビーズ、ブロック、ヨーヨー、ブラインドボックスのぬいぐるみ、食玩のプラモデルの選び方を、ピース数・サイズ・材質・対象年齢の記載の読み方から解説します。当サイト掲載のサンリオ・タカラトミー・バンダイ・POP MARTなどの記載値を使っています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アロン化成 安寿 高さ調節付浴槽台R かるぴったん 標準タイプ レッドの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aron-anju-karupittan-bathtub-stand-standard</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aron-anju-karupittan-bathtub-stand-standard</guid>
-    <description>アロン化成 安寿 高さ調節付浴槽台R かるぴったん 標準タイプ レッド の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カステルバジャック ドミネ ショルダーバッグ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-domine-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-domine-shoulder-bag</guid>
-    <description>CASTELBAJAC 24111 ドミネ ショルダーバッグの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヒロインメイク ソフトディファイン クリームペンシルNの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-heroine-make-cream-pencil-eyeliner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-heroine-make-cream-pencil-eyeliner</guid>
-    <description>ヒロインメイク ソフトディファイン クリームペンシルN 01 ナチュラルブラウンの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヒロインメイク ストロングカールキーパーWPの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-heroine-make-strong-curl-keeper-fixer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-heroine-make-strong-curl-keeper-fixer</guid>
-    <description>ヒロインメイクSP ストロングカールキーパーWP01 マスカラフィクサーの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE エアフォース1 &#x27;07の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-airforce1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-airforce1</guid>
-    <description>ナイキ スニーカー エアフォース1 AIR FORCE 1 07 メンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック 口腔洗浄器 ジェットウォッシャー ドルツ ポータブルモデル EW-DJ42-Wの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-doltz-jetwasher-dj42-w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-doltz-jetwasher-dj42-w</guid>
-    <description>パナソニック 口腔洗浄器 ジェットウォッシャー ドルツ ポータブルモデル EW-DJ42-Wの仕様。寸法・質量・定格電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シチズン Q&amp;Q E04A-001VK ソーラー腕時計 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-qq-e04a001vk-solar-watch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-qq-e04a001vk-solar-watch</guid>
-    <description>シチズン Q&amp;Q E04A-001VK ソーラー腕時計の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Samsung Galaxy Tab S12+ 256GB Wi-Fi グレーの仕様｜サイズ・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-samsung-galaxy-tab-s12-plus-256gb-wifi-gray-sm-x840nzaaxjp</link>
-    <guid isPermaLink="true">https://gearnote.net/product-samsung-galaxy-tab-s12-plus-256gb-wifi-gray-sm-x840nzaaxjp</guid>
-    <description>Samsung Galaxy Tab S12+ 256GB Wi-Fi グレーの仕様。サイズ・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サンリオ マイメロディ スタンプセットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sanrio-my-melody-stamp-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sanrio-my-melody-stamp-set</guid>
-    <description>サンリオ マイメロディ スタンプセット(ケース入り・宝石箱風デザイン)の特徴を整理。サイズや材質、誤飲への注意点、メリット・デメリットをまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SHISEIDO スキングロウ ファンデーションの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shiseido-skinglow-foundation</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shiseido-skinglow-foundation</guid>
-    <description>SHISEIDO メーキャップ エッセンス スキングロウ ファンデーション 130 Opalのamazonの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>VISEE リシェ リップ&amp;チーククリームの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-visee-riche-lip-cheek-cream</link>
-    <guid isPermaLink="true">https://gearnote.net/product-visee-riche-lip-cheek-cream</guid>
-    <description>Visee(ヴィセ) リシェ リップ&amp;チーククリーム N BR-9 ココアブラウンの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ウィスパー うすさら吸水 50cc 114枚(38枚×3パック) 吸水ナプキン【少量用】の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-whisper-ususara-kyusui-50cc-38x3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-whisper-ususara-kyusui-50cc-38x3</guid>
-    <description>ウィスパー うすさら吸水 50cc 114枚(38枚×3パック)の特徴を整理。メリット・デメリットと、向く人・向かない人をまとめました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マスカラの比較表（掲載10商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/ranking-mascara</link>
-    <guid isPermaLink="true">https://gearnote.net/ranking-mascara</guid>
-    <description>GEARNOTEに登録しているマスカラの10商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -187,6 +96,13 @@
     <link>https://gearnote.net/brand-aulumu</link>
     <guid isPermaLink="true">https://gearnote.net/brand-aulumu</guid>
     <description>Aulumu（オルム）のiPhoneケース・MagSafe対応アクセサリー・スタンドの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャックの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-castelbajac</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-castelbajac</guid>
+    <description>カステルバジャック製品の特徴、バッグ・財布・小物の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -208,6 +124,13 @@
     <link>https://gearnote.net/brand-fiance</link>
     <guid isPermaLink="true">https://gearnote.net/brand-fiance</guid>
     <description>フィアンセ（井田ラボラトリーズ）のボディミスト・フレグランス用品の特徴と選び方。掲載14商品の仕様を一覧で確認できます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヒロインメイクの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-heroine-make</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-heroine-make</guid>
+    <description>ヒロインメイクのマスカラ・アイライナーの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -253,17 +176,10 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -271,27 +187,6 @@
     <link>https://gearnote.net/category-games</link>
     <guid isPermaLink="true">https://gearnote.net/category-games</guid>
     <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。対応ハードの確認、年齢区分の見方、購入前の確認リスト、AとBの違いを並べた比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>生活家電の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-home</link>
-    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
-    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-smart</link>
-    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
-    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>おもちゃの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
-    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +250,111 @@
     <link>https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</link>
     <guid isPermaLink="true">https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</guid>
     <description>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを、スチーム量・重量・消費電力・水タンクの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ダイニチ ハイブリッド式加湿器 HD-RX325-WとHD-C300H-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-dainichi-hd-rx325-w-vs-hd-c300h-w</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-dainichi-hd-rx325-w-vs-hd-c300h-w</guid>
+    <description>ダイニチ ハイブリッド式加湿器 HD-RX325-WとHD-C300H-Wの違いを、タンク容量・運転モード・連続加湿時間・運転音・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dyson V8 Slim Fluffy SV10K EXT BKとパナソニック MC-NX700K-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-dyson-v8-slim-fluffy-vs-panasonic-mc-nx700k</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-dyson-v8-slim-fluffy-vs-panasonic-mc-nx700k</guid>
+    <description>Dyson V8 Slim Fluffy SV10K EXT BKとパナソニック MC-NX700K-Wの違いを、集じん方式・運転時間・使用場所・クリーンドックの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun Air Pro 4とAir Pro 4+の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</guid>
+    <description>EarFun Air Pro 4とAir Pro 4+の違いを、ドライバー構成・Bluetooth・コーデック・再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun ClipとClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-clip-vs-clip-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-clip-vs-clip-2</guid>
+    <description>EarFun ClipとClip 2の違いを、ドライバー・再生時間・通話マイク・操作方法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EarFun UBOOM L・Harman Kardon Luna 2・Victor SP-C100BTの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-uboom-l-vs-harman-kardon-luna-2-vs-victor-sp-c100bt</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-uboom-l-vs-harman-kardon-luna-2-vs-victor-sp-c100bt</guid>
+    <description>EarFun UBOOM L・Harman Kardon Luna 2・Victor SP-C100BTの違いを、出力・再生時間・Bluetooth・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Elgato 4K XとCam Link 4Kの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-elgato-4k-x-vs-cam-link-4k</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-elgato-4k-x-vs-cam-link-4k</guid>
+    <description>Elgato 4K XとCam Link 4Kの違いを、キャプチャ解像度・接続規格・対応機器・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>平安伸銅工業の突っ張り棒 NGP-70と突っ張り棚（メッシュ）TAI-17の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-heianshindo-tension-rod-ngp70-vs-tension-shelf-tai-17</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-heianshindo-tension-rod-ngp70-vs-tension-shelf-tai-17</guid>
+    <description>平安伸銅工業の突っ張り棒 NGP-70と突っ張り棚（メッシュ）TAI-17の違いを、取付幅・耐荷重・重量・固定方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Insta360 GO 3SとGO Ultraの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-insta360-go-3s-vs-go-ultra</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-insta360-go-3s-vs-go-ultra</guid>
+    <description>Insta360 GO 3SとGO Ultraの違いを、サイズ・重量・バッテリー・録画時間・動画仕様の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Insta360 X4 AirとInsta360 X5の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-insta360-x4-air-vs-x5</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-insta360-x4-air-vs-x5</guid>
+    <description>Insta360 X4 AirとInsta360 X5の違いを、重量・サイズ・バッテリー・連続録画時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</guid>
+    <description>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを、機能・庫内容量・サイズと質量・高周波出力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Jabra Elite 10とGalaxy Buds4 Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</guid>
+    <description>Jabra Elite 10とGalaxy Buds4 Proの違いを、再生時間・Bluetooth・空間オーディオとAI機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>JBL Live Beam 4とJBL Wave Buds 3の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-jbl-live-beam-4-vs-wave-buds-3</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-jbl-live-beam-4-vs-wave-buds-3</guid>
+    <description>JBL Live Beam 4とJBL Wave Buds 3の違いを、形状・ノイズキャンセリング・再生時間・防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Keychron B1 ProとKeychron B6 Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</guid>
+    <description>Keychron B1 ProとKeychron B6 Proの違いを、キー数・サイズ・重量・レイアウトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コイズミ 電気敷毛布 KDS-40261とKDS-L506の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-koizumi-shiki-blanket-kds-40261-vs-kds-l506</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-shiki-blanket-kds-40261-vs-kds-l506</guid>
+    <description>コイズミ 電気敷毛布 KDS-40261とKDS-L506の違いを、サイズ・消費電力・室温センサー・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>親指操作トラックボール ロジクール MX ERGO S・エレコム IST PLUS・バッファロー BSTBB700の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-logicool-mx-ergo-s-vs-elecom-ist-plus-vs-buffalo-bstbb700</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-logicool-mx-ergo-s-vs-elecom-ist-plus-vs-buffalo-bstbb700</guid>
+    <description>親指操作トラックボール ロジクール MX ERGO S・エレコム IST PLUS・バッファロー BSTBB700の違いを、接続方式・ボタン数・電源・センサー感度・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
