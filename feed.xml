@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>山善の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-yamazen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
-    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載58商品の仕様を一覧で確認できます。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -40,13 +33,6 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -89,6 +75,90 @@
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ASUS ROG Rapture GT-BE19000AIとGT-BE98 Edition 20の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-asus-rog-gt-be19000ai-vs-gt-be98-edition-20</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-asus-rog-gt-be19000ai-vs-gt-be98-edition-20</guid>
+    <description>ASUS ROG Rapture GT-BE19000AIとGT-BE98 Edition 20の違いを、バンド数・有線ポート・プロセッサ・ゲーム機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ジャンプスターター・車載空気入れの選び方ガイド｜バッテリー上がり・タイヤ空気圧への備え｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-car-battery-tire</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-car-battery-tire</guid>
+    <description>バッテリー上がりへの備え（ジャンプスターター・ブースターケーブル・充電器・バッテリーテスター）と、タイヤ空気圧の管理（電動エアポンプ・エアコンプレッサー・タイヤゲージ・パンク修理キット）を、当サイト掲載のエーモン・BAL・メルテック・TOPDONなどの仕様表の記載値とあわせて解説します。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エーモン ジャンプスターター シルバー 4827の仕様｜サイズ・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amon-jump-starter-4827</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amon-jump-starter-4827</guid>
+    <description>エーモン ジャンプスターター シルバー 4827の仕様。サイズ・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ASUS ROG Rapture GT-BE98 Edition 20 Wi-Fi 7 クアッドバンド ゲーミングルーター（BE25000）の仕様｜寸法・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asus-rog-rapture-gt-be98-edition-20-wifi7-quad-band-gaming-router</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asus-rog-rapture-gt-be98-edition-20-wifi7-quad-band-gaming-router</guid>
+    <description>ASUS ROG Rapture GT-BE98 Edition 20 Wi-Fi 7 クアッドバンド ゲーミングルーター（BE25000）の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ダイワ(DAIWA) ポリカーボネイト変色調光偏光グラス DN-4216H の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-daiwa-polarized-sunglasses-dn4216h</link>
+    <guid isPermaLink="true">https://gearnote.net/product-daiwa-polarized-sunglasses-dn4216h</guid>
+    <description>ダイワ 調光偏光グラス DN-4216Hの特徴を整理。レンズ性能・素材などの仕様、メリット・デメリットをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ハビナース 泡がやさしいおしり洗い 350ml 弱酸性の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-habinurse-awa-oshiri-arai-350ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-habinurse-awa-oshiri-arai-350ml</guid>
+    <description>ハビナース 泡がやさしいおしり洗い 350ml 弱酸性の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヒロインメイク スピーディーポイントメイクリムーバーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-heroine-make-point-remover</link>
+    <guid isPermaLink="true">https://gearnote.net/product-heroine-make-point-remover</guid>
+    <description>ヒロインメイクSP スピーディーポイントメイクリムーバー 120mLの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>(ケラッタ) イブル ベビーバスタオル 6重ガーゼ 105×105cmの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kerata-ibul-bathtowel-105</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kerata-ibul-bathtowel-105</guid>
+    <description>ケラッタ イブル ベビーバスタオル 6重ガーゼ 105×105cm の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ライフリー 紙パンツ用尿取りパッド ズレずに安心パッド 8回吸収 1200cc 22枚 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lifree-zurezu-anshin-pad-8kai-1200cc</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lifree-zurezu-anshin-pad-8kai-1200cc</guid>
+    <description>ライフリー ズレずに安心パッド 8回吸収の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>リッチェル 木製きらく 軽～いトイレ やわらか便座 ブラウン 140057の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-mokusei-kiraku-karui-toilet-140057</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-mokusei-kiraku-karui-toilet-140057</guid>
+    <description>リッチェル 木製きらく 軽～いトイレ やわらか便座 ブラウン 140057 の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ウィスパー うすさら吸水 50cc 114枚(38枚×3パック) 吸水ナプキン【少量用】の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-whisper-ususara-kyusui-50cc-38x3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-whisper-ususara-kyusui-50cc-38x3</guid>
+    <description>ウィスパー うすさら吸水 50cc 114枚(38枚×3パック)の特徴を整理。メリット・デメリットと、向く人・向かない人をまとめました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -176,10 +246,24 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>山善の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-yamazen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-yamazen</guid>
+    <description>山善の家電・家具・キッチン用品などの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載58商品の仕様を一覧で確認できます。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-baby</link>
     <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
     <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -271,90 +355,6 @@
     <link>https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</link>
     <guid isPermaLink="true">https://gearnote.net/compare-earfun-air-pro-4-vs-air-pro-4plus</guid>
     <description>EarFun Air Pro 4とAir Pro 4+の違いを、ドライバー構成・Bluetooth・コーデック・再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>EarFun ClipとClip 2の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-earfun-clip-vs-clip-2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-earfun-clip-vs-clip-2</guid>
-    <description>EarFun ClipとClip 2の違いを、ドライバー・再生時間・通話マイク・操作方法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>EarFun UBOOM L・Harman Kardon Luna 2・Victor SP-C100BTの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-earfun-uboom-l-vs-harman-kardon-luna-2-vs-victor-sp-c100bt</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-earfun-uboom-l-vs-harman-kardon-luna-2-vs-victor-sp-c100bt</guid>
-    <description>EarFun UBOOM L・Harman Kardon Luna 2・Victor SP-C100BTの違いを、出力・再生時間・Bluetooth・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Elgato 4K XとCam Link 4Kの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-elgato-4k-x-vs-cam-link-4k</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-elgato-4k-x-vs-cam-link-4k</guid>
-    <description>Elgato 4K XとCam Link 4Kの違いを、キャプチャ解像度・接続規格・対応機器・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>平安伸銅工業の突っ張り棒 NGP-70と突っ張り棚（メッシュ）TAI-17の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-heianshindo-tension-rod-ngp70-vs-tension-shelf-tai-17</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-heianshindo-tension-rod-ngp70-vs-tension-shelf-tai-17</guid>
-    <description>平安伸銅工業の突っ張り棒 NGP-70と突っ張り棚（メッシュ）TAI-17の違いを、取付幅・耐荷重・重量・固定方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Insta360 GO 3SとGO Ultraの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-insta360-go-3s-vs-go-ultra</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-insta360-go-3s-vs-go-ultra</guid>
-    <description>Insta360 GO 3SとGO Ultraの違いを、サイズ・重量・バッテリー・録画時間・動画仕様の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Insta360 X4 AirとInsta360 X5の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-insta360-x4-air-vs-x5</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-insta360-x4-air-vs-x5</guid>
-    <description>Insta360 X4 AirとInsta360 X5の違いを、重量・サイズ・バッテリー・連続録画時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-iris-ohyama-imb-fd2204-vs-sharp-re-m16a</guid>
-    <description>アイリスオーヤマ 電子レンジ IMB-FD2204-Bとシャープ オーブンレンジ RE-M16A-Wの違いを、機能・庫内容量・サイズと質量・高周波出力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Jabra Elite 10とGalaxy Buds4 Proの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-jabra-elite-10-vs-galaxy-buds4-pro</guid>
-    <description>Jabra Elite 10とGalaxy Buds4 Proの違いを、再生時間・Bluetooth・空間オーディオとAI機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBL Live Beam 4とJBL Wave Buds 3の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-jbl-live-beam-4-vs-wave-buds-3</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-jbl-live-beam-4-vs-wave-buds-3</guid>
-    <description>JBL Live Beam 4とJBL Wave Buds 3の違いを、形状・ノイズキャンセリング・再生時間・防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Keychron B1 ProとKeychron B6 Proの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</guid>
-    <description>Keychron B1 ProとKeychron B6 Proの違いを、キー数・サイズ・重量・レイアウトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ 電気敷毛布 KDS-40261とKDS-L506の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-koizumi-shiki-blanket-kds-40261-vs-kds-l506</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-shiki-blanket-kds-40261-vs-kds-l506</guid>
-    <description>コイズミ 電気敷毛布 KDS-40261とKDS-L506の違いを、サイズ・消費電力・室温センサー・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>親指操作トラックボール ロジクール MX ERGO S・エレコム IST PLUS・バッファロー BSTBB700の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-logicool-mx-ergo-s-vs-elecom-ist-plus-vs-buffalo-bstbb700</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-logicool-mx-ergo-s-vs-elecom-ist-plus-vs-buffalo-bstbb700</guid>
-    <description>親指操作トラックボール ロジクール MX ERGO S・エレコム IST PLUS・バッファロー BSTBB700の違いを、接続方式・ボタン数・電源・センサー感度・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
