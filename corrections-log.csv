@@ -58,6 +58,8 @@
 2026-12-09,https://gearnote.net/product-sprite-470ml-24,スプライト 470ml PET×24本,公式の有無の誤り,容量の記載,メーカーの製品ページに容量の記載がない,ラインナップ画像に470mlがある,https://www.coca-cola.com/jp/ja/brands/sprite
 2026-12-09,https://gearnote.net/product-spigen-ipad-a16-case-rugged-armor-pro-acs05417,Spigen iPad 第11/10世代 ケース ラギッド・アーマー・プロ ACS05417 ブラック,記載の誤り,対応するiPad,10.2インチ（2021）にも対応と読める,10.2インチは別型番ACS01216。この型番は11インチ（2025）と10.9インチ（2022）,https://www.spigen.com/products/ipad-series-case-rugged-armor-pro
 2026-12-09,https://gearnote.net/product-spider-man-miles-morales-ps5,【PS5】Marvel's Spider-Man: Miles Morales,記載の誤り,発売日・日本語音声,発売日は公式内で表記が分かれる,公式の発売日は2020年11月12日。日本語音声はアップデートが必要,https://www.playstation.com/ja-jp/games/marvels-spider-man-miles-morales/
+2026-12-09,https://gearnote.net/product-soundpeats-h3,SOUNDPEATS H3 完全ワイヤレスイヤホン HiFi音質 55dBノイズキャンセリング,記載の見落とし（安全）,充電方法,記載なし,Type-Cケーブル、急速充電器は控える、3か月に1度の充電,https://jp.soundpeats.com/products/h3
+2026-12-09,https://gearnote.net/product-soundpeats-cc-pearlclip-pro,SOUNDPEATS CC イヤーカフイヤホン PearlClip Pro ブラック,記載の見落とし（安全）,充電方法,急速充電に対応としていた,1A以下の電源で充電、急速充電器は使用しない,https://jp.soundpeats.com/products/cc
 2026-12-09,https://gearnote.net/product-sony-zv-1f,ソニー VLOGCAM ZV-1F コンパクトデジタルカメラ,記載の誤り,手ブレ補正,光学式としていた,公式は電子式,https://www.sony.jp/vlogcam/products/ZV-1F/spec.html
 2026-12-09,https://gearnote.net/product-sony-np-fw50-genuine-battery,SONY 純正バッテリー NP-FW50,公式の有無の誤り,対応機種,機種の一覧がなく分類のみとしていた,公式の対応商品ページに機種名の一覧あり,https://www.sony.jp/ichigan/products/NP-FW50/compatible.html
 2026-12-09,https://gearnote.net/product-sonos-roam-2,Sonos Roam 2,公式の有無の誤り,音声アシスタントと水没,アシスタントは確認できず、水に沈める使い方は想定外としていた,Sonos Voice ControlとAlexaに対応。水深1mで30分。浸したまま再生しない,https://www.sonos.com/ja-jp/guides/roam2
@@ -390,6 +392,7 @@
 2026-12-09,https://gearnote.net/product-anker-maggo-3in1-dock-stand-white,"Anker MagGo Wireless Charging Station (3-in-1, Dock Stand) ホワイト",記載の見落とし（安全）,充電の条件,ケースや充電器の条件がなかった,MagSafe非対応ケース不可、厚いケースやカードは外す、40W以上で給電,https://www.ankerjapan.com/products/B25M4
 2026-12-09,https://gearnote.net/product-amvel-a8438-umbrella-cover,"[AMVEL]アンベル 折りたたみ傘カバー アンブレラケース 驚きの吸水力 防水12,000mm 速乾 軽量50g ダブルファスナー収納 通気 可変開口 カラビナ Dカン付き 最大30cm×5cm 傘対応 ペットボトルにも対応 A8438",記載の誤り,ペットボトルと注意,ペットボトルの記載はAmazonだけとしていた,公式にもあり。火気・保管の注意を追加,https://www.umbrella-store.net/products/amvel-umbrella-case
 2026-12-09,https://gearnote.net/product-amon-jump-starter-4827,エーモン ジャンプスターター シルバー 4827,公式の有無の誤り,モバイルバッテリー容量,7500mAh・5100mAhは公式にないとしていた,公式の仕様に両方の記載,https://www.amon.jp/products2/detail.php?product_code=4827
+2026-12-09,https://gearnote.net/product-amazon-kindle-colorsoft,Amazon Kindle Colorsoft（16GB）7インチカラーディスプレイ・防水機能・最大8週間バッテリー,公式の有無の誤り,暗い背景での読書,ダークモード非対応のみ,メーカー発表に「ページの色」で反転する機能の記載,https://www.aboutamazon.jp/news/devices/kindle-colorsoft
 2026-12-09,https://gearnote.net/product-amazon-fire-tv-cube,Amazon Fire TV Cube（キューブ）,記載の誤り,ストレージ,ストレージの記載はない,同じページに16GBと記載,https://developer.amazon.com/ja/docs/device-specs/device-specifications-fire-tv-cube.html
 2026-12-09,https://gearnote.net/product-amazon-fire-hd-10,Amazon Fire HD 10 インチ タブレット 32GB ブラック,記載の誤り,ペン入力,ペン入力は求められない機能として記載,認定スタイラスペン（別売）に対応,https://developer.amazon.com/ja/docs/device-specs/ft-device-specifications-firehd-models.html
 2026-12-09,https://gearnote.net/product-alpicool-dual-zone-cooler-nls35,Alpicool 車載冷蔵庫 2室 23L ポータブル冷蔵庫 独立温度制御｜NLS35,公式の有無の誤り,冷却方式,冷却方式の記載はないとしていた,コンプレッサー式と記載,https://www.alpicool.com/product-144.html
