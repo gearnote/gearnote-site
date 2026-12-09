@@ -68,6 +68,7 @@
 2026-12-09,https://gearnote.net/product-soundpeats-h3,SOUNDPEATS H3 完全ワイヤレスイヤホン HiFi音質 55dBノイズキャンセリング,記載の見落とし（安全）,充電方法,記載なし,Type-Cケーブル、急速充電器は控える、3か月に1度の充電,https://jp.soundpeats.com/products/h3
 2026-12-09,https://gearnote.net/product-soundpeats-cc-pearlclip-pro,SOUNDPEATS CC イヤーカフイヤホン PearlClip Pro ブラック,記載の見落とし（安全）,充電方法,急速充電に対応としていた,1A以下の電源で充電、急速充電器は使用しない,https://jp.soundpeats.com/products/cc
 2026-12-09,https://gearnote.net/product-sony-zv-1f,ソニー VLOGCAM ZV-1F コンパクトデジタルカメラ,記載の誤り,手ブレ補正,光学式としていた,公式は電子式,https://www.sony.jp/vlogcam/products/ZV-1F/spec.html
+2026-12-09,https://gearnote.net/product-sony-srs-ult30-ult-field-3,ソニー ULT FIELD 3（SRS-ULT30）,記載の誤り,約24時間の条件,ULTを使うと短くなる・条件の記載なし,ULTオン・音量約22での値,https://www.sony.jp/active-speaker/products/ULT_FIELD3/
 2026-12-09,https://gearnote.net/product-sony-np-fw50-genuine-battery,SONY 純正バッテリー NP-FW50,公式の有無の誤り,対応機種,機種の一覧がなく分類のみとしていた,公式の対応商品ページに機種名の一覧あり,https://www.sony.jp/ichigan/products/NP-FW50/compatible.html
 2026-12-09,https://gearnote.net/product-sonos-roam-2,Sonos Roam 2,公式の有無の誤り,音声アシスタントと水没,アシスタントは確認できず、水に沈める使い方は想定外としていた,Sonos Voice ControlとAlexaに対応。水深1mで30分。浸したまま再生しない,https://www.sonos.com/ja-jp/guides/roam2
 2026-12-09,https://gearnote.net/product-sonos-era-100-black-smart-speaker,Sonos Era 100 スマートスピーカー（Wi-Fi 6・Bluetooth・Alexa搭載）ブラック,公式の有無の誤り,SiriとAirPlay 2,Siriの記載なしとしていた,Siri（Apple Home経由）とAirPlay 2の記載あり,https://www.sonos.com/ja-jp/guides/era100
@@ -165,6 +166,7 @@
 2026-12-09,https://gearnote.net/product-panasonic-mixer-1000ml-mx-x501-n,パナソニック ミキサー 1台2役(ミキサー/ミル)レシピブック付 ブラックハードチタンコートカッター 1000ml MX-X501-N,記載の誤り,離乳食と氷の条件,離乳食に使える、氷は説明書で確認としていた,離乳食は不可。氷は約2.5cm角まで,https://panasonic.jp/juice/comparison.html
 2026-12-09,https://gearnote.net/product-panasonic-lumix-g100d,パナソニック 小型・軽量ミラーレス一眼カメラ ルミックス 標準ズームレンズキット ブラック,記載の見落とし,動画の手ぶれ補正,レンズ内方式のみとしていた,動画は電子式5軸補正も記載,https://panasonic.jp/dc/products/DC-G100DK/spec.html
 2026-12-09,https://gearnote.net/product-panasonic-led-lantern-bf-al06n-w,パナソニック LEDランタン 調光・調色タイプ BF-AL06N-W,公式の有無の誤り,明るさと防水,ルーメンと防水の記載なしとしていた,110lm、防滴形,https://panasonic.jp/flashlight/products/BF-AL06N/spec.html
+2026-12-09,https://gearnote.net/product-panasonic-led-ceiling-light-hh-cm0823ca,パナソニック LEDシーリングライト 調光調色 8畳 パソコンくっきり光/文字くっきり光搭載 安心の日本製 HH-CM0823CA,記載の見落とし,取扱先,記載なし,お取扱い先を限定,https://panasonic.jp/light/products/HH-CM0823CA/spec.html
 2026-12-09,https://gearnote.net/product-panasonic-lamdash-palm-in-es-np5d0u-k,パナソニック ラムダッシュ パームイン 5枚刃 マットブラック ES-NP5D0U-K,出典の取り違え,出典リンク,表示できない仕様ページを出典にしていた,仕様ページは「ページが見つかりません」。確認日を添えて明記,https://panasonic.jp/shaver/products/ES-NP5D0U/spec.html
 2026-12-09,https://gearnote.net/product-panasonic-hot-plate-flat-nf-hm110-k,パナソニック ホットプレート 平面プレート NF-HM110-K（ブラック）,記載の見落とし,取扱い先の限定,記載なし,公式はお取扱い先を限定と表示,https://panasonic.jp/hotplate/products/NF-HM110.html
 2026-12-09,https://gearnote.net/product-panasonic-hot-plate-3plates-nf-hm310-k,パナソニック ホットプレート 3枚タイプ 焼肉プレート たこ焼きプレート 平面プレート 大型 お手入れらくらく コード2.5m ブラック NF-HM310-K,記載の誤り,サイズの位置づけ,大型としていた,公式は中型サイズ,https://panasonic.jp/hotplate/products/NF-HM310.html
@@ -381,6 +383,8 @@
 2026-12-09,https://gearnote.net/product-canmake-quick-lash-curler,CANMAKE（キャンメイク）クイックラッシュカーラー BKブラックタイプ マスカラ下地・トップコート,公式の有無の誤り,色の種類・落とし方,クリアタイプの有無は不明,透明・BK・BRがあり、落とすときはアイメイクリムーバー,https://www.canmake.com/item/detail/quick-lash-curler/
 2026-12-09,https://gearnote.net/product-canmake-munyutto-highlighter,CANMAKE（キャンメイク）クリーム むにゅっとハイライター 01 ムーンライトジェム,記載の見落とし,パールの説明・扱い方,粒の大きさは仕様表にない,公式は「繊細パール」と説明。強く押すと崩れる可能性,https://www.canmake.com/item/detail/munyutto-highlighter/
 2026-12-09,https://gearnote.net/product-canmake-marshmallow-finish-powder,キャンメイク マシュマロフィニッシュパウダーMO マットオークル 10g,記載の誤り,SPFとPA,SPF26・PA記載なし,メーカー公式はSPF50・PA+++（Amazon表はSPF26）,https://www.canmake.com/item/detail/marshmallow-finish-powder/
+2026-12-09,https://gearnote.net/product-calbee-mygra-670g,カルビー マイグラ 670g,記載の見落とし（安全）,対象年齢・かたさ,注意欄になし,3才頃から・かたいものがある,https://www.calbee.co.jp/products/detail/?p=20180313104759
+2026-12-09,https://gearnote.net/product-calbee-jagarico-salad-57g12,カルビー じゃがりこ サラダ味 57g×12個,記載の見落とし（安全）,対象年齢・見守り,注意欄になし,4才頃から・小さな子は見守る,https://www.calbee.co.jp/products/detail/?p=20211224132631
 2026-12-09,https://gearnote.net/product-buffalo-wireless-mouse-bsmbw315rd,バッファロー 無線マウス 5ボタン 小型軽量 節電モデル BSMBW315RD,記載の誤り,比較表の他機種のボタン数,IST PLUSが10,5ボタン,https://www.buffalo.jp/product/detail/bsmbw315rd.html
 2026-12-09,https://gearnote.net/product-buffalo-lan-adapter-lua6-u3-agte,バッファロー 有線LANアダプター Giga Type-A USB3.2(Gen1)対応 LUA6-U3-AGTE-NBK,記載の見落とし,販売の範囲,記載がなかった,特定販売店向けの商品,https://www.buffalo.jp/product/detail/lua6-u3-agte-nbk.html
 2026-12-09,https://gearnote.net/product-bruno-glass-air-fryer-boe122-grg-spice-mill-set,BRUNO ガラスエアフライヤー BOE122-GRG（グレージュ・スパイスミル ブラックセット）,公式の有無の誤り,食洗機の使用,食洗機の可否は記載がない,公式FAQでガラスバスケット・網プレート・ヒーターカバーは食洗機可。ガラスバスケットは直火やレンジ不可,https://bruno-onlineshop.com/item/07761210.html
@@ -388,6 +392,7 @@
 2026-12-09,https://gearnote.net/product-brother-mfc-j6983cdw-a3-printer,ブラザー工業(Brother Industries) プリンター A3インクジェット複合機 MFC-J6983CDW,記載の誤り,インク型番・給紙枚数・後継機,LC411を案内、合計600枚はメーカーが書いていない,対応インクはLC3117／LC3119、最大給紙600枚、後継はMFC-J7310CDW,https://www.brother.co.jp/product/printer/inkjet/mfcj6983cdw/
 2026-12-09,https://gearnote.net/product-brother-hl-l3240cdw-color-laser,ブラザー工業 A4カラーLEDプリンター HL-L3240CDW,記載の誤り,外形寸法の条件・Mac対応,「突起部を除く」の注記がない,突起部を除く寸法。macOS用ドライバーはなくAirPrintを使う,https://www.brother.co.jp/product/printer/laserprinter/hll3240cdw/spec/index.aspx
 2026-12-09,https://gearnote.net/product-brother-hl-l2460dw-mono-laser,ブラザー工業 A4モノクロレーザープリンター HL-L2460DW,記載の見落とし,Mac対応・同梱ケーブル,本体サイズは商品ページで確認,サイズは掲載済み。macOS用ドライバーはなく、接続ケーブルは同梱されない,https://www.brother.co.jp/product/printer/laserprinter/hll2460dw/spec/index.aspx
+2026-12-09,https://gearnote.net/product-bright-strong-gel-refill-900x3,ライオン ブライトSTRONG 漂白&amp;抗菌ジェル 酸素系液体漂白剤 詰め替え 900ml×3個,記載の見落とし（安全）,使用上の注意,一部のみ,黄ばみ・プラスチック部分・高温を避ける,https://www.lion.co.jp/ja/products/283
 2026-12-09,https://gearnote.net/product-bosu-core-sliders,BOSU(ボス) コアスライダー スライディングディスク,記載の誤り,入数,出品ページで確認としていた,2枚セット,https://www.bosujapan.com/items/80228447
 2026-12-09,https://gearnote.net/product-bose-portable-smart-speaker,Bose Portable Smart Speaker ポータブル スマートスピーカー,公式の有無の誤り,ステレオペア,仕様に記載がないとしていた,比較表でステレオペアリングは「なし」。Bose製品とのグループ化は可能,https://www.bose.co.jp/ja_jp/products/speakers/smart_home/bose-portable-home-speaker.html
 2026-12-09,https://gearnote.net/product-boniq-3-0-low-temp-cooker-body-only,BONIQ 3.0 低温調理器 日本メーカー 専用アプリ 防水 レシピ付きガイドブック ハイパワー クリップ 低温調理 機 器具 ブラック ボニーク,記載の見落とし（安全）,アース接続・防水,防水は公式に記載がない,公式は防水仕様と案内。必ずアース線を接続し、延長コードは使わない,https://boniq.store/products/boniq-30
