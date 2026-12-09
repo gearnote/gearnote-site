@@ -1,4 +1,5 @@
 ﻿確認日,商品ページ,商品名,種類,項目,修正前のGEARNOTEの記載,メーカー公式の記載,出典URL
+2026-12-09,https://gearnote.net/product-zojirushi-steam-humidifier-ee-df50,象印マホービン 加湿器 4.0L スチーム式 蒸気式 EE-DF50-HA,記載の見落とし,販売状況,限定品・後継の記載がなかった,在庫限定品。後継EE-DG35・50,https://www.zojirushi.co.jp/syohin/life/humidifier/ee-df/
 2026-12-09,https://gearnote.net/product-zojirushi-hotplate-yakiyaki-ea-kk30am-ba,象印 ホットプレート やきやき 3枚タイプ EA-KK30AM-BA ブラック（深型・焼肉・たこ焼き）,記載の見落とし,在庫限定・金属ヘラ・穴の大きさ,記載なし／金属ヘラを避ける,EA-KK30は在庫限定品。深型は鋭利でない金属ヘラ可。直径43mm,https://www.zojirushi.co.jp/syohin/kitchen/hot_plate/ea-kk/
 2026-12-09,https://gearnote.net/product-zenb-mameroni-250g-5,ZENB（ゼンブ）マメロニ 250g×5袋,記載の見落とし,糖質58%オフの条件,分析による推定値とだけ記載,公式は喫食時1人前あたりの条件つき,https://zenb.jp/products/mameroni-regular01
 2026-12-09,https://gearnote.net/product-yamazen-xgrill-triple-hotplate-yhp-tx130-b,山善 ホットプレート 焼き肉グリル XGRILL TRIPLE YHP-TX130(B)（焼肉・たこ焼き・平面の3枚）,出典の取り違え,たこ焼きの穴の大きさ,メーカー側に記載がなくAmazonのみとしていた,メーカーの商品情報ページの画像内に直径43mm・深さ25.5mm,https://book.yamazen.co.jp/product/detail/I00008863
@@ -20,6 +21,7 @@
 2026-12-09,https://gearnote.net/product-viture-pro-neckband,VITURE Pro ネックバンド マルチスクリーン 3DoF AI音声操作 12GB+256GB,記載の誤り,電池の持ち,約2.5〜3.5時間としていた,公式は4時間以上,https://www.viture.jp/product/viture-pro-neckband
 2026-12-09,https://gearnote.net/product-visee-riche-lip-cheek-cream,KOSE（コーセー）Visee（ヴィセ）リシェ リップ&チーククリーム N BR-9 ココアブラウン 5.5g,公式の有無の誤り,色の展開,記載がないとしていた,全4色,https://maison.kose.co.jp/site/visee/g/gYNCG009/
 2026-12-09,https://gearnote.net/product-vessel-famidora8-screwdriver-set-td800,"ベッセル(VESSEL) ドライバーセット ファミドラ8 (差替軸:+0,+1,+2,-2.5,-4,-6,角キリ,ピン抜き) TD-800",記載の見落とし（安全）,注意事項,電気作業などの注意がなかった,感電・過負荷・子供の注意,https://www.vessel.co.jp/product/screwdriver/251800/
+2026-12-09,https://gearnote.net/product-ucc-gum-syrup-80p,UCC ガムシロップ(9g×20P)×4袋,記載の誤り,焙煎度,深煎り、浅煎りでないとしていた,公式に焙煎度の記載なし,https://www.ucc.co.jp/product/other/milk_sugar/syrup/syrup-20p.html
 2026-12-09,https://gearnote.net/product-ucc-black-mutou-can-185-30,UCC BLACK無糖 缶コーヒー 185g×30本,公式の有無の誤り,製法,製法の記載は確認できない,ブランドページは3つの温度帯で抽出する特許製法を案内,https://www.ucc.co.jp/black/
 2026-12-09,https://gearnote.net/product-twinbird-handy-steamer-sa4097vo,ツインバード 衣類スチーマー ハンディアイロン セピアアイボリー｜SA-4097VO,記載の見落とし,販売の範囲,記載がなかった,公式ストアに「販路一部限定」の表示,https://store.twinbird.jp/products/sa4097
 2026-12-09,https://gearnote.net/product-toyotomi-kerosene-fan-heater-antique-war-n68-sb,トヨトミ 石油ファンヒーター（アンティーク調）WAR-N68(SB) ガンメタリック,記載の誤り,給油延長の時間,給油延長に最大40分間と3・2・1時間の2つの記載がある,3・2・1時間は消し忘れ消火の延長時間セレクト。給油延長は最大40分間。変質灯油の禁止と換気の注意も追記,https://www.toyotomi.jp/products/heating/oil-fan-heater/antique-model/war-n68
@@ -53,6 +55,7 @@
 2026-12-09,https://gearnote.net/product-siroca-dc-fan-circulator-sf-c151,シロカ DC 扇風機 リビング サーキュレーター SF-C151 ホワイト[アロマ/リモコン付き/逆回転モード/風量8段階/省エネ],公式の有無の誤り,タイマー,ON/OFFの区別は公式にないとしていた,公式の仕様欄がON/OFFタイマー,https://www.siroca.co.jp/product/dccirculatorfan_sf-c151/
 2026-12-09,https://gearnote.net/product-siroca-3d-circulator-japandi-sf-15a221-tr,シロカ 3Dサーキュレーター Japandi SF-15A221(TR) 煤色（モカブラウン）,記載の誤り,みまもりモード,見守り用途のモード名と読める,室温に応じて自動運転し、24℃以下で停止するモード,https://www.siroca.co.jp/product/3dcirculator_botanical/
 2026-12-09,https://gearnote.net/product-shiseido-skinglow-foundation,SHISEIDO（資生堂）メーキャップ エッセンス スキングロウ ファンデーション 130 Opal 30mL SPF30 PA+++,記載の見落とし,使い方,よく振る案内がなかった,よく振ってから使う,https://www.shiseido.co.jp/sw/onlinestore/products/G80001.html
+2026-12-09,https://gearnote.net/product-shiro-perfume-freesiamist-handserum-90g,SHIRO PERFUME FREESIA MIST ハンド美容液 90g,出典の取り違え,成分の呼び方と香り,有効成分、フラワーマーケットの香りとしていた,保湿成分。フルーティーフローラル,https://shiro-shiro.jp/ec/pro/disp/1/13210
 2026-12-09,https://gearnote.net/product-shimano-hardbull-8plus,シマノ(SHIMANO) PEライン ハードブル 8+,記載の見落とし,最大強力の注記,数値の注記がなかった,表示を超えない参考値で、保証するものではない,https://fish.shimano.com/ja-JP/product/line/generalpurpose/pe/a155f00000doutoqav.html
 2026-12-09,https://gearnote.net/product-sharp-microwave-oven-re-m16a-w,シャープ オーブンレンジ 16L ターンテーブル トースト機能 ホワイト RE-M16A-W,記載の見落とし,生産終了,記載なし,公式は生産を終了しましたと表示,https://jp.sharp/range/products/rem16a/
 2026-12-09,https://gearnote.net/product-sharp-ki-ts50,シャープ 空気清浄機 KI-TS50 プラズマクラスター25000,記載の見落とし（安全）,タンクの水・フィルターの注意,記載なし,水道水を使う。タバコや焼肉の使用では交換が早まる場合がある,https://jp.sharp/kuusei/products/kits50/spec/
@@ -117,6 +120,7 @@
 2026-12-09,https://gearnote.net/product-petio-basicplus-rhombus-harness-l,ペティオ (Petio) ベーシックプラス ロンバスハーネス レッド 大型犬用 L サイズ,記載の見落とし（安全）,装着の注意,装着の注意の記載が不足,引きひもは両方のDカンにつなぎ、バックルは真っ直ぐ留める,https://www.petio.com/fs/pshop/4903588244643
 2026-12-09,https://gearnote.net/product-panasonic-straight-iron-nanocare-eh-hn50-w,パナソニック ストレートヘアアイロン ナノケア 高浸透ナノイー&amp;ミネラル搭載 EH-HN50-W ウォームホワイト,記載の誤り,寸法と温度低下検知,公式に寸法の記載がないとし、比較ページで温度低下検知がないとしていた,仕様ページに寸法があり、特長ページに温度低下検知の記載あり。最新機種はEH-HN51,https://panasonic.jp/hair/products/EH-HN50.html
 2026-12-09,https://gearnote.net/product-panasonic-rice-cooker-sr-cr10z1-w-amazon-model,パナソニック 圧力IH炊飯器 5合 SR-CR10Z1-W（ホワイト・Amazon.co.jp限定モデル）,記載の誤り,出典の公式ページ,公式ページへのリンク,そのページは表示されなくなったためリンクを外した,https://panasonic.jp/suihan/
+2026-12-09,https://gearnote.net/product-panasonic-mixer-1000ml-mx-x501-n,パナソニック ミキサー 1台2役(ミキサー/ミル)レシピブック付 ブラックハードチタンコートカッター 1000ml MX-X501-N,記載の誤り,離乳食と氷の条件,離乳食に使える、氷は説明書で確認としていた,離乳食は不可。氷は約2.5cm角まで,https://panasonic.jp/juice/comparison.html
 2026-12-09,https://gearnote.net/product-panasonic-lamdash-palm-in-es-np5d0u-k,パナソニック ラムダッシュ パームイン 5枚刃 マットブラック ES-NP5D0U-K,出典の取り違え,出典リンク,表示できない仕様ページを出典にしていた,仕様ページは「ページが見つかりません」。確認日を添えて明記,https://panasonic.jp/shaver/products/ES-NP5D0U/spec.html
 2026-12-09,https://gearnote.net/product-panasonic-hot-plate-flat-nf-hm110-k,パナソニック ホットプレート 平面プレート NF-HM110-K（ブラック）,記載の見落とし,取扱い先の限定,記載なし,公式はお取扱い先を限定と表示,https://panasonic.jp/hotplate/products/NF-HM110.html
 2026-12-09,https://gearnote.net/product-panasonic-facial-brush,パナソニック 洗顔ブラシ ソフトタイプ EH-2S01S,公式の有無の誤り,ブラシの交換目安,記載がないとしていた,毎日使用で約3か月、週1回で約1年,https://jpn.faq.panasonic.com/app/answers/detail/a_id/10535
@@ -125,6 +129,7 @@
 2026-12-09,https://gearnote.net/product-panasonic-doltz-ew-dp58-w,パナソニック 音波振動ハブラシ ドルツ W音波振動 EW-DP58-W パールホワイト,公式の有無の誤り,アプリ連携,アプリ連携の記載はないとしていた,公式の特長にドルツアプリとの連携,https://panasonic.jp/teeth/products/EW-DP58/feature.html
 2026-12-09,https://gearnote.net/product-panasonic-cordless-vacuum-mc-nx700k-w,パナソニック 掃除機 コードレス セパレート型 クリーンドック パワー＆スタミナモデル MC-NX700K-W,記載の誤り,運転時間の条件・じゅうたん・保証,約35分が付属ノズル使用時／ハードフロア向けの書き方／公式に保証の記載なし,付属ノズル使用時は約70分の方。概要は絨毯の奥のゴミもかき出すと説明。保証は仕様に本体1年,https://panasonic.jp/soji/products/MC-NX700K/spec.html
 2026-12-09,https://gearnote.net/product-panasonic-clothes-steamer-ni-fs70c-k,パナソニック スチームアイロン 衣類スチーマー NI-FS70C-K カームブラック 2026年度モデル,記載の誤り,温度調節の段階,3段階（使い方の区別なし）,3段階はドライアイロン時。スチーマー時はHIGH/MEDの2段階,https://panasonic.jp/iron/products/NI-FS70C.html
+2026-12-09,https://gearnote.net/product-panasonic-clothes-dryer-dehumidifier-f-yex90d-w,パナソニック 衣類乾燥除湿機 エコ・ハイブリッド方式 F-YEX90D-W（クリスタルホワイト）,公式の有無の誤り,比較の数字と室温,比較相手の数字がないとしていた,脚注に数字あり。運転中は熱を発生,https://panasonic.jp/joshitsu/products/F-YEX90D.html
 2026-12-09,https://gearnote.net/product-panasonic-alkaline-battery-aa-20-lr6xj,パナソニック アルカリ乾電池 単3形 20本パック LR6XJ/20SW,公式の有無の誤り,保存条件,記載がないとしていた,温度20±2℃、相対湿度55±20%,https://panasonic.jp/battery/products/LR6XJ_20SW.html
 2026-12-09,https://gearnote.net/product-oxiclean-washer-tub-cleaner-80gx4,オキシクリーン 洗濯槽クリーナー 粉末タイプ 320g(80g×4包),記載の見落とし（安全）,保管と応急処置,保管・応急処置の注意が足りなかった,目に入ったら15分以上流水,https://www.oxicleanjapan.jp/oxiclean-washing-machine-cleaner
 2026-12-09,https://gearnote.net/product-orbis-dryskin-gel-lotion,ORBIS(オルビス) ドライスキンジェルローション 150mL,記載の誤り,説明の言葉,乾燥・かゆみをケア,公式の本品説明は「肌あれを防いで」,https://www.orbis.co.jp/small/1555010/
