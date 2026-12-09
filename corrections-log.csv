@@ -9,6 +9,7 @@
 2026-12-09,https://gearnote.net/product-zenb-curry-8,ZENB（ゼンブ）欧風カレー 8食,公式の有無の誤り,ポリフェノール・ビタミンE,メーカー欄に載っていない,メーカーの栄養成分表に記載あり,https://zenb.jp/products/curry-european
 2026-12-09,https://gearnote.net/product-zenb-chips-10,ZENB（ゼンブ）チップス 10袋（クラッカー 豆チップス）,記載の見落とし（安全）,医師相談,記載なし,小麦に敏感な方は医師に相談,https://zenb.jp/products/chips-salt01
 2026-12-09,https://gearnote.net/product-zenb-bread-kurogoma-9,ZENB（ゼンブ）ブレッド 黒ごまあん 9個,公式の有無の誤り,ビタミンB1・医師相談,ビタミンB1の行がない,表に0.13mgあり・小麦に敏感な方は医師に相談,https://zenb.jp/products/bread-kurogoma01
+2026-12-09,https://gearnote.net/product-zelda-totk-switch2-edition,ゼルダの伝説 ティアーズ オブ ザ キングダム Nintendo Switch 2 Edition -Switch2,記載の見落とし,プレイ人数,マルチ記載なし,全モード1人,https://www.nintendo.com/jp/games/zelda/totk/edition/products/soft.html
 2026-12-09,https://gearnote.net/product-yamazen-xgrill-triple-hotplate-yhp-tx130-b,山善 ホットプレート 焼き肉グリル XGRILL TRIPLE YHP-TX130(B)（焼肉・たこ焼き・平面の3枚）,出典の取り違え,たこ焼きの穴の大きさ,メーカー側に記載がなくAmazonのみとしていた,メーカーの商品情報ページの画像内に直径43mm・深さ25.5mm,https://book.yamazen.co.jp/product/detail/I00008863
 2026-12-09,https://gearnote.net/product-yamazen-steam-fan-humidifier-ksf-n151c-w,山善 スチームファン式加湿器 KSF-N151C(W) 木造25畳・洋室42畳,公式の有無の誤り,チャイルドロック,Amazonだけの記載としていた,公式に「チャイルドロック搭載」,https://book.yamazen.co.jp/product/detail/I00003831
 2026-12-09,https://gearnote.net/product-yamazen-portable-freezer-yfrac252b,山善 ポータブル冷蔵庫冷凍庫 25L コンプレッサー式 クーラーボックス型｜YFR-AC252(B),記載の誤り,シガーソケットの電流,DC12V/5A,DC12V/6A,https://yamazenbizcom.jp/item/T4R39.html
@@ -328,6 +329,7 @@
 2026-12-09,https://gearnote.net/product-itoen-jujitsu-yasai-24,伊藤園 充実野菜 緑黄色ミックス（紙パック）200ml×24本,記載の誤り,栄養成分,具体的な数値は仕様表にないとしていた,同ページの表に数値あり,https://www.itoen.jp/products/41212/
 2026-12-09,https://gearnote.net/product-iodata-wifi7-router-10g-wn-7t100xxr-ue,アイ・オー・データ Wi-Fi 7 ルーター 10Gbps×2 トライバンド WN-7T100XXR/UE,記載の見落とし,メッシュと有線ポートの制限,制限の記載なし,メッシュ子機は1台まで推奨。1GbpsのLANは4ポート合計,https://www.iodata.jp/product/network/wnlan/wn-7t100xxr/index.htm
 2026-12-09,https://gearnote.net/product-iodata-ex-cu273as-f-27-4k-usbc-90w-monitor,IODATA モニター 27インチ 4K USB-C 90W給電 EX-CU273AS-F,記載の見落とし,特定販路専売品,記載なし,製品名に「特定販路専売品」,https://www.iodata.jp/product/lcd/wide/ex-cu273as-f/
+2026-12-09,https://gearnote.net/product-integrate-profinish-foundation,INTEGRATE（インテグレート）プロフィニッシュファンデーション オークル20 自然な肌色 SPF16・PA++ レフィル 10g,記載の誤り,スポンジの付属,付属なし（別売）,スポンジ付き・ケース別売,https://www.shiseido.co.jp/sw/onlinestore/products/742901.html
 2026-12-09,https://gearnote.net/product-integrate-matsuiku-girls-lash-longlong,Integrate マツイクガールズラッシュ（お色気ロング）BK999,記載の誤り,色の展開,3色,公式オンラインストアは1色（BK999）。使用上の注意も公式の表現に合わせて追記,https://www.shiseido.co.jp/sw/onlinestore/products/699701.html
 2026-12-09,https://gearnote.net/product-insta360-x6,Insta360 X6 通常版 8K 360度カメラ,記載の誤り,スマホの対応条件,Google Pixel 10と連携できるとしていた,Pixel 10は公式の対応条件に挙がっていない,https://www.insta360.com/jp/product/insta360-x6
 2026-12-09,https://gearnote.net/product-insta360-x4-air-standard,Insta360 X4 Air 通常版（グラファイト・ブラック） 8K 360度全景カメラ,記載の誤り,水中での使い方,防水を重視するなら上位機と案内し、水中の注意がなかった,防水はどちらも15m。水中で使う前にレンズプロテクターを外す,https://onlinemanual.insta360.com/x4air/ja-jp/camera/maintenance/waterproof
@@ -525,6 +527,7 @@
 2026-12-09,https://gearnote.net/product-adam-elements-avistar-c02-card-tag-luxury,ADAM elements AVISTAR C02 カード型スマートタグ（ラグジュアリー）,公式の有無の誤り,位置情報ネットワーク,Apple「探す」のみとしていた,メーカー英語版はApple「探す」とGoogle Find Hubの両方に認定,https://www.adamelements.com/products/AVISTAR-C02
 2026-12-09,https://gearnote.net/product-acecook-soup-harusame-trip-nakkopsae-28g-6,エースコック スープはるさめTRIP ナッコプセ味 28g×6個,記載の見落とし,販売状況,販売終了の記載がなかった,公式ページに「販売終了」表示,https://www.acecook.co.jp/products/003420/
 2026-12-09,https://gearnote.net/product-3m-scotchbrite-awadate-yutaka-soft-sponge-gray-6,3M スコッチブライト 泡立ちゆたか ソフト スポンジ グレー 6個 WS-77KGY-6P,出典の取り違え,キズの注意書き,公式の注記としていた,公式ページに該当の記載なし,https://www.3mcompany.jp/3M/ja_JP/p/d/v101582012/
+2026-12-09,https://gearnote.net/product-3m-scotch-mending-tape-810-1-18,3M スコッチ テープ メンディングテープ 18mm×30m 小巻 810-1-18,記載の誤り,書けるペン,鉛筆や油性ペン,水性ペン・鉛筆,https://www.3mcompany.jp/3M/ja_JP/p/d/v000479359/
 2026-12-08,https://gearnote.net/product-zojirushi-stan-hot-plate-ea-fa10-ba,象印マホービン ホットプレート STAN. 1枚タイプ 深型プレート EA-FA10-BA,公式の有無の誤り,プレートの深さの出典,深さはメーカー側に記載がない形で表示,公式の特長欄に深さ4cmを記載,https://www.zojirushi.co.jp/syohin/stan/product/hot_plate/ea-fa.html
 2026-12-08,https://gearnote.net/product-zojirushi-rice-cooker-nw-yb10am-wa,象印マホービン 炊飯器 5.5合 極め炊き 豪熱大火力 圧力IHタイプ NW-YB10AM-WA,記載の見落とし（安全）,圧力とペースメーカーの注意,注意の記載なし,内部が高圧になるため取り扱いを誤ると危険、医療用ペースメーカーを使う人は医師に相談と記載,https://www.zojirushi.co.jp/syohin/rice/ricecooker/nw-yb/
 2026-12-08,https://gearnote.net/product-zojirushi-rice-cooker-nw-yb10am-wa,象印マホービン 炊飯器 5.5合 極め炊き 豪熱大火力 圧力IHタイプ NW-YB10AM-WA,公式の有無の誤り,保温時間と内釜の厚さ,記載なし,30時間までの保温（メニューによる）と内釜厚さ1.7mmを記載,https://www.zojirushi.co.jp/syohin/rice/ricecooker/nw-yb/
