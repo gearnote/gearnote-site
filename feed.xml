@@ -15,13 +15,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -33,6 +26,20 @@
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -57,17 +64,17 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タニタ 体組成計 BC-705Nとオムロン カラダスキャン KRD-603T2-BKの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-tanita-bc705n-vs-omron-karada-scan-krd-603t2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-tanita-bc705n-vs-omron-karada-scan-krd-603t2</guid>
-    <description>タニタ 体組成計 BC-705Nとオムロン カラダスキャン KRD-603T2-BKの違いを、計量範囲・最小表示・スマホ連動・電池・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,66 +85,52 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>哺乳びん・消毒ケース・調乳用品の選び方ガイド｜素材・容量・乳首サイズ・消毒方法の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-baby-bottle</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-baby-bottle</guid>
-    <description>哺乳びんのプラスチック製とガラス製の違い、容量、乳首のサイズ展開、電子レンジ消毒ケースとスチーム除菌・乾燥器の仕様、哺乳瓶ブラシ、調乳ポット、母乳フリーザーパックの見方を、当サイト掲載のピジョン・コンビ・NUK・レックなどの記載値とあわせて解説します。</description>
+    <title>食器・箸・カトラリーの選び方ガイド｜材質・サイズ・容量・食洗機と電子レンジの対応表記の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-tableware</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-tableware</guid>
+    <description>茶碗・皿・椀・箸・スプーン・フォークなどの食器の選び方を、材質（磁器・耐熱陶器・木製・ステンレス）、直径や容量、食洗機・電子レンジ・オーブンの対応表記、ステンレスの種類（18-8・18-0）といった項目から解説します。当サイト掲載の波佐見焼・燕三条・漆器などの記載値を使っています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アース製薬 凍らすジェット ゴキブリ秒殺 スプレー 180mlの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earth-koorasu-jet-cockroach-180</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earth-koorasu-jet-cockroach-180</guid>
-    <description>アース製薬 凍らすジェット ゴキブリ秒殺 スプレー 180mlの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。アース製薬 凍らすジェット ゴキブリ秒殺 スプレー 180mlの仕様を整理。有効成分、使い方、使用上の注意などをまとめました。</description>
+    <title>アミノバイタル 味の素 アミノプロテイン レモン味 30本入パウチの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-aminovital-amino-protein-lemon-30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-aminovital-amino-protein-lemon-30</guid>
+    <description>アミノバイタル 味の素 アミノプロテイン レモン味 30本入パウチの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。アミノバイタル 味の素 アミノプロテイン レモン味 30本入パウチの商品情報を整理。内容量・風味・使い方・注意点をまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アース・ペット 薬用 ノミ・マダニとり＆蚊よけ首輪 ブルー 小型犬用 35cm の商品情報｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earthpet-yakuyou-nomi-madani-kayoke-collar-small-dog-35cm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earthpet-yakuyou-nomi-madani-kayoke-collar-small-dog-35cm</guid>
-    <description>アース・ペット 薬用 ノミ・マダニとり＆蚊よけ首輪 ブルー 小型犬用 35cmの商品情報。区分、有効成分の名称、サイズ、装着方法、使用上の制限をまとめました。</description>
+    <title>金鳥の渦巻 蚊取り線香 30巻 缶の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kincho-uzumaki-katorisenko-30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kincho-uzumaki-katorisenko-30</guid>
+    <description>金鳥の渦巻 蚊取り線香 30巻 缶（防除用医薬部外品）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>レック(LEC) アンパンマン 2WAYミルクケースの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lec-anpanman-2way-milkcase</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lec-anpanman-2way-milkcase</guid>
-    <description>レック(LEC) アンパンマン 2WAYミルクケースの仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。レック アンパンマン 2WAYミルクケースの仕様を整理。粉ミルクの持ち運びから離乳食保存容器への2WAY設計、メリット・デメリットをまとめました。</description>
+    <title>コクヨ(KOKUYO) インデックス ポケット 5色5山 30穴 A4 5枚入 ラ-890N の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kokuyo-index-pocket-5color-a4</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kokuyo-index-pocket-5color-a4</guid>
+    <description>A4サイズ・30穴のインデックスポケット。5色5山1組(5枚)で、他のポケットと同様に書類を挟んで見出しとして使えます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>オムロン 体重体組成計 カラダスキャン ブラック KRD-603T2-BKの仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-omron-karada-scan-krd-603t2-bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-omron-karada-scan-krd-603t2-bk</guid>
-    <description>オムロン 体重体組成計 カラダスキャン ブラック KRD-603T2-BK スマホ連動 50g単位の仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
+    <title>小森樹脂 コップ 倒れない 安定 ストロー付きコップ ホワイト 300mlの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-komorijushi-straw-cup</link>
+    <guid isPermaLink="true">https://gearnote.net/product-komorijushi-straw-cup</guid>
+    <description>小森樹脂 コップ 倒れない 安定 ストロー付きコップ ホワイト 300ml 日本製 8-4235-01の仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック LEDシーリングライト 調光タイプ 昼光色 〜6畳の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-led-ceiling-light-hh-cf0620dz</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-led-ceiling-light-hh-cf0620dz</guid>
-    <description>パナソニック LEDシーリングライト 調光タイプ 昼光色 〜6畳 HH-CF0620DZ 日本製の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
+    <title>リッチェル 使っていいね!すくいやすい小鉢の仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-sukuiyasui-kobachi</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-sukuiyasui-kobachi</guid>
+    <description>リッチェル 使っていいね!すくいやすい小鉢の仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック 日本製 LEDシーリングライト 調光・調色タイプ ~12畳の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-led-ceiling-light-hh-cf1220az</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-led-ceiling-light-hh-cf1220az</guid>
-    <description>パナソニック 日本製 LEDシーリングライト 調光・調色タイプ ~12畳 5499lm リモコン付 HH-CF1220AZ 【Amazon.co.jp限定】の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>プラス フードカッター はさみ 介護食 フィットカットカーブ ひとくちカット の商品情報｜GEARNOTE</title>
-    <link>https://gearnote.net/product-plus-foodcutter-fitcut-sc145aw</link>
-    <guid isPermaLink="true">https://gearnote.net/product-plus-foodcutter-fitcut-sc145aw</guid>
-    <description>プラス フードカッター はさみ 介護食 フィットカットカーブの商品情報。型番、刃渡り、板厚、材質、お手入れ上の注意をまとめました。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SANEI(サンエイ) シャワーヘッド レイニー 手元ストップ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sanei-rainy-showerhead-ps313</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sanei-rainy-showerhead-ps313</guid>
-    <description>SANEI(サンエイ) シャワーヘッド レイニー 手元ストップ 極細水流 ホワイト 日本製 PS313-80XA-WA2の特徴を整理。メリット・デメリットをまとめました。</description>
+    <title>タイガー 全自動コーヒーメーカー ハイブリッド抽出 ADG-N060 KC（クラフトブラック・限定商品）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-coffee-maker-hybrid-adg-n060-craft-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-coffee-maker-hybrid-adg-n060-craft-black</guid>
+    <description>タイガー 全自動コーヒーメーカー ハイブリッド抽出 ADG-N060 KC（クラフトブラック・限定商品）の仕様。サイズ・質量・定格電圧・周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。タイガー 全自動コーヒーメーカー ハイブリッド抽出 ADG-N060 KC（クラフトブラック・限定商品）の特徴を整理。メリット・デメリットと選び方をまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -176,31 +169,17 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>介護用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -267,6 +246,13 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>タニタ 体組成計 BC-705Nとオムロン カラダスキャン KRD-603T2-BKの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-tanita-bc705n-vs-omron-karada-scan-krd-603t2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-tanita-bc705n-vs-omron-karada-scan-krd-603t2</guid>
+    <description>タニタ 体組成計 BC-705Nとオムロン カラダスキャン KRD-603T2-BKの違いを、計量範囲・最小表示・スマホ連動・電池・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ティファール セキュア トレンディ P2580704とワンダーシェフ 片手圧力鍋3L ZQSA30の違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-tefal-secure-trendy-vs-wonderchef-zqsa30-pressure-cooker</link>
     <guid isPermaLink="true">https://gearnote.net/compare-tefal-secure-trendy-vs-wonderchef-zqsa30-pressure-cooker</guid>
@@ -299,6 +285,13 @@
     <link>https://gearnote.net/feature-year-end-gift-2026</link>
     <guid isPermaLink="true">https://gearnote.net/feature-year-end-gift-2026</guid>
     <description>年末年始の贈り物を、贈る相手・場面別にまとめた特集。家族への実用品、食べ物・飲み物、リラックス用品、お子さま・ベビー向け、ペット、ガジェット、文房具・手帳、ゲームまで、選び方の考え方と贈るときの注意つきで紹介します。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>哺乳びん・消毒ケース・調乳用品の選び方ガイド｜素材・容量・乳首サイズ・消毒方法の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-baby-bottle</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-baby-bottle</guid>
+    <description>哺乳びんのプラスチック製とガラス製の違い、容量、乳首のサイズ展開、電子レンジ消毒ケースとスチーム除菌・乾燥器の仕様、哺乳瓶ブラシ、調乳ポット、母乳フリーザーパックの見方を、当サイト掲載のピジョン・コンビ・NUK・レックなどの記載値とあわせて解説します。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +348,13 @@
     <link>https://gearnote.net/product-aimedia-static-pollen-guard-spray-300</link>
     <guid isPermaLink="true">https://gearnote.net/product-aimedia-static-pollen-guard-spray-300</guid>
     <description>アイメディア 静電気&amp;花粉ガードスプレー 300ml 無香料 日本製の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アミノバイタル ゼリードリンク マルチエネルギー りんご味の特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ajinomoto-aminovital-jelly-multi-energy-apple-6</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ajinomoto-aminovital-jelly-multi-energy-apple-6</guid>
+    <description>味の素 アミノバイタル ゼリードリンク マルチエネルギー りんご味（180g×6個）の特徴、原材料、飲み方の注意を整理。inゼリー等との違いの見方もまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
