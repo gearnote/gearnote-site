@@ -4,13 +4,13 @@
 質量,ブレンダー・ミキサー,https://gearnote.net/data-blender,質量（本体）,kg,8,11,0.53,1.005,3.2,1005,2026-11-21
 質量,サーキュレーター・扇風機,https://gearnote.net/data-circulator-fan,質量（メーカー記載の本体質量）,kg,24,31,0.07,2,5.5,2000,2026-10-31
 質量,時計,https://gearnote.net/data-clock,質量（メーカーが1つの数字で記載した値）,g,11,13,170,480,3300,480,2026-10-31
-質量,コーヒーメーカー,https://gearnote.net/data-coffee-maker,質量,kg,8,15,1.9,3.3,9.4,3300,2026-11-21
-質量,クーラーボックス・保冷バッグ・ポータブル冷蔵庫,https://gearnote.net/data-cooler-box,質量（本体）,kg,10,12,0.11,7.95,12,7950,2026-10-31
+質量,コーヒーメーカー,https://gearnote.net/data-coffee-maker,質量,kg,9,15,1.9,3.2,9.4,3200,2026-11-21
+質量,クーラーボックス・保冷バッグ・ポータブル冷蔵庫,https://gearnote.net/data-cooler-box,質量（本体）,kg,11,12,0.11,5.5,12,5500,2026-10-31
 質量,除湿機,https://gearnote.net/data-dehumidifier,質量,kg,11,12,7.8,12.5,16.9,12500,2026-11-21
 質量,ドキュメントスキャナー,https://gearnote.net/data-document-scanner,質量,kg,13,13,0.4,3,3.5,3000,2026-11-21
 質量,電気毛布,https://gearnote.net/data-electric-blanket,質量,kg,13,20,0.5,1.2,2.6,1200,2026-10-31
 質量,電動歯ブラシ,https://gearnote.net/data-electric-toothbrush,質量（ブラシ・ブラシヘッド装着時）,g,9,19,30,95,102,95,2026-11-21
-質量,外付けストレージ,https://gearnote.net/data-external-storage,質量（メーカー記載値）,g,18,23,6,35.35,900,35.35,2026-11-24
+質量,外付けストレージ,https://gearnote.net/data-external-storage,質量（メーカー記載値）,g,19,23,6,42,900,42,2026-11-24
 質量,ヘッドホン,https://gearnote.net/data-headphone,質量（コード・ケーブルを除く）,g,10,43,125,216.5,320,216.5,2026-11-21
 質量,加湿器,https://gearnote.net/data-humidifier,質量,kg,28,33,0.195,2.85,10.2,2850,2026-11-21
 質量,マイク,https://gearnote.net/data-microphone,質量（マイク本体。ワイヤレスは送信機1台）,g,10,14,10,74,880,74,2026-11-06
@@ -21,9 +21,9 @@
 質量,ポータブルスピーカー,https://gearnote.net/data-portable-speaker,質量（本体）,g,28,32,200,640.5,2220,640.5,2026-11-21
 質量,モバイルバッテリー,https://gearnote.net/data-power-bank,重量,g,21,27,60,212,595,212,2026-11-21
 質量,電源タップ・延長コード,https://gearnote.net/data-power-strip,質量,g,8,13,57,362,630,362,2026-10-31
-質量,炊飯器,https://gearnote.net/data-rice-cooker,質量,kg,14,18,1.4,5.4,9.5,5400,2026-11-24
+質量,炊飯器,https://gearnote.net/data-rice-cooker,質量,kg,15,18,1.4,5.4,9.5,5400,2026-11-24
 質量,ショルダーバッグ・トートバッグ・サコッシュ,https://gearnote.net/data-shoulder-bag,重量,g,18,20,140,362.5,910,362.5,2026-10-31
-質量,スマートウォッチ,https://gearnote.net/data-smartwatch,質量（ストラップ・バンドを除くと明記）,g,21,39,15.58,27.8,56,27.8,2026-11-21
+質量,スマートウォッチ,https://gearnote.net/data-smartwatch,質量（ストラップ・バンドを除くと明記）,g,22,39,15.58,28.05,56,28.05,2026-11-21
 質量,サウンドバー,https://gearnote.net/data-soundbar,質量（サウンドバー本体）,kg,11,13,1.8,3,6.3,3000,2026-10-31
 質量,タブレット,https://gearnote.net/data-tablet,質量,g,9,12,464,485,620,485,2026-11-21
 質量,テレビ,https://gearnote.net/data-tv,質量（スタンド含む）,kg,11,12,6.1,9.5,28.5,9500,2026-11-21
@@ -35,7 +35,7 @@
 消費電力,空気清浄機,https://gearnote.net/data-air-purifier,消費電力（メーカー表記の最大値）,W,19,27,10,39,76,39,2026-11-21
 消費電力,ブレンダー・ミキサー,https://gearnote.net/data-blender,消費電力,W,5,11,200,255,400,255,2026-11-21
 消費電力,サーキュレーター・扇風機,https://gearnote.net/data-circulator-fan,消費電力（メーカー表記の数字。幅のある機種は最大側、50/60Hzで違う機種は50Hz）,W,19,31,1.8,20,35,20,2026-10-31
-消費電力,コーヒーメーカー,https://gearnote.net/data-coffee-maker,消費電力,W,12,15,550,909.5,1450,909.5,2026-11-21
+消費電力,コーヒーメーカー,https://gearnote.net/data-coffee-maker,消費電力,W,13,15,550,911,1450,911,2026-11-21
 消費電力,電気毛布,https://gearnote.net/data-electric-blanket,定格消費電力,W,18,20,32,54,75,54,2026-10-31
 消費電力,電気ケトル,https://gearnote.net/data-electric-kettle,消費電力,W,15,19,800,1250,1300,1250,2026-11-21
 消費電力,衣類スチーマー・スチームアイロン,https://gearnote.net/data-garment-steamer,消費電力,W,9,11,800,1200,1400,1200,2026-10-31
