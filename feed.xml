@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>炊飯器の容量の読み方｜5.5合と1.0Lの関係・最大炊飯容量・最小の合数・メニューで変わる上限｜GEARNOTE</title>
-    <link>https://gearnote.net/capacity-rice-cooker</link>
-    <guid isPermaLink="true">https://gearnote.net/capacity-rice-cooker</guid>
-    <description>炊飯器の「5.5合」と「1.0L」はどう対応するのか。表示ルールの最大炊飯容量（L・-5%）と1合＝180mL、玄米やおかゆで上限が下がる書き方を、消費者庁とメーカーの資料で確かめ、掲載15台の合数と区分を計算しました。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -36,17 +29,10 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,115 +57,17 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コーヒーメーカーの仕様一覧｜消費電力・質量・高さ（掲載15台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-coffee-maker</link>
-    <guid isPermaLink="true">https://gearnote.net/data-coffee-maker</guid>
-    <description>GEARNOTEに掲載しているコーヒーメーカー（ドリップ式／エスプレッソ・カプセル式）15台の、消費電力（W）、質量（kg）、高さ（cm）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>クーラーボックス・保冷バッグ・ポータブル冷蔵庫の仕様一覧｜容量・質量・設定できる最も低い温度（掲載12点）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-cooler-box</link>
-    <guid isPermaLink="true">https://gearnote.net/data-cooler-box</guid>
-    <description>GEARNOTEに掲載しているクーラーボックス（ハード）・保冷バッグ（ソフト）・ポータブル冷蔵庫12点の、容量（L）、質量（kg）、ポータブル冷蔵庫の設定できる最も低い温度（℃）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ワイヤレスイヤホンの仕様一覧｜ANCオン・オフ時の連続再生時間・ケース込みの再生時間・片耳の質量（掲載64機種）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/data-earbuds</guid>
-    <description>GEARNOTEに掲載しているワイヤレスイヤホン64機種の、ANCオン・オフ時のイヤホン単体の連続再生時間（時間）、ケース込みの合計再生時間（時間）、片耳の質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>外付けストレージの仕様一覧｜容量・読み出し速度・書き込み速度・質量（掲載23点）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-external-storage</link>
-    <guid isPermaLink="true">https://gearnote.net/data-external-storage</guid>
-    <description>GEARNOTEに掲載している外付けストレージ（ポータブルSSD／外付けHDD／USBメモリ）23点の、容量（GB）、読み出し速度（MB/s）、書き込み速度（MB/s）、質量（g）を区分ごとに1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヘッドホンの仕様一覧｜連続音声再生時間・インピーダンス・質量（掲載43点）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-headphone</link>
-    <guid isPermaLink="true">https://gearnote.net/data-headphone</guid>
-    <description>GEARNOTEに掲載しているヘッドホン（ワイヤレス／有線のみ）43点の、ノイズキャンセリングのオン・オフ別の連続音声再生時間、インピーダンス（Ω）、質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>炊飯器の仕様一覧｜最大炊飯容量・質量・定格消費電力・保温の消費電力量・年間消費電力量（掲載18台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-rice-cooker</link>
-    <guid isPermaLink="true">https://gearnote.net/data-rice-cooker</guid>
-    <description>GEARNOTEに掲載している炊飯器18台の、最大炊飯容量（合）、質量（kg）、定格消費電力（W）、保温1時間あたりの消費電力量（Wh）、年間消費電力量（kWh/年）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>見守り・防犯カメラの仕様一覧｜視野角・解像度・ナイトビジョン・microSD容量（掲載15台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-security-camera</link>
-    <guid isPermaLink="true">https://gearnote.net/data-security-camera</guid>
-    <description>GEARNOTEに掲載している見守り・防犯カメラ（屋内用／屋外用）15台の、対角視野角（°）、最大解像度の横画素数（px）、赤外線ナイトビジョンの到達距離（m）、microSDカードの最大対応容量（GB）、垂直方向の回転範囲（°）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スマートウォッチの仕様一覧｜電池持続時間・電池容量・質量（掲載39台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-smartwatch</link>
-    <guid isPermaLink="true">https://gearnote.net/data-smartwatch</guid>
-    <description>GEARNOTEに掲載しているスマートウォッチ・スマートバンド39台の、電池持続時間（時間表記／日数表記、条件別）、電池容量（mAh）、質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コーヒーメーカーの種類の違い｜ドリップ式・全自動（ミル付き）・カプセル式・エスプレッソと「杯」の数え方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-coffee-maker-types</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-coffee-maker-types</guid>
-    <description>コーヒーメーカーのドリップ式・全自動（ミル付き）・カプセル式・エスプレッソの違いを、消費者庁の表示ルールの定義と抽出の仕組みから整理しました。「1杯」の量はメーカーで違うことも、掲載15台の数字で確かめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>外付けHDD・外付けSSD・USBメモリの違い｜構造・電源・質量・速度の書き方（掲載23台の数字つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-external-storage-types</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-external-storage-types</guid>
-    <description>外付けHDD・外付けSSD・USBメモリの違いを、バッファローとキオクシアの公式ページで確かめて整理しました。構造、バスパワーとAC電源、質量、「最大」「約」「規格値」の速度の書き方、掲載23台の区分別の数字つきです。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヘッドホン・イヤホン・ヘッドセットの違い｜装着方式・マイク・再生時間のANC条件｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-headphone-earbuds-headset</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-headphone-earbuds-headset</guid>
-    <description>ヘッドホン・イヤホン・ヘッドセットの違いを、メーカー公式の分類と仕様で整理しました。装着方式、マイクの有無、再生時間のANCオン/オフの条件を、ヘッドホン43台・イヤホン64台の集計つきで説明します。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>有線ヘッドホンとワイヤレスヘッドホンの違い｜コーデック・遅延・インピーダンスの書き方（掲載44台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-headphone-wired-vs-wireless</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-headphone-wired-vs-wireless</guid>
-    <description>有線ヘッドホンとワイヤレス（Bluetooth）ヘッドホンの違いを、ソニーの公式ヘルプと仕様表で確かめて整理しました。コーデック、遅延、有線でも使える機種の条件、インピーダンスの書き方を、掲載44台の集計つきでまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>電気圧力鍋・自動調理鍋・炊飯器・圧力鍋の違い｜加熱方式・満水容量と調理容量・消費電力の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-pressure-cooker-types</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-pressure-cooker-types</guid>
-    <description>電気圧力鍋、自動調理鍋、炊飯器（マイコン・IH・圧力IH）、圧力鍋の違いを、メーカー公式と経済産業省系の資料で整理しました。満水容量と調理容量、kPaの圧力表記、掲載31台の容量・消費電力の集計つきです。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>炊飯器のIH・圧力IH・マイコン式の違い｜加熱の仕組みと仕様の数字の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-rice-cooker-heating</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-rice-cooker-heating</guid>
-    <description>炊飯器のマイコン式・IH・圧力IHは何が違うのかを、省エネ基準の資料とメーカーの説明で確かめて整理しました。区分A〜Hの記号と年間消費電力量の式の読み方、GEARNOTE掲載18台の方式の書き方と数字の集計つきです。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スマートウォッチとスマートバンド（活動量計）の違い｜画面・GPS・電池持続の書き方（掲載39台の集計）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-smartwatch-vs-band</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-smartwatch-vs-band</guid>
-    <description>スマートウォッチとスマートバンド（活動量計）の違いを、同じメーカーの公式仕様で比べました。画面の大きさ、GPSの書き方、電池持続の条件の違いと、GEARNOTE掲載39台の電池持続の書き方4通りの集計つきです。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -190,171 +78,283 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Eufy eufyCam C37 4K 屋外防犯カメラの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-eufy-eufycam-c37-4k</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-eufy-eufycam-c37-4k</guid>
-    <description>Anker Eufy eufyCam C37 4K 屋外防犯カメラの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>炊飯器の電気代は1か月いくら？炊飯・保温のWhと年間消費電力量（kWh/年）の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/power-rice-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/power-rice-cooker</guid>
+    <description>炊飯器の電気代は1か月いくら？家電公取協の目安単価31円/kWhと年間消費電力量（kWh/年）・炊飯と保温のWhから、1か月の電気代を試算しました（商品の値段ではありません）。定格Wとの違いも、GEARNOTE掲載機種のメーカー公開情報で数えました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バルミューダ ザ・ブリュー コーヒーメーカー K06A-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-balmuda-the-brew-k06a-bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-brew-k06a-bk</guid>
-    <description>バルミューダ ザ・ブリュー コーヒーメーカー K06A-BKの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>消費電力（W）の読み方｜定格・最大・待機時・50Hz/60Hz、Wと年間消費電力量（kWh/年）の違い｜GEARNOTE</title>
+    <link>https://gearnote.net/power-w-how-to-read</link>
+    <guid isPermaLink="true">https://gearnote.net/power-w-how-to-read</guid>
+    <description>家電の「消費電力○W」は、定格・最大・強弱・待機時・50Hz/60Hzで書き方が違います。Wと年間消費電力量（kWh/年）の違いも含め、消費者庁・JEMA・家電公取協・メーカー公式の資料で確かめ、掲載14ジャンルの記載の範囲を数えました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>デロンギ マグニフィカSの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-delonghi-magnifica-s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-delonghi-magnifica-s</guid>
-    <description>デロンギ 全自動コーヒーマシン マグニフィカSの特徴を整理。メリット・デメリット、スティローザ・ラ・スペシャリスタとの比較、こんな人におすすめかをまとめました。</description>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,242商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>デロンギ マグニフィカスタート ECAM22062Bの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-delonghi-magnifica-start-ecam22062b</link>
-    <guid isPermaLink="true">https://gearnote.net/product-delonghi-magnifica-start-ecam22062b</guid>
-    <description>デロンギ 全自動コーヒーマシン マグニフィカスタート ECAM22062Bの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>AGFの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-agf</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-agf</guid>
+    <description>AGFのインスタントコーヒー・スティックコーヒーの特徴、選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>デロンギ スティローザの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-delonghi-stilrosa-ec235j</link>
-    <guid isPermaLink="true">https://gearnote.net/product-delonghi-stilrosa-ec235j</guid>
-    <description>デロンギ エスプレッソメーカー スティローザ EC235Jの特徴を整理。メリット・デメリット、マグニフィカS・ラ・スペシャリスタとの比較、こんな人におすすめかをまとめました。</description>
+    <title>Brotherの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-brother</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-brother</guid>
+    <description>ブラザー工業(Brother Industries)のプリンター・インクカートリッジの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>EarFun Clip 2 イヤーカフ型 オープンイヤーイヤホンの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earfun-clip-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earfun-clip-2</guid>
-    <description>EarFun Clip 2 イヤーカフ型イヤホンの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>バッファローの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-buffalo</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-buffalo</guid>
+    <description>バッファロー（BUFFALO）のポータブルSSD・外付けHDD・ルーター・PC周辺機器の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>EarFun OpenJump オープンイヤー イヤホン Bluetooth 耳掛け型の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earfun-openjump</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earfun-openjump</guid>
-    <description>EarFun OpenJump オープンイヤー イヤホン Bluetooth 耳掛け型の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。EarFun OpenJump 耳掛け型オープンイヤーイヤホンの特徴を整理。14.2mmドライバー・IPX7防水・最大42時間再生などのスペックとメリット・デメリットをまとめました。</description>
+    <title>カプコン(CAPCOM)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-capcom</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-capcom</guid>
+    <description>カプコン（CAPCOM）のゲームソフトを、対応機種とジャンルで選ぶための整理。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Eufy Security Indoor Cam S350の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-eufy-indoor-cam-s350</link>
-    <guid isPermaLink="true">https://gearnote.net/product-eufy-indoor-cam-s350</guid>
-    <description>Anker Eufy Security Indoor Cam S350 見守りカメラの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Elgatoの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-elgato</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-elgato</guid>
+    <description>Elgatoの配信・コンテンツ制作向け周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>EZVIZ ペットカメラ C6Nの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ezviz-pet-camera-c6n</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ezviz-pet-camera-c6n</guid>
-    <description>EZVIZ ペットカメラ C6Nの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>Hisenseの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-hisense</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
+    <description>ハイセンス（Hisense）の冷蔵庫・洗濯機・テレビの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeArcの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-huawei-freearc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-huawei-freearc</guid>
-    <description>HUAWEI FreeArcの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeArc（耳掛け式オープンイヤーワイヤレスイヤホン）の特徴を整理。形状記憶合金フレーム、IP57防水、ケース併用約36時間再生など仕様と注意点をまとめました。</description>
+    <title>HUAWEIの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-huawei</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
+    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeClipの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-huawei-freeclip</link>
-    <guid isPermaLink="true">https://gearnote.net/product-huawei-freeclip</guid>
-    <description>HUAWEI FreeClipの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeClip（オープンイヤー イヤーカフ型ワイヤレスイヤホン）の特徴を整理。3段階音量調整、軽量約5.6g、36時間再生、IP54防塵防滴など仕様と注意点をまとめました。</description>
+    <title>Insta360の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-insta360</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-insta360</guid>
+    <description>Insta360の360度カメラ・アクションカメラの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HUAWEI FreeClip 2の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-huawei-freeclip-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-huawei-freeclip-2</guid>
-    <description>HUAWEI FreeClip 2の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeClip 2（オープンイヤー イヤーカフ型ワイヤレスイヤホン）の特徴を整理。デュアル振動板、38時間再生、IP57防塵防水など仕様と注意点をまとめました。</description>
+    <title>伊藤園の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-itoen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-itoen</guid>
+    <description>伊藤園製品の特徴、お茶の種類・効能別の選び方、こんな人におすすめする理由をまとめて紹介。掲載21商品を確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイリスオーヤマ 圧力IHジャー炊飯器の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iris-ohyama-pressure-ih-rice-cooker</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-pressure-ih-rice-cooker</guid>
-    <description>アイリスオーヤマ 圧力IHジャー炊飯器 5.5合 極厚火釜 銘柄炊きの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>カネヨ石鹸の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kaneyo</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kaneyo</guid>
+    <description>カネヨ石鹸の洗剤・漂白剤の特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載12商品の仕様を一覧で確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コイズミ 小型炊飯器 ライスクッカー ミニの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-mini-rice-cooker</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-mini-rice-cooker</guid>
-    <description>コイズミ 小型 炊飯器 ライスクッカー ミニ 0.5~1.5合 KSC-1514/Wの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>花王の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kao</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kao</guid>
+    <description>花王製品の特徴、日焼け止め・洗剤・ベビー用品の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ネスプレッソ オリジナル エッセンサ ミニ D30-MM-W（マットブラック・Amazon.co.jp限定）の仕様｜重量・定格電圧｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nespresso-essenza-mini-d30-mm-w-matte-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nespresso-essenza-mini-d30-mm-w-matte-black</guid>
-    <description>ネスプレッソ オリジナル エッセンサ ミニ D30-MM-W（マットブラック・Amazon.co.jp限定）の仕様。重量・定格電圧・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>サントリーの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-suntory</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-suntory</guid>
+    <description>サントリー製品の特徴、水・お茶・機能性飲料の選び方、こんな人におすすめする理由をまとめて紹介。掲載16商品の仕様を一覧で確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック 可変圧力IHジャー炊飯器 Bistro 5.5合 SR-X710E-H（ライトグレージュ）の仕様｜寸法・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-bistro-pressure-ih-rice-cooker-sr-x710e-h</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-bistro-pressure-ih-rice-cooker-sr-x710e-h</guid>
-    <description>パナソニック 可変圧力IHジャー炊飯器 Bistro 5.5合 SR-X710E-H（ライトグレージュ）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Xiaomiの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-xiaomi</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-xiaomi</guid>
+    <description>Xiaomi製品の特徴、スマートウォッチ・イヤホン・生活家電の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック 全自動コーヒーメーカー NC-A58-W 沸騰循環 ミル自動洗浄 ホワイトの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-coffee-maker-nc-a58-w</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-coffee-maker-nc-a58-w</guid>
-    <description>パナソニック 全自動コーヒーメーカー NC-A58-W 沸騰循環 ミル自動洗浄 ホワイトの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ミキサー・ブレンダーの容量の読み方｜定格容量（±10%）・最大目盛りと最小目盛り・熱い材料・カップの上限と下限｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-blender</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-blender</guid>
+    <description>ミキサーの「1000mL」は、何をどこまで入れた量か。家庭用品品質表示法の定格容量（JIS C9609の方法・±10%）、取扱説明書の最大・最小の目盛り、60℃の注意、ハンドブレンダーのカップの上限と下限を確かめ、掲載11台の書き方を数えました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック RB-C10-K ブラック オープンイヤー イヤーカフ ワイヤレスイヤホンの仕様｜質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-rb-c10-k-ear-cuff-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-rb-c10-k-ear-cuff-earbuds</guid>
-    <description>パナソニック RB-C10-K ブラック オープンイヤー イヤーカフ ワイヤレスイヤホンの仕様。質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>掃除機の集じん容量の読み方｜集じん容積・ダストカップ・紙パックのmLとLの違い（掲載43台の記載）｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-dust</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-dust</guid>
+    <description>掃除機の「集じん容積0.15L」と「ダストボックス300mL」「紙パック3L」は、どこの容器の数字なのか。表示ルールに容量の項目がないこと、ごみすてラインと最大容量の2つの数字、ゴミ捨ての日数の条件をメーカーの仕様で確かめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック 圧力IH炊飯器 5合 SR-CR10Z1-W（ホワイト・Amazon.co.jp限定モデル）の仕様｜寸法・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-rice-cooker-sr-cr10z1-w-amazon-model</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-rice-cooker-sr-cr10z1-w-amazon-model</guid>
-    <description>パナソニック 圧力IH炊飯器 5合 SR-CR10Z1-W（ホワイト・Amazon.co.jp限定モデル）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ポータブル電源の容量の読み方｜Wh・定格容量・定格出力と瞬間最大・使える時間・サイクル後の容量（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-power-station</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-power-station</guid>
+    <description>ポータブル電源の「1070Wh」は、全部使える量なのか。定格容量（Ah×V）、定格出力と瞬間最大・SurgePad・電力リフトの違い、80%で見積もる使える時間、4000回後に70〜80%という書き方を、メーカーの仕様で確かめ、掲載8台で計算しました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー ACCENTUM Open オープンイヤー型ワイヤレスイヤホンの仕様｜重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-accentum-open-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-accentum-open-earbuds</guid>
-    <description>ゼンハイザー ACCENTUM Openの仕様。重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>電気圧力鍋の容量の読み方｜満水容量（呼び容量）と調理容量・調理MAXと豆類MAXの線・人数の書き方｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-pressure-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-pressure-cooker</guid>
+    <description>電気圧力鍋の「4.0L」と「2.6L」は何の量か。経済産業省の内容積（水を満たした容積）の定義、取扱説明書の調理MAX・豆類MAX・1/2・1/3の線、最低100mLの水分を確かめ、掲載品の調理容量÷満水容量を計算しました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shokz OpenDots ONE イヤーカフ型オープンイヤーイヤホンの仕様｜重量・保証・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shokz-opendots-one</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shokz-opendots-one</guid>
-    <description>Shokz OpenDots ONE イヤーカフ型オープンイヤーイヤホンの仕様。重量・保証・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Shokz OpenDots ONEの特徴を整理。イヤーカフ型のオープンイヤー設計、Dolby Audio、最大40時間再生、ワイヤレス充電対応ケース、選び方と注意点をまとめました。</description>
+    <title>炊飯器の容量の読み方｜5.5合と1.0Lの関係・最大炊飯容量・最小の合数・メニューで変わる上限｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-rice-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-rice-cooker</guid>
+    <description>炊飯器の「5.5合」と「1.0L」はどう対応するのか。表示ルールの最大炊飯容量（L・-5%）と1合＝180mL、玄米やおかゆで上限が下がる書き方を、消費者庁とメーカーの資料で確かめ、掲載15台の合数と区分を計算しました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shokz OpenFit Pro 耳掛け型オープンイヤーイヤホン（ブラック）の仕様｜重量・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shokz-openfit-pro-open-ear-earbuds-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shokz-openfit-pro-open-ear-earbuds-black</guid>
-    <description>Shokz OpenFit Pro 耳掛け型オープンイヤーイヤホン（ブラック）の仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>水筒の容量の読み方｜「実容量」とは・せんをした状態の量・タンブラーの水位線（掲載12点の容量と口径）｜GEARNOTE</title>
+    <link>https://gearnote.net/capacity-vacuum-bottle</link>
+    <guid isPermaLink="true">https://gearnote.net/capacity-vacuum-bottle</guid>
+    <description>水筒の「0.5L」は、どこまで入れた量なのか。消費者庁の表示ルールの「実容量」（中栓をした状態・±5%）と、タイガー・象印・サーモスの注記の違い、タンブラーの水位線の書き方を確かめ、掲載12点の容量・口径をまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>siroca(シロカ) 全自動コーヒーメーカー カフェばこ SC-A372 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-siroca-cafebako-sc-a372</link>
-    <guid isPermaLink="true">https://gearnote.net/product-siroca-cafebako-sc-a372</guid>
-    <description>siroca(シロカ) 全自動コーヒーメーカー カフェばこ SC-A372 シャンパンシルバー｜豆・粉両対応 着脱式給水タンク ステンレスサーバーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ノンフライヤー（エアフライヤー）のお手入れ｜バスケットの洗い方・食洗機・庫内の拭き方のメーカーごとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/care-air-fryer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-air-fryer</guid>
+    <description>ノンフライヤー（エアフライヤー）のバスケット・プレート・本体のお手入れを、COSORI・ティファール・Ninjaの取扱説明書の記載で比べました。食洗機の可否、焦げつきの落とし方、使わないものの違いを表にしています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ソニー LinkBuds WF-L900の仕様｜質量・電池・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-linkbuds-wf-l900</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-linkbuds-wf-l900</guid>
-    <description>ソニー(SONY) LinkBuds WF-L900の仕様。質量・電池・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>空気清浄機のフィルター掃除の頻度は？水洗いできる・できないのメーカー別の書き方（掲載21台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-air-purifier</guid>
+    <description>空気清浄機のフィルターの掃除の頻度、水洗いできるかどうか、交換後のリセット操作は、メーカーごとに書き方が違います。掲載21台の取扱説明書の記載と、ダイキン・シャープの公式ページを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>サーキュレーター・扇風機の掃除のしかたは？羽根・ガードの水洗いと保管のメーカー別の書き方（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-circulator-fan</link>
+    <guid isPermaLink="true">https://gearnote.net/care-circulator-fan</guid>
+    <description>サーキュレーターや扇風機の羽根・ガードを水洗いできるか、洗剤を使うか、しまう前に何をするかは、メーカーで書き方が違います。掲載16台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コーヒーメーカーのクエン酸洗浄・除石灰のやり方｜時期と使うもののメーカーごとの違い（11台の取扱説明書の記載）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-coffee-maker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-coffee-maker</guid>
+    <description>コーヒーメーカーの内部の洗浄（クエン酸洗浄・除石灰・湯垢洗浄）と日々のお手入れを、タイガー・パナソニック・デロンギ・ネスプレッソ・バルミューダなど11台の取扱説明書の記載で比べました。使うもの・時期・食洗機の可否の違いを表にしています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コードレス掃除機のフィルター掃除の頻度は？水洗い・乾燥時間のメーカー別の書き方（掲載13台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-cordless-vacuum</link>
+    <guid isPermaLink="true">https://gearnote.net/care-cordless-vacuum</guid>
+    <description>コードレス掃除機のフィルターやダストカップを水洗いできるか、洗剤を使えるか、何時間乾かすかは、メーカーで書き方が違います。掲載13台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>除湿機のタンク・フィルターのお手入れ｜頻度と使わないもののメーカーごとの違い（11台の取扱説明書の記載）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-dehumidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-dehumidifier</guid>
+    <description>除湿機・衣類乾燥除湿機のタンク・フィルター・本体のお手入れの頻度を、シャープ・パナソニック・三菱電機・ツインバード・アイリスオーヤマの取扱説明書の記載で比べました。洗剤や水洗いの可否の違いも表にしています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気毛布は洗濯機で洗える？水温・ドラム式・乾燥機のメーカー別の書き方（掲載14台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-electric-blanket</link>
+    <guid isPermaLink="true">https://gearnote.net/care-electric-blanket</guid>
+    <description>電気毛布を洗濯機で洗えるか、水温や洗濯時間、ドラム式や乾燥機を使えるかは、メーカーの取扱説明書に書かれています。掲載14台の記載と、パナソニックの公式FAQ、消費者庁の表示の決まりを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>衣類スチーマーに入れる水と、スチーム穴の掃除は？排水・お手入れのメーカー別の書き方（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-garment-steamer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-garment-steamer</guid>
+    <description>衣類スチーマーやスチームアイロンに入れてよい水、使い終わったあとの排水、スチーム穴の詰まりを自分で掃除するかは、メーカーで書き方が違います。掲載8台の記載とパナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ドライヤーの吸込口の掃除のしかたは？頻度・カバーの外し方・拭き方のメーカー別の書き方（掲載10台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hair-dryer</guid>
+    <description>ドライヤーの吸込口の掃除は月1回以上と書く機種が多い一方、カバーが外せるか、本体を中性洗剤で拭くか固形せっけんで拭くかはメーカーで違います。掲載10台の記載とパナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアアイロンのプレートの掃除のしかたは？水洗い・整髪料の落とし方のメーカー別の書き方（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hair-iron</guid>
+    <description>ヘアアイロンのプレートを水洗いできるか、整髪料を中性洗剤で拭くか固形せっけんで拭くかは、メーカーで違います。ストレート・カールなど掲載12台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンヒーターのフィルター掃除の頻度は？電気・石油ヒーターのメーカー別の書き方（掲載32台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/care-heater</guid>
+    <description>セラミックファンヒーター・電気ストーブ・オイルヒーター・石油ファンヒーターのフィルター掃除の頻度と方法は、メーカーで書き方が違います。掲載32台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ホットプレートの洗い方は？つけ置き・遮熱板・コントローラーのメーカー別の書き方（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hot-plate</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hot-plate</guid>
+    <description>ホットプレートのプレートをつけ置きしてよいか、遮熱板やコントローラーを水洗いできるかは、メーカーで書き方が違います。掲載9台の取扱説明書の記載と、消費者庁の表示の決まり、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>加湿器のお手入れ頻度は？クエン酸・フィルター洗浄のメーカー別の書き方（掲載23台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-humidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-humidifier</guid>
+    <description>加湿器のお手入れの頻度、クエン酸の量、使ってはいけない洗剤は、メーカーと方式でどう違うのか。GEARNOTE掲載23台の取扱説明書の記載と、ダイニチ工業の公式ページを引用し、そのまま並べて比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気ケトルのクエン酸洗浄は何g・何時間？メーカー別の量と頻度（掲載15台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-kettle-citric</link>
+    <guid isPermaLink="true">https://gearnote.net/care-kettle-citric</guid>
+    <description>電気ケトルのクエン酸洗浄の量（15g・20g・30gなど）、置く時間（約1時間・約2時間）、頻度は、メーカーで違います。掲載15台の取扱説明書の記載と象印マホービンの公式ページを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気圧力鍋の掃除のしかたは？パッキン・おもり・圧力表示ピンの洗い方をメーカー別に比較（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-pressure-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-pressure-cooker</guid>
+    <description>電気圧力鍋のパッキン・おもり・圧力表示ピン・内なべのお手入れは、外して洗うか、食器洗い機を使えるかなどがメーカーで違います。掲載9台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>炊飯器のお手入れは毎回どこを洗う？内釜・パッキン・蒸気口のメーカー別の書き方（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-rice-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-rice-cooker</guid>
+    <description>炊飯器のお手入れで毎回洗う部品、パッキンを外すかどうか、内釜に使わない道具、食器洗い乾燥機の可否は、メーカーで違います。掲載12台の取扱説明書と象印・パナソニックの公式ページを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ロボット掃除機のお手入れ｜ブラシ・フィルター・センサーの清掃と交換の目安、メーカーごとの違い（13台の記載）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-robot-vacuum</link>
+    <guid isPermaLink="true">https://gearnote.net/care-robot-vacuum</guid>
+    <description>ロボット掃除機のフィルター・メインブラシ・サイドブラシ・センサーの清掃と交換の目安を、Eufy・ECOVACS・ロボロック・SwitchBot・Xiaomiなど13台の取扱説明書の記載で比べました。洗い方や長期保管の違いも表にしています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>洗濯機の洗濯槽・糸くずフィルターのお手入れ｜槽洗浄の間隔と使う洗浄剤のメーカーごとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/care-washer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-washer</guid>
+    <description>洗濯機の糸くずフィルターと洗濯槽のお手入れを、アクア・ハイセンス・日立・アイリスオーヤマ・東芝の取扱説明書の記載で比べました。槽洗浄の間隔、使う洗浄剤、使わないもの、槽乾燥の書き方の違いを表にしています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
