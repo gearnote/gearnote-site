@@ -15,13 +15,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -50,6 +43,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,6 +71,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -78,164 +85,31 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（1045商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1045件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>空気清浄機の仕様一覧｜適用畳数・最大風量・消費電力・運転音・質量（掲載27台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-air-purifier</link>
-    <guid isPermaLink="true">https://gearnote.net/data-air-purifier</guid>
-    <description>GEARNOTEに掲載している空気清浄機（加湿機能なし／加湿空気清浄機）27台の、適用畳数、最大風量（m³/分）、消費電力（W）、運転音（dB）、質量（kg）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-skincare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
+    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>空気清浄機の選び方｜適用畳数・フィルター・加湿機能で絞る【2026年12月】｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-air-purifier</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-air-purifier</guid>
-    <description>空気清浄機の適用畳数や清浄時間、HEPAなどのフィルター方式、加湿機能付きの違い、運転音とお手入れの見方を、部屋や使い方別の考え方とあわせて解説します。掲載している空気清浄機を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>キャンメイク ポアレスエアリーベース の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-poreless-airy-base</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-poreless-airy-base</guid>
+    <description>キャンメイク ポアレスエアリーベース 化粧下地 ナチュラルベージュの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ペットの抜け毛掃除・部屋のにおいが気になるときの見方｜掃除機・ロボット掃除機・空気清浄機の仕様の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-c-pet-fur-odor</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-c-pet-fur-odor</guid>
-    <description>ペットの抜け毛掃除や部屋のにおいが気になるときに、コードレス掃除機・ロボット掃除機・空気清浄機・粘着クリーナーの仕様表のどこを見るかを、掲載商品の仕様集計（2026年12月5日時点）と筆者の計算、商品ページの表記の違いで整理します。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ace.GENE ジェットエクセルの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-jetexcel-hard-suitcase</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-jetexcel-hard-suitcase</guid>
-    <description>ace.GENE スーツケース 機内持ち込み 13.3インチPC キャリーケース ジェットエクセルの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エーワン ラベルシール 72312 プリンタ兼用 四辺余白付 角丸 A4 12面 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aone-label-seal-72312-a4-12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aone-label-seal-72312-a4-12</guid>
-    <description>インクジェット・レーザープリンター・コピー機で印刷できるA4・12面のラベルシール。83.8×42.3mm・22シート(264片)です。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バンダイ UNION ARENA スタートデッキ 鋼の錬金術師【UA37ST】の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bandai-unionarena-startdeck-fma-ua37st</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bandai-unionarena-startdeck-fma-ua37st</guid>
-    <description>バンダイ UNION ARENA スタートデッキ 鋼の錬金術師【UA37ST】の特徴を整理。構築済みデッキ50枚・APカード3枚・プロモーションRパック1パックの仕様と対象年齢の確認ポイントをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブルーエア Blue Mini Max 小型空気清浄機 12畳 グレー（オンラインモデル）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-blueair-blue-mini-max-air-purifier-12jo</link>
-    <guid isPermaLink="true">https://gearnote.net/product-blueair-blue-mini-max-air-purifier-12jo</guid>
-    <description>ブルーエア Blue Mini Max 小型空気清浄機 12畳 グレー（オンラインモデル）の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キャンメイク クリームチーク の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-canmake-cream-cheek</link>
-    <guid isPermaLink="true">https://gearnote.net/product-canmake-cream-cheek</guid>
-    <description>CANMAKE（キャンメイク）クリームチーク 23 キューピッドピンクの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キャンメイク プランプリップケアスクラブ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-canmake-plump-lip-care-scrub</link>
-    <guid isPermaLink="true">https://gearnote.net/product-canmake-plump-lip-care-scrub</guid>
-    <description>キャンメイク 保湿 プランプリップケアスクラブの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カーメイト(Carmate) Dr.DEO 車用 除菌 消臭剤 スチーム消臭の仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-carmate-drdeo-steam-seat-interior-d289</link>
-    <guid isPermaLink="true">https://gearnote.net/product-carmate-drdeo-steam-seat-interior-d289</guid>
-    <description>カーメイト(Carmate) Dr.DEO 車用 除菌 消臭剤 スチーム消臭の仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。カーメイト Dr.DEO スチーム消臭 シート・内装用 D289の特徴を整理。安定化二酸化塩素を採用した使い切りタイプの無香料消臭剤で、使い方と使用上の注意点をまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セザンヌ 耐久カールマスカラ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cezanne-durable-curl-mascara</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cezanne-durable-curl-mascara</guid>
-    <description>セザンヌ 耐久カールマスカラ 01 ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ ウォーターフィルター DLSC002 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-delonghi-water-filter-dlsc002</link>
-    <guid isPermaLink="true">https://gearnote.net/product-delonghi-water-filter-dlsc002</guid>
-    <description>デロンギ 純正ウォーターフィルター DLSC002の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ドライ&amp;ドライUP 黒のNECO 1000mL×2個の仕様｜サイズ・内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dryanddry-up-kurononeco-1000ml-2p</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dryanddry-up-kurononeco-1000ml-2p</guid>
-    <description>ドライ&amp;ドライUP 黒のNECO 1000mL×2個の仕様。サイズ・内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ドライ&amp;ドライUP 黒のNECO 1000mL×2個 活性炭 ネコ 除湿剤 湿気取り 脱臭 消臭 大容量 湿気取り 押入れ クローゼット 白の特徴を整理。メリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dyson Purifier Hot+Coolの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dyson-purifier-hotcool</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dyson-purifier-hotcool</guid>
-    <description>Dyson Purifier Hot+Cool 空気清浄ファンヒーターの特徴を整理。メリット・デメリット、シャープKI-TX75・KI-TS50との比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</guid>
-    <description>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</guid>
-    <description>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シャープ 加湿レス空気清浄機 FU-SC01の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sharp-fu-sc01</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sharp-fu-sc01</guid>
-    <description>シャープ 加湿レス空気清浄機 FU-SC01-W プラズマクラスター7000の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>象印 ステンレスエアーポット2.2Lの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zojirushi-stainless-air-pot-2200ml-srcc22</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zojirushi-stainless-air-pot-2200ml-srcc22</guid>
-    <description>象印マホービン ステンレスエアーポット2.2L 卓上 広口約7cm 真空断熱構造 保温・保冷 SR-CC22-XAの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ZOOM AMS-22の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-zoom-ams-22-usb-audio-interface</link>
-    <guid isPermaLink="true">https://gearnote.net/product-zoom-ams-22-usb-audio-interface</guid>
-    <description>ZOOM AMS-22 USBオーディオインターフェースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>空気清浄機のサイズの読み方｜寸法の順番・丸型の直径・床に置く面積・壁からの距離｜GEARNOTE</title>
-    <link>https://gearnote.net/size-air-purifier</link>
-    <guid isPermaLink="true">https://gearnote.net/size-air-purifier</guid>
-    <description>空気清浄機の外形寸法は、メーカーによって幅×奥行×高さ・高さ×奥行×幅・直径×高さなど書き方が違います。掲載24ページの表記の順番、床に置く面積と高さの範囲、取扱説明書の設置のすき間の例を整理しました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>同じ名前でも条件が違う仕様の数字｜質量・消費電力・畳数の台帳｜GEARNOTE</title>
-    <link>https://gearnote.net/spec-condition-ledger</link>
-    <guid isPermaLink="true">https://gearnote.net/spec-condition-ledger</guid>
-    <description>仕様表の質量・消費電力・運転音・連続使用時間・適用畳数が、商品ごとにどんな条件で書かれているかを、63ジャンルのデータ一覧から集めて並べた台帳です。数字を比べる前に、条件がそろっているかを確かめるためのページです。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>空気清浄機の風量（m³/分）・CADR・清浄時間とは｜「8畳を○分」と適用畳数との関係（掲載27台の記載つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/words-cadr-airflow</link>
-    <guid isPermaLink="true">https://gearnote.net/words-cadr-airflow</guid>
-    <description>空気清浄機の「最大風量○m³/分」「8畳を○分」「CADR」は、何を測った数字かが違います。日本電機工業会（JEM 1467）とAHAM（CADR）の公式資料で意味を確かめ、GEARNOTE掲載27台の書き方と、適用畳数との関係を集計しました。</description>
+    <title>コーセー メイク キープ ミスト EX+の仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kose-makekeep-mist</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kose-makekeep-mist</guid>
+    <description>コーセー メイク キープ ミスト EX+ 80mlの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -246,24 +120,17 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>本・文房具の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-books</link>
     <guid isPermaLink="true">https://gearnote.net/category-books</guid>
     <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。ペン先の太さ、罫線や枚数、収容枚数、対応機種など、小分類ごとの仕様の見方と比較ページへの入口もあります。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +222,139 @@
     <link>https://gearnote.net/compare-soundpeats-clip1-vs-uu2-vs-pearlclip-pro</link>
     <guid isPermaLink="true">https://gearnote.net/compare-soundpeats-clip1-vs-uu2-vs-pearlclip-pro</guid>
     <description>SOUNDPEATS Clip1・UU2・CC PearlClip Proの違いを、Bluetooth・再生時間・ドライバー・コーデック・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>TRUSCO 新型カルティオ MPK-780-BKとこまわり君 MP-6039N2-BKの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-trusco-mpk-780-vs-mp-6039n2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-trusco-mpk-780-vs-mp-6039n2</guid>
+    <description>TRUSCO 新型カルティオ MPK-780-BKとこまわり君 MP-6039N2-BKの違いを、サイズ・自重・均等荷重・キャスターの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄機の仕様一覧｜適用畳数・最大風量・消費電力・運転音・質量（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/data-air-purifier</guid>
+    <description>GEARNOTEに掲載している空気清浄機（加湿機能なし／加湿空気清浄機）27台の、適用畳数、最大風量（m³/分）、消費電力（W）、運転音（dB）、質量（kg）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの仕様一覧｜容量・USB-Cの最大出力・同時使用時の合計出力・重量（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
+    <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>テレビの仕様一覧｜消費電力・年間消費電力量・質量・HDMI入力端子の数・スピーカー出力（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-tv</link>
+    <guid isPermaLink="true">https://gearnote.net/data-tv</guid>
+    <description>GEARNOTEに掲載しているテレビ（43V型／50V型／55V型／65V型）12台の、消費電力（W）、年間消費電力量（kWh/年）、質量（kg）、HDMI入力端子の数、スピーカー実用最大出力（W）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>楽天スーパーSALE特集（12/4〜12/11）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-super-sale-202612</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-super-sale-202612</guid>
+    <description>2026年12月の楽天スーパーSALE（12月4日20:00〜12月11日1:59）は終了しました。開催時点のエントリー・買いまわりの条件の整理と、買う前に仕様で絞るための準備を残しています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>年末年始ギフト特集｜家族・友人・自分へ、贈る相手別に選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-year-end-gift-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-year-end-gift-2026</guid>
+    <description>年末年始の贈り物を、贈る相手・場面別にまとめた特集。家族への実用品、食べ物・飲み物、リラックス用品、お子さま・ベビー向け、ペット、ガジェット、文房具・手帳、ゲームまで、選び方の考え方と贈るときの注意つきで紹介します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>特集一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/features</link>
+    <guid isPermaLink="true">https://gearnote.net/features</guid>
+    <description>GEARNOTEの特集ページ一覧。季節や用途ごとに、掲載商品を選び方のポイントと注意点つきでまとめたページを掲載しています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄機の選び方｜適用畳数・フィルター・加湿機能で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-air-purifier</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-air-purifier</guid>
+    <description>空気清浄機の適用畳数や清浄時間、HEPAなどのフィルター方式、加湿機能付きの違い、運転音とお手入れの見方を、部屋や使い方別の考え方とあわせて解説します。掲載している空気清浄機を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ボードゲーム・カードゲームの選び方ガイド｜プレイ人数・プレイ時間・対象年齢・ジャンルの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-board-game</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-board-game</guid>
+    <description>ボードゲーム・カードゲームの選び方を、プレイ人数、プレイ時間、メーカー記載の対象年齢、協力型・パーティー・推理・2人用といったジャンル、内容物と版の違いから解説します。当サイトに掲載しているアークライト・すごろくや・ホビージャパン・マテルなどの記載値を使っています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ペットの抜け毛掃除・部屋のにおいが気になるときの見方｜掃除機・ロボット掃除機・空気清浄機の仕様の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-pet-fur-odor</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-pet-fur-odor</guid>
+    <description>ペットの抜け毛掃除や部屋のにおいが気になるときに、コードレス掃除機・ロボット掃除機・空気清浄機・粘着クリーナーの仕様表のどこを見るかを、掲載商品の仕様集計（2026年12月5日時点）と筆者の計算、商品ページの表記の違いで整理します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>年末の大掃除を家電で短く終わらせたいときの見方｜コードレス掃除機・ロボット掃除機・水拭きの運転時間と仕様の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-c-year-end-cleaning</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-c-year-end-cleaning</guid>
+    <description>大掃除の道具を何からそろえるか、掃除を時短したいときに、コードレス掃除機・ロボット掃除機・ハンディ・水拭き・窓まわりの道具の仕様をどう読むか。GEARNOTE掲載商品の仕様表を集計し、運転時間の計算とあわせて整理します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ハンディクリーナー・布団クリーナー・スチームモップの選び方ガイド｜運転時間・質量・付属ノズル・タンク容量の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-handy-cleaner</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-handy-cleaner</guid>
+    <description>メインの掃除機とは別に使うハンディクリーナー、布団クリーナー、スチームモップ、シミ取りクリーナー、水拭きクリーナーの選び方を、運転時間・充電時間・質量・吸引力（Pa）・タンク容量・付属品の見方から解説します。当サイト掲載のShark・アイリスオーヤマ・レイコップ・Dysonの記載値を使っています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>暖房器具の選び方｜方式・畳数・消費電力で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-heater</guid>
+    <description>セラミックファンヒーター・オイルヒーター・電気毛布・ホットカーペットなど電気式暖房器具の方式別の特徴、消費電力や適用畳数の見方、使うときの安全面を解説します。掲載している暖房器具を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モニター（ディスプレイ）の選び方ガイド｜サイズ・解像度・パネル・接続端子の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-monitor</guid>
+    <description>PCモニターの選び方を、サイズと解像度、IPS・TNなどのパネル方式、リフレッシュレートと応答速度、色域、USB-C給電などの接続端子といった仕様表の見方とあわせて、用途別に解説します。モバイルモニターやモニターアームも紹介します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ノート・手帳の選び方ガイド｜サイズ・罫線・製本・紙質・手帳レイアウトの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-notebook</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-notebook</guid>
+    <description>ノートのサイズ（B5・セミB5・A5・A4）、罫線の種類（A罫・B罫・方眼・ドット）、製本方式（無線とじ・糸綴じ・スパイラル・天のり）、用紙の厚さ、ダイアリーの期間とレイアウト、システム手帳とリフィルの見方を、当サイト掲載のコクヨ・マルマン・ミドリ・ツバメノート・レイメイ藤井などの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの選び方ガイド｜容量・出力W・機内持ち込みの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-power-bank</guid>
+    <description>モバイルバッテリーの容量（mAh・Wh）、出力W・USB PD、ケーブル一体型・マグネット式・半固体電池の違い、機内持ち込みの考え方を、仕様表の見方とあわせて解説します。掲載しているモバイルバッテリーを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>見守り・防犯カメラの選び方ガイド｜屋内用と屋外用・解像度・保存方法・電源・夜間撮影の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-security-camera</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-security-camera</guid>
+    <description>屋内用の見守り・ペットカメラと屋外用の防犯カメラの違い、解像度と視野角、パンチルト、保存方法（microSD・クラウド・ハブ）、電源（コンセント・PoE・ソーラー）、夜間撮影、防水等級の読み方を、当サイト掲載のTapo・Eufy・Ring・SwitchBot・EZVIZ・Xiaomiの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショルダーバッグ・トートバッグ・サコッシュの選び方ガイド｜サイズ・容量・重量・撥水・開口部の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-shoulder-bag</guid>
+    <description>ショルダーバッグ、ボディバッグ、サコッシュ、トートバッグ、ビジネスバッグの違い、外寸・容量（L）・重量・A4/B4/タブレット収納・開口部・ポケット・撥水加工の見方を、当サイト掲載のPORTER・ace.GENE・Kanana project・Columbia・Championなどの記載値とあわせて解説します。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
