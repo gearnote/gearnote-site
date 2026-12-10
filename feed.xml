@@ -29,10 +29,17 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -57,6 +64,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -64,80 +78,45 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（1002商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1002件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ショルダーバッグ・トートバッグ・サコッシュの選び方ガイド｜サイズ・容量・重量・撥水・開口部の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-shoulder-bag</guid>
-    <description>ショルダーバッグ、ボディバッグ、サコッシュ、トートバッグ、ビジネスバッグの違い、外寸・容量（L）・重量・A4/B4/タブレット収納・開口部・ポケット・撥水加工の見方を、当サイト掲載のPORTER・ace.GENE・Kanana project・Columbia・Championなどの記載値とあわせて解説します。</description>
+    <title>キャンメイク むにゅっとハイライター の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-munyutto-highlighter</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-munyutto-highlighter</guid>
+    <description>CANMAKE（キャンメイク）クリーム むにゅっとハイライター 01 ムーンライトジェムの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヒロインメイク プライムリキッドアイライナーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-heroine-make-prime-eyeliner-richkeep</link>
-    <guid isPermaLink="true">https://gearnote.net/product-heroine-make-prime-eyeliner-richkeep</guid>
-    <description>ヒロインメイク プライムリキッドアイライナー リッチキープ 01 漆黒ブラックの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>キャンメイク パーフェクトマルチアイズ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-perfect-multi-eyes</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-perfect-multi-eyes</guid>
+    <description>CANMAKE（キャンメイク）パーフェクトマルチアイズ 08 スリーズショコラの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アタックZERO パーフェクトスティック 部屋干し 55本入りの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kao-attack-zero-perfect-stick-heyaboshi-55</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kao-attack-zero-perfect-stick-heyaboshi-55</guid>
-    <description>アタックZERO パーフェクトスティック 部屋干し 洗濯洗剤 55本入りの特徴を整理。スティックタイプ洗剤の選び方、メリット・デメリット、使用上の注意をまとめました。</description>
+    <title>キャンメイク プランプリップケアスクラブ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-plump-lip-care-scrub</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-plump-lip-care-scrub</guid>
+    <description>キャンメイク 保湿 プランプリップケアスクラブの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KATE デザイニングアイブロウ3Dの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kate-designing-eyebrow-3d</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kate-designing-eyebrow-3d</guid>
-    <description>KATE（ケイト）デザイニングアイブロウ3D EX-4 ライトブラウン系の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>キャンメイク クイックラッシュカーラー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-quick-lash-curler</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-quick-lash-curler</guid>
+    <description>CANMAKE（キャンメイク）クイックラッシュカーラー マスカラ下地・トップコートの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PORTER(ポーター) フリースタイル ボディバッグ ワンショルダー 707-06127の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-free-style-body-bag-707-06127</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-free-style-body-bag-707-06127</guid>
-    <description>ポーター フリースタイル ボディバッグ 707-06127の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>レコルト プレスサンドメーカー ミニ RPS-3の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-recolte-press-sand-maker-rps3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-recolte-press-sand-maker-rps3</guid>
-    <description>レコルト プレスサンドメーカー ミニ RPS-3の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。recolte レコルト プレスサンドメーカー ミニ ホットサンドメーカー 電気式 1枚用 耳まで焼ける RPS-3(BL)の特徴を整理。耳圧着やノンスティックコーティング、メリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>サクラクレパス 水でおとせるクレヨン 12色 WYL12の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sakura-mizudeotosu-crayon-12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sakura-mizudeotosu-crayon-12</guid>
-    <description>サクラクレパス 水でおとせるクレヨン 12色 WYL12の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。サクラクレパス 水でおとせるクレヨン 12色 WYL12の特徴を整理。色数、1本のサイズ（Φ15×70mm）、水で落としやすい特長をまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Shokz OpenRunの仕様｜重量・保証・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shokz-openrun-bone-conduction</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shokz-openrun-bone-conduction</guid>
-    <description>Shokz OpenRun 骨伝導ヘッドホン(Bluetooth)の仕様。重量・保証・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SwitchBot サーキュレーター2 プロ マットブラック コードレス DCモーターの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-circulator-2-pro-matte-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-circulator-2-pro-matte-black</guid>
-    <description>SwitchBot サーキュレーター2 プロ マットブラック コードレス DCモーターの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SwitchBot スマートプラグ プラグミニの仕様｜サイズ・重量・定格電力・電流（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-smart-plug-mini</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-smart-plug-mini</guid>
-    <description>SwitchBot スマートプラグ プラグミニ（2個入り）の仕様。サイズ・重量・定格電力・電流はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>キャンメイク シェーディングパウダー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-canmake-shading-powder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-canmake-shading-powder</guid>
+    <description>キャンメイク シェーディングパウダー01 イエローブラウンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -148,24 +127,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -183,10 +148,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（994商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの994件を、ジャンル別にまとめた一覧です。</description>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -222,6 +187,13 @@
     <link>https://gearnote.net/guide-security-camera</link>
     <guid isPermaLink="true">https://gearnote.net/guide-security-camera</guid>
     <description>屋内用の見守り・ペットカメラと屋外用の防犯カメラの違い、解像度と視野角、パンチルト、保存方法（microSD・クラウド・ハブ）、電源（コンセント・PoE・ソーラー）、夜間撮影、防水等級の読み方を、当サイト掲載のTapo・Eufy・Ring・SwitchBot・EZVIZ・Xiaomiの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショルダーバッグ・トートバッグ・サコッシュの選び方ガイド｜サイズ・容量・重量・撥水・開口部の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-shoulder-bag</guid>
+    <description>ショルダーバッグ、ボディバッグ、サコッシュ、トートバッグ、ビジネスバッグの違い、外寸・容量（L）・重量・A4/B4/タブレット収納・開口部・ポケット・撥水加工の見方を、当サイト掲載のPORTER・ace.GENE・Kanana project・Columbia・Championなどの記載値とあわせて解説します。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +327,34 @@
     <link>https://gearnote.net/product-apple-airtag-2</link>
     <guid isPermaLink="true">https://gearnote.net/product-apple-airtag-2</guid>
     <description>Apple AirTag（第2世代）の仕様。重量・電池・防塵はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple 11インチ iPad Air（M4）128GB スペースグレイの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-ipad-air-11-m4-128gb-space-gray</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-ipad-air-11-m4-128gb-space-gray</guid>
+    <description>Apple 11インチ iPad Air（M4）128GB スペースグレイの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple 2026 MacBook Air 13インチ M5チップの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-macbook-air-13-m5-16gb-512gb-midnight</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-macbook-air-13-m5-16gb-512gb-midnight</guid>
+    <description>Apple 2026 MacBook Air 13インチ M5チップ 16GB/512GB ミッドナイト（日本語キーボード）の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple Magic Mouse (USB-C) ブラックの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-magic-mouse-usbc-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-magic-mouse-usbc-black</guid>
+    <description>Apple Magic Mouse (USB-C) ブラックの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple Magic Mouse (USB-C) ブラック（Multi-Touch対応・USB-C充電）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple Magic Trackpad (USB-C) ブラックの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-magic-trackpad-usbc-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-magic-trackpad-usbc-black</guid>
+    <description>Apple Magic Trackpad (USB-C) ブラックの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple Magic Trackpad (USB-C) ブラック（Multi-Touch・感圧タッチ・USB-C充電）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
