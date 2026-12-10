@@ -15,13 +15,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -40,6 +33,13 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,52 +85,59 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>待機電力の電気代は1か月いくら？待機時・運転モード別のWの読み方と目安｜GEARNOTE</title>
+    <link>https://gearnote.net/power-standby-and-modes</link>
+    <guid isPermaLink="true">https://gearnote.net/power-standby-and-modes</guid>
+    <description>待機電力の電気代は1か月いくら？家電公取協の目安単価31円/kWhで、待機時0.5W・1.0W・1.2W・1.4Wを24時間・30日続けた電気代を試算しました（商品の値段ではありません）。強・静音・保温など運転モード別のWの読み方も、メーカー仕様表の原文で確かめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Elixir エリクサー アコースティックギター弦 NANOWEBの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elixir-nanoweb-extra-light-11002</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elixir-nanoweb-extra-light-11002</guid>
-    <description>Elixir NANOWEB 80/20ブロンズ Extra Light #11002の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>パナソニック ラムダッシュ パームイン 5枚刃 マットブラック ES-NP5D0U-Kの仕様｜サイズ・質量・防水（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-lamdash-palm-in-es-np5d0u-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-lamdash-palm-in-es-np5d0u-k</guid>
+    <description>パナソニック ラムダッシュ パームイン 5枚刃 マットブラック ES-NP5D0U-Kの仕様。サイズ・質量・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HARIO(ハリオ) 冷蔵庫ポット スリムN オフホワイト 1400ml RPLN-14-OWの仕様｜サイズ・重量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hario-slim-fridge-pot-1400ml-rpln14</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hario-slim-fridge-pot-1400ml-rpln14</guid>
-    <description>HARIO(ハリオ) 冷蔵庫ポット スリムN オフホワイト 1400ml RPLN-14-OWの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>パナソニック ラムダッシュPRO 5枚刃 お風呂剃り可 黒 ES-NLV5X-Kの仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-lamdash-pro-es-nlv5x-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-lamdash-pro-es-nlv5x-k</guid>
+    <description>パナソニック ラムダッシュPRO 5枚刃 お風呂剃り可 黒 ES-NLV5X-Kの仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>HORI USBカメラ Nintendo Switch 2用の仕様｜サイズ・質量・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hori-usb-camera-switch2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hori-usb-camera-switch2</guid>
-    <description>HORI USBカメラ Nintendo Switch 2用の仕様。サイズ・質量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。ホリ USBカメラ Nintendo Switch 2用の特徴を整理。対応モードや解像度、メリット・デメリットをまとめました。</description>
+    <title>パナソニック LEDシーリングライト HH-CF0820AZの仕様｜適用畳数・器具光束（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-led-ceiling-light-hh-cf0820az</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-led-ceiling-light-hh-cf0820az</guid>
+    <description>パナソニック LEDシーリングライト HH-CF0820AZの仕様。メーカーページでは～8畳、器具光束4299lm、消費電力32W、質量1.2kgと記載があります（確認日 2026-11-22）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Lepro クリップライト デスクライトの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lepro-clip-light-desk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lepro-clip-light-desk</guid>
-    <description>Lepro クリップライト デスクライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。Lepro クリップライト デスクライト クランプ led USB給電式の特徴を整理。3段階調色・10段階調光など、メリット・デメリットをまとめました。</description>
+    <title>パナソニック LEDデスクライト 置き型 文字くっきり光 昼光色の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-led-desk-light-sq-ld310-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-led-desk-light-sq-ld310-k</guid>
+    <description>パナソニック LEDデスクライト 置き型 文字くっきり光 昼光色の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。パナソニック LEDデスクライト 置き型 文字くっきり光 昼光色 調光機能付 ダークグレー SQ-LD310-Kの特徴を整理。メリット・デメリットと選び方をまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ソニー お手元テレビスピーカー SRS-LSR200の仕様｜寸法・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-srs-lsr200-tv-speaker</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-srs-lsr200-tv-speaker</guid>
-    <description>ソニー お手元テレビスピーカー SRS-LSR200の仕様。寸法・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>パナソニック 50V型 4K液晶テレビ Fire TV搭載 TV-50A80B（Amazon.co.jp限定）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-viera-50v-4k-fire-tv-tv-50a80b-amazon-model</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-viera-50v-4k-fire-tv-tv-50a80b-amazon-model</guid>
+    <description>パナソニック 50V型 4K液晶テレビ Fire TV搭載 TV-50A80B（Amazon.co.jp限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tapo C210 ペットカメラ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tapo-c210-pet-camera</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tapo-c210-pet-camera</guid>
-    <description>TP-Link Tapo C210 屋内ネットワークカメラの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>パナソニック VIERA TV-43A80B 43V型 4K液晶テレビ Fireの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-viera-tv-43a80b-fire-tv</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-viera-tv-43a80b-fire-tv</guid>
+    <description>パナソニック VIERA TV-43A80B 43V型 4K液晶テレビ Fire TV搭載（Amazon.co.jp限定）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック VIERA TV-50A90B（50V型 4K液晶テレビ）の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-viera-tv-50a90b</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-viera-tv-50a90b</guid>
+    <description>パナソニック VIERA TV-50A90B（50V型 4K液晶テレビ）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/care-heater</link>
     <guid isPermaLink="true">https://gearnote.net/care-heater</guid>
     <description>セラミックファンヒーター・電気ストーブ・オイルヒーター・石油ファンヒーターのフィルター掃除の頻度と方法は、メーカーで書き方が違います。掲載32台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ホットプレートの洗い方は？つけ置き・遮熱板・コントローラーのメーカー別の書き方（掲載9台）｜GEARNOTE</title>
-    <link>https://gearnote.net/care-hot-plate</link>
-    <guid isPermaLink="true">https://gearnote.net/care-hot-plate</guid>
-    <description>ホットプレートのプレートをつけ置きしてよいか、遮熱板やコントローラーを水洗いできるかは、メーカーで書き方が違います。掲載9台の取扱説明書の記載と、消費者庁の表示の決まり、パナソニックの公式FAQを引用して比べました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
