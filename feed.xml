@@ -15,13 +15,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -40,6 +33,13 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,66 +85,24 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（974商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの974件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>貝印 KAI キューティクル お手入れセット KQ3250 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-kq3250-cuticle-care-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-kq3250-cuticle-care-set</guid>
-    <description>貝印 KAI キューティクル お手入れセット KQ3250の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-hair-dryer-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-hair-dryer-iron</guid>
+    <description>GEARNOTEに載せているヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>貝印 関孫六 ツメキリ type101の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kaijirushi-sekimagoroku-tsumekiri-type101</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kaijirushi-sekimagoroku-tsumekiri-type101</guid>
-    <description>貝印 関孫六 ツメキリ type101 の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>メンソレータム メルティクリームリップ 無香料 2.4gの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-menthol-melty-cream-lip-unscented-2-4g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-menthol-melty-cream-lip-unscented-2-4g</guid>
-    <description>メンソレータム メルティクリームリップ 無香料 2.4gの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NAIL HOLIC(ネイルホリック) BK010 5mLの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nail-holic-polish-bk010</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nail-holic-polish-bk010</guid>
-    <description>NAIL HOLIC(ネイルホリック) BK010 5mLの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>なとり チーズ鱈 32g×5袋の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-natori-cheese-tara-32g5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-natori-cheese-tara-32g5</guid>
-    <description>なとり チーズ鱈（小袋タイプ） 32g×5袋の仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Nintendo Switch 2の仕様｜重さ・バッテリー・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nintendo-switch-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nintendo-switch-2</guid>
-    <description>Nintendo Switch 2本体の仕様を整理。7.9インチ1920×1080の画面（最大120Hz）、保存メモリー256GB、TVモードは最大4K出力。重さや電池持続時間も任天堂の記載で確認できます。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SUWADA スワダ つめ切り（ネイルニッパー）クラシック足用 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-suwada-nail-nipper-classic-foot</link>
-    <guid isPermaLink="true">https://gearnote.net/product-suwada-nail-nipper-classic-foot</guid>
-    <description>SUWADA スワダ つめ切り（ネイルニッパー）クラシック足用の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤーマン フォトプラス EX スムースSの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-photoplus-ex-smooth-s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-photoplus-ex-smooth-s</guid>
-    <description>ヤーマン 美顔器 フォトプラス EX スムースS 低刺激モデル HRF20L2の仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>ReFa HEART BRUSH RAYの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-heart-brush-ray</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-heart-brush-ray</guid>
+    <description>リファハートブラシ レイ/ReFa HEART BRUSH RAYの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +313,48 @@
     <link>https://gearnote.net/care-hair-iron</link>
     <guid isPermaLink="true">https://gearnote.net/care-hair-iron</guid>
     <description>ヘアアイロンのプレートを水洗いできるか、整髪料を中性洗剤で拭くか固形せっけんで拭くかは、メーカーで違います。ストレート・カールなど掲載12台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンヒーターのフィルター掃除の頻度は？電気・石油ヒーターのメーカー別の書き方（掲載32台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/care-heater</guid>
+    <description>セラミックファンヒーター・電気ストーブ・オイルヒーター・石油ファンヒーターのフィルター掃除の頻度と方法は、メーカーで書き方が違います。掲載32台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ホットプレートの洗い方は？つけ置き・遮熱板・コントローラーのメーカー別の書き方（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hot-plate</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hot-plate</guid>
+    <description>ホットプレートのプレートをつけ置きしてよいか、遮熱板やコントローラーを水洗いできるかは、メーカーで書き方が違います。掲載9台の取扱説明書の記載と、消費者庁の表示の決まり、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>加湿器のお手入れ頻度は？クエン酸・フィルター洗浄のメーカー別の書き方（掲載23台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-humidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-humidifier</guid>
+    <description>加湿器のお手入れの頻度、クエン酸の量、使ってはいけない洗剤は、メーカーと方式でどう違うのか。GEARNOTE掲載23台の取扱説明書の記載と、ダイニチ工業の公式ページを引用し、そのまま並べて比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気ケトルのクエン酸洗浄は何g・何時間？メーカー別の量と頻度（掲載15台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-kettle-citric</link>
+    <guid isPermaLink="true">https://gearnote.net/care-kettle-citric</guid>
+    <description>電気ケトルのクエン酸洗浄の量（15g・20g・30gなど）、置く時間（約1時間・約2時間）、頻度は、メーカーで違います。掲載15台の取扱説明書の記載と象印マホービンの公式ページを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気圧力鍋の掃除のしかたは？パッキン・おもり・圧力表示ピンの洗い方をメーカー別に比較（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-pressure-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-pressure-cooker</guid>
+    <description>電気圧力鍋のパッキン・おもり・圧力表示ピン・内なべのお手入れは、外して洗うか、食器洗い機を使えるかなどがメーカーで違います。掲載9台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>炊飯器のお手入れは毎回どこを洗う？内釜・パッキン・蒸気口のメーカー別の書き方（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-rice-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-rice-cooker</guid>
+    <description>炊飯器のお手入れで毎回洗う部品、パッキンを外すかどうか、内釜に使わない道具、食器洗い乾燥機の可否は、メーカーで違います。掲載12台の取扱説明書と象印・パナソニックの公式ページを引用して比べました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
