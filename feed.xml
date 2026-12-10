@@ -8,13 +8,6 @@
   <language>ja</language>
   <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Elgatoの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-elgato</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-elgato</guid>
-    <description>Elgatoの配信・コンテンツ制作向け周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -57,6 +50,13 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -78,31 +78,17 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>eero 6+・eero 7・eero Pro 7の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-eero-6plus-vs-eero-7-vs-eero-pro-7</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-eero-6plus-vs-eero-7-vs-eero-pro-7</guid>
-    <description>eero 6+・eero 7・eero Pro 7の違いを、Wi-Fi規格・有線ポート・カバー範囲・同時接続台数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HARIO 耐熱スタッキングマグ SRMS-2024とiwaki Airグラス マグ K425の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-hario-srms2024-vs-iwaki-k425-glass-mug</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-hario-srms2024-vs-iwaki-k425-glass-mug</guid>
-    <description>HARIO 耐熱スタッキングマグ SRMS-2024とiwaki Airグラス マグ K425の違いを、容量・構造・サイズ・電子レンジと食洗機の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コクヨ ドキュメントケース ハイハード クケ-734Dとクリヤーブック グラッセル ラ-GL60Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-kokuyo-documentcase-734d-vs-glassele-clearbook-gl60w</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-kokuyo-documentcase-734d-vs-glassele-clearbook-gl60w</guid>
-    <description>コクヨ ドキュメントケース ハイハード クケ-734Dとクリヤーブック グラッセル ラ-GL60Wの違いを、外寸法・材質・収納構造の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -113,31 +99,24 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon eero 7 メッシュWi-Fiルーター 1ユニットの仕様｜サイズ・保証・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-eero-7</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-eero-7</guid>
-    <description>Amazon eero 7 メッシュWi-Fiルーター 1ユニットの仕様。サイズ・保証・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Amazon eero 7の特徴を整理。Wi-Fi 7対応（速度規格の表記は出典で分かれます）、2.5Gbpsポート×2、1ユニットで最大約190m²、他のeeroとの互換性など、選び方と注意点をまとめました。</description>
+    <title>リヒトラブ ドキュメントボックス A4 タテ ネイビー F7690-11 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lihit-lab-document-box-a4-f7690-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lihit-lab-document-box-a4-f7690-11</guid>
+    <description>ジャバラ式で13ポケット(12仕切り)のドキュメントボックス。最大450枚収納、分類シール付きです。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Elgato USBハブ（Stream Deck +用）の仕様｜寸法・重量・対応OS（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elgato-stream-deck-usb-hub</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elgato-stream-deck-usb-hub</guid>
-    <description>Elgato USBハブ（Stream Deck +用）の仕様。寸法・重量・対応OSはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Elgato USBハブ（Stream Deck +用オプション）の特徴を整理。USB-Cポート×2、USB-Aポート×2、SD/microSDカードリーダー、USB PD対応など、メリット・デメリットとおすすめな人をまとめました。</description>
+    <title>タニタ タニタサイズ バランスクッション TS-959の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tanita-balance-cushion-ts959</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tanita-balance-cushion-ts959</guid>
+    <description>タニタ タニタサイズ バランスクッション TS-959の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。タニタ タニタサイズ バランスクッション TS-959の特徴を整理。サイズ・耐荷重などの仕様、メリット・デメリットをまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>iwaki ダブルウォールグラス Airグラス230ml K425の仕様｜寸法・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iwaki-double-wall-air-glass-mug-230ml-k425</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iwaki-double-wall-air-glass-mug-230ml-k425</guid>
-    <description>iwaki(イワキ) 耐熱ガラス ダブルウォールグラス マグカップ Airグラス 230ml K425の仕様。寸法・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コクヨ(KOKUYO) ファイル クリヤーブック グラッセル 固定式 A4 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kokuyo-glassele-clearbook-a4-60</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kokuyo-glassele-clearbook-a4-60</guid>
-    <description>A4サイズ・60ポケットの固定式クリヤーブック。すりガラスのような質感の表紙で、360度折り返せる仕様です。</description>
+    <title>ZENB 豆パスタスナック 3種3袋の仕様｜栄養成分・賞味期限（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-zenb-bean-pasta-snack-3pack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-zenb-bean-pasta-snack-3pack</guid>
+    <description>ZENB 豆パスタスナック 3種3袋の仕様。栄養成分・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。ZENB（ゼンブ）豆パスタスナック3種3袋（マイルドソルト・コンソメ・ブラックペッパー）の特徴を整理。メーカー記載のグルテン濃度10ppm以下、糖質オフ、栄養成分など仕様と注意点をまとめました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -155,6 +134,13 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Elgatoの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-elgato</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-elgato</guid>
+    <description>Elgatoの配信・コンテンツ制作向け周辺機器の特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Insta360の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/brand-insta360</link>
     <guid isPermaLink="true">https://gearnote.net/brand-insta360</guid>
@@ -166,20 +152,6 @@
     <link>https://gearnote.net/brand-kaneyo</link>
     <guid isPermaLink="true">https://gearnote.net/brand-kaneyo</guid>
     <description>カネヨ石鹸の洗剤・漂白剤の特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載12商品の仕様を一覧で確認できます。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -204,6 +176,13 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>eero 6+・eero 7・eero Pro 7の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-eero-6plus-vs-eero-7-vs-eero-pro-7</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-eero-6plus-vs-eero-7-vs-eero-pro-7</guid>
+    <description>eero 6+・eero 7・eero Pro 7の違いを、Wi-Fi規格・有線ポート・カバー範囲・同時接続台数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>エレコム 電源タップ T-ST02N-2320WHとT-KTR05WH（3個口）の違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-elecom-power-strip-t-st02n-vs-t-ktr05wh</link>
     <guid isPermaLink="true">https://gearnote.net/compare-elecom-power-strip-t-st02n-vs-t-ktr05wh</guid>
@@ -218,6 +197,13 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>HARIO 耐熱スタッキングマグ SRMS-2024とiwaki Airグラス マグ K425の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hario-srms2024-vs-iwaki-k425-glass-mug</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hario-srms2024-vs-iwaki-k425-glass-mug</guid>
+    <description>HARIO 耐熱スタッキングマグ SRMS-2024とiwaki Airグラス マグ K425の違いを、容量・構造・サイズ・電子レンジと食洗機の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Insta360 Luna UltraとDJI Osmo Pocket 4Pの違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-insta360-luna-ultra-vs-dji-osmo-pocket-4p</link>
     <guid isPermaLink="true">https://gearnote.net/compare-insta360-luna-ultra-vs-dji-osmo-pocket-4p</guid>
@@ -229,6 +215,13 @@
     <link>https://gearnote.net/compare-kokuyo-campus-dot-vs-nakabayashi-logical-vs-tsubame-b5</link>
     <guid isPermaLink="true">https://gearnote.net/compare-kokuyo-campus-dot-vs-nakabayashi-logical-vs-tsubame-b5</guid>
     <description>コクヨ キャンパスノート・ナカバヤシ ロジカルノート・ツバメノートのB5ノートの違いを、罫線・枚数・製本・本文用紙の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コクヨ ドキュメントケース ハイハード クケ-734Dとクリヤーブック グラッセル ラ-GL60Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kokuyo-documentcase-734d-vs-glassele-clearbook-gl60w</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kokuyo-documentcase-734d-vs-glassele-clearbook-gl60w</guid>
+    <description>コクヨ ドキュメントケース ハイハード クケ-734Dとクリヤーブック グラッセル ラ-GL60Wの違いを、外寸法・材質・収納構造の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +348,13 @@
     <link>https://gearnote.net/product-3m-postit-popup-refill-654-5sspop-y</link>
     <guid isPermaLink="true">https://gearnote.net/product-3m-postit-popup-refill-654-5sspop-y</guid>
     <description>ポップアップディスペンサー専用の詰め替え用付箋。強粘着タイプの75×75mm、90枚×5パッドです。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>3M スコッチ テープ メンディングテープ 18mm×30m 小巻 810-1-18 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-3m-scotch-mending-tape-810-1-18</link>
+    <guid isPermaLink="true">https://gearnote.net/product-3m-scotch-mending-tape-810-1-18</guid>
+    <description>マットで目立ちにくく、上から文字が書けるアセテートフィルムのメンディングテープ。18mm×30mの小巻です。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
