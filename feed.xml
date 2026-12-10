@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Hisenseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hisense</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
-    <description>ハイセンス（Hisense）の冷蔵庫・洗濯機・テレビの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,6 +50,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -71,6 +78,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -78,24 +92,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>EarFun Air Pro 3とAir Pro 4iの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-earfun-air-pro-3-vs-air-pro-4i</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-earfun-air-pro-3-vs-air-pro-4i</guid>
-    <description>EarFun Air Pro 3とAir Pro 4iの違いを、Bluetoothバージョン・コーデック・ノイズキャンセリング・再生時間・防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ハイセンス 50E50Sとレグザ 50E350Sの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-hisense-50e50s-vs-regza-50e350s</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-hisense-50e50s-vs-regza-50e350s</guid>
-    <description>ハイセンス 50E50Sとレグザ 50E350Sの違いを、OS・チューナー・ゲーム機能・端子・録画機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ セラミックヒーター KPH-1226C/WとKPH-1267/Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-koizumi-ceramic-heater-kph-1226c-vs-kph-1267</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-ceramic-heater-kph-1226c-vs-kph-1267</guid>
-    <description>コイズミ セラミックヒーター KPH-1226C/WとKPH-1267/Wの違いを、形状・首振り・人感センサー・運転モードの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>コイズミ KSS-1026A/HとKEH-0960/Hの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-koizumi-kss-1026a-vs-keh-0960</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-kss-1026a-vs-keh-0960</guid>
+    <description>コイズミ KSS-1026A/HとKEH-0960/Hの違いを、ヒーター方式・電力切替・サイズ・スチーム機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -106,192 +106,31 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>テレビの仕様一覧｜消費電力・年間消費電力量・質量・HDMI入力端子の数・スピーカー出力（掲載12台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-tv</link>
-    <guid isPermaLink="true">https://gearnote.net/data-tv</guid>
-    <description>GEARNOTEに掲載しているテレビ（43V型／50V型／55V型／65V型）12台の、消費電力（W）、年間消費電力量（kWh/年）、質量（kg）、HDMI入力端子の数、スピーカー実用最大出力（W）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>日田天領水 ミネラルウォーターの仕様｜サイズ・重量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hita-tenryosui-water</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hita-tenryosui-water</guid>
+    <description>日田天領水 ミネラルウォーター 500ml×24本×2ケースの仕様。サイズ・重量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1017商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1017件を、ジャンル別にまとめた一覧です。</description>
+    <title>コイズミ シーズヒーター KSS-1026A/H 1000/500Wの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-koizumi-sheathed-heater-kss-1026a-h-1000w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-koizumi-sheathed-heater-kss-1026a-h-1000w</guid>
+    <description>コイズミ シーズヒーター KSS-1026A/H 1000/500Wの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>暖房器具の選び方｜方式・畳数・消費電力で絞る【2026年12月】｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-heater</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-heater</guid>
-    <description>セラミックファンヒーター・オイルヒーター・電気毛布・ホットカーペットなど電気式暖房器具の方式別の特徴、消費電力や適用畳数の見方、使うときの安全面を解説します。掲載している暖房器具を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <title>タニタ タニタサイズ バランスクッション TS-959の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tanita-balance-cushion-ts959</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tanita-balance-cushion-ts959</guid>
+    <description>タニタ タニタサイズ バランスクッション TS-959の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。タニタ タニタサイズ バランスクッション TS-959の特徴を整理。サイズ・耐荷重などの仕様、メリット・デメリットをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>テレビの選び方ガイド｜画面サイズ・OS・チューナー・HDMI端子・録画・設置寸法の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-tv</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-tv</guid>
-    <description>4K液晶テレビの画面サイズ（V型）と設置寸法、Google TV・Fire TV・VIDAAといったOSの違い、チューナー数と録画、HDMI端子とゲーム向け機能、リフレッシュレートの読み方を、当サイト掲載のハイセンス・パナソニック・REGZA・シャープ・TCLの記載値とあわせて解説します。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>EarFun Air Pro 3 ANC搭載完全ワイヤレスイヤホン Bluetooth 5.3の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earfun-airpro3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earfun-airpro3</guid>
-    <description>EarFun Air Pro 3 完全ワイヤレスイヤホンの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>EarFun Air Pro 4i ワイヤレスイヤホン Bluetoothの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-earfun-airpro4i</link>
-    <guid isPermaLink="true">https://gearnote.net/product-earfun-airpro4i</guid>
-    <description>EarFun Air Pro 4i ワイヤレスイヤホン Bluetoothの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。EarFun Air Pro 4i ワイヤレスイヤホンの特徴を整理。最大50dBのハイブリッドANC・11mmチタン振動板・IP55防塵防水などのスペックとメリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム モバイルバッテリー 10000mAhの仕様｜寸法・重量・定格出力電流（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-mobile-battery-10000mah</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-mobile-battery-10000mah</guid>
-    <description>エレコム モバイルバッテリー 10000mAh EC-C03BKの仕様。寸法・重量・定格出力電流はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エレコム USB充電器 65W ケーブル付属1.5m EC-AC12565BK（ブラック）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-elecom-usb-charger-65w-with-cable-1-5m-ec-ac12565bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-elecom-usb-charger-65w-with-cable-1-5m-ec-ac12565bk</guid>
-    <description>エレコム USB充電器 65W ケーブル付属1.5m EC-AC12565BK（ブラック）の仕様。寸法・重量・定格入力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>GEX(ジェックス) ハムスタープレミアムフード ゴールデン専用 400gの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-gex-hamster-premium-food-golden</link>
-    <guid isPermaLink="true">https://gearnote.net/product-gex-hamster-premium-food-golden</guid>
-    <description>GEX ハムスタープレミアムフード ゴールデン専用の仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ハビナース 自助具 すくいやすいスプーン 介護用 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-habinurse-sukuiyasui-spoon</link>
-    <guid isPermaLink="true">https://gearnote.net/product-habinurse-sukuiyasui-spoon</guid>
-    <description>ハビナース 自助具 すくいやすいスプーン 介護用の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>白元アース レンジでゆたぽん 入浴剤1個付き 洗えるカバー付 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hakugen-earth-range-de-yutapon-l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hakugen-earth-range-de-yutapon-l</guid>
-    <description>白元アース レンジでゆたぽん 入浴剤1個付き 洗えるカバー付の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヘビーローテーション カラーリングアイブロウEXの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-heavyrotation-coloring-eyebrow-ex</link>
-    <guid isPermaLink="true">https://gearnote.net/product-heavyrotation-coloring-eyebrow-ex</guid>
-    <description>HEAVY ROTATION（ヘビーローテーション）カラーリングアイブロウEX 04 ナチュラルブラウンの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヘビーローテーション カラーリングアイブロウEX ダスキーローズの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-heavyrotation-eyebrow-ex-duskyrose</link>
-    <guid isPermaLink="true">https://gearnote.net/product-heavyrotation-eyebrow-ex-duskyrose</guid>
-    <description>ヘビーローテーション カラーリングアイブロウEX 15 ダスキーローズの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HEIAN SHINDO 家具転倒防止突っ張り棒 REQ-35の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-heianshindo-furniture-antitip-pole</link>
-    <guid isPermaLink="true">https://gearnote.net/product-heianshindo-furniture-antitip-pole</guid>
-    <description>HEIAN SHINDO 家具転倒防止突っ張り棒 REQ-35の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。平安伸銅工業 家具転倒防止突っ張り棒REQ-35の仕様を整理。参考耐圧200kgなど特徴とメリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ハイセンス 50E50S（50V型 4K液晶テレビ）の仕様｜サイズ・質量・消費電力量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hisense-50e50s-4k-tv</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hisense-50e50s-4k-tv</guid>
-    <description>ハイセンス 50E50S（50V型 4K液晶テレビ）の仕様。サイズ・質量・消費電力量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>伊藤食品 あいこちゃん 青の鯖水煮 食塩不使用の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-itoh-aikochan-aonosaba-mizuni-150g-12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-itoh-aikochan-aonosaba-mizuni-150g-12</guid>
-    <description>伊藤食品 あいこちゃん 青の鯖水煮 食塩不使用（150g×12缶）の原材料・栄養成分・開缶後の注意を整理。備蓄用のさば缶の選び方もまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>貝印 関孫六 シャープナーの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-sekimagoroku-sharpener</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-sekimagoroku-sharpener</guid>
-    <description>貝印 関孫六 ダイヤモンド&amp;セラミック シャープナー AP0308の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カナナプロジェクト PJ1-4thの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kanana-project-pj1-4th-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-pj1-4th-backpack</guid>
-    <description>カナナプロジェクト リュックサック PJ1-4thの特徴を整理。メリット・デメリット、エースジーン・アヴィレックスとの比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KIOXIA EXCERIA SATA SSD 480GBの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-exceria-sata-ssd-480gb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-exceria-sata-ssd-480gb</guid>
-    <description>キオクシア(KIOXIA) 内蔵SSD 480GB 2.5インチ SATA EXCERIAの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ セラミックヒーター KPH-1267/W グレイッシュホワイトの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-ceramic-heater-kph-1267-w-omakase-motion-sensor</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-ceramic-heater-kph-1267-w-omakase-motion-sensor</guid>
-    <description>コイズミ セラミックヒーター KPH-1267/W グレイッシュホワイトの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コニー抱っこ紐 FLEX AirMesh サイズ調節タイプの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-konny-carrier-flex-airmesh</link>
-    <guid isPermaLink="true">https://gearnote.net/product-konny-carrier-flex-airmesh</guid>
-    <description>コニー抱っこ紐 FLEX AirMesh サイズ調節タイプの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。コニー抱っこ紐 FLEX AirMesh サイズ調節タイプの仕様を整理。エアーメッシュ素材・耐荷重20kgまでなど特徴とメリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>レック 激落ちくん タンクにポン トイレの洗浄剤 80ml 本体+ボトル6個付きの仕様｜サイズ・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lec-gekiochikun-tank-ni-pon-assort-80x6</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lec-gekiochikun-tank-ni-pon-assort-80x6</guid>
-    <description>レック 激落ちくん タンクにポン トイレの洗浄剤 80ml 本体+ボトル6個付きの仕様。サイズ・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。レック 激落ちくん タンクにポン トイレの洗浄剤 3種アソートの特徴を整理。手洗い付きタンクに置く液体タイプの使い方、向き不向き、注意点をまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロゴス(LOGOS) 冷感・吸汗 LOGOS インナーシュラフ 72601110の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logos-cool-inner-sleeping-bag-72601110</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logos-cool-inner-sleeping-bag-72601110</guid>
-    <description>ロゴス(LOGOS) 冷感・吸汗 LOGOS インナーシュラフ 72601110の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。ロゴス 冷感・吸汗 インナーシュラフ 72601110の特徴を整理。サイズ・重量・素材などの仕様、メリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Lowepro フリップサイド 300 AW IIIの仕様｜重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowepro-flipside-300awiii</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowepro-flipside-300awiii</guid>
-    <description>Lowepro フリップサイド 300 AW IIIの仕様。重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Lowepro フリップサイド 300 AW IIIの特徴を整理。背面アクセス設計やオールウェザーカバーの活用法、メリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>Hisenseの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-hisense</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
+    <description>ハイセンス（Hisense）の冷蔵庫・洗濯機・テレビの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -323,6 +162,20 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>EarFun Air Pro 3とAir Pro 4iの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-earfun-air-pro-3-vs-air-pro-4i</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-earfun-air-pro-3-vs-air-pro-4i</guid>
+    <description>EarFun Air Pro 3とAir Pro 4iの違いを、Bluetoothバージョン・コーデック・ノイズキャンセリング・再生時間・防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ハイセンス 50E50Sとレグザ 50E350Sの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-hisense-50e50s-vs-regza-50e350s</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-hisense-50e50s-vs-regza-50e350s</guid>
+    <description>ハイセンス 50E50Sとレグザ 50E350Sの違いを、OS・チューナー・ゲーム機能・端子・録画機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>アイリスオーヤマ PMO-F2404-Bと山善 MRK-F250TSV(B)の違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-iris-pmo-f2404-vs-yamazen-mrk-f250tsv-steam-oven-range</link>
     <guid isPermaLink="true">https://gearnote.net/compare-iris-pmo-f2404-vs-yamazen-mrk-f250tsv-steam-oven-range</guid>
@@ -330,10 +183,31 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>コイズミ セラミックヒーター KPH-1226C/WとKPH-1267/Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-koizumi-ceramic-heater-kph-1226c-vs-kph-1267</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-ceramic-heater-kph-1226c-vs-kph-1267</guid>
+    <description>コイズミ セラミックヒーター KPH-1226C/WとKPH-1267/Wの違いを、形状・首振り・人感センサー・運転モードの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>モバイルバッテリーの仕様一覧｜容量・USB-Cの最大出力・同時使用時の合計出力・重量（掲載27台）｜GEARNOTE</title>
     <link>https://gearnote.net/data-power-bank</link>
     <guid isPermaLink="true">https://gearnote.net/data-power-bank</guid>
     <description>GEARNOTEに掲載している充電式のモバイルバッテリー27台の、容量（mAh）、USB-Cの最大出力（W）、複数の出力を同時に使うときの合計最大出力（W）、重量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>テレビの仕様一覧｜消費電力・年間消費電力量・質量・HDMI入力端子の数・スピーカー出力（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-tv</link>
+    <guid isPermaLink="true">https://gearnote.net/data-tv</guid>
+    <description>GEARNOTEに掲載しているテレビ（43V型／50V型／55V型／65V型）12台の、消費電力（W）、年間消費電力量（kWh/年）、質量（kg）、HDMI入力端子の数、スピーカー実用最大出力（W）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>楽天市場でも探せる商品一覧（1017商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1017件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +229,132 @@
     <link>https://gearnote.net/guide-board-game</link>
     <guid isPermaLink="true">https://gearnote.net/guide-board-game</guid>
     <description>ボードゲーム・カードゲームの選び方を、プレイ人数、プレイ時間、メーカー記載の対象年齢、協力型・パーティー・推理・2人用といったジャンル、内容物と版の違いから解説します。当サイトに掲載しているアークライト・すごろくや・ホビージャパン・マテルなどの記載値を使っています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>暖房器具の選び方｜方式・畳数・消費電力で絞る【2026年12月】｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-heater</guid>
+    <description>セラミックファンヒーター・オイルヒーター・電気毛布・ホットカーペットなど電気式暖房器具の方式別の特徴、消費電力や適用畳数の見方、使うときの安全面を解説します。掲載している暖房器具を仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ノート・手帳の選び方ガイド｜サイズ・罫線・製本・紙質・手帳レイアウトの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-notebook</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-notebook</guid>
+    <description>ノートのサイズ（B5・セミB5・A5・A4）、罫線の種類（A罫・B罫・方眼・ドット）、製本方式（無線とじ・糸綴じ・スパイラル・天のり）、用紙の厚さ、ダイアリーの期間とレイアウト、システム手帳とリフィルの見方を、当サイト掲載のコクヨ・マルマン・ミドリ・ツバメノート・レイメイ藤井などの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの選び方ガイド｜容量・出力W・機内持ち込みの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-power-bank</guid>
+    <description>モバイルバッテリーの容量（mAh・Wh）、出力W・USB PD、ケーブル一体型・マグネット式・半固体電池の違い、機内持ち込みの考え方を、仕様表の見方とあわせて解説します。掲載しているモバイルバッテリーを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>見守り・防犯カメラの選び方ガイド｜屋内用と屋外用・解像度・保存方法・電源・夜間撮影の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-security-camera</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-security-camera</guid>
+    <description>屋内用の見守り・ペットカメラと屋外用の防犯カメラの違い、解像度と視野角、パンチルト、保存方法（microSD・クラウド・ハブ）、電源（コンセント・PoE・ソーラー）、夜間撮影、防水等級の読み方を、当サイト掲載のTapo・Eufy・Ring・SwitchBot・EZVIZ・Xiaomiの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショルダーバッグ・トートバッグ・サコッシュの選び方ガイド｜サイズ・容量・重量・撥水・開口部の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-shoulder-bag</guid>
+    <description>ショルダーバッグ、ボディバッグ、サコッシュ、トートバッグ、ビジネスバッグの違い、外寸・容量（L）・重量・A4/B4/タブレット収納・開口部・ポケット・撥水加工の見方を、当サイト掲載のPORTER・ace.GENE・Kanana project・Columbia・Championなどの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマートウォッチの選び方ガイド｜対応スマホ・バッテリー・GPS・防水の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-smartwatch</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-smartwatch</guid>
+    <description>スマートウォッチ・スマートバンドの種類と、対応するスマホ（iPhone／Android）、バッテリー持続時間、GPS、防水、決済機能などスペック表の見方を、使う目的別に解説します。掲載しているスマートウォッチを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タブレットの選び方ガイド｜画面サイズ・OS・ストレージ・接続方式の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-tablet</guid>
+    <description>タブレットの画面サイズと解像度、OS（iPadOS・Android・Fire OS）の違い、ストレージとメモリ、Wi-Fiモデルとセルラーモデル、バッテリー表記といった仕様表の見方を、当サイト掲載のiPad・Galaxy・Lenovo・Xiaomi・Fireの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>テレビの選び方ガイド｜画面サイズ・OS・チューナー・HDMI端子・録画・設置寸法の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-tv</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-tv</guid>
+    <description>4K液晶テレビの画面サイズ（V型）と設置寸法、Google TV・Fire TV・VIDAAといったOSの違い、チューナー数と録画、HDMI端子とゲーム向け機能、リフレッシュレートの読み方を、当サイト掲載のハイセンス・パナソニック・REGZA・シャープ・TCLの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エースジーン ガジェタブルヘザー2の特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-gadgetable-heather2-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-heather2-backpack</guid>
+    <description>エースジーン ビジネスリュック ガジェタブルヘザー2の特徴を整理。メリット・デメリット、アヴィレックス・カナナプロジェクトとの比較、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エースジーン ビジネストート スリブライトの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-slibrite-tote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-slibrite-tote</guid>
+    <description>ace.GENE(エースジーン) ビジネストート スリブライト 62521の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アガツマ スポーツ竹馬 2段式 赤の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-agatsuma-sports-takeuma-red</link>
+    <guid isPermaLink="true">https://gearnote.net/product-agatsuma-sports-takeuma-red</guid>
+    <description>アガツマ スポーツ竹馬2段式(対象年齢4歳以上)の特徴を整理。ポールの高さ調節や制限体重をまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple AirPods 5（アクティブノイズキャンセリング搭載）の仕様｜サイズ・重量・防塵（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-airpods-5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-airpods-5</guid>
+    <description>Apple AirPods 5（アクティブノイズキャンセリング搭載）の仕様。サイズ・重量・防塵はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple AirPods 5の特徴を整理。進化したアクティブノイズキャンセリング、ライブ翻訳、H2チップ、IP57防塵防水など、メリット・デメリットをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エアースペンサー 車用芳香剤の仕様｜サイズ・重量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-airspencer-car-fragrance-pinkshower</link>
+    <guid isPermaLink="true">https://gearnote.net/product-airspencer-car-fragrance-pinkshower</guid>
+    <description>エアースペンサー 車用 芳香消臭剤カートリッジ ピンクシャワーの仕様。サイズ・重量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker MagGo Wireless Charger (Stand) ブラック A25X1の仕様｜サイズ・重さ｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-maggo-wireless-charger-stand-a25x1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-maggo-wireless-charger-stand-a25x1</guid>
+    <description>Anker MagGo Wireless Charger (Stand) ブラック A25X1の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Nano Power Stripの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-strip</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-strip</guid>
+    <description>Anker Nano Power Strip（10-in-1, 70W, クランプ式）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Nano トラベルアダプタ（5-in-1, 20W）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-travel-adapter-5in1-20w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-travel-adapter-5in1-20w</guid>
+    <description>Anker Nano トラベルアダプタ（5-in-1, 20W）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Nebula Capsule 3 小型モバイルプロジェクターの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nebula-capsule-3-mobile-projector</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nebula-capsule-3-mobile-projector</guid>
+    <description>Anker Nebula Capsule 3 小型モバイルプロジェクター Google TV フルHD 200ANSIルーメンの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker PowerDrive 2 Alloy カーチャージャーの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-powerdrive-2-alloy-car-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-powerdrive-2-alloy-car-charger</guid>
+    <description>Anker PowerDrive 2 Alloy カーチャージャー シガーソケット充電器の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
