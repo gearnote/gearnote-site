@@ -15,13 +15,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -33,6 +26,20 @@
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,108 +85,17 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（966商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの966件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マキタ 充電式ランダムオービットサンダ BO180DZの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-bo180-sander</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-bo180-sander</guid>
-    <description>マキタ 充電式ランダムオービットサンダ 18V BO180DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式ファン CF203Dの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-cf203-cordless-fan</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-cf203-cordless-fan</guid>
-    <description>マキタ 充電式ファン CF203DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ コードレス掃除機 CL107の仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-cl107-cordless-vacuum</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-cl107-cordless-vacuum</guid>
-    <description>マキタ コードレス掃除機CL107（紙パック式）の仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ コードレス掃除機 CL108 カプセル式 10.8V バッテリ・充電器付の仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-cordless-cl108-capsule</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-cordless-cl108-capsule</guid>
-    <description>マキタ コードレス掃除機 CL108 カプセル式 10.8V バッテリ・充電器付 CL108FDSHWの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式ドライバドリル DF333DZの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-df333d-driver-drill</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-df333d-driver-drill</guid>
-    <description>マキタ 充電式ドライバドリル DF333DZ（本体のみ）の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式マルノコ10.8V HS301DZの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-hs301-circular-saw</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-hs301-circular-saw</guid>
-    <description>マキタ 充電式マルノコ10.8V 刃径85mm HS301DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式洗浄機の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-mhw180-cordless-washer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-mhw180-cordless-washer</guid>
-    <description>マキタ(Makita) 充電式洗浄機 18V MHW180DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式LEDワークライト ML801の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-ml801-worklight</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-ml801-worklight</guid>
-    <description>マキタ(Makita) 充電式LEDワークライト 14.4V/18Vバッテリ用 ML801の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式空気入れ MP180DZの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-mp180-air-pump</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-mp180-air-pump</guid>
-    <description>マキタ(Makita) 充電式空気入れ18V 米英仏バルブ&amp;ボール浮き輪バルブ付 MP180DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式ラジオ MR051の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-mr051-radio</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-mr051-radio</guid>
-    <description>マキタ(Makita) 充電式ラジオ MR051の仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式チェンソー MUC353DZの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-muc353-cordless-chainsaw</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-muc353-cordless-chainsaw</guid>
-    <description>マキタ 充電式チェンソー ガイドバー350mm 18V+18V MUC353DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式草刈機 MUR194DZの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-mur194-grass-trimmer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-mur194-grass-trimmer</guid>
-    <description>マキタ(Makita) 充電式草刈機 18V バッテリ・充電器別売 MUR194DZの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式ブロワ UB185DZの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-ub185-cordless-blower</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-ub185-cordless-blower</guid>
-    <description>マキタ(Makita) 充電式ブロワ 18V UB185DZの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキタ 充電式小型集じん機 VC350DZの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-makita-vc350-dust-extractor</link>
-    <guid isPermaLink="true">https://gearnote.net/product-makita-vc350-dust-extractor</guid>
-    <description>マキタ(Makita) 充電式小型集じん機 18V VC350DZの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-skincare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
+    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +271,90 @@
     <link>https://gearnote.net/care-dehumidifier</link>
     <guid isPermaLink="true">https://gearnote.net/care-dehumidifier</guid>
     <description>除湿機・衣類乾燥除湿機のタンク・フィルター・本体のお手入れの頻度を、シャープ・パナソニック・三菱電機・ツインバード・アイリスオーヤマの取扱説明書の記載で比べました。洗剤や水洗いの可否の違いも表にしています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気毛布は洗濯機で洗える？水温・ドラム式・乾燥機のメーカー別の書き方（掲載14台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-electric-blanket</link>
+    <guid isPermaLink="true">https://gearnote.net/care-electric-blanket</guid>
+    <description>電気毛布を洗濯機で洗えるか、水温や洗濯時間、ドラム式や乾燥機を使えるかは、メーカーの取扱説明書に書かれています。掲載14台の記載と、パナソニックの公式FAQ、消費者庁の表示の決まりを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>衣類スチーマーに入れる水と、スチーム穴の掃除は？排水・お手入れのメーカー別の書き方（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-garment-steamer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-garment-steamer</guid>
+    <description>衣類スチーマーやスチームアイロンに入れてよい水、使い終わったあとの排水、スチーム穴の詰まりを自分で掃除するかは、メーカーで書き方が違います。掲載8台の記載とパナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ドライヤーの吸込口の掃除のしかたは？頻度・カバーの外し方・拭き方のメーカー別の書き方（掲載10台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hair-dryer</guid>
+    <description>ドライヤーの吸込口の掃除は月1回以上と書く機種が多い一方、カバーが外せるか、本体を中性洗剤で拭くか固形せっけんで拭くかはメーカーで違います。掲載10台の記載とパナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアアイロンのプレートの掃除のしかたは？水洗い・整髪料の落とし方のメーカー別の書き方（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hair-iron</guid>
+    <description>ヘアアイロンのプレートを水洗いできるか、整髪料を中性洗剤で拭くか固形せっけんで拭くかは、メーカーで違います。ストレート・カールなど掲載12台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンヒーターのフィルター掃除の頻度は？電気・石油ヒーターのメーカー別の書き方（掲載32台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-heater</link>
+    <guid isPermaLink="true">https://gearnote.net/care-heater</guid>
+    <description>セラミックファンヒーター・電気ストーブ・オイルヒーター・石油ファンヒーターのフィルター掃除の頻度と方法は、メーカーで書き方が違います。掲載32台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ホットプレートの洗い方は？つけ置き・遮熱板・コントローラーのメーカー別の書き方（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-hot-plate</link>
+    <guid isPermaLink="true">https://gearnote.net/care-hot-plate</guid>
+    <description>ホットプレートのプレートをつけ置きしてよいか、遮熱板やコントローラーを水洗いできるかは、メーカーで書き方が違います。掲載9台の取扱説明書の記載と、消費者庁の表示の決まり、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>加湿器のお手入れ頻度は？クエン酸・フィルター洗浄のメーカー別の書き方（掲載23台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-humidifier</link>
+    <guid isPermaLink="true">https://gearnote.net/care-humidifier</guid>
+    <description>加湿器のお手入れの頻度、クエン酸の量、使ってはいけない洗剤は、メーカーと方式でどう違うのか。GEARNOTE掲載23台の取扱説明書の記載と、ダイニチ工業の公式ページを引用し、そのまま並べて比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気ケトルのクエン酸洗浄は何g・何時間？メーカー別の量と頻度（掲載15台の取扱説明書）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-kettle-citric</link>
+    <guid isPermaLink="true">https://gearnote.net/care-kettle-citric</guid>
+    <description>電気ケトルのクエン酸洗浄の量（15g・20g・30gなど）、置く時間（約1時間・約2時間）、頻度は、メーカーで違います。掲載15台の取扱説明書の記載と象印マホービンの公式ページを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気圧力鍋の掃除のしかたは？パッキン・おもり・圧力表示ピンの洗い方をメーカー別に比較（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-pressure-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-pressure-cooker</guid>
+    <description>電気圧力鍋のパッキン・おもり・圧力表示ピン・内なべのお手入れは、外して洗うか、食器洗い機を使えるかなどがメーカーで違います。掲載9台の取扱説明書の記載と、パナソニックの公式FAQを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>炊飯器のお手入れは毎回どこを洗う？内釜・パッキン・蒸気口のメーカー別の書き方（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-rice-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/care-rice-cooker</guid>
+    <description>炊飯器のお手入れで毎回洗う部品、パッキンを外すかどうか、内釜に使わない道具、食器洗い乾燥機の可否は、メーカーで違います。掲載12台の取扱説明書と象印・パナソニックの公式ページを引用して比べました。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ロボット掃除機のお手入れ｜ブラシ・フィルター・センサーの清掃と交換の目安、メーカーごとの違い（13台の記載）｜GEARNOTE</title>
+    <link>https://gearnote.net/care-robot-vacuum</link>
+    <guid isPermaLink="true">https://gearnote.net/care-robot-vacuum</guid>
+    <description>ロボット掃除機のフィルター・メインブラシ・サイドブラシ・センサーの清掃と交換の目安を、Eufy・ECOVACS・ロボロック・SwitchBot・Xiaomiなど13台の取扱説明書の記載で比べました。洗い方や長期保管の違いも表にしています。</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>洗濯機の洗濯槽・糸くずフィルターのお手入れ｜槽洗浄の間隔と使う洗浄剤のメーカーごとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/care-washer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-washer</guid>
+    <description>洗濯機の糸くずフィルターと洗濯槽のお手入れを、アクア・ハイセンス・日立・アイリスオーヤマ・東芝の取扱説明書の記載で比べました。槽洗浄の間隔、使う洗浄剤、使わないもの、槽乾燥の書き方の違いを表にしています。</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
