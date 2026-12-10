@@ -29,10 +29,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -57,13 +57,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -71,24 +64,136 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（978商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの978件を、ジャンル別にまとめた一覧です。</description>
+    <title>ブラウン電気シェーバー シリーズ5・シリーズ7・シリーズ8の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-braun-series5-vs-series7-vs-series8</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-braun-series5-vs-series7-vs-series8</guid>
+    <description>ブラウン電気シェーバー シリーズ5・シリーズ7・シリーズ8の違いを、刃の構成・モード・洗浄器・連続使用時間・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>フィアンセ ボディミスト シャボン 50mlの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fiance-bodymist-shabon-50ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fiance-bodymist-shabon-50ml</guid>
-    <description>フィアンセ ボディミスト シャボン 50mlの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>フィアンセ ボディミスト ホワイトムスク 50mlの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fiance-bodymist-whitemusk-50ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fiance-bodymist-whitemusk-50ml</guid>
-    <description>フィアンセ ボディミスト ホワイトムスク 50mlの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <title>タブレットの選び方ガイド｜画面サイズ・OS・ストレージ・接続方式の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-tablet</guid>
+    <description>タブレットの画面サイズと解像度、OS（iPadOS・Android・Fire OS）の違い、ストレージとメモリ、Wi-Fiモデルとセルラーモデル、バッテリー表記といった仕様表の見方を、当サイト掲載のiPad・Galaxy・Lenovo・Xiaomi・Fireの記載値とあわせて解説します。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エアースペンサー 車用芳香剤の仕様｜サイズ・重量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-airspencer-car-fragrance-pinkshower</link>
+    <guid isPermaLink="true">https://gearnote.net/product-airspencer-car-fragrance-pinkshower</guid>
+    <description>エアースペンサー 車用 芳香消臭剤カートリッジ ピンクシャワーの仕様。サイズ・重量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Prime ワイヤレス充電ステーションの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-prime-wireless-charging-station</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-wireless-charging-station</guid>
+    <description>Anker Prime Wireless Charging Station（3-in-1, MagGo, 折りたたみ式）の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Anker Soundcore Rave Neo 2の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-soundcore-rave-neo-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-rave-neo-2</guid>
+    <description>Anker soundcore Rave Neo 2 ポータブルスピーカーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>オーディオテクニカ MIMIO SOUND BOXの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-audio-technica-mimio-sound-box-at-sp270tv</link>
+    <guid isPermaLink="true">https://gearnote.net/product-audio-technica-mimio-sound-box-at-sp270tv</guid>
+    <description>オーディオテクニカ MIMIO SOUND BOX AT-SP270TVの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラウン 電気シェーバー シリーズ7 72-C1500s ヒゲトリマー付き チタニウムゴールド の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-series7-72-c1500s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-series7-72-c1500s</guid>
+    <description>ブラウン 電気シェーバー シリーズ7 72-C1500s ヒゲトリマー付き チタニウムゴールドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キャットアイ セーフティライト RAPID mini テールライト TL-LD635-Rの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cateye-rapid-mini-tail-light-tl-ld635-r</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cateye-rapid-mini-tail-light-tl-ld635-r</guid>
+    <description>キャットアイ セーフティライト RAPID mini テールライト TL-LD635-Rの仕様。サイズ・質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dyson Zoneの仕様｜寸法・質量・充電時間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dyson-zone</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dyson-zone</guid>
+    <description>Dyson（ダイソン）Zone ノイズキャンセリングヘッドホン（空気清浄機能付き）の仕様。寸法・質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>不二貿易 ランドリーバスケット スリム アイボリー 洗濯カゴ 折りたたみの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fujiboeki-laundry-box-slim-ivory-32810</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fujiboeki-laundry-box-slim-ivory-32810</guid>
+    <description>不二貿易 ランドリーバスケット スリム アイボリー 洗濯カゴ 折りたたみの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。不二貿易 ランドリーバスケット スリム アイボリー 32810の特徴を整理。折りたためる麻・綿混素材の洗濯かごの特徴、使い方、向き不向き、手入れをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>くもんの地球儀 SC-11の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kumon-globe-sc11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kumon-globe-sc11</guid>
+    <description>くもん出版(KUMON PUBLISHING) 知らない国がすぐに見つかる くもんの地球儀 SC-11の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PHILIPS T8015 11インチタブレットの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-philips-t8015-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-philips-t8015-tablet</guid>
+    <description>PHILIPS T8015 11インチタブレット（国内正規品）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PORTER(ポーター) クリップ 2WAYブリーフケース 550-08961の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-clip-2way-briefcase-550-08961</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-clip-2way-briefcase-550-08961</guid>
+    <description>ポーター クリップ 2WAYブリーフケース 550-08961の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ReFa HEART DRYER Aira リファハート ドライヤー アイラの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</guid>
+    <description>ReFa HEART DRYER Aira リファハート ドライヤー アイラ レッド RE-CO-01Aの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>UGREEN 急速充電器 100W 巻き取り式ケーブル内蔵（2C1A）の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ugreen-nexode-100w-retractable-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ugreen-nexode-100w-retractable-charger</guid>
+    <description>UGREEN 急速充電器 100W 巻き取り式ケーブル内蔵の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ZENB ブレッド ふわもちパン プレーン9個の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-zenb-bread-fuwamochi-plain-9</link>
+    <guid isPermaLink="true">https://gearnote.net/product-zenb-bread-fuwamochi-plain-9</guid>
+    <description>ZENB（ゼンブ）ブレッド ふわもちパン プレーン スライス入り9個の特徴を整理。黄えんどう豆粉のパン（メーカー記載：グルテン濃度10ppm以下）、糖質・食物繊維、保存方法をまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>自転車用品の比較表（掲載21商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-bicycle-accessories</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-bicycle-accessories</guid>
+    <description>GEARNOTEに登録している自転車用品の21商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車内ケア・消臭グッズの比較表（掲載25商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-car-interior-care</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-car-interior-care</guid>
+    <description>GEARNOTEに登録している車内ケア・消臭グッズの25商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -106,10 +211,17 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -120,10 +232,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <title>楽天市場でも探せる商品一覧（978商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの978件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -183,13 +295,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Prime ワイヤレス充電ステーションの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-prime-wireless-charging-station</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-wireless-charging-station</guid>
-    <description>Anker Prime Wireless Charging Station（3-in-1, MagGo, 折りたたみ式）の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>Anker Soundcore 2 スピーカーの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-anker-soundcore-2</link>
     <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-2</guid>
@@ -208,13 +313,6 @@
     <link>https://gearnote.net/product-anker-soundcore-motion-x600</link>
     <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-motion-x600</guid>
     <description>Anker Soundcore Motion X600の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Soundcore Rave Neo 2の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-soundcore-rave-neo-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-soundcore-rave-neo-2</guid>
-    <description>Anker soundcore Rave Neo 2 ポータブルスピーカーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -257,104 +355,6 @@
     <link>https://gearnote.net/product-apple-magic-trackpad-usbc-black</link>
     <guid isPermaLink="true">https://gearnote.net/product-apple-magic-trackpad-usbc-black</guid>
     <description>Apple Magic Trackpad (USB-C) ブラックの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple Magic Trackpad (USB-C) ブラック（Multi-Touch・感圧タッチ・USB-C充電）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple Pencil (USB-C)の仕様｜サイズ・重量・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-pencil-usbc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-pencil-usbc</guid>
-    <description>Apple Pencil (USB-C)の仕様。サイズ・重量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple Pencil (USB-C)（傾き感知・USB-C充電とペアリング・マグネット保管）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Aprica(アップリカ) A型ベビーカー カルーンエアーメッシュ AC ベージュの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aprica-karoon-airmesh-stroller</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aprica-karoon-airmesh-stroller</guid>
-    <description>Aprica(アップリカ) A型ベビーカー カルーンエアーメッシュ AC ベージュの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。アップリカ カルーンエアーメッシュACの仕様を整理。軽量3.9kg・両対面・洗えるメッシュシートなど特徴とメリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アロン化成 安寿 高さ調節付浴槽台R かるぴったん 標準タイプ レッドの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aron-anju-karupittan-bathtub-stand-standard</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aron-anju-karupittan-bathtub-stand-standard</guid>
-    <description>アロン化成 安寿 高さ調節付浴槽台R かるぴったん 標準タイプ レッド の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>仮面ライダーゼッツ DXゼッツドライバーの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bandai-kamen-rider-zetsu-driver</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bandai-kamen-rider-zetsu-driver</guid>
-    <description>バンダイ 仮面ライダーゼッツ 変身ベルト DXゼッツドライバーの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バンダイ 名探偵プリキュア！ 変身プリチューム キュアアンサーの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bandai-precure-henshin-pretume-cure-answer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bandai-precure-henshin-pretume-cure-answer</guid>
-    <description>バンダイ 名探偵プリキュア！ 変身プリチューム キュアアンサーの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。バンダイ 名探偵プリキュア！ 変身プリチューム キュアアンサーの特徴を整理。身長約95〜115cm向けのワンピースとグローブがセットの、なりきり衣装の仕様をまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Bang &amp; Olufsen Beosound Exploreの仕様｜重量・充電時間・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bang-olufsen-beosound-explore</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bang-olufsen-beosound-explore</guid>
-    <description>Bang &amp; Olufsen Beosound Exploreの仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Beats Flexの仕様｜重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-beats-flex</link>
-    <guid isPermaLink="true">https://gearnote.net/product-beats-flex</guid>
-    <description>Beats Flex ワイヤレスイヤホンの仕様。重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Beats Solo Buds の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-beats-solo-buds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-beats-solo-buds</guid>
-    <description>Beats Solo Buds Bluetoothワイヤレスイヤフォンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Belkin Thunderbolt 4 ドッキングステーション 5-in-1の仕様｜ポート構成と給電｜GEARNOTE</title>
-    <link>https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</guid>
-    <description>Belkin Thunderbolt 4 ドッキングステーション 5-in-1 40Gbps超高速データ転送 96W PD給電の仕様。重量1016gはAmazonの掲載情報で、メーカーのページに記載はありません（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>BLUETTI ポータブル電源 AC2A 204Wh/300W APP遠隔操作の仕様｜寸法・重量・定格出力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bluetti-ac2a-204wh</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bluetti-ac2a-204wh</guid>
-    <description>BLUETTI ポータブル電源 AC2A 204Wh/300W APP遠隔操作 自動切替機能 リン酸鉄リチウムの仕様。寸法・重量・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Bose QuietComfort Headphones（第2世代）の仕様｜バッテリー・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bose-quietcomfort-headphones-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bose-quietcomfort-headphones-2</guid>
-    <description>Bose QuietComfort Headphones（第2世代）ワイヤレスヘッドホンの仕様。バッテリー・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Bose SoundLink Flex（第2世代）の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bose-soundlink-flex-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bose-soundlink-flex-2</guid>
-    <description>Bose SoundLink Flex Portable Speaker（第2世代）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Bose TV Speaker（第2世代）の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bose-tv-speaker-2nd-gen</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bose-tv-speaker-2nd-gen</guid>
-    <description>Bose TV Speaker（第2世代）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Bose Ultra Open Earbuds の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bose-ultra-open-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bose-ultra-open-earbuds</guid>
-    <description>Bose Ultra Open Earbuds（オープンイヤー型ワイヤレスイヤホン）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
