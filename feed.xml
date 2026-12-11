@@ -8,6 +8,13 @@
   <language>ja</language>
   <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>このサイトについて｜GEARNOTE</title>
+    <link>https://gearnote.net/about</link>
+    <guid isPermaLink="true">https://gearnote.net/about</guid>
+    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -348,13 +355,6 @@
     <link>https://gearnote.net/product-apple-magic-trackpad-usbc-black</link>
     <guid isPermaLink="true">https://gearnote.net/product-apple-magic-trackpad-usbc-black</guid>
     <description>Apple Magic Trackpad (USB-C) ブラックの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple Magic Trackpad (USB-C) ブラック（Multi-Touch・感圧タッチ・USB-C充電）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple Pencil Proの仕様｜重量・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-pencil-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-pencil-pro</guid>
-    <description>Apple Pencil Pro（iPad用純正スタイラス）の仕様。重量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
