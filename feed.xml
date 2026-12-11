@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Braunの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-braun</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
+    <description>Braun（ブラウン）のシェーバー・電動歯ブラシ・脱毛器・キッチン家電の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -36,10 +36,24 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,6 +78,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -71,10 +92,24 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1123商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1123件を、ジャンル別にまとめた一覧です。</description>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラウン ボディグルーマー PRO X XT5300 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-bodygroomer-prox-xt5300</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-bodygroomer-prox-xt5300</guid>
+    <description>ブラウン(Braun) ボディグルーマー PRO X XT5300-b ボディシェーバーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>メンズシェーバーの比較表（掲載31商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-mens-shavers</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-mens-shavers</guid>
+    <description>GEARNOTEに登録しているメンズシェーバーの31商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。刃の枚数や防水などは商品ページで確認できます。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -320,41 +355,6 @@
     <link>https://gearnote.net/brand-integrate</link>
     <guid isPermaLink="true">https://gearnote.net/brand-integrate</guid>
     <description>インテグレートのアイメイク・ベースメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>伊藤園の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-itoen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-itoen</guid>
-    <description>伊藤園製品の特徴、お茶の種類・効能別の選び方、こんな人におすすめする理由をまとめて紹介。掲載21商品を確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBLの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-jbl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
-    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>貝印(KAI)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kai</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kai</guid>
-    <description>貝印(KAI)のキッチン用品・刃物・ビューティーツールの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カネヨ石鹸の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kaneyo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kaneyo</guid>
-    <description>カネヨ石鹸の洗剤・漂白剤の特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載12商品の仕様を一覧で確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
