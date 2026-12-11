@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/all-products</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -9280,5 +9280,10 @@
     <loc>https://gearnote.net/genre-beauty-makeup</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-charleskeith-tf1270-arrietty-metallic-quilted-wallet</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
