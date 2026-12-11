@@ -36,10 +36,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -64,6 +64,13 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -71,10 +78,73 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>サントリー コーヒー ボス 歴戦の微糖 185g×30缶の仕様｜原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-suntory-boss-rekisen-no-bito-185g-30</link>
-    <guid isPermaLink="true">https://gearnote.net/product-suntory-boss-rekisen-no-bito-185g-30</guid>
-    <description>サントリー コーヒー ボス 歴戦の微糖 185g×30缶の仕様。原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>掃除機（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-vacuums</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-vacuums</guid>
+    <description>GEARNOTEに載せている掃除機（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>テレビ・ストリーミング（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-tv-streaming</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-tv-streaming</guid>
+    <description>GEARNOTEに載せているテレビ・ストリーミング（ガジェット・スマホ・PC）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>イヤホンの診断クイズ｜あなたの使い方に合うタイプは？｜GEARNOTE</title>
+    <link>https://gearnote.net/quiz-earbuds</link>
+    <guid isPermaLink="true">https://gearnote.net/quiz-earbuds</guid>
+    <description>使う場面と装着の好みを選ぶだけで、向いているワイヤレスイヤホンのタイプ（ノイズキャンセリング・オープンイヤー・スタンダード）の目安がわかります。登録なしで使えます。結果のタイプごとの見方と、選び方ガイドへの案内もあります。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>メンズシェーバーの診断クイズ｜あなたの肌と手入れに合うタイプは？｜GEARNOTE</title>
+    <link>https://gearnote.net/quiz-mens-shaver</link>
+    <guid isPermaLink="true">https://gearnote.net/quiz-mens-shaver</guid>
+    <description>ヒゲの濃さ・肌の感じ方・お手入れの手間を選ぶだけで、向いているシェーバーのタイプ（往復式／回転式／洗浄機つき／携帯用）の目安がわかります。登録なしで使えます。結果のタイプごとの見方と、選び方ガイドへの案内もあります。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ロボット掃除機の診断クイズ｜あなたの家に合うタイプは？｜GEARNOTE</title>
+    <link>https://gearnote.net/quiz-robot-vacuum</link>
+    <guid isPermaLink="true">https://gearnote.net/quiz-robot-vacuum</guid>
+    <description>お手入れの手間と、家の条件を選ぶだけで、向いているロボット掃除機のタイプ（シンプル型・自動ゴミ収集つき・水拭き対応の全自動）の目安がわかります。登録なしで使えます。結果のタイプごとの見方と、選び方ガイドへの案内もあります。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コードレス掃除機の比較表（掲載26商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-cordless-vacuums</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-cordless-vacuums</guid>
+    <description>GEARNOTEに登録しているコードレス掃除機の26商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>メンズシェーバーの比較表（掲載31商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-mens-shavers</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-mens-shavers</guid>
+    <description>GEARNOTEに登録しているメンズシェーバーの31商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。刃の枚数や防水などは商品ページで確認できます。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ノイズキャンセリングイヤホンの比較表（掲載34商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-noise-cancelling-earbuds</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-noise-cancelling-earbuds</guid>
+    <description>GEARNOTEに登録しているノイズキャンセリングイヤホンの34商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>テレビ・ストリーミング機器の比較表（掲載21商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/ranking-tv-streaming</link>
+    <guid isPermaLink="true">https://gearnote.net/ranking-tv-streaming</guid>
+    <description>GEARNOTEに登録しているテレビ・ストリーミング機器の21商品を1枚の表に並べました。商品名から各商品ページ（仕様表と出典）に移れます。並び順は用途や機能タイプのまとまりを運営が整理したもので、品質の良し悪しや売れ行きの順位ではありません。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ランキング・比較表の一覧｜ジャンル別｜GEARNOTE</title>
+    <link>https://gearnote.net/rankings</link>
+    <guid isPermaLink="true">https://gearnote.net/rankings</guid>
+    <description>GEARNOTEに掲載している商品を、ジャンル別に1枚の表へ並べた比較表・ランキングページ（86ページ）の一覧です。並び順の基準は各ページに書いています。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -285,76 +355,6 @@
     <link>https://gearnote.net/brand-heavyrotation</link>
     <guid isPermaLink="true">https://gearnote.net/brand-heavyrotation</guid>
     <description>HEAVY ROTATION（ヘビーローテーション）のアイブロウとマスカラの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヒロインメイクの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-heroine-make</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-heroine-make</guid>
-    <description>ヒロインメイクのマスカラ・アイライナーの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Hisenseの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-hisense</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-hisense</guid>
-    <description>ハイセンス（Hisense）の冷蔵庫・洗濯機・テレビの選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>HUAWEIの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-huawei</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-huawei</guid>
-    <description>HUAWEI（ファーウェイ）製品の特徴、ワイヤレスイヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Insta360の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-insta360</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-insta360</guid>
-    <description>Insta360の360度カメラ・アクションカメラの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>INTEGRATE（インテグレート）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-integrate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-integrate</guid>
-    <description>インテグレートのアイメイク・ベースメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>伊藤園の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-itoen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-itoen</guid>
-    <description>伊藤園製品の特徴、お茶の種類・効能別の選び方、こんな人におすすめする理由をまとめて紹介。掲載21商品を確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>JBLの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-jbl</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
-    <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>貝印(KAI)の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kai</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kai</guid>
-    <description>貝印(KAI)のキッチン用品・刃物・ビューティーツールの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>カネヨ石鹸の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kaneyo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kaneyo</guid>
-    <description>カネヨ石鹸の洗剤・漂白剤の特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載12商品の仕様を一覧で確認できます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KATE（ケイト）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kate</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kate</guid>
-    <description>KATEのリップ・アイメイクの特徴と選び方、こんな人におすすめする理由をまとめて紹介。掲載15商品の仕様を一覧で確認できます。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
