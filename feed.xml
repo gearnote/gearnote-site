@@ -85,17 +85,10 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
-    <link>https://gearnote.net/corrections-log</link>
-    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
-    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SwitchBot ロボット掃除機 K11+の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-switchbot-robot-vacuum-k11-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-switchbot-robot-vacuum-k11-plus</guid>
-    <description>SwitchBot ロボット掃除機 K11+の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>楽天市場でも探せる商品一覧（1090商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1090件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +348,13 @@
     <link>https://gearnote.net/brand-jbl</link>
     <guid isPermaLink="true">https://gearnote.net/brand-jbl</guid>
     <description>JBL製品の特徴、Bluetoothスピーカー・パーティースピーカー・イヤホンの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>貝印(KAI)の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kai</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kai</guid>
+    <description>貝印(KAI)のキッチン用品・刃物・ビューティーツールの特徴と選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
