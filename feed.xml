@@ -15,13 +15,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
@@ -40,6 +33,13 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,10 +71,157 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン ラグレンティス ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-ragrentice-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-ragrentice-backpack</guid>
-    <description>エースジーン ラグレンティス リュックサック 68322の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>リュック・バックパック・デイパック・ザックの違い｜呼び名と容量(L)・重量・サイズの書き方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-backpack-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-backpack-types</guid>
+    <description>リュック・バックパック・デイパック・ザックの違いを、メーカー公式の説明と容量の試験規格（ASTM F2153）で整理しました。容量(L)・重量・W×H×Dの書き方と、GEARNOTE掲載19台の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気シェーバーの往復式と回転式の違い｜「N枚刃」の数え方・お手入れ・使用可能日数の書き方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-shaver-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-shaver-types</guid>
+    <description>電気シェーバーの往復式と回転式の違いを、パナソニック・フィリップス・ブラウンの公式情報で整理しました。「5枚刃」と「45枚刃」で数え方が違うこと、洗浄器、使用可能日数の書き方、掲載19台の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショルダーバッグ・トートバッグ・サコッシュ・ボディバッグの違い｜形・持ち方と容量・重量・サイズの書き方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-shoulder-tote-bags</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-shoulder-tote-bags</guid>
+    <description>ショルダーバッグ・トートバッグ・サコッシュ・ボディバッグの違いを、メーカー公式の品名と表記ルールで整理しました。容量「0ℓ」の読み方、W×H×Dと重量の書き方、GEARNOTE掲載20台の区分別集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電動歯ブラシの音波式・回転式・超音波の違い｜ブラシ交換・充電・使用時間の書き方｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-toothbrush-types</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-toothbrush-types</guid>
+    <description>電動歯ブラシの音波式・回転式・超音波の違いを、パナソニック・フィリップス・P&amp;Gの公式情報で整理しました。「約22日（約90分）」と「約2週間（2分×1日2回）」の読み方、充電時間、交換の目安、掲載19台の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>イヤホン（イヤホン・オーディオ）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-audio-earphones</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-audio-earphones</guid>
+    <description>GEARNOTEに載せているイヤホン（イヤホン・オーディオ）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄・加湿・除湿（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-air-quality</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-air-quality</guid>
+    <description>GEARNOTEに載せている空気清浄・加湿・除湿（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ハンドドリップ器具の選び方ガイド｜ドリッパー・コーヒーミル・ドリップケトル・サーバーの種類と仕様の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-pour-over-coffee</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-pour-over-coffee</guid>
+    <description>ハンドドリップ用のドリッパー（透過式・浸漬式・ペーパーレス）、手挽きと電動のコーヒーミル、直火・IH・電気のドリップケトル、サーバーの見方を、当サイト掲載のHARIO・カリタ・BODUM・タイガー・COSORIなどの記載値とあわせて解説します。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>電気圧力鍋・ホットプレートの選び方ガイド｜容量・調理モード・サイズ・お手入れの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-pressure-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-pressure-cooker</guid>
+    <description>電気圧力鍋と自動調理鍋、ホットプレートの違い、満水容量と調理容量の表記、調理モードとメニュー数、プレートの種類と温度設定、サイズと重量、お手入れといった仕様表の見方を、当サイト掲載のパナソニック・ティファール・シロカ・象印・山善などの記載値とあわせて解説します。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>リュックの重さ（重量）の読み方｜容量1Lあたりのg・エキスパンダブル・サイズ違いを掲載12点で計算｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-backpack</guid>
+    <description>リュックの「重量 900g」は、取り外せるベルトを含むのか。掲載12点のメーカー公開仕様で重さの書き方を確かめ、容量1Lあたりのg、外寸の体積と表示容量の比、エキスパンダブル・サイズ違いの重さを計算しました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>モバイルバッテリーの重さ（重量）の読み方｜ケーブル込み？mAh・Whあたりのgを掲載19点で計算｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-power-bank</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-power-bank</guid>
+    <description>モバイルバッテリーの「重量 約200g」は、付属ケーブルを含むのか。掲載21点のメーカー公開仕様で重さの条件の書き方を数え、容量帯ごとの重さ、1000mAhあたり・1Whあたりのgを計算しました。内蔵ケーブル型・AC一体型の違いも。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショルダーバッグ・トートの重さ（重量）の読み方｜ストラップ込み？容量1Lあたりのgを掲載18点で計算｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-shoulder-bag</guid>
+    <description>ショルダーバッグの「重量 220g」は、取り外せるストラップを含むのか。掲載18点のメーカー公開仕様で重さの書き方を確かめ、ショルダー型とトート・ビジネス型の重さ、容量1Lあたりのg、外寸の体積と表示容量の比を計算しました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>タブレットの重さ（質量）の読み方｜Wi-FiとCellularの差・ペン付属・「±10g」を掲載12台で確認｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-tablet</guid>
+    <description>タブレットの重さは、どのモデルの数字か。Wi-FiとCellularの書き分け、ペン付属モデル、「480g ± 10g」「約」「標準バージョン」の書き方を掲載12台で確かめ、重さの数字がある9台を画面サイズ別に並べました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>USB充電器の重さ（質量）の読み方｜本体のみ？ケーブル込み？1gあたりのWを掲載16台で計算｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-usb-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-usb-charger</guid>
+    <description>USB充電器の「重さ 約60g」に、付属ケーブルは入るのか。掲載17台のメーカー公開仕様で重さの条件の書き方を数え、単ポート最大出力を重さで割った1gあたりのWを計算。巻き取りケーブル型・電源コード式の数字の読み方も。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>充放電サイクル・サイクル寿命とは｜「3,000回」「80%」の読み方と、リン酸鉄リチウムイオン電池（掲載15商品の記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-battery-cycle-lfp</link>
+    <guid isPermaLink="true">https://gearnote.net/words-battery-cycle-lfp</guid>
+    <description>ポータブル電源やモバイルバッテリーの「サイクル寿命3,000回」「初期容量の80%」「リン酸鉄リチウムイオン電池（LFP）」の意味を、Appleと村田製作所の公式資料で確かめました。GEARNOTE掲載15商品の回数の記載の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>空気清浄機の風量（m³/分）・CADR・清浄時間とは｜「8畳を○分」と適用畳数との関係（掲載27台の記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-cadr-airflow</link>
+    <guid isPermaLink="true">https://gearnote.net/words-cadr-airflow</guid>
+    <description>空気清浄機の「最大風量○m³/分」「8畳を○分」「CADR」は、何を測った数字かが違います。日本電機工業会（JEM 1467）とAHAM（CADR）の公式資料で意味を確かめ、GEARNOTE掲載27台の書き方と、適用畳数との関係を集計しました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>演色性（Ra）とは｜Ra80・Ra95の意味と、色温度（K）・CRIとの違い（掲載25商品の記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-color-rendering</link>
+    <guid isPermaLink="true">https://gearnote.net/words-color-rendering</guid>
+    <description>LED照明・デスクライト・撮影用ライトの「演色性 Ra95」「CRI」の意味を、パナソニックの照明の技術資料で確かめました。Raの求め方、色温度が違う光源どうしの比べ方、JISのRa80の目安と、GEARNOTE掲載25商品の書き方の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>画角（視野角）とfps（フレームレート）とは｜水平・垂直・対角の違いと、30fps・60fpsの読み方（掲載カメラの記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-fov-fps</link>
+    <guid isPermaLink="true">https://gearnote.net/words-fov-fps</guid>
+    <description>Webカメラ・アクションカメラ・防犯カメラ・ドライブレコーダーの「画角」「視野角」「fps」の意味を、タムロンとキヤノンの公式解説で確かめました。水平・垂直・対角の違いと、GEARNOTE掲載45商品の画角、69商品のfpsの記載の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>GaN（窒化ガリウム）充電器とは｜シリコンとの違いと、商品名の「GaN」の読み方（掲載USB充電器28台の記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-gan-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/words-gan-charger</guid>
+    <description>USB充電器の「GaN」は、窒化ガリウムという半導体の材料の名前です。ロームとアンカー・ジャパンの公式資料でシリコンとの違いを確かめ、GaNの名前とW数・PD・PSEの関係、GEARNOTE掲載USB充電器28台の出力と質量の集計をまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ハイレゾ（Hi-Res Audio）とは｜96kHz/24bit・40kHzの意味と、ワイヤレスのハイレゾ（LDACなど）の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/words-hi-res-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/words-hi-res-audio</guid>
+    <description>イヤホン・ヘッドホンの「ハイレゾ対応」「Hi-Res認証」「ハイレゾワイヤレス」の意味を、日本オーディオ協会の公式資料で確かめました。96kHz/24bit・40kHzの条件、認証コーデック、GEARNOTE掲載13商品の記載の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>IPS・VA・TNとは｜液晶パネルの方式の違いと、視野角178°の読み方（掲載モニター・タブレットの記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-lcd-panel-ips-va-tn</link>
+    <guid isPermaLink="true">https://gearnote.net/words-lcd-panel-ips-va-tn</guid>
+    <description>モニター・タブレット・テレビの「IPS」「VA」「TN」の意味と、「視野角178°」「Fast IPS」の書き方を、BenQの公式解説で確かめました。GEARNOTE掲載22商品のパネル方式の記載と、モニター18台の内訳の集計つきです。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>適用畳数・適用床面積とは｜空気清浄機と加湿器の「〜20畳」の決め方（JEM 1467・JEM 1426）と新旧基準の読み方｜GEARNOTE</title>
+    <link>https://gearnote.net/words-tekiyo-jo</link>
+    <guid isPermaLink="true">https://gearnote.net/words-tekiyo-jo</guid>
+    <description>空気清浄機と加湿器の「適用床面積〜20畳」は、それぞれ別の規格で決められています。JEM 1467（30分で清浄できる広さ・2026年版の新基準）とJEM 1426（木造和室・プレハブ洋室）を日本電機工業会の資料で確かめ、掲載商品の書き方を集計しました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>5ATM・10気圧防水とは｜腕時計・スマートウォッチの耐水表示の読み方と、IP68との違い（掲載53商品の記載つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/words-water-resist-atm</link>
+    <guid isPermaLink="true">https://gearnote.net/words-water-resist-atm</guid>
+    <description>腕時計やスマートウォッチの「5ATM」「10気圧防水」「ISO 22810」「水深50m」の意味を、日本時計協会とAppleの公式資料で確かめました。気圧表示とm表示の違い、IP68との違い、GEARNOTE掲載53商品の書き方の集計つきです。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,10 +232,10 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -117,13 +264,6 @@
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
     <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1172件を、ジャンル別にまとめた一覧です。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>イヤホン（イヤホン・オーディオ）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-audio-earphones</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-audio-earphones</guid>
-    <description>GEARNOTEに載せているイヤホン（イヤホン・オーディオ）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -169,6 +309,13 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>エースジーン ラグレンティス ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-ragrentice-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-ragrentice-backpack</guid>
+    <description>エースジーン ラグレンティス リュックサック 68322の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>アイメディア 排水口ネット 150枚入 お風呂用 抗菌剤配合 の特徴・選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-aimedia-bath-drain-net-150</link>
     <guid isPermaLink="true">https://gearnote.net/product-aimedia-bath-drain-net-150</guid>
@@ -208,153 +355,6 @@
     <link>https://gearnote.net/product-amazon-kindle-colorsoft</link>
     <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-colorsoft</guid>
     <description>Amazon Kindle Colorsoft（16GB）7インチカラーディスプレイ・防水機能の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon Kindle Paperwhiteの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-kindle-paperwhite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-paperwhite</guid>
-    <description>Amazon Kindle Paperwhite（16GB）7インチディスプレイの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon Kindle Paperwhite シグニチャーエディション 32GBの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-kindle-paperwhite-signature</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-paperwhite-signature</guid>
-    <description>Amazon Kindle Paperwhite シグニチャーエディション 32GBの仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Amazon Kindle Paperwhite シグニチャーエディション（32GB）の特徴を整理。7インチ、明るさ自動調整、ワイヤレス充電、IPX8防水、標準モデルとの違いと選び方をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Amazon Kindle Scribeの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-kindle-scribe</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-scribe</guid>
-    <description>Amazon Kindle Scribe（2026年発売・32GB）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アミノバイタル 味の素 アミノプロテイン レモン味 30本入パウチの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-aminovital-amino-protein-lemon-30</link>
-    <guid isPermaLink="true">https://gearnote.net/product-aminovital-amino-protein-lemon-30</guid>
-    <description>アミノバイタル 味の素 アミノプロテイン レモン味 30本入パウチの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。アミノバイタル 味の素 アミノプロテイン レモン味 30本入パウチの商品情報を整理。内容量・風味・使い方・注意点をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker 332 USB-Cハブ (5-in-1)の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-332-usbc-hub-5in1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-332-usbc-hub-5in1</guid>
-    <description>Anker 332 USB-Cハブ (5-in-1)の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Charger（140W, 4 Ports）の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-charger-140w-4ports</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-charger-140w-4ports</guid>
-    <description>Anker Charger（140W, 4 Ports）USB-C×3・USB-A×1のGaN充電器の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano USB-C ハブの仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-usbc-hub-10in1-240hz-display-dark-gray</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-usbc-hub-10in1-240hz-display-dark-gray</guid>
-    <description>Anker Nano USB-C ハブ (10-in-1, 240Hz, Display) ダークグレーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano USB-C ハブ (7-in-1, 4K, HDMI)の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-usbc-hub-7in1-4k-hdmi</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-usbc-hub-7in1-4k-hdmi</guid>
-    <description>Anker Nano USB-C ハブ (7-in-1, 4K, HDMI)の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Anker Nano USB-C ハブ(7-in-1, 4K, HDMI)（HDMI 4K 60Hz・USB 3.2 Gen 1・パススルー充電最大85W）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nano USB-C ハブ (8-in-1, Dual Display) A210B グレーの仕様｜サイズ・重さ｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nano-usbc-hub-8in1-dual-display-a210b</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-usbc-hub-8in1-dual-display-a210b</guid>
-    <description>Anker Nano USB-C ハブ (8-in-1, Dual Display) A210B グレーの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Nebula Capsule 3 小型モバイルプロジェクターの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-nebula-capsule-3-mobile-projector</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-nebula-capsule-3-mobile-projector</guid>
-    <description>Anker Nebula Capsule 3 小型モバイルプロジェクター Google TV フルHD 200ANSIルーメンの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker PowerConf C200の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-powerconf-c200-webcam</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-powerconf-c200-webcam</guid>
-    <description>Anker PowerConf C200の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Anker PowerConf C200（2K対応・コンパクト設計のWebカメラ）の特徴を整理。デュアルマイク・オートフォーカス搭載ウェブカメラのメリット・デメリット、おすすめな人をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Prime ドッキングステーション 14-in-1の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-prime-docking-station-14in1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-docking-station-14in1</guid>
-    <description>Anker Prime ドッキングステーション（14-in-1, 8K, Thunderbolt 5）の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker Prime Thunderbolt 4 ケーブル（240W・40Gbps）の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-prime-thunderbolt4-cable</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-prime-thunderbolt4-cable</guid>
-    <description>Anker Prime USB-C&amp;USB-C Thunderbolt 4ケーブル（240W、40Gbps、1.0m）の特徴を整理。8K映像出力・Thunderbolt 4認証など、メリット・デメリットとおすすめな人をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker USB-C ハブ (10-in-1, Monitor Stand)の仕様｜サイズ・重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-usbc-hub-10in1-monitor-stand</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-usbc-hub-10in1-monitor-stand</guid>
-    <description>Anker USB-C ハブ (10-in-1, Monitor Stand) モニタースタンド一体型の仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Anker USB-C ハブ (6-in-1, イーサネット) LE A8365 ブラックの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anker-usbc-hub-6in1-ethernet-le-a8365</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anker-usbc-hub-6in1-ethernet-le-a8365</guid>
-    <description>Anker USB-C ハブ (6-in-1, イーサネット) LE A8365 ブラックの仕様。サイズ・重さ・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ANUA レチノール0.1カフェインアイクリーム の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anua-retinol-caffeine-eye-cream</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anua-retinol-caffeine-eye-cream</guid>
-    <description>ANUA(アヌア) レチノール0.1カフェインアイクリーム 30gの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple 60W USB-C 充電ケーブル の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-60w-usbc-cable</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-60w-usbc-cable</guid>
-    <description>Apple 60W USB-C 充電ケーブル(1m)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple iPad(A16)用 Smart Folio ウォーターメロンの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-ipad-a16-smart-folio-watermelon</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-ipad-a16-smart-folio-watermelon</guid>
-    <description>Apple iPad(A16)用Smart Folio ウォーターメロン（マグネット取り付け・スリープ連動・スタンド対応）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple 11インチ iPad Air（M4）128GB スペースグレイの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-ipad-air-11-m4-128gb-space-gray</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-ipad-air-11-m4-128gb-space-gray</guid>
-    <description>Apple 11インチ iPad Air（M4）128GB スペースグレイの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple MagSafe対応 iPhone 18 Pro Max クリアケース の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-iphone-18-pro-max-clear-case-magsafe</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-iphone-18-pro-max-clear-case-magsafe</guid>
-    <description>Apple MagSafe対応 iPhone 18 Pro Max クリアケースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Apple Mac mini（M6, 2026）の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-apple-mac-mini-m6-2026</link>
-    <guid isPermaLink="true">https://gearnote.net/product-apple-mac-mini-m6-2026</guid>
-    <description>Apple Mac mini（M6, 2026）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Apple Mac mini（2026, M6チップ）の特徴を整理。12コアCPU・12コアGPU、ユニファイドメモリ、Thunderbolt 4、Wi-Fi 7対応など仕様と注意点をまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
