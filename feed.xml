@@ -36,17 +36,10 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,283 +71,290 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>除湿機の仕様一覧｜除湿能力・消費電力・タンク容量・質量（掲載12台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-dehumidifier</link>
-    <guid isPermaLink="true">https://gearnote.net/data-dehumidifier</guid>
-    <description>GEARNOTEに掲載している除湿機（コンプレッサー式／ハイブリッド式／デシカント式）12台の、除湿能力（L/日）、除湿時の消費電力（W）、タンク容量（L）、質量（kg）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
+    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>電気毛布とホットカーペットの違い｜消費電力（W・Wh）と表面温度の測り方（掲載26台の数字つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-electric-blanket-vs-hot-carpet</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-electric-blanket-vs-hot-carpet</guid>
-    <description>電気毛布とホットカーペットの違いを、山善の取扱説明書とパナソニックの仕様表で確かめて整理しました。使う場所、就寝中の注意、消費電力（W）と1時間の消費電力量（Wh）、表面温度の測り方の違いを、掲載26台の数字で並べています。</description>
+    <title>シューズ・シューケア（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-shoes-shoecare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-shoes-shoecare</guid>
+    <description>GEARNOTEに載せているシューズ・シューケア（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ストレートアイロンとカールアイロン（コテ）の違い｜プレートとパイプ径・温度・海外対応の書き方（掲載13台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-hair-iron-straight-curl</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-hair-iron-straight-curl</guid>
-    <description>ストレートアイロンとカールアイロン（コテ）の違いを、パナソニックの公式説明で確かめて整理しました。プレート幅とパイプ径、設定温度の範囲、自動電源オフの時間、海外での使用の書き方を、掲載13台の数字で並べています。</description>
+    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
+    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>加湿器と空気清浄機の違い｜加湿空気清浄機の「2つの畳数」の読み方（掲載60台の数字つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-humidifier-vs-air-purifier</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-humidifier-vs-air-purifier</guid>
-    <description>加湿器と空気清浄機、加湿空気清浄機の違いを、日本電機工業会（JEMA）とシャープの公式情報で確かめて整理しました。JEM1426とJEM1467の畳数の違い、加湿しながら運転すると清浄の畳数が変わる点を、掲載60台の数字で確かめられます。</description>
+    <title>アブラサス 小さい財布 の仕様｜重さ・サイズ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-abrasus-chiisai-saifu-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-abrasus-chiisai-saifu-black</guid>
+    <description>アブラサス（abrAsus）小さい財布の仕様。メーカーページではサイズ縦約60mm×横約90mm×厚約10mm（未収納時）、重さ約32g、素材は天然牛革エンボス加工と記載があります（確認日 2026-11-27）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ワイヤレスマウスのBluetoothとUSBレシーバー（2.4GHz）の違い｜Logi Bolt・Unifying｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-mouse-bluetooth-receiver</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-mouse-bluetooth-receiver</guid>
-    <description>ワイヤレスマウスのBluetooth接続とUSBレシーバー（2.4GHz）接続の違いを、ロジクール・エレコムの公式説明で確かめて整理しました。Logi BoltとUnifyingの互換性、レシーバー別売の見分け方、掲載28台の接続方式の内訳つきです。</description>
+    <title>エースジーン デュラムーブ ビジネスバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-duramove-2way-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-duramove-2way-bag</guid>
+    <description>エースジーン(ACE GENE) デュラムーブ A4 ビジネスバッグの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Webカメラと防犯カメラ（ネットワークカメラ）の違い｜接続・保存先・電源・画角の書き方（掲載26台）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-webcam-vs-security-camera</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-webcam-vs-security-camera</guid>
-    <description>Webカメラと防犯カメラ（ネットワークカメラ・見守りカメラ）の違いを、サンワサプライとTP-Link（Tapo）の公式説明で確かめて整理しました。接続先、録画の保存先、電源、画角の数字の読み方を、掲載26台の集計つきでまとめています。</description>
+    <title>エースジーン フレックスライト フィット ショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-flexlite-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-flexlite-shoulder-bag</guid>
+    <description>ace.GENE(エースジーン) 軽量ショルダーバッグ フレックスライト フィット A4サイズの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Amazon Kindle Scribeの仕様｜サイズ・重さ・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-amazon-kindle-scribe</link>
-    <guid isPermaLink="true">https://gearnote.net/product-amazon-kindle-scribe</guid>
-    <description>Amazon Kindle Scribe（2026年発売・32GB）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>エースジーン フレックスルーフ2の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-flexroof2-business-trolley</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-flexroof2-business-trolley</guid>
+    <description>ace.GENE スーツケース 機内持込み可 ビジネストローリー フレックスルーフ2 43cmの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Beats Studio Proの仕様｜サイズ・質量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-beats-studio-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-beats-studio-pro</guid>
-    <description>Beats Studio Pro ワイヤレスノイズキャンセリングヘッドホンの仕様。サイズ・質量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>エースジーン ガジェタブルヘザー2の特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-gadgetable-heather2-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-heather2-backpack</guid>
+    <description>エースジーン ビジネスリュック ガジェタブルヘザー2の特徴を整理。メリット・デメリット、アヴィレックス・カナナプロジェクトとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー 充電器 PD 100W USB C&amp;A 4ポート 自動分配の仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-buffalo-charger-pd100w-bsacpd10005c4bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-buffalo-charger-pd100w-bsacpd10005c4bk</guid>
-    <description>バッファロー 充電器 PD 100W USB C&amp;A 4ポート BSACPD10005C4BKの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>エースジーン ガジェタブルR ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-gadgetable-r-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-r-backpack</guid>
+    <description>ace.GENE(エースジーン) ビジネスリュック ガジェタブルR 14.0インチPC対応の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー ワイヤレスキーボード BSKBW355BKの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-buffalo-wireless-keyboard-bskbw355bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-buffalo-wireless-keyboard-bskbw355bk</guid>
-    <description>バッファロー キーボード ワイヤレス ミニ 薄型 BSKBW355BKの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ace.GENE ハンスリーSD ショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-hansley-sd-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-hansley-sd-shoulder-bag</guid>
+    <description>ace.GENE（エースジーン）ショルダーバッグ 撥水加工 B5 ハンスリーSD スマートアクセスポケット™の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アイ・オー・データ Wi-Fi 7 ルーター 10Gbps×2 トライバンド WN-7T100XXRの仕様｜寸法・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iodata-wifi7-router-10g-wn-7t100xxr-ue</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iodata-wifi7-router-10g-wn-7t100xxr-ue</guid>
-    <description>アイ・オー・データ Wi-Fi 7 ルーター 10Gbps×2 トライバンド WN-7T100XXRの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>エースジーン ホバーライトボディバッグの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-hoverlight-body-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-hoverlight-body-bag</guid>
+    <description>エースジーン ボディバッグ ホバーライト 33cmの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Keychron B6 Pro ウルトラスリム ワイヤレスキーボード フルサイズの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-keychron-b6-pro-ultraslim-fullsize-space-gray-us</link>
-    <guid isPermaLink="true">https://gearnote.net/product-keychron-b6-pro-ultraslim-fullsize-space-gray-us</guid>
-    <description>Keychron B6 Pro ウルトラスリム ワイヤレスキーボード フルサイズ スペースグレー（USレイアウト）【国内正規品】の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>エースジーン ホバーライトショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-hoverlight-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-hoverlight-shoulder-bag</guid>
+    <description>エースジーン ショルダーバッグ ホバーライト 59010の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Keychron K2 Version2 ワイヤレスメカニカルキーボードの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-keychron-k2-version2-hotswap-keyboard</link>
-    <guid isPermaLink="true">https://gearnote.net/product-keychron-k2-version2-hotswap-keyboard</guid>
-    <description>Keychron K2 Version2 ワイヤレスメカニカルキーボードの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Keychron K2 Version2 ホットスワップ対応ワイヤレスメカニカルキーボードの特徴を整理。Bluetooth/有線の接続やMac対応メディアキーなど、メリット・デメリットとおすすめな人をまとめました。</description>
+    <title>ace.GENE ジェットエクセルの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-jetexcel-hard-suitcase</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-jetexcel-hard-suitcase</guid>
+    <description>ace.GENE スーツケース 機内持ち込み 13.3インチPC キャリーケース ジェットエクセルの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KIOXIA 高耐久microSD ドラレコ・監視カメラ用の仕様｜容量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-high-endurance-microsd-128gb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-high-endurance-microsd-128gb</guid>
-    <description>KIOXIA(キオクシア) microSD 128GB 高耐久 ドラレコ・監視カメラ対応 EXCERIA HIGH ENDURANCE G2の仕様。容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>エースジーン ラグレンティス ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-ragrentice-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-ragrentice-backpack</guid>
+    <description>エースジーン ラグレンティス リュックサック 68322の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KIOXIA PCIe5.0 NVMe SSD 2TBの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-nvme-pcie5-2tb-ssd</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-nvme-pcie5-2tb-ssd</guid>
-    <description>キオクシア 内蔵SSD 2048GB NVMe PCIe5x4 M.2 2280の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>エースジーン リテントリー ビジネスバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-retentry-business-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-retentry-business-bag</guid>
+    <description>エースジーン(ACE GENE) ビジネスバッグ リテントリー 42cm B4対応の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロジクール Webカメラ C270nの仕様｜質量・画角（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-c270n-hd-webcam</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-c270n-hd-webcam</guid>
-    <description>ロジクール Webカメラ C270nの仕様。メーカーページでは対角視野55°、重量75g（固定取り付けクリップ同梱）、最大解像度720p/30fpsと記載があります（確認日 2026-11-21）。</description>
+    <title>エースジーン ビジネストート スリブライトの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-slibrite-tote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-slibrite-tote</guid>
+    <description>ace.GENE(エースジーン) ビジネストート スリブライト 62521の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ロジクール MX ERGO S MXTB2d 静音ワイヤレストラックボール グラファイトの仕様｜寸法・重量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-mx-ergo-s-mxtb2d-trackball-graphite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-mx-ergo-s-mxtb2d-trackball-graphite</guid>
-    <description>ロジクール MX ERGO S MXTB2d 静音ワイヤレストラックボール グラファイトの仕様。寸法・重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ロジクール MX ERGO S MXTB2d 静音ワイヤレストラックボール グラファイト（静音クリック・Bluetooth/Logi Bolt・USB-C充電・8ボタン）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
+    <title>エースジーン スリファムヘザー レディースリュック の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-acegene-slifum-heather-womens-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-acegene-slifum-heather-womens-backpack</guid>
+    <description>エースジーン スリファムヘザー レディース ビジネスリュック 15インチ対応 11012の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PFU HHKB Professional HYBRID Type-S 日本語配列／墨の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-pfu-hhkb-professional-hybrid-types-jis-sumi</link>
-    <guid isPermaLink="true">https://gearnote.net/product-pfu-hhkb-professional-hybrid-types-jis-sumi</guid>
-    <description>PFU HHKB Professional HYBRID Type-S 日本語配列／墨の仕様。サイズ・質量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>adidas ベース ウーブンショーツの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-base-woven-shorts</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-base-woven-shorts</guid>
+    <description>adidas ハーフパンツ WO-ES ベース ウーブンショーツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PHILIPS EVNIA 27M2N3500NL/11 27インチ WQHDの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-evnia-27m2n3500nl-wqhd-180hz-monitor</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-evnia-27m2n3500nl-wqhd-180hz-monitor</guid>
-    <description>PHILIPS EVNIA 27M2N3500NL/11 27インチ WQHD 180Hz ゲーミングモニターの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>adidas BB コットンキャップ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-bb-cotton-cap</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-bb-cotton-cap</guid>
+    <description>adidas BB コットンキャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Razer DeathAdder V3 HyperSpeedの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-razer-deathadder-v3-hyperspeed-wireless-55g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-razer-deathadder-v3-hyperspeed-wireless-55g</guid>
-    <description>Razer DeathAdder V3 HyperSpeed ワイヤレスゲーミングマウス 55g 右利き用の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>adidas クラシック バッジ オブ スポーツ バックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-classic-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-classic-backpack</guid>
+    <description>アディダス リュック・バックパック クラシック バッジ オブ スポーツ バックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Samsung 990 EVO Plus 1TB NVMe M.2 内蔵SSDの仕様｜寸法・消費電力・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-samsung-990-evo-plus-nvme-ssd-1tb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-samsung-990-evo-plus-nvme-ssd-1tb</guid>
-    <description>Samsung 990 EVO Plus 1TB NVMe M.2 内蔵SSD MZ-V9S1T0B-IT/ECの仕様。寸法・消費電力・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>adidas ソックスESS クッション 3Pクルーの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-ess-crew-socks</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-ess-crew-socks</guid>
+    <description>アディダス ソックスESS クッション 3PクルーSKの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー HD 480 PRO PLUSの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-hd-480-pro-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-hd-480-pro-plus</guid>
-    <description>ゼンハイザー HD 480 PRO PLUSの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>adidas ESS シングルジャージー スウェットパンツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-ess-sweatpants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-ess-sweatpants</guid>
+    <description>adidas スウェットパンツ ESS シングルジャージー テーパード オープンヘムの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SOUNDPEATS Space Pro ワイヤレスヘッドホン ノイズキャンセリングの仕様｜重さ・接続・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-soundpeats-space-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-soundpeats-space-pro</guid>
-    <description>SOUNDPEATS Space Pro ワイヤレスヘッドホンの仕様。重さ・接続・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>adidas エッセンシャルズ トレーニングTシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-essentials-tshirt</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-essentials-tshirt</guid>
+    <description>アディダス 半袖 Tシャツ エッセンシャルズ トレーニングTシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>TP-Link Deco BE22 メッシュWi-Fi 7ルーター BE3600 1-pack の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tp-link-deco-be22-1pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tp-link-deco-be22-1pack</guid>
-    <description>TP-Link Deco BE22 メッシュWi-Fi 7ルーター BE3600 1-packの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>adidas ウエストバッグ エッセンシャルズの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-essentials-waistbag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-essentials-waistbag</guid>
+    <description>アディダス ウエストバッグ エッセンシャルズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コンベクション・予熱・グリルとは｜オーブンレンジ・トースターの加熱の言葉の違い（掲載商品の書き方つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/words-convection</link>
-    <guid isPermaLink="true">https://gearnote.net/words-convection</guid>
-    <description>オーブンレンジやトースターの「コンベクション」「予熱」「グリル」が何を指すかを、パナソニック・日立・BRUNOの公式資料と取扱説明書で確かめました。予熱の時間の目安と、GEARNOTE掲載のトースター・ノンフライヤー・オーブンレンジの書き方つきです。</description>
+    <title>adidas ダッフルバッグ リニアの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-linear-duffel-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-linear-duffel-bag</guid>
+    <description>アディダス ダッフルバッグ リニアの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヘルツフリー（50/60Hz共用）とは｜周波数の違う地域での家電の使い方と、共用でも数字が分かれる例｜GEARNOTE</title>
-    <link>https://gearnote.net/words-hz-free</link>
-    <guid isPermaLink="true">https://gearnote.net/words-hz-free</guid>
-    <description>「50/60Hz共用（ヘルツフリー）」の意味、50Hz・60Hzの境目、周波数の違う地域で部品交換が必要な家電の例を、中部電力・パナソニック・シャープの資料で確かめました。共用でも出力や除湿能力が周波数で分かれる、GEARNOTE掲載商品の例つきです。</description>
+    <title>adidas Sport SP0063 サングラスの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-adidas-sport-sp0063-sunglasses</link>
+    <guid isPermaLink="true">https://gearnote.net/product-adidas-sport-sp0063-sunglasses</guid>
+    <description>adidas Sport SP0063 スポーツサングラスの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>インバーターとは｜エアコン・冷蔵庫・電子レンジで意味が違う点と、50Hz/60Hzとの関係｜GEARNOTE</title>
-    <link>https://gearnote.net/words-inverter</link>
-    <guid isPermaLink="true">https://gearnote.net/words-inverter</guid>
-    <description>家電の「インバーター」は、エアコン・冷蔵庫ではモーターの回転、電子レンジでは出力を制御する仕組みとして説明されています。ダイキン・シャープ・パナソニック・日本電機工業会の資料で確かめ、50Hz/60Hzとの関係と掲載商品の記載をまとめました。</description>
+    <title>ASICS ドライワンポイント半袖シャツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-dry-training-tee</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-dry-training-tee</guid>
+    <description>アシックス トレーニングウェア ドライワンポイント半袖シャツ メンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Bluetoothのマルチポイントとは｜2台同時接続の切り替わり方・LDACとの関係（掲載イヤホン・ヘッドホンの記載つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/words-multipoint</link>
-    <guid isPermaLink="true">https://gearnote.net/words-multipoint</guid>
-    <description>イヤホン・ヘッドホンの「マルチポイント（2台同時接続）」の意味と、3台目をつないだときの動き、LDACが使えなくなる機種があることを、ソニー・Appleの公式資料で確かめました。GEARNOTE掲載24機種の記載の集計つきです。</description>
+    <title>ASICS ランニングウルトラライトキャップ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-running-cap</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-running-cap</guid>
+    <description>ASICS ランニングアクセサリ PERFORMANCE RUN ULTRA LIGHT CAPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>防犯カメラの用語 PTZ・PoE・NVR・ONVIFとは｜LANケーブル給電の規格と録画機の読み方（掲載15台の記載つき）｜GEARNOTE</title>
-    <link>https://gearnote.net/words-ptz-poe-nvr</link>
-    <guid isPermaLink="true">https://gearnote.net/words-ptz-poe-nvr</guid>
-    <description>防犯カメラの仕様に出てくるPTZ・PoE（802.3af/at）・NVR・ONVIFの意味を、Ethernet Alliance・ONVIF・メーカー公式の資料で確かめました。PoEの15.4Wと13Wの違いと、掲載15台の記載つきです。</description>
+    <title>ASICS 陸上ウエア ランニングパンツ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-running-shorts</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-running-shorts</guid>
+    <description>ASICS(アシックス) 陸上ウエア ランニングパンツ（メンズ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>真空断熱・真空断熱パネル（真空断熱材）とは｜魔法びんと冷蔵庫の違い、保温効力の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/words-vacuum-panel</link>
-    <guid isPermaLink="true">https://gearnote.net/words-vacuum-panel</guid>
-    <description>「真空断熱」は、魔法びんの二重構造と、冷蔵庫の真空断熱材（パネル）で指すものが違います。サーモス・パナソニック技報・三菱電機・消費者庁の資料で確かめ、保温効力の6時間・1時間の読み方と、GEARNOTE掲載12点の記載をまとめました。</description>
+    <title>ASICS チームバックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-team-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-team-backpack</guid>
+    <description>アシックス ユニ チーム バックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
+    <title>ASICS トレーニングウエア ソックス10の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-training-socks10</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-training-socks10</guid>
+    <description>アシックス トレーニングウエア ソックス10 XAS455/3033B869の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>ASICS バレーボールアームスリーブの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-volleyball-arm-sleeve</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-volleyball-arm-sleeve</guid>
+    <description>ASICS(アシックス) バレーボールウエア バレーボールアームスリーブ1枚組の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>ASICS 裏トリコットウインドブレーカージャケット の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asics-windbreaker-jacket</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asics-windbreaker-jacket</guid>
+    <description>ASICS トレーニングウェア 裏トリコットウインドブレーカージャケット 2031D535の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>タニタ でか見えタイマー TD-384とTempPro キッチンタイマー TM04の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-tanita-td384-vs-temppro-tm04</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-tanita-td384-vs-temppro-tm04</guid>
-    <description>タニタ でか見えタイマー TD-384とTempPro キッチンタイマー TM04の違いを、最大計測時間・音量設定・電源・サイズ・設置方法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>AVIREX 2WAYレッグバッグの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-2way-leg-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-2way-leg-bag</guid>
+    <description>アヴィレックス 2WAYレッグバッグの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ノンフライヤー（エアフライヤー）とオーブン・トースターの違い｜熱風・温度・容量の書き方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-air-fryer-vs-oven</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-air-fryer-vs-oven</guid>
-    <description>ノンフライヤー（エアフライヤー）とオーブン・トースターの違いを、熱風循環とヒーター加熱、設定温度の範囲、容量Lの意味、「油なし」の書き方から整理しました。メーカー公式の仕様と、掲載12台の集計つきです。</description>
+    <title>アヴィレックス リュックAVX593の特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-backpack-avx593</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-backpack-avx593</guid>
+    <description>アヴィレックス(Avirex) リュック AVX593の特徴を整理。メリット・デメリット、エースジーン・カナナプロジェクトとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>空気清浄機のフィルターの種類と適用畳数の違い｜HEPA・脱臭・2026年の新基準（JEM 1467）｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-air-purifier-filter</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-air-purifier-filter</guid>
-    <description>空気清浄機のHEPA・脱臭・プレフィルターの役割と、2026年3月のJEM 1467改正で変わった適用畳数の基準を、日本電機工業会の資料で確かめて整理しました。GEARNOTE掲載27台の畳数・風量の集計つきです。</description>
+    <title>アヴィレックス ボディーバッグ AVX591の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-body-bag-avx591</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-body-bag-avx591</guid>
+    <description>アヴィレックス(Avirex) ボディーバッグ AVX591の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リュック・バックパック・デイパック・ザックの違い｜呼び名と容量(L)・重量・サイズの書き方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-backpack-types</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-backpack-types</guid>
-    <description>リュック・バックパック・デイパック・ザックの違いを、メーカー公式の説明と容量の試験規格（ASTM F2153）で整理しました。容量(L)・重量・W×H×Dの書き方と、GEARNOTE掲載19台の集計つきです。</description>
+    <title>AVIREX ロゴプリント コンビベルト の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-combi-belt-ax4204</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-combi-belt-ax4204</guid>
+    <description>AVIREX ロゴプリント レザー テープ材 コンビベルト AX4204の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ノイズキャンセリング・外音取り込み・オープン型イヤホンの違い｜ANCオン・オフの再生時間の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-earbuds-anc-modes</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-earbuds-anc-modes</guid>
-    <description>ノイズキャンセリング、外音取り込み、耳をふさがないオープン型の仕組みの違いを、メーカーの公式情報で確かめて整理しました。ANCオン時とオフ時の再生時間の読み方と、GEARNOTE掲載64台の集計つきです。</description>
+    <title>アヴィレックス ミリタリー ベーシック ファティーグ カーゴパンツ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-fatigue-cargo-pants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-fatigue-cargo-pants</guid>
+    <description>アヴィレックス ミリタリー ベーシック ファティーグ パンツ カーゴパンツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>暖房器具の種類の違い｜石油ファンヒーター・セラミック・オイルヒーター・電気毛布・こたつの数字の読み方｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-heater-types</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-heater-types</guid>
-    <description>石油ファンヒーター・セラミックファンヒーター・オイルヒーター・パネルヒーター・電気毛布・ホットカーペット・こたつの違いを、消費電力・1時間のWh・目安畳数・質量の書き方から整理しました。掲載製品の集計とNITEの注意喚起つきです。</description>
+    <title>アヴィレックス 大容量ヒューズボックスリュック AVX598の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-fusebox-backpack-avx598</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-fusebox-backpack-avx598</guid>
+    <description>アヴィレックス(Avirex) 大容量ヒューズボックスリュック AVX598 30Lの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>加湿器の方式の違い｜超音波式・気化式・スチーム式・ハイブリッド式の仕組みと消費電力｜GEARNOTE</title>
-    <link>https://gearnote.net/diff-humidifier-types</link>
-    <guid isPermaLink="true">https://gearnote.net/diff-humidifier-types</guid>
-    <description>加湿器の超音波式・気化式・スチーム式・ハイブリッド式の仕組みの違いを、日本電機工業会の資料で確かめて整理しました。ハイブリッド式の組み合わせの違い、適用床面積の目安表、GEARNOTE掲載33台の方式別の消費電力の集計つきです。</description>
+    <title>AVIREX デイリー ヘンリーネック半袖Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-henley-tee</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-henley-tee</guid>
+    <description>アヴィレックス DAILY RIB S/S HENLY NECK TEE ヘンリーネック半袖Tシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>AVIREX イーグルシリーズ ヒップバッグ AVX3521の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-avirex-hip-bag-avx3521</link>
+    <guid isPermaLink="true">https://gearnote.net/product-avirex-hip-bag-avx3521</guid>
+    <description>アヴィレックス イーグルシリーズ ボディバッグ・ヒップバッグ・ウエストバッグ AVX3521の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
