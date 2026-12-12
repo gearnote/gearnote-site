@@ -33,7 +33,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=2fe0b596">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://gearnote.net/"}, {"@type": "ListItem", "position": 2, "name": "ガジェット・スマホ・PC", "item": "https://gearnote.net/category-smart"}, {"@type": "ListItem", "position": 3, "name": "Aqara スマートリモコン M3ハブ Matter over Thread対応 赤外線家電 ブラック"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"サイズと電源は？","acceptedAnswer":{"@type":"Answer","text":"Aqaraの公式サイトの仕様ページでは、サイズは105 × 105 × 36.5 mm、電源入力は5V・2A、PoE入力は48V・0.27Aと記載されています。"}},{"@type":"Question","name":"対応する無線規格は？","acceptedAnswer":{"@type":"Answer","text":"Aqaraの公式サイトの仕様ページでは、Wi-Fi（IEEE 802.11 a/b/g/n/ac、2.4GHz/5GHz）、Zigbee / Thread（IEEE 802.15.4）、Bluetooth 5.1と記載されています。"}},{"@type":"Question","name":"Matterに対応していますか？","acceptedAnswer":{"@type":"Answer","text":"Matter over Threadに対応すると記載されています。Aqara Homeアプリでペアリングコードを発行して登録します。"}},{"@type":"Question","name":"赤外線家電を操作できますか？","acceptedAnswer":{"@type":"Answer","text":"テレビ・エアコン・照明・扇風機・プロジェクターなどの赤外線家電を学習して操作できると記載されています。"}},{"@type":"Question","name":"Wi-Fiの周波数は？","acceptedAnswer":{"@type":"Answer","text":"Wi-Fi（2.4/5GHz）に対応すると記載されています。"}},{"@type":"Question","name":"USB電源アダプターは付属しますか？","acceptedAnswer":{"@type":"Answer","text":"2A USB電源アダプターは付属しないと注記されています。"}},{"@type":"Question","name":"防犯アラームは使えますか？","acceptedAnswer":{"@type":"Answer","text":"内蔵スピーカーでアラームを鳴らせますが、不審な開閉の検知にはAqaraドア窓開閉センサー（別売）が必要と記載されています。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"サイズと電源は？","acceptedAnswer":{"@type":"Answer","text":"Aqaraの公式サイトの仕様ページでは、サイズは105 × 105 × 36.5 mm、電源入力は5V・2A、PoE入力は48V・0.27Aと記載されています。"}},{"@type":"Question","name":"対応する無線規格は？","acceptedAnswer":{"@type":"Answer","text":"Aqaraの公式サイトの仕様ページでは、Wi-Fi（IEEE 802.11 a/b/g/n/ac、2.4GHz/5GHz）、Zigbee / Thread（IEEE 802.15.4）、Bluetooth 5.1と記載されています。"}},{"@type":"Question","name":"Matterに対応していますか？","acceptedAnswer":{"@type":"Answer","text":"Matter over Threadに対応すると記載されています。Matterペアリングコードを発行して登録します（専用アプリ）。"}},{"@type":"Question","name":"赤外線家電を操作できますか？","acceptedAnswer":{"@type":"Answer","text":"テレビ・エアコン・照明・扇風機・プロジェクターなどの赤外線家電を学習して操作できると記載されています。"}},{"@type":"Question","name":"Wi-Fiの周波数は？","acceptedAnswer":{"@type":"Answer","text":"Wi-Fi（2.4/5GHz）に対応すると記載されています。"}},{"@type":"Question","name":"USB電源アダプターは付属しますか？","acceptedAnswer":{"@type":"Answer","text":"2A USB電源アダプターは付属しないと注記されています。"}},{"@type":"Question","name":"防犯アラームは使えますか？","acceptedAnswer":{"@type":"Answer","text":"内蔵スピーカーでアラームを鳴らせますが、不審な開閉の検知にはAqaraドア窓開閉センサー（別売）が必要と記載されています。"}}]}</script>
 <link rel="preconnect" href="https://m.media-amazon.com">
 </head>
 <body>
@@ -246,7 +246,6 @@
             <ul>
               <li>防犯アラームには別売のドア窓開閉センサーが必要</li>
               <li>2A USB電源アダプターは付属しない</li>
-              <li>設定項目が多く、初心者には難しい場合がある</li>
               <li>利用には対応するスマートホーム環境の準備が必要</li>
             </ul>
           </div>
@@ -278,7 +277,7 @@
         <h2 class="pd-deep-heading"><span class="num">09</span>長く使うための補足</h2>
         <ul>
           <li><strong>ホコリ</strong>：乾いた布で拭きます。</li>
-          <li><strong>電源</strong>：公式の仕様は、USB-C（5V 2A）またはPoE（48V）の給電です。電源の接続を定期的に確認します。</li>
+          <li><strong>電源</strong>：メーカーの仕様は、電源入力5V・2AまたはPoE入力48V・0.27Aです。USB-CポートはAmazonの表ではミニUPSやパワーバンクの接続用と記載されています。電源の接続を定期的に確認します。</li>
           <li><strong>設置場所</strong>：水のかかる場所を避けます。</li>
         </ul>
       </div>
@@ -348,7 +347,7 @@
       <div class="pd-deep-section">
         <h2 class="pd-deep-heading">スペック表の用語とチェックポイント</h2>
         <h3>スマートホームハブとは</h3>
-        <p>センサーや家電をまとめてつなぎ、スマートフォンから操作する中心になる機器です。この商品はAqaraのM3ハブで、赤外線リモコン機能付き、色はブラックです。</p>
+        <p>センサーや家電をまとめてつなぎ、スマートフォンから操作する中心になる機器です。この商品はAqaraのM3ハブで、赤外線リモコン機能付きです。色はAmazonの表ではブラックです（メーカーの仕様ページには色の記載がありません）。</p>
         <h3>Matter over ThreadとZigbee 3.0</h3>
         <p>対応規格の記載です。Apple HomeKit・Google Home・Amazon Alexaとの連携に、Matterペアリングコードを使います。</p>
         <h3>赤外線家電の学習・操作</h3>
@@ -470,7 +469,7 @@
           </div>
           <div class="faq-item">
             <h3><span class="q-mark">Q.</span>Matterに対応していますか？</h3>
-            <p>Matter over Threadに対応すると記載されています。Aqara Homeアプリでペアリングコードを発行して登録します。</p>
+            <p>Matter over Threadに対応すると記載されています。Matterペアリングコードを発行して登録します（専用アプリ）。</p>
           </div>
           <div class="faq-item">
             <h3><span class="q-mark">Q.</span>赤外線家電を操作できますか？</h3>
