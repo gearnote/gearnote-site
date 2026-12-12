@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,244商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,13 +50,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -85,48 +78,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1173商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1173件を、ジャンル別にまとめた一覧です。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
-    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アブラサス 小さい財布 の仕様｜重さ・サイズ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-abrasus-chiisai-saifu-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-abrasus-chiisai-saifu-black</guid>
-    <description>アブラサス（abrAsus）小さい財布の仕様。メーカーページではサイズ縦約60mm×横約90mm×厚約10mm（未収納時）、重さ約32g、素材は天然牛革エンボス加工と記載があります（確認日 2026-11-27）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン デュラムーブ ビジネスバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-duramove-2way-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-duramove-2way-bag</guid>
-    <description>エースジーン(ACE GENE) デュラムーブ A4 ビジネスバッグの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン フレックスライト フィット ショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-flexlite-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-flexlite-shoulder-bag</guid>
-    <description>ace.GENE(エースジーン) 軽量ショルダーバッグ フレックスライト フィット A4サイズの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン フレックスルーフ2の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-flexroof2-business-trolley</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-flexroof2-business-trolley</guid>
-    <description>ace.GENE スーツケース 機内持込み可 ビジネストローリー フレックスルーフ2 43cmの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>エースジーン ガジェタブルヘザー2の特徴・比較｜選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-acegene-gadgetable-heather2-backpack</link>
     <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-heather2-backpack</guid>
@@ -141,115 +92,31 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ace.GENE ハンスリーSD ショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-hansley-sd-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-hansley-sd-shoulder-bag</guid>
-    <description>ace.GENE（エースジーン）ショルダーバッグ 撥水加工 B5 ハンスリーSD スマートアクセスポケット™の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>Anker Nano Power Bank 5000mAh MagGo Slim（オレンジ）の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-orange</link>
+    <guid isPermaLink="true">https://gearnote.net/product-anker-nano-power-bank-5000mah-maggo-slim-orange</guid>
+    <description>Anker Nano Power Bank 5000mAh MagGo Slim（オレンジ）の仕様。サイズ・重さ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン ホバーライトボディバッグの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-hoverlight-body-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-hoverlight-body-bag</guid>
-    <description>エースジーン ボディバッグ ホバーライト 33cmの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>アーネスト 雪平鍋 18cm A-77455の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-arnest-yukihira-nabe-18cm-a77455</link>
+    <guid isPermaLink="true">https://gearnote.net/product-arnest-yukihira-nabe-18cm-a77455</guid>
+    <description>アーネスト 両側に注ぎ口付き 軽量 雪平鍋 18cm A-77455の特徴を整理。ステンレス製片手鍋の選び方、メリット・デメリット、注意点をまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン ホバーライトショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-hoverlight-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-hoverlight-shoulder-bag</guid>
-    <description>エースジーン ショルダーバッグ ホバーライト 59010の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>アーテック ArTecロボ ベーシック 153142の仕様｜重量・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-artec-artecrobo-basic-153142</link>
+    <guid isPermaLink="true">https://gearnote.net/product-artec-artecrobo-basic-153142</guid>
+    <description>アーテック ArTecロボ ベーシック 153142の仕様。重量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。アーテック ArTecロボ ベーシック 153142の特徴を整理。基本パーツのセットで様々なロボットが作れる、プログラミング対応のロボットブロックの仕様と対象年齢をまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ace.GENE ジェットエクセルの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-jetexcel-hard-suitcase</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-jetexcel-hard-suitcase</guid>
-    <description>ace.GENE スーツケース 機内持ち込み 13.3インチPC キャリーケース ジェットエクセルの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン ラグレンティス ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-ragrentice-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-ragrentice-backpack</guid>
-    <description>エースジーン ラグレンティス リュックサック 68322の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン リテントリー ビジネスバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-retentry-business-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-retentry-business-bag</guid>
-    <description>エースジーン(ACE GENE) ビジネスバッグ リテントリー 42cm B4対応の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン ビジネストート スリブライトの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-slibrite-tote</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-slibrite-tote</guid>
-    <description>ace.GENE(エースジーン) ビジネストート スリブライト 62521の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーン スリファムヘザー レディースリュック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-slifum-heather-womens-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-slifum-heather-womens-backpack</guid>
-    <description>エースジーン スリファムヘザー レディース ビジネスリュック 15インチ対応 11012の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>adidas クラシック バッジ オブ スポーツ バックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-adidas-classic-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-adidas-classic-backpack</guid>
-    <description>アディダス リュック・バックパック クラシック バッジ オブ スポーツ バックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>adidas ウエストバッグ エッセンシャルズの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-adidas-essentials-waistbag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-adidas-essentials-waistbag</guid>
-    <description>アディダス ウエストバッグ エッセンシャルズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>adidas ダッフルバッグ リニアの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-adidas-linear-duffel-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-adidas-linear-duffel-bag</guid>
-    <description>アディダス ダッフルバッグ リニアの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ASICS チームバックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-asics-team-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-asics-team-backpack</guid>
-    <description>アシックス ユニ チーム バックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>AVIREX 2WAYレッグバッグの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-2way-leg-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-2way-leg-bag</guid>
-    <description>アヴィレックス 2WAYレッグバッグの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アヴィレックス リュックAVX593の特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-backpack-avx593</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-backpack-avx593</guid>
-    <description>アヴィレックス(Avirex) リュック AVX593の特徴を整理。メリット・デメリット、エースジーン・カナナプロジェクトとの比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アヴィレックス ボディーバッグ AVX591の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-body-bag-avx591</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-body-bag-avx591</guid>
-    <description>アヴィレックス(Avirex) ボディーバッグ AVX591の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アヴィレックス 大容量ヒューズボックスリュック AVX598の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-fusebox-backpack-avx598</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-fusebox-backpack-avx598</guid>
-    <description>アヴィレックス(Avirex) 大容量ヒューズボックスリュック AVX598 30Lの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>三ツ矢 実りの洋梨mix 500ml×24本 アサヒ飲料の仕様｜原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-asahi-mitsuya-minori-yonashi-mix-500ml-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-asahi-mitsuya-minori-yonashi-mix-500ml-24</guid>
+    <description>三ツ矢 実りの洋梨mix 500ml×24本 アサヒ飲料の仕様。原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -260,17 +127,17 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アヴィレックス トートバッグ スーパーホーネット AVX600 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-superhornet-tote-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-superhornet-tote-bag</guid>
-    <description>アヴィレックス トートバッグ スーパーホーネット AVX600の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Belkin Thunderbolt 4 ドッキングステーション 5-in-1の仕様｜ポート構成と給電｜GEARNOTE</title>
+    <link>https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-belkin-thunderbolt4-dock-5in1</guid>
+    <description>Belkin Thunderbolt 4 ドッキングステーション 5-in-1 40Gbps超高速データ転送 96W PD給電の仕様。重量1016gはAmazonの掲載情報で、メーカーのページに記載はありません（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Calvin Klein Reyna フラップバックパック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-calvinklein-reyna-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-calvinklein-reyna-backpack</guid>
-    <description>Calvin Klein Reyna ノベルティキーアイテムフラップバックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>BenQ GW2490T 23.8インチ アイケアモニターの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-gw2490t-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-gw2490t-monitor</guid>
+    <description>BenQ GW2490T 23.8インチ アイケアモニターの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。BenQ GW2490T アイケアモニターの特徴を整理。高さ調整・ピボット機能や輝度自動調整、メリット・デメリットをまとめました。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -288,73 +155,206 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック ドミネ ショルダーバッグ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-domine-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-domine-shoulder-bag</guid>
-    <description>CASTELBAJAC 24111 ドミネ ショルダーバッグの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CENE（セネ） 4571680000872 ステーションパールネックレス（ゴールド） の仕様｜長さ・素材（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cene-4571680000872-station-pearl-necklace-gold</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cene-4571680000872-station-pearl-necklace-gold</guid>
+    <description>CENE（セネ）4571680000872「ステーションパールネックレス」のゴールドの仕様。CENE公式楽天市場店の商品ページでは、チェーンの長さは約34cm、アジャスターは約5cm、素材はサージカルステンレスと記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック 長財布ジェルマンの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-germain-long-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-germain-long-wallet</guid>
-    <description>カステルバジャック 長財布 ラウンドファスナー 本革 ジェルマンの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ9294 Midori ジオメトリックトップジップウォレット（二つ折り） の仕様｜サイズ・収納（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-mz9294-midori-geometric-top-zip-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz9294-midori-geometric-top-zip-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ9294「Midori ジオメトリックトップジップウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット10枚、お札スペース、ファスナー付きコインポケット、採寸はタテ9・ヨコ11.5・マチ2と記載があります（確認日 2026-12-08）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CASTELBAJAC Link 2WAYミニトートの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-link-2way-minitote</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-link-2way-minitote</guid>
-    <description>CASTELBAJAC（カステルバジャック）ミニトートバッグ ショルダーバッグ 2WAY Link(リンク) 030212の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NA2036 Daki ダキ リングディテールウォレット（二つ折り） の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-na2036-daki-ring-detail-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-na2036-daki-ring-detail-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NA2036「Daki リングディテールウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット10枚分、素材は合成皮革、採寸はタテ8.5・ヨコ13・マチ3と記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック ニース ミニトートバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-nice-mini-tote</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-nice-mini-tote</guid>
-    <description>CASTELBAJAC(カステルバジャック) ミニトートバッグ B5サイズ ニース 38511の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3461 Calla カルラ トートバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3461-calla-tote-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3461-calla-tote-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3461「Calla トートバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ23・ヨコ18・マチ10、素材は合成皮革、取り外し可能ポーチ付きと記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック ワンショルダーバッグ ニースの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-nice-one-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-nice-one-shoulder-bag</guid>
-    <description>CASTELBAJAC(カステルバジャック) ワンショルダーバッグ ニース 38911の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3475 ジップアラウンド スモールウォレット（二つ折り） の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3475-zip-around-small-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3475-zip-around-small-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3475「ジップアラウンド スモールウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット15枚、ラウンドファスナーの間仕切り付きコインポケット、素材は合成皮革と記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック カードケース PICCOLO の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-piccolo-card-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-piccolo-card-case</guid>
-    <description>CASTELBAJAC（カステルバジャック）カードケース PICCOLO（ピッコロ）022613の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3481 スクエア キルトチェーンハンドルウォレット の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3481-square-quilted-chain-handle-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3481-square-quilted-chain-handle-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3481「スクエア キルトチェーンハンドルウォレット」の仕様。楽天市場の商品ページでは、スクエア型のキルティング、取り外せるチェーンストラップ、素材は合成皮革、採寸は財布高さ8.5・幅11・マチ3.5と記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック レインボー コインケース の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-rainbow-coin-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-rainbow-coin-case</guid>
-    <description>CASTELBAJAC(カステルバジャック) レインボー コインケース 079611の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） PX6443 Calla カルラ ラージトートバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-px6443-calla-large-tote-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-px6443-calla-large-tote-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）PX6443「Calla ラージトートバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ30・ヨコ23-48・マチ12、素材は合成皮革、マグネット仕様、取り外し可能ポーチ付属と記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カステルバジャック サシャ ショルダーバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-sasha-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-sasha-shoulder-bag</guid>
-    <description>カステルバジャック ショルダーバッグ サシャ 48122の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QA3641 Arya アリア ブレイドストラップ ダブルハンドルトートバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qa3641-arya-braid-strap-tote-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qa3641-arya-braid-strap-tote-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QA3641「Arya ダブルハンドルトートバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ29・ヨコ29.5・マチ12、素材は合成皮革、マグネット開閉でポケットは3つと記載があります（確認日 2026-12-07）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CASTELBAJAC トルク小物 キーホルダー の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-castelbajac-torque-keyholder</link>
-    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-torque-keyholder</guid>
-    <description>CASTELBAJAC（カステルバジャック）キーホルダー 096631 トルク小物の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QA3644 Beryl ベリル リサイクルレザーバケツバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qa3644-beryl-recycled-leather-bucket-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qa3644-beryl-recycled-leather-bucket-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QA3644「Beryl リサイクルレザーバケツバッグ」の仕様。楽天市場の商品ページでは、ダブルハンドルとベルトデザインのバケットバッグ、採寸はタテ17.5・ヨコ18・マチ13、素材は合成皮革と記載があります（確認日 2026-12-05）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Champion エブリデイバックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-everyday-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-everyday-backpack</guid>
-    <description>チャンピオン メンズ オーガナイザー エブリデイバックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QS6427 Chance チャンス メタリックアクセントバケットバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qs6427-chance-metallic-accent-bucket-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qs6427-chance-metallic-accent-bucket-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QS6427「Chance メタリックアクセントバケットバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ20・ヨコ23.8・マチ12.5、素材は合成皮革、取り外し可能なポーチ付きと記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SN9148 Aislin アシュリン ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-sn9148-aislin-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sn9148-aislin-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SN9148「Aislin ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ14.5・ヨコ24.5・マチ8.5、素材は合成皮革、ハンドルベルトを取り外して使える2WAY仕様と記載があります（確認日 2026-12-06）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SS9189 Apfra アップフラ キルト ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-ss9189-apfra-quilted-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-ss9189-apfra-quilted-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SS9189「Apfra キルト ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ18・ヨコ26・マチ11.5、素材は合成皮革、チェーンストラップの2WAY仕様と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SZ2339 Nellie ネリー ハートチャーム ボウリングバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-sz2339-nellie-heart-charm-bowling-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sz2339-nellie-heart-charm-bowling-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SZ2339「Nellie ハートチャーム ボウリングバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ16・ヨコ27・マチ9、素材は合成皮革、ミラー付きハートチャームは取り外し可能と記載があります（確認日 2026-12-07）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TF1270 Arrietty アリエッティ メタリック キルテッド カーブドフラップ ウォレット の仕様｜サイズ・素材・収納（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tf1270-arrietty-metallic-quilted-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tf1270-arrietty-metallic-quilted-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TF1270「Arrietty メタリック キルテッド カーブドフラップ ウォレット」の仕様。楽天市場の商品ページでは、素材は合成皮革、採寸はタテ8.8・ヨコ10、カードスロットは6枚分と記載があります（確認日 2026-12-11）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TJ3168 Augustine オーガスティン ウォレット オン チェーン の仕様｜サイズ・収納（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tj3168-augustine-wallet-on-chain</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tj3168-augustine-wallet-on-chain</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TJ3168「Augustine ウォレット オン チェーン」の仕様。楽天市場の商品ページでは、採寸はタテ8.5・ヨコ10.5・マチ2.5、カードポケットとジップポケットを備え、ストラップは取り外し可能と記載があります（確認日 2026-12-10）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TK3800 Ginevra ジネヴラ フロントポケット ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tk3800-ginevra-front-pocket-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tk3800-ginevra-front-pocket-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TK3800「Ginevra フロントポケット ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ13.5・ヨコ30.5・マチ11.5、素材は合成皮革、ジップ開閉と記載があります（確認日 2026-12-10）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Columbia キャッスルロック 25L バックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-columbia-castlerock-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-columbia-castlerock-backpack</guid>
+    <description>コロンビア キャッスルロック 25L バックパック2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>デロンギ オイルヒーター ヴェルティカルド RHJ21F1015-BRの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-delonghi-oil-heater-verticaldo-rhj21f1015</link>
+    <guid isPermaLink="true">https://gearnote.net/product-delonghi-oil-heater-verticaldo-rhj21f1015</guid>
+    <description>デロンギ オイルヒーター ヴェルティカルド RHJ21F1015-BRの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Dickies アイコンロゴ バックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dickies-icon-logo-studentpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dickies-icon-logo-studentpack</guid>
+    <description>ディッキーズ ICON LOGO STUDENT PACK 18421700の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Formula 1 最高級カルナバペースト 固形ワックス 230g の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-formula1-carnauba-paste-wax-230g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-formula1-carnauba-paste-wax-230g</guid>
+    <description>Formula 1 カルナバペーストワックス230gの特徴を整理。ペーストタイプのワックスの塗りやすさや、固形・液体ワックスとの違いをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Fungoal Zenフォーム 三角クッションの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fungoal-zen-triangle-cushion</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fungoal-zen-triangle-cushion</guid>
+    <description>Fungoal Zenフォーム 三角クッションの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。Fungoal Zenフォーム 三角クッションの特徴を整理。サイズ・素材などの仕様、メリット・デメリットをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ジョージア ヨーロピアン コクの微糖 185g缶×30本 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-georgia-european-koku-bito-185-30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-georgia-european-koku-bito-185-30</guid>
+    <description>ジョージア ヨーロピアン コクの微糖 185g缶×30本の仕様を整理。原材料、カロリー、アレルギー表示、容量の違いなど、選ぶときのポイントをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>銀峯 花三島 土鍋 9号 3-4人用 IH・直火対応 萬古焼 26091 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ginpo-hanamishima-donabe-9go-26091</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ginpo-hanamishima-donabe-9go-26091</guid>
+    <description>銀峯 花三島 土鍋 9号 3-4人用 IH・直火対応 萬古焼 26091の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HILLS AVENUE（ヒルズアヴェニュー） W100003 カメリア ウェッジソールパンプス の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hillsavenue-w100003-camellia-wedge-pumps</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hillsavenue-w100003-camellia-wedge-pumps</guid>
+    <description>HILLS AVENUE（ヒルズアヴェニュー）W100003「カメリア」の仕様。楽天市場店の商品ページでは、ヒールの高さ約5.5cm、アッパーはラム革エナメル／ラム革スムース、ソールはポリウレタン、日本製と記載があります（確認日 2026-12-04）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HILLS AVENUE（ヒルズアヴェニュー） w100038 ミラナ ビットローファー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hillsavenue-w100038-milana-bit-loafer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hillsavenue-w100038-milana-bit-loafer</guid>
+    <description>HILLS AVENUE（ヒルズアヴェニュー）w100038「ミラナ」ビットローファーの仕様。楽天市場店の商品ページでは、ヒールの高さ約5.5cm、アッパーはラム革スムース、ソールはポリウレタン、日本製と記載があります（確認日 2026-12-04）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HUAWEI FreeBuds SE 3の仕様｜サイズ・重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-huawei-freebuds-se-3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-huawei-freebuds-se-3</guid>
+    <description>HUAWEI FreeBuds SE 3の仕様。サイズ・重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HUAWEI FreeBuds SE 3（カナル型ワイヤレスイヤホン）の特徴を整理。軽量約3.8g、42時間ロングバッテリー、Bluetooth 5.4、IP54防塵防滴など仕様と注意点をまとめました。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HUAWEI WATCH FIT 4（ブラック）の仕様｜サイズ・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-huawei-watch-fit-4-sapphire-glass-black-sya-b19</link>
+    <guid isPermaLink="true">https://gearnote.net/product-huawei-watch-fit-4-sapphire-glass-black-sya-b19</guid>
+    <description>HUAWEI WATCH FIT 4（ブラック）の仕様。サイズ・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-06）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カナナプロジェクト ECD-1 ショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kanana-project-ecd1-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-ecd1-shoulder-bag</guid>
+    <description>カナナプロジェクト コレクション ショルダーバッグ 縦型 軽量 ECD-1 19082の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カナナプロジェクト PJ8-3rdショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kanana-project-pj8-3rd-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kanana-project-pj8-3rd-shoulder-bag</guid>
+    <description>カナナプロジェクト ショルダーバッグ タテ型 PJ8-3rdの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
