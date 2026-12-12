@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/all-products</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://gearnote.net/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -9370,5 +9370,10 @@
     <loc>https://gearnote.net/genre-fashion-tshirts-apparel</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gearnote.net/product-charleskeith-pw6009-augustine-small-wallet</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
