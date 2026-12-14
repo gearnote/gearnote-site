@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,247商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -36,17 +36,17 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,6 +71,13 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -78,283 +85,276 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メイホウ(MEIHO) BM-5000 バケットマウスの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiho-bucket-mouse-bm5000</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiho-bucket-mouse-bm5000</guid>
-    <description>メイホウ(MEIHO) BM-5000 バケットマウスの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。メイホウ BM-5000 バケットマウスの特徴を整理。サイズ・容量などの仕様、メリット・デメリットをまとめました。</description>
+    <title>楽天市場でも探せる商品一覧（1176商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1176件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>明邦(MEIHO) VERSUS VS-7010 タックルボックス スモークブラック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiho-versus-vs7010-tackle-box</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiho-versus-vs7010-tackle-box</guid>
-    <description>明邦 VS-7010 タックルボックスの特徴を整理。サイズ・素材・構造などの仕様、メリット・デメリットをまとめました。</description>
+    <title>DHC Q10美容液シャンプーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dhc-q10-shampoo</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dhc-q10-shampoo</guid>
+    <description>DHC Q10美容液 シャンプー EX 詰め替え用の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>明治 アーモンドチョコレートの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiji-almond-chocolate-pouch-231g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiji-almond-chocolate-pouch-231g</guid>
-    <description>明治アーモンドチョコレート シンプル包装大容量パウチ231gの原材料を整理。メリット・デメリット、チョコレート効果との違いをまとめました。</description>
+    <title>ファンケル（FANCL） 3000-13 モイストボディウォッシュ の仕様｜内容量・全成分・使用量の目安（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-moist-body-wash-250ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-moist-body-wash-250ml</guid>
+    <description>ファンケル「モイストボディウォッシュ」1本（商品番号 3000-13）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量250mL、使用量の目安、使用回数、フレッシュ期間、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>チョコレート効果 カカオ72%の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiji-chocolate-koka-cacao72</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiji-chocolate-koka-cacao72</guid>
-    <description>明治 チョコレート効果 カカオ72% 大容量ボックス 1kgの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>KINUJO シルクドロップマルチの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-silk-drop-multi</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-silk-drop-multi</guid>
+    <description>KINUJO シルクドロップマルチ マルチオイルの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>明治ほほえみ らくらくキューブ 540gの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiji-hohoemi-rakuraku-cube-540g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiji-hohoemi-rakuraku-cube-540g</guid>
-    <description>明治ほほえみ らくらくキューブ 540gの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。明治ほほえみ らくらくキューブの仕様を整理。固形タイプ・27g×20袋・アレルゲン（乳）など特徴と注意点をまとめました。</description>
+    <title>KINUJO シルクドロップオイル の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-silk-drop-oil</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-silk-drop-oil</guid>
+    <description>KINUJO(キヌージョ) シルクドロップオイル Silk drop oilの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>明治 きのこの山の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiji-kinoko-no-yama-74g-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiji-kinoko-no-yama-74g-10</guid>
-    <description>明治 きのこの山（74g×10個）の原材料・栄養エネルギー・アレルゲン表示を整理。たけのこの里など他のチョコ菓子との違いの見方もまとめました。</description>
+    <title>KINUJO シルクリッチシャワーの仕様｜サイズ・重量・接続（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-silk-rich-shower</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-silk-rich-shower</guid>
+    <description>KINUJO シルクリッチシャワー シャワーヘッドの仕様。サイズ・重量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>明治 即攻元気ゼリー アミノ酸&amp;ローヤルゼリーの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meiji-sokkou-genki-jelly-amino-royaljelly-6</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meiji-sokkou-genki-jelly-amino-royaljelly-6</guid>
-    <description>明治 即攻元気ゼリー アミノ酸&amp;ローヤルゼリー（180g×6個）の原材料・配合・保存方法を整理しました。</description>
+    <title>コイズミ（KOIZUMI） KHS8420 サロンセンス シルキーモイスト ヘアアイロン の仕様｜プレート幅・温度・海外対応（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-koizumi-khs8420-salonsense-silky-moist-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/product-koizumi-khs8420-salonsense-silky-moist-iron</guid>
+    <description>コイズミ「サロンセンス シルキーモイスト ヘアアイロン」（メーカー型番 KHS8420）の仕様。公式コイズミオンラインショップの商品ページに載っているプレート幅22mm、温度2段階（約160℃／約200℃）、立ち上がり時間、オートオフ、海外対応、保証期間を、記載のとおりまとめました（確認日 2026-12-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メルちゃん おせわパーツ 10てんセットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mel-chan-osewa-parts-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mel-chan-osewa-parts-set</guid>
-    <description>パイロット メルちゃん おせわパーツ おせわいっぱい10てんセットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Moroccanoil トリートメント 100mLの仕様｜サイズ・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-moroccanoil-treatment-100ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-moroccanoil-treatment-100ml</guid>
+    <description>Moroccanoil トリートメント 100mLの仕様。サイズ・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。モロッカンオイル(MOROCCANOIL) トリートメント 100mL アルガンオイル配合の特徴を整理。洗い流さないヘアオイルのメリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メルテック パンク修理キット ML-331の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-meltec-puncture-repair-kit-ml331</link>
-    <guid isPermaLink="true">https://gearnote.net/product-meltec-puncture-repair-kit-ml331</guid>
-    <description>メルテック パンク修理キット ML-331の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。メルテック パンク修理キット ML-331の特徴を整理。チューブレスタイヤの応急修理手順やセット内容をまとめました。</description>
+    <title>オルビス（ORBIS） r4908064094460 モイストセラムシャンプー ボトル入り の仕様｜内容量・全成分・区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-r4908064094460-moist-serum-shampoo-420ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-r4908064094460-moist-serum-shampoo-420ml</guid>
+    <description>オルビス「モイストセラムシャンプー ボトル入り」（商品管理番号 r4908064094460）の仕様。オルビス公式楽天市場店の商品ページに載っている内容量420mL、区分（化粧品）、全成分、サイズ、香り、メーカー・販売業者を、記載のとおりまとめました（確認日 2026-12-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メンソレータム 薬用ハンドベール リッチバリアの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mentholatum-handbail-rich-barrier</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mentholatum-handbail-rich-barrier</guid>
-    <description>メンソレータムハンド 薬用ハンドベール リッチバリア 70gの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>タイガー魔法瓶（TIGER） MMZ-V0 真空断熱ボトル 食洗機対応（らくらくキャップ） の仕様｜容量別の仕様・保温保冷効力・質量（公式ストア掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tiger-mmz-v0-dishwasher-vacuum-bottle</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tiger-mmz-v0-dishwasher-vacuum-bottle</guid>
+    <description>タイガー魔法瓶の食洗機対応の真空断熱ボトル（商品番号 MMZ-V0。機種名 MMZ-V035／MMZ-V050／MMZ-V060）の仕様。公式ストアの楽天市場店の商品ページに載っている350mL・500mL・600mLごとのサイズ、質量、実容量、口径、保温効力、保冷効力、色柄を、記載のとおりまとめました（確認日 2026-12-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>MERRELL（メレル） Moab 3 Synthetic Gore-Texの仕様｜サイズ・重量・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-merrell-moab3-gore-tex-mens</link>
-    <guid isPermaLink="true">https://gearnote.net/product-merrell-moab3-gore-tex-mens</guid>
-    <description>MERRELL（メレル） Moab 3 Synthetic Gore-Tex ハイキングシューズ メンズ の仕様。サイズ・重量・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/apple-guide</link>
+    <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
+    <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メタファー：リファンタジオ -PS5 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-metaphor-refantazio-ps5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-metaphor-refantazio-ps5</guid>
-    <description>メタファー：リファンタジオの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メトロイドプライム4 ビヨンド -Switch2 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-metroid-prime-4-beyond-switch2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-metroid-prime-4-beyond-switch2</guid>
-    <description>メトロイドプライム4 ビヨンド -Switch2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミャウミャウ (MiawMiaw) スナッキー 4種のバラエティの仕様｜内容量・原材料・賞味期限（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-miawmiaw-snacky-variety-48g3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-miawmiaw-snacky-variety-48g3</guid>
-    <description>ミャウミャウ (MiawMiaw) スナッキー 4種のバラエティ まぐろ味・かつお味・焼きえび味・ほたて味 48g×3個セットの仕様。内容量・原材料・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミドリ(MIDORI) レターセット 活版 フレーム柄 青 86463006 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-midori-letterset-kappan-frame-blue</link>
-    <guid isPermaLink="true">https://gearnote.net/product-midori-letterset-kappan-frame-blue</guid>
-    <description>活版印刷で仕上げたレターセット。便箋8枚・封筒4枚入りで、印圧による飾り罫でフレーム柄をデザインしています。</description>
+    <title>スマホケース・アクセサリー（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-phone-cases-accessories</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-phone-cases-accessories</guid>
+    <description>GEARNOTEに載せているスマホケース・アクセサリー（ガジェット・スマホ・PC）の商品一覧です。比較表への案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>DESIGNPHIL ミドリ(MIDORI） MDノート ドット方眼 15387006の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-midori-mdnote-a5-dotgrid</link>
-    <guid isPermaLink="true">https://gearnote.net/product-midori-mdnote-a5-dotgrid</guid>
-    <description>DESIGNPHIL ミドリ(MIDORI） MDノート ドット方眼 15387006の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。MD用紙を使った、糸かがり綴じのA5ノート。5mm間隔ドット方眼罫です。</description>
+    <title>ブルボン スローバー チョコレートクッキー 41g×9個の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bourbon-slowbar-chocolate-cookie-41g9</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bourbon-slowbar-chocolate-cookie-41g9</guid>
+    <description>ブルボン スローバー チョコレートクッキー 41g×9個の仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミレー(MILLET) ヴァリエ ポーチ MIS0592 ショルダーポーチの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-millet-varie-pouch-mis0592</link>
-    <guid isPermaLink="true">https://gearnote.net/product-millet-varie-pouch-mis0592</guid>
-    <description>ミレー(MILLET) ヴァリエ ポーチ MIS0592 ショルダーポーチの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。ミレー ヴァリエ ポーチ MIS0592の特徴を整理。容量・重量・素材などの仕様、メリット・デメリットをまとめました。</description>
+    <title>ブラウン ボディグルーマー PRO X XT5300 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-bodygroomer-prox-xt5300</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-bodygroomer-prox-xt5300</guid>
+    <description>ブラウン(Braun) ボディグルーマー PRO X XT5300-b ボディシェーバーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Minecraft (マインクラフト) - Switch の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-minecraft-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-minecraft-switch</guid>
-    <description>Minecraft (マインクラフト) - Switchの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ブラウン シリーズ9 ヒゲトリマー BT9560の仕様｜電池・防水（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-bt9560-beard-trimmer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-bt9560-beard-trimmer</guid>
+    <description>ブラウン シリーズ9 ヒゲトリマー バリカン BT9560の仕様。電池・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミニマルランド バニーグレード チモシーソフト 900gの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-minimalland-bunny-grade-timothy-soft-900g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-minimalland-bunny-grade-timothy-soft-900g</guid>
-    <description>ミニマルランド バニーグレード チモシーソフト 900gの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>ブラウン 洗浄液 CCR8の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-ccr8-cleaning</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-ccr8-cleaning</guid>
+    <description>ブラウン 洗浄液 8個入 CCR8の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミニプラ 爆上戦隊ブンブンジャー ブンブンカーセットの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-miniplaz-bakuage-sentai-bunbunjar-car-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-miniplaz-bakuage-sentai-bunbunjar-car-set</guid>
-    <description>ミニプラ 爆上戦隊ブンブンジャー ブンブンカーセットの特徴を整理。工具不要の組み立てや食玩としての注意点をまとめました。</description>
+    <title>ブラウン マルチミックス1 ハンドミキサー HM1011の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-multimix1-hand-mixer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-multimix1-hand-mixer</guid>
+    <description>ブラウン(Braun) マルチミックス1 ハンドミキサー HM1011の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミノン ベビー全身シャンプー 350mLの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-minon-baby-whole-body-shampoo-350</link>
-    <guid isPermaLink="true">https://gearnote.net/product-minon-baby-whole-body-shampoo-350</guid>
-    <description>ミノン ベビー全身シャンプー 350mLの仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。ミノン ベビー全身シャンプー 350mLの仕様を整理。泡ポンプタイプ・弱酸性・無香料・アミノ酸系洗浄成分など特徴と注意点をまとめました。</description>
+    <title>ブラウン マルチプラクティック3 フードプロセッサーの仕様｜容量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-multipractic3-food-processor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-multipractic3-food-processor</guid>
+    <description>ブラウン フードプロセッサー マルチプラクティック3 CH3011WHの仕様。容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミノウラ(MINOURA) DS-2200 ディスプレイスタンド 縦置き・横置き両用の仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-minoura-display-stand-ds-2200</link>
-    <guid isPermaLink="true">https://gearnote.net/product-minoura-display-stand-ds-2200</guid>
-    <description>ミノウラ(MINOURA) DS-2200 ディスプレイスタンド 縦置き・横置き両用の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。ミノウラ DS-2200 ディスプレイスタンドの特徴を整理。対応タイヤサイズ・設置寸法・重量などの仕様、メリット・デメリットをまとめました。</description>
+    <title>ブラウン 電気シェーバー シリーズ3 3010s 3枚刃 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-series3-3010s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-series3-3010s</guid>
+    <description>ブラウン 電気シェーバー シリーズ3 3010s 3枚刃の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミノウラ(MINOURA) 自転車 ペットボトルケージ ドリンクホルダーの仕様｜重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-minoura-pc500-pet-bottle-cage</link>
-    <guid isPermaLink="true">https://gearnote.net/product-minoura-pc500-pet-bottle-cage</guid>
-    <description>ミノウラ(MINOURA) 自転車 ペットボトルケージ ドリンクホルダーの仕様。重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。ミノウラ ペットボトルケージ PC-500の特徴を整理。サイズ・素材・重量などの仕様、メリット・デメリットをまとめました。</description>
+    <title>ブラウン 電気シェーバー シリーズ5 52-M1200s ミントの仕様｜バッテリー・防水（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-series5-52-m1200s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-series5-52-m1200s</guid>
+    <description>ブラウン 電気シェーバー シリーズ5 52-M1200s ミントの仕様。バッテリー・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-20）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>三菱電機 乾電池 マンガン乾電池 単3形 8個パック R6PUD/8Sの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mitsubishi-manganese-battery-aa-8-r6pud</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mitsubishi-manganese-battery-aa-8-r6pud</guid>
-    <description>三菱電機 マンガン乾電池 単3形 8個パック R6PUD/8Sの特徴を整理。リモコンや時計などの低電流の機器向けとされるマンガン乾電池の特徴、選び方、向き不向き、注意点をまとめました。</description>
+    <title>ブラウン 電気シェーバー シリーズ7 72-C1500s ヒゲトリマー付き チタニウムゴールド の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-series7-72-c1500s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-series7-72-c1500s</guid>
+    <description>ブラウン 電気シェーバー シリーズ7 72-C1500s ヒゲトリマー付き チタニウムゴールドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミツカン 〆まで美味しい ゆず塩 鍋つゆ ストレート 750gの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mitsukan-shimemade-yuzushio-nabetsuyu-750g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mitsukan-shimemade-yuzushio-nabetsuyu-750g</guid>
-    <description>ミツカン 〆まで美味しい ゆず塩 鍋つゆ ストレート 750gの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ブラウン シルクエキスパート Pro5 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-silk-expert-pro5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-silk-expert-pro5</guid>
+    <description>ブラウン 光美容器 シルクエキスパート Pro5 PL5387の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>MIYOSHI 無添加 お肌のための洗濯用せっけん 1.1Lの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-miyoshi-mutenka-senzai-1100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-miyoshi-mutenka-senzai-1100</guid>
-    <description>ミヨシ石鹸 MIYOSHI 無添加 お肌のための洗濯用せっけん 1.1Lの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>ブリヂストン エブリロック ワイヤーロックの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bridgestone-every-lock-wire-60cm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bridgestone-every-lock-wire-60cm</guid>
+    <description>ブリヂストン(BRIDGESTONE) エブリロック 自転車 鍵 ワイヤーロック 盗難防止の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>みよし漆器本舗 大汁椀 13cm 羽反型の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-miyoshi-shikki-ojiru-wan-13cm-tw84</link>
-    <guid isPermaLink="true">https://gearnote.net/product-miyoshi-shikki-ojiru-wan-13cm-tw84</guid>
-    <description>みよし漆器本舗 お椀 食洗機対応 ナノガラスコート 天然木製 大汁椀 13cm 羽反型の特徴を整理。木製お椀の選び方、メリット・デメリット、注意点をまとめました。</description>
+    <title>ブリヂストン TOURSTAGE ゴルフボールの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bridgestone-tourstage-golfball-12</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bridgestone-tourstage-golfball-12</guid>
+    <description>ブリヂストン ゴルフボール TOURSTAGE エクストラディスタンス 1ダースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>みよし漆器本舗 長角膳トレー40cmの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-miyoshi-shikkihonpo-tray-40cm-mz06</link>
-    <guid isPermaLink="true">https://gearnote.net/product-miyoshi-shikkihonpo-tray-40cm-mz06</guid>
-    <description>みよし漆器本舗 トレー お盆 天然木製 羽反 長角膳 スタッキング 40cm 漆塗りの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ライオン ブライトSTRONG 漂白&amp;抗菌ジェル 酸素系液体漂白剤 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bright-strong-gel-refill-900x3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bright-strong-gel-refill-900x3</guid>
+    <description>ブライトSTRONG 漂白&amp;抗菌ジェル 詰め替え 900ml×3個の仕様を整理。成分、特徴、選び方などをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミズノ(MIZUNO) ベルグテック レインパンツ アクアブロック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mizuno-belg-tech-rain-pants-b2jf0a01</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mizuno-belg-tech-rain-pants-b2jf0a01</guid>
-    <description>ミズノ ベルグテック レインパンツ B2JF0A01の特徴を整理。耐水圧・透湿性・サイズ目安などの仕様、メリット・デメリットをまとめました。</description>
+    <title>ブリタ マクストラプロ カートリッジの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brita-maxtra-pro-cartridge-6pack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brita-maxtra-pro-cartridge-6pack</guid>
+    <description>ブリタ マクストラプロ ピュアパフォーマンス 浄水器 ポット型 交換用カートリッジ 6個入の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミズノ ブレスサーモ フリース ネックウォーマー C2JYA601 ブラック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mizuno-breaththermo-fleece-neckwarmer-c2jya601</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mizuno-breaththermo-fleece-neckwarmer-c2jya601</guid>
-    <description>ミズノ ブレスサーモ フリース ネックウォーマー C2JYA601 ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ブリタ 浄水器 ポット型の仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brita-water-filter-pot-cartridge-3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brita-water-filter-pot-cartridge-3</guid>
+    <description>ブリタ 浄水器 ポット型 リクエリ マクストラプロ カートリッジ3個付の仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ミズノ 強革0.8 ゴルフグローブ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mizuno-kyokaku08-golf-glove</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mizuno-kyokaku08-golf-glove</guid>
-    <description>ミズノ 強革0.8ゴルフグローブの仕様を整理。羊革素材や3Dカットの特徴、メリット・デメリットをまとめました。</description>
+    <title>ブラザー ドキュメントスキャナー ADS-1800Wの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-ads-1800w-scanner</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-ads-1800w-scanner</guid>
+    <description>ブラザー ADS-1800Wの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>MJXD バックモニター ワイヤレス バックカメラモニターセット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mjxd-wireless-backup-camera-monitor</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mjxd-wireless-backup-camera-monitor</guid>
-    <description>MJXD バックモニター ワイヤレスの特徴を整理。デジタル無線接続の仕組みやスマホアプリでの操作、防水性能をまとめました。</description>
+    <title>ブラザー ドキュメントスキャナー ADS-4300N の仕様｜質量・読取速度（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-ads-4300n-document-scanner</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-ads-4300n-document-scanner</guid>
+    <description>ブラザー ドキュメントスキャナー ADS-4300Nの仕様。メーカーページでは質量約2.64kg、読取速度は片面約40枚/分（両面約80面/分、A4縦・150〜300dpi）、原稿搭載枚数80枚、有線LAN対応と記載があります（確認日 2026-11-27）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モエライフ(MOELIFE) 香水アトマイザー 携帯用 5ml の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-moelife-atomizer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-moelife-atomizer</guid>
-    <description>モエライフ(MOELIFE) 香水アトマイザー 携帯用 5mlの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ブラザー A4インクジェット複合機 DCP-J916Nの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-dcp-j916n-printer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-dcp-j916n-printer</guid>
+    <description>ブラザー DCP-J916Nの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>MOFT iPhone 17 Pro ケースの仕様｜サイズ・質量・対応機種（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-moft-iphone17pro-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-moft-iphone17pro-case</guid>
-    <description>MOFT MOVASレザーケース（iPhone 17 Pro用）MagSafe対応の仕様。サイズ・質量・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-hl-l2460dw-mono-laser</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-hl-l2460dw-mono-laser</guid>
+    <description>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー HL-L2460DW A4モノクロレーザープリンターの特徴を整理。無線・有線LAN対応の両面印刷プリンターのメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>MOFT iPhone 18 Pro ケース MOVASレザーの仕様｜サイズ・質量・対応機種（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-moft-movas-iphone18pro-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-moft-movas-iphone18pro-case</guid>
-    <description>MOFTiPhone 18 Pro ケース MagSafe対応 MOVASレザーケース 超薄型・軽量（ジェットブラック）の仕様。サイズ・質量・対応機種はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <title>ブラザー純正 インクカートリッジ4色パック(エコパッケージ) LC3111-4PK-Eの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-lc3111-4pk-e-ink</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-lc3111-4pk-e-ink</guid>
+    <description>ブラザー純正インクカートリッジ LC3111-4PK-Eの特徴を整理。DCP-J987N等対応の4色パックインクのメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>mofua 着る毛布 プレミアムマイクロファイバー フードタイプ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mofua-kirumofu-premium-microfiber-hooded-m</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mofua-kirumofu-premium-microfiber-hooded-m</guid>
-    <description>mofua 着る毛布 プレミアムマイクロファイバー フードタイプ M(着丈110cm) 男女兼用の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ブラザー モバイルスキャナー MDS-940DW の仕様｜質量・読取速度（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-mds-940dw-mobile-scanner</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-mds-940dw-mobile-scanner</guid>
+    <description>ブラザー ドキュメントスキャナー MDS-940DWの仕様。メーカーページでは質量約700g、読取速度は片面約4秒/枚（両面約4秒/枚、A4縦・150〜300dpi）、原稿搭載枚数1枚、無線LAN対応、電源はリチウムイオン充電池/USBバスパワーと記載があります（確認日 2026-11-28）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モグワン ドッグフード チキン&amp;サーモン 1.8kgの仕様｜内容量・原材料・賞味期限（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mogwan-chicken-salmon-1-8kg</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mogwan-chicken-salmon-1-8kg</guid>
-    <description>モグワン ドッグフード チキン&amp;サーモン 1.8kgの仕様。内容量・原材料・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>ブラザー コンピューターミシン PS205X フットコントローラー付きの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-ps205x-sewing-machine</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-ps205x-sewing-machine</guid>
+    <description>ブラザー コンピューターミシン PS205X フットコントローラー付きの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。ブラザー コンピューターミシン PS205Xの特徴を整理。3ステップ針糸通し・下糸クイック機能・全自動ボタンホールなど、メリット・デメリットをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>桃太郎電鉄2 ~あなたの町も きっとある~ Nintendo Switch 2 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-momotetsu-2-switch2-edition</link>
-    <guid isPermaLink="true">https://gearnote.net/product-momotetsu-2-switch2-edition</guid>
-    <description>桃太郎電鉄2 Nintendo Switch 2 Edition 東日本編+西日本編の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ブラザー ラベルライター ピータッチキューブ PT-P710BTの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-pt-p710bt-label-printer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-pt-p710bt-label-printer</guid>
+    <description>ブラザー ピータッチキューブ PT-P710BTの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>モンダミン プレミアムケアの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-mondamin-premiumcare-goldmint-mouthwash-1000</link>
-    <guid isPermaLink="true">https://gearnote.net/product-mondamin-premiumcare-goldmint-mouthwash-1000</guid>
-    <description>モンダミン プレミアムケアの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。モンダミン プレミアムケア ゴールドミント 1000mLの仕様を整理。区分・刺激の強さ・風味・公式の成分表・使い方・注意点をまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>モンスターハンターライズ+サンブレイク セット Best Price -Switch の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-monster-hunter-rise-sunbreak-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-monster-hunter-rise-sunbreak-switch</guid>
-    <description>モンスターハンターライズ+サンブレイク セット Best Price -Switchの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ブラザー ピータッチキューブ PT-P300BTの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-brother-ptouch-cube-pt-p300bt</link>
+    <guid isPermaLink="true">https://gearnote.net/product-brother-ptouch-cube-pt-p300bt</guid>
+    <description>ブラザー ラベルライター ピータッチキューブ PT-P300BT の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
