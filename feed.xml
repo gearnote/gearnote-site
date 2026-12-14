@@ -11,7 +11,7 @@
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,247商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <description>GEARNOTEに掲載している5,248商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,6 +19,13 @@
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -36,17 +43,17 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,13 +78,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -99,10 +99,66 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル（FANCL） 3000-13 モイストボディウォッシュ の仕様｜内容量・全成分・使用量の目安（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-moist-body-wash-250ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-moist-body-wash-250ml</guid>
-    <description>ファンケル「モイストボディウォッシュ」1本（商品番号 3000-13）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量250mL、使用量の目安、使用回数、フレッシュ期間、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-14）。</description>
+    <title>Dove ザクロ&amp;シアバター スクラブの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-dove-pomegranate-shea-scrub-298</link>
+    <guid isPermaLink="true">https://gearnote.net/product-dove-pomegranate-shea-scrub-298</guid>
+    <description>Dove(ダヴ) ザクロ&amp;シアバター クリーミースクラブ ボディ 298gの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HARIO(ハリオ) 茶茶急須 丸 実用容量450ml 耐熱ガラス CHJMN-45Tの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-chacha-kyusu-round-450ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-chacha-kyusu-round-450ml</guid>
+    <description>HARIO(ハリオ) 茶茶急須 丸 実用容量450ml 耐熱ガラス CHJMN-45Tの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HARIO フィルターインボトル750ml FIB-75-Wの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-filter-in-bottle-750ml-fib75</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-filter-in-bottle-750ml-fib75</guid>
+    <description>HARIO(ハリオ) フィルターインボトル 実用容量750ml ホワイト 日本製 FIB-75-Wの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HARIO リーフティーポット ピュア700mlの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-leaf-teapot-pure-700ml-chen70t</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-leaf-teapot-pure-700ml-chen70t</guid>
+    <description>HARIO(ハリオ) リーフティーポット ピュア 実用容量700ml 耐熱ガラス CHEN-70Tの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HARIO(ハリオ) 冷蔵庫ポット スリムN オフホワイト 1400ml RPLN-14-OWの仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-slim-fridge-pot-1400ml-rpln14</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-slim-fridge-pot-1400ml-rpln14</guid>
+    <description>HARIO(ハリオ) 冷蔵庫ポット スリムN オフホワイト 1400ml RPLN-14-OWの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HARIO V60 ドリップケトル・ヴォーノ 800mL VKBR-120-HSVの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-v60-drip-kettle-buono-800-vkbr-120-hsv</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-v60-drip-kettle-buono-800-vkbr-120-hsv</guid>
+    <description>HARIO V60 ドリップケトル・ヴォーノ 800mL VKBR-120-HSVの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。HARIO(ハリオ) V60 ドリップケトル・ヴォーノ 実用容量800mL VKBR-120-HSVの特徴を整理。細口ケトルの選び方、メリット・デメリット、注意点をまとめました。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ハルクファクター プロテインシェイカーの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hulxfactor-protein-shaker-500ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hulxfactor-protein-shaker-500ml</guid>
+    <description>ハルクファクター プロテイン シェイカー ブラック 500ml 液漏れしにくい小さめシェーカーの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>iwaki ダブルウォールグラス Airグラス230ml K425の仕様｜寸法・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iwaki-double-wall-air-glass-mug-230ml-k425</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iwaki-double-wall-air-glass-mug-230ml-k425</guid>
+    <description>iwaki(イワキ) 耐熱ガラス ダブルウォールグラス マグカップ Airグラス 230ml K425の仕様。寸法・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>岩崎工業 ラストロウェア 冷水筒の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-iwasaki-lustroware-cold-water-jug</link>
+    <guid isPermaLink="true">https://gearnote.net/product-iwasaki-lustroware-cold-water-jug</guid>
+    <description>岩崎工業 ラストロウェア 冷水筒 2.1L シームレスピッチャーの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -127,10 +183,10 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コイズミ（KOIZUMI） KHS8420 サロンセンス シルキーモイスト ヘアアイロン の仕様｜プレート幅・温度・海外対応（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-khs8420-salonsense-silky-moist-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-khs8420-salonsense-silky-moist-iron</guid>
-    <description>コイズミ「サロンセンス シルキーモイスト ヘアアイロン」（メーカー型番 KHS8420）の仕様。公式コイズミオンラインショップの商品ページに載っているプレート幅22mm、温度2段階（約160℃／約200℃）、立ち上がり時間、オートオフ、海外対応、保証期間を、記載のとおりまとめました（確認日 2026-12-14）。</description>
+    <title>マーナ ウォーターピッチャー1L K787BKの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-marna-water-pitcher-1l-k787bk</link>
+    <guid isPermaLink="true">https://gearnote.net/product-marna-water-pitcher-1l-k787bk</guid>
+    <description>マーナ(marna) ウォーターピッチャー1L 冷蔵庫のすき間に入る冷水筒 K787BKの仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -162,17 +218,17 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -299,62 +355,6 @@
     <link>https://gearnote.net/product-brother-ads-1800w-scanner</link>
     <guid isPermaLink="true">https://gearnote.net/product-brother-ads-1800w-scanner</guid>
     <description>ブラザー ADS-1800Wの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー ドキュメントスキャナー ADS-4300N の仕様｜質量・読取速度（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-ads-4300n-document-scanner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-ads-4300n-document-scanner</guid>
-    <description>ブラザー ドキュメントスキャナー ADS-4300Nの仕様。メーカーページでは質量約2.64kg、読取速度は片面約40枚/分（両面約80面/分、A4縦・150〜300dpi）、原稿搭載枚数80枚、有線LAN対応と記載があります（確認日 2026-11-27）。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー A4インクジェット複合機 DCP-J916Nの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-dcp-j916n-printer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-dcp-j916n-printer</guid>
-    <description>ブラザー DCP-J916Nの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-hl-l2460dw-mono-laser</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-hl-l2460dw-mono-laser</guid>
-    <description>ブラザー工業 A4モノクロレーザープリンター HL-L2460DWの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ブラザー HL-L2460DW A4モノクロレーザープリンターの特徴を整理。無線・有線LAN対応の両面印刷プリンターのメリット・デメリットをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー純正 インクカートリッジ4色パック(エコパッケージ) LC3111-4PK-Eの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-lc3111-4pk-e-ink</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-lc3111-4pk-e-ink</guid>
-    <description>ブラザー純正インクカートリッジ LC3111-4PK-Eの特徴を整理。DCP-J987N等対応の4色パックインクのメリット・デメリットをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー モバイルスキャナー MDS-940DW の仕様｜質量・読取速度（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-mds-940dw-mobile-scanner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-mds-940dw-mobile-scanner</guid>
-    <description>ブラザー ドキュメントスキャナー MDS-940DWの仕様。メーカーページでは質量約700g、読取速度は片面約4秒/枚（両面約4秒/枚、A4縦・150〜300dpi）、原稿搭載枚数1枚、無線LAN対応、電源はリチウムイオン充電池/USBバスパワーと記載があります（確認日 2026-11-28）。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー コンピューターミシン PS205X フットコントローラー付きの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-ps205x-sewing-machine</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-ps205x-sewing-machine</guid>
-    <description>ブラザー コンピューターミシン PS205X フットコントローラー付きの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。ブラザー コンピューターミシン PS205Xの特徴を整理。3ステップ針糸通し・下糸クイック機能・全自動ボタンホールなど、メリット・デメリットをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー ラベルライター ピータッチキューブ PT-P710BTの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-pt-p710bt-label-printer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-pt-p710bt-label-printer</guid>
-    <description>ブラザー ピータッチキューブ PT-P710BTの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラザー ピータッチキューブ PT-P300BTの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-brother-ptouch-cube-pt-p300bt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-brother-ptouch-cube-pt-p300bt</guid>
-    <description>ブラザー ラベルライター ピータッチキューブ PT-P300BT の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
