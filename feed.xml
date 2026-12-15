@@ -11,7 +11,7 @@
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,251商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <description>GEARNOTEに掲載している5,252商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,6 +19,13 @@
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -40,13 +47,6 @@
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,17 +85,31 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1180商品）｜GEARNOTE</title>
+    <title>楽天市場でも探せる商品一覧（1184商品）｜GEARNOTE</title>
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1180件を、ジャンル別にまとめた一覧です。</description>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1184件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
-    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
+    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） RJ1121 Ciara シアラ トップジップ カードホルダー の仕様｜素材・カードスロット（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-rj1121-ciara-top-zip-card-holder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-rj1121-ciara-top-zip-card-holder</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）RJ1121「Ciara シアラ トップジップ カードホルダー」の仕様。楽天市場の商品ページでは、約6枚分のカードスロットとジップポケット付き、素材は合成皮革と記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CONVERSE（コンバース） RZ0375 ALL STAR RIBBONLACE SLIP OX（オールスター リボンレース スリップ OX） の仕様｜サイズ・素材（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-converse-rz0375-all-star-ribbonlace-slip-ox</link>
+    <guid isPermaLink="true">https://gearnote.net/product-converse-rz0375-all-star-ribbonlace-slip-ox</guid>
+    <description>CONVERSE（コンバース）RZ0375「ALL STAR RIBBONLACE SLIP OX」の仕様。CONVERSE公式ショップの商品ページでは、スリップ仕様のローカットで、素材はUPPERがキャンバス、OUTSOLEがラバー、3(22.0cm)から7.5(26.0cm)の展開と記載があります（確認日 2026-12-15）。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -106,10 +120,38 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>LOWRYS FARM（ローリーズファーム） RZ3944 スタイルUPアシメキャミ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-rz3944-style-up-asymmetric-cami</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rz3944-style-up-asymmetric-cami</guid>
+    <description>LOWRYS FARM（ローリーズファーム）RZ3944「スタイルUPアシメキャミ」の仕様。楽天市場の商品ページでは、着丈40・バスト37.5・胸囲76、素材は本体がポリエステル58%・綿42%、メッシュがナイロン100%、手洗い可と記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>LOWRYS FARM（ローリーズファーム） SK4120 レースフードプルオーバー5S の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-lowrysfarm-sk4120-lace-hood-pullover</link>
     <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sk4120-lace-hood-pullover</guid>
     <description>LOWRYS FARM（ローリーズファーム）SK4120「レースフードプルオーバー5S」の仕様。楽天市場の商品ページでは、シアージャガード素材のフード付きトップス、素材は本体ポリエステル98%・ポリウレタン2%と別布レーヨン94%・ポリウレタン6%、サイズはFREE、手洗い可と記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス） TM4323 ミニファーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-samanthathavasa-tm4323-petit-choice-mini-fur-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-samanthathavasa-tm4323-petit-choice-mini-fur-bag</guid>
+    <description>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス）TM4323「ミニファーバッグ」の仕様。楽天市場の商品ページでは、幅21cm・高さ16cm・マチ9cm・重さ144g、ショルダー紐付きの2Way、素材はポリエステルと記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
+    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -125,13 +167,6 @@
     <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tj8842-wool-like-check-mini-skirt</guid>
     <description>LOWRYS FARM（ローリーズファーム）TJ8842「ウールライクチェックミニスカート」の仕様。楽天市場の商品ページでは、ボックスプリーツのミニスカート、素材は表地・裏地ともポリエステル100%、サイズはFREE、採寸はウエスト65.4ー80・ヒップ101.2・着丈44と記載があります（確認日 2026-12-15）。</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Calvin Klein 二つ折り財布 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-calvinklein-billfold-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-calvinklein-billfold-wallet</guid>
-    <description>Calvin Klein 二つ折り財布 Billfold With Coin Pocket 31CK130009の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>Calvin Klein コットン ストレッチ ボクサーパンツ3枚パックの特徴・デメリット｜選び方｜GEARNOTE</title>
@@ -155,24 +190,87 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>キャラバン メリノウール パイルソックス 0142003 ユニセックスの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-caravan-merino-wool-pile-socks-0142003</link>
-    <guid isPermaLink="true">https://gearnote.net/product-caravan-merino-wool-pile-socks-0142003</guid>
-    <description>キャラバン メリノウール パイルソックス 0142003 ユニセックスの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>Calvin Klein Reyna フラップバックパック の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-calvinklein-reyna-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-calvinklein-reyna-backpack</guid>
+    <description>Calvin Klein Reyna ノベルティキーアイテムフラップバックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Champion ボアフリース ハイネックジップフーデッドジャケット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-boa-fleece-jacket</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-boa-fleece-jacket</guid>
-    <description>Champion アウター ボアフリース スクリプトロゴ ハイネックジップフーデッドジャケット C3-L616Zの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>カステルバジャック リュック 24711 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-backpack-24711</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-backpack-24711</guid>
+    <description>CASTELBAJAC(カステルバジャック) リュック 24711の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Champion キャップ 181-019Aの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-cap-181019a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-cap-181019a</guid>
-    <description>チャンピオン キャップ 181-019Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CASTELBAJAC(カステルバジャック) ミニリュック クレア 68732の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-claire-minibackpack-68732</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-claire-minibackpack-68732</guid>
+    <description>CASTELBAJAC(カステルバジャック) ミニリュック クレア 68732の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。カステルバジャック ミニリュック クレア 68732の特徴を整理。モノグラムデザイン、長財布やペットボトルが入るサイズ感など、メリット・デメリットをまとめました。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック ドミネ ショルダーバッグ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-domine-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-domine-shoulder-bag</guid>
+    <description>CASTELBAJAC 24111 ドミネ ショルダーバッグの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック 長財布ジェルマンの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-germain-long-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-germain-long-wallet</guid>
+    <description>カステルバジャック 長財布 ラウンドファスナー 本革 ジェルマンの仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CASTELBAJAC Link 2WAYミニトートの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-link-2way-minitote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-link-2way-minitote</guid>
+    <description>CASTELBAJAC（カステルバジャック）ミニトートバッグ ショルダーバッグ 2WAY Link(リンク) 030212の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック ニース ミニトートバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-nice-mini-tote</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-nice-mini-tote</guid>
+    <description>CASTELBAJAC(カステルバジャック) ミニトートバッグ B5サイズ ニース 38511の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック ワンショルダーバッグ ニースの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-nice-one-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-nice-one-shoulder-bag</guid>
+    <description>CASTELBAJAC(カステルバジャック) ワンショルダーバッグ ニース 38911の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック カードケース PICCOLO の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-piccolo-card-case</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-piccolo-card-case</guid>
+    <description>CASTELBAJAC（カステルバジャック）カードケース PICCOLO（ピッコロ）022613の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック レインボー コインケース の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-rainbow-coin-case</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-rainbow-coin-case</guid>
+    <description>CASTELBAJAC(カステルバジャック) レインボー コインケース 079611の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カステルバジャック サシャ ショルダーバッグの仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-sasha-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-sasha-shoulder-bag</guid>
+    <description>カステルバジャック ショルダーバッグ サシャ 48122の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CASTELBAJAC トルク小物 キーホルダー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-castelbajac-torque-keyholder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-castelbajac-torque-keyholder</guid>
+    <description>CASTELBAJAC（カステルバジャック）キーホルダー 096631 トルク小物の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -183,6 +281,13 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Champion エブリデイバックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-champion-everyday-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-champion-everyday-backpack</guid>
+    <description>チャンピオン メンズ オーガナイザー エブリデイバックパックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Champion フーデッドスウェットパーカー C3-W101Zの特徴・デメリット｜選び方｜GEARNOTE</title>
     <link>https://gearnote.net/product-champion-hoodie-c3w101z</link>
     <guid isPermaLink="true">https://gearnote.net/product-champion-hoodie-c3w101z</guid>
@@ -190,38 +295,31 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Champion ビーニー ニット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-knit-beanie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-knit-beanie</guid>
-    <description>Champion(チャンピオン) ビーニー ニット 492-0048の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Champion トートバッグ ブライアン No.63824の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-champion-tote-bag-63824</link>
+    <guid isPermaLink="true">https://gearnote.net/product-champion-tote-bag-63824</guid>
+    <description>チャンピオン トートバッグ ブライアン B4サイズ収納 No.63824の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Champion マフラー 786-0020 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-muffler-786-0020</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-muffler-786-0020</guid>
-    <description>Champion(チャンピオン) マフラー 786-0020 ベージュの特徴を整理。サイズ、素材、お手入れ方法、メリット・デメリットをまとめました。</description>
+    <title>Columbia バハマベント PFG ボートシューズ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-columbia-bahama-vent-boat-shoe</link>
+    <guid isPermaLink="true">https://gearnote.net/product-columbia-bahama-vent-boat-shoe</guid>
+    <description>Columbia(コロンビア) メンズ バハマベント PFG ボートシューズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Champion 裏毛ロングパンツ C3-YS250Zの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-sweatpants-c3ys250z</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-sweatpants-c3ys250z</guid>
-    <description>チャンピオン 裏毛 ワンポイントロゴ ロングパンツ C3-YS250Zのメンズスポーツトレーニングパンツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Columbia キャッスルロック 25L バックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-columbia-castlerock-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-columbia-castlerock-backpack</guid>
+    <description>コロンビア キャッスルロック 25L バックパック2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Columbia Fast Trek 防寒グローブ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-columbia-fasttrek-gloves</link>
-    <guid isPermaLink="true">https://gearnote.net/product-columbia-fasttrek-gloves</guid>
-    <description>Columbia(コロンビア) Fast Trek 防寒グローブの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Columbia ナパロック パンツ XE3308 メンズ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-columbia-napa-rock-pants-xe3308</link>
-    <guid isPermaLink="true">https://gearnote.net/product-columbia-napa-rock-pants-xe3308</guid>
-    <description>コロンビア ナパロック パンツ XE3308 メンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Columbia プライスストリーム サコッシュの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-columbia-pricestream-sacoche</link>
+    <guid isPermaLink="true">https://gearnote.net/product-columbia-pricestream-sacoche</guid>
+    <description>コロンビア プライスストリーム サコッシュ PU8700の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -239,122 +337,24 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CONVERSE ANKLE C-TWILL CAPの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-converse-ankle-c-twill-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-converse-ankle-c-twill-cap</guid>
-    <description>コンバース キャップ CONVERSE ANKLE C-TWILL CAPの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CONVERSE オールスター【新モデル】ローカットの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-converse-allstar-newmodel-lowcut</link>
+    <guid isPermaLink="true">https://gearnote.net/product-converse-allstar-newmodel-lowcut</guid>
+    <description>コンバース スニーカー オールスター【新モデル】ローカットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CONVERSE バスケ スウェットパーカ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-converse-basketball-hoodie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-converse-basketball-hoodie</guid>
-    <description>CONVERSE(コンバース) バスケ スウェットパーカ CB141202の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CONVERSE オールスター OXの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-converse-allstar-ox</link>
+    <guid isPermaLink="true">https://gearnote.net/product-converse-allstar-ox</guid>
+    <description>コンバース オールスター カラーズ OX(定番)スニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CONVERSE バスケ ロングスリーブシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-converse-basketball-longsleeve</link>
-    <guid isPermaLink="true">https://gearnote.net/product-converse-basketball-longsleeve</guid>
-    <description>コンバース バスケ 長袖シャツ ロングスリーブシャツ CB291324Lのメンズウェアの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>【皮膚科医×工学博士が開発】ボクサーパンツ 3枚組 高通気性 ローライズ 前閉じ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dermatologist-boxer-pants-3set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dermatologist-boxer-pants-3set</guid>
-    <description>【皮膚科医×工学博士が開発】ボクサーパンツ 3枚組 高通気性 ローライズ 前閉じの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies WD42283 ワークショーツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-42283-workshorts</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-42283-workshorts</guid>
-    <description>ディッキーズ WD42283 13インチポケットワークショーツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies CALIFニットキャップ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-califknit-beanie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-califknit-beanie</guid>
-    <description>Dickies 別注CALIFリブ編みニットキャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies 三つ折り チェーンウォレット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-chain-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-chain-wallet</guid>
-    <description>Dickies メンズ 三つ折り チェーン ウォレットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies 85283 ダブルニーパンツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-doubleknee-85283</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-doubleknee-85283</guid>
-    <description>ディッキーズ ワークパンツ ダブルニー 85283の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies アイゼンハワー フロントジップジャケットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-eisenhower-jacket</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-eisenhower-jacket</guid>
-    <description>Dickies メンズ アイゼンハワー フロントジップジャケットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies GIベルト（ガチャベルト）の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-gi-belt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-gi-belt</guid>
-    <description>ディッキーズ 32mm幅 GIベルト ガチャベルト 無地 DS0741Iの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies ヘビーウェイトTシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-heavyweight-tee</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-heavyweight-tee</guid>
-    <description>ディッキーズ Short Sleeve Heavyweight Heathered Crew Neck Teeのメンズ半袖Tシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies ロゴ刺繍クルーソックス 3足セットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-logo-crew-socks-3pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-logo-crew-socks-3pack</guid>
-    <description>ディッキーズ ロゴ刺繍 底パイル クルーソックス 3Pソックスの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dickies メッシュキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dickies-mesh-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dickies-mesh-cap</guid>
-    <description>ディッキーズ メッシュキャップ 大きいサイズ 帽子の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>グンゼ 長袖丸首 暖かソフト 2枚組 メンズ RP6508A の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-gunze-warm-soft-long-sleeve-undershirt-rp6508a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-gunze-warm-soft-long-sleeve-undershirt-rp6508a</guid>
-    <description>グンゼ 長袖丸首 暖かソフト 2枚組 メンズ RP6508Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Hanes ビーフィー ロングスリーブTシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hanes-beefy-longsleeve</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hanes-beefy-longsleeve</guid>
-    <description>ヘインズ ビーフィー ロングスリーブ Tシャツ 長袖 H5186の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Hanes ビーフィー ポケットTシャツ H5190の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hanes-beefy-pocket-tshirt-h5190</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hanes-beefy-pocket-tshirt-h5190</guid>
-    <description>ヘインズ ビーフィー ポケットTシャツ BEEFY-T H5190の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Hanes ビーフィーフルレングスソックス2足組の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hanes-beefy-socks-2pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hanes-beefy-socks-2pack</guid>
-    <description>ヘインズ 靴下(2足組) ハーフパイル ビーフィーフルレングスソックス HMSBW001の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>CONVERSE オールスター US OXの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-converse-allstar-us-ox</link>
+    <guid isPermaLink="true">https://gearnote.net/product-converse-allstar-us-ox</guid>
+    <description>コンバース オールスター US OXスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
