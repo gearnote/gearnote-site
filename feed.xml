@@ -8,24 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,277商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -50,10 +36,10 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,13 +64,6 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -92,17 +71,192 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1205商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1205件を、ジャンル別にまとめた一覧です。</description>
+    <title>楽天「5と0のつく日」の条件と使い方｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-5-and-0-day</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-5-and-0-day</guid>
+    <description>楽天市場の「5と0のつく日」（毎月5・10・15・20・25・30日）のエントリーと楽天カード利用の条件を、公式ページの記載で整理しました。買う前に仕様で絞る準備つき。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-beauty-hair-dryer-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-beauty-hair-dryer-iron</guid>
-    <description>GEARNOTEに載せているヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>楽天スーパーSALE特集（12/4〜12/11）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-super-sale-202612</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-super-sale-202612</guid>
+    <description>2026年12月の楽天スーパーSALE（12月4日20:00〜12月11日1:59）は終了しました。開催時点のエントリー・買いまわりの条件の整理と、買う前に仕様で絞るための準備を残しています。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ0775 メタリックバックル ストラップローファー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ0775「メタリックバックル ストラップローファー」の仕様。楽天市場の商品ページでは、合成皮革、ヒール寸は約3、サイズは22.5cmから26.5cmまでの7サイズと記載されています（確認日 2026-12-16）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ0943 ニットソックス リッジッドソール チェルシーブーツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-mz0943-knit-sock-ridged-sole-chelsea-boots</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz0943-knit-sock-ridged-sole-chelsea-boots</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ0943「ニットソックス リッジッドソール チェルシーブーツ」の仕様。楽天市場の商品ページでは、筒周りをリブニット素材で切り替えたショートブーツ、トラックソール、素材は合成皮革、サイズは35（22.5cm）〜41（26.5cm）と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ9294 Midori ジオメトリックトップジップウォレット（二つ折り） の仕様｜サイズ・収納（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-mz9294-midori-geometric-top-zip-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz9294-midori-geometric-top-zip-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ9294「Midori ジオメトリックトップジップウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット10枚、お札スペース、ファスナー付きコインポケット、採寸はタテ9・ヨコ11.5・マチ2と記載があります（確認日 2026-12-08）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NA2036 Daki ダキ リングディテールウォレット（二つ折り） の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-na2036-daki-ring-detail-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-na2036-daki-ring-detail-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NA2036「Daki リングディテールウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット10枚分、素材は合成皮革、採寸はタテ8.5・ヨコ13・マチ3と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3461 Calla カルラ トートバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3461-calla-tote-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3461-calla-tote-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3461「Calla トートバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ23・ヨコ18・マチ10、素材は合成皮革、取り外し可能ポーチ付きと記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3475 ジップアラウンド スモールウォレット（二つ折り） の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3475-zip-around-small-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3475-zip-around-small-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3475「ジップアラウンド スモールウォレット」の仕様。楽天市場の商品ページでは、二つ折りウォレット、カードポケット15枚、ラウンドファスナーの間仕切り付きコインポケット、素材は合成皮革と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NC3481 スクエア キルトチェーンハンドルウォレット の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nc3481-square-quilted-chain-handle-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nc3481-square-quilted-chain-handle-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NC3481「スクエア キルトチェーンハンドルウォレット」の仕様。楽天市場の商品ページでは、スクエア型のキルティング、取り外せるチェーンストラップ、素材は合成皮革、採寸は財布高さ8.5・幅11・マチ3.5と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） PW6009 Augustine オーガスティン スモールウォレット の仕様｜サイズ・収納・色（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-pw6009-augustine-small-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-pw6009-augustine-small-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）PW6009「Augustine オーガスティン スモールウォレット」の仕様。楽天市場の商品ページでは、採寸はタテ8.5・ヨコ11・マチ3.8、カードスロットは8つ、ワイドに開くコインコンパートメント付きと記載があります（確認日 2026-12-12）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） PX6443 Calla カルラ ラージトートバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-px6443-calla-large-tote-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-px6443-calla-large-tote-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）PX6443「Calla ラージトートバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ30・ヨコ23-48・マチ12、素材は合成皮革、マグネット仕様、取り外し可能ポーチ付属と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QA3641 Arya アリア ブレイドストラップ ダブルハンドルトートバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qa3641-arya-braid-strap-tote-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qa3641-arya-braid-strap-tote-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QA3641「Arya ダブルハンドルトートバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ29・ヨコ29.5・マチ12、素材は合成皮革、マグネット開閉でポケットは3つと記載があります（確認日 2026-12-07）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QA3644 Beryl ベリル リサイクルレザーバケツバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qa3644-beryl-recycled-leather-bucket-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qa3644-beryl-recycled-leather-bucket-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QA3644「Beryl リサイクルレザーバケツバッグ」の仕様。楽天市場の商品ページでは、ダブルハンドルとベルトデザインのバケットバッグ、採寸はタテ17.5・ヨコ18・マチ13、素材は合成皮革と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） QS6427 Chance チャンス メタリックアクセントバケットバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-qs6427-chance-metallic-accent-bucket-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-qs6427-chance-metallic-accent-bucket-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）QS6427「Chance メタリックアクセントバケットバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ20・ヨコ23.8・マチ12.5、素材は合成皮革、取り外し可能なポーチ付きと記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） RJ1121 Ciara シアラ トップジップ カードホルダー の仕様｜素材・カードスロット（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-rj1121-ciara-top-zip-card-holder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-rj1121-ciara-top-zip-card-holder</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）RJ1121「Ciara シアラ トップジップ カードホルダー」の仕様。楽天市場の商品ページでは、約6枚分のカードスロットとジップポケット付き、素材は合成皮革と記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SN9148 Aislin アシュリン ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-sn9148-aislin-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sn9148-aislin-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SN9148「Aislin ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ14.5・ヨコ24.5・マチ8.5、素材は合成皮革、ハンドルベルトを取り外して使える2WAY仕様と記載があります（確認日 2026-12-06）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SR3559 Leoi レオイ チャンキー ロングブーツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-sr3559-leoi-chunky-long-boots</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sr3559-leoi-chunky-long-boots</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SR3559「Leoi チャンキー ロングブーツ」の仕様。楽天市場の商品ページでは、ヒール高さ6、約6.5cmのボリュームソール、バッグジップ仕様、素材は合成皮革、サイズは35（22.5cm）〜41（26.5cm）と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SS9189 Apfra アップフラ キルト ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-ss9189-apfra-quilted-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-ss9189-apfra-quilted-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SS9189「Apfra キルト ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ18・ヨコ26・マチ11.5、素材は合成皮革、チェーンストラップの2WAY仕様と記載があります（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） SZ2339 Nellie ネリー ハートチャーム ボウリングバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-sz2339-nellie-heart-charm-bowling-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sz2339-nellie-heart-charm-bowling-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）SZ2339「Nellie ハートチャーム ボウリングバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ16・ヨコ27・マチ9、素材は合成皮革、ミラー付きハートチャームは取り外し可能と記載があります（確認日 2026-12-07）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TF1270 Arrietty アリエッティ メタリック キルテッド カーブドフラップ ウォレット の仕様｜サイズ・素材・収納（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tf1270-arrietty-metallic-quilted-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tf1270-arrietty-metallic-quilted-wallet</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TF1270「Arrietty メタリック キルテッド カーブドフラップ ウォレット」の仕様。楽天市場の商品ページでは、素材は合成皮革、採寸はタテ8.8・ヨコ10、カードスロットは6枚分と記載があります（確認日 2026-12-11）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TG3936 Quincy クインシー クリスタルドロップ ピアス の仕様｜素材・サイズ表記・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tg3936-quincy-crystal-drop-earrings</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tg3936-quincy-crystal-drop-earrings</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TG3936「Quincy クインシー クリスタルドロップ ピアス」の仕様。楽天市場の商品ページでは、素材はメタル、サイズ表記はR/FREE、カラーはGold・Silver・RoseGoldと記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TJ3168 Augustine オーガスティン ウォレット オン チェーン の仕様｜サイズ・収納（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tj3168-augustine-wallet-on-chain</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tj3168-augustine-wallet-on-chain</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TJ3168「Augustine ウォレット オン チェーン」の仕様。楽天市場の商品ページでは、採寸はタテ8.5・ヨコ10.5・マチ2.5、カードポケットとジップポケットを備え、ストラップは取り外し可能と記載があります（確認日 2026-12-10）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TK3800 Ginevra ジネヴラ フロントポケット ショルダーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tk3800-ginevra-front-pocket-shoulder-bag</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tk3800-ginevra-front-pocket-shoulder-bag</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TK3800「Ginevra フロントポケット ショルダーバッグ」の仕様。楽天市場の商品ページでは、採寸はタテ13.5・ヨコ30.5・マチ11.5、素材は合成皮革、ジップ開閉と記載があります（確認日 2026-12-10）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CONVERSE（コンバース） RZ0375 ALL STAR RIBBONLACE SLIP OX（オールスター リボンレース スリップ OX） の仕様｜サイズ・素材（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-converse-rz0375-all-star-ribbonlace-slip-ox</link>
+    <guid isPermaLink="true">https://gearnote.net/product-converse-rz0375-all-star-ribbonlace-slip-ox</guid>
+    <description>CONVERSE（コンバース）RZ0375「ALL STAR RIBBONLACE SLIP OX」の仕様。CONVERSE公式ショップの商品ページでは、スリップ仕様のローカットで、素材はUPPERがキャンバス、OUTSOLEがラバー、3(22.0cm)から7.5(26.0cm)の展開と記載があります（確認日 2026-12-15）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3321-11 エクセレント チーク＆ハイライトブラシ の仕様｜長さ・素材・商品区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</guid>
+    <description>ファンケル「エクセレント チーク＆ハイライトブラシ」（商品番号 3321-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている長さ約20.3cm、素材、本数1、商品区分（化粧品）、原産国、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3000-13 モイストボディウォッシュ の仕様｜内容量・全成分・使用量の目安（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-moist-body-wash-250ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-moist-body-wash-250ml</guid>
+    <description>ファンケル「モイストボディウォッシュ」1本（商品番号 3000-13）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量250mL、使用量の目安、使用回数、フレッシュ期間、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-14）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3056-11 シルキーヘアエッセンス の仕様｜内容量・全成分・使い方（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-silky-hair-essence-60ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-silky-hair-essence-60ml</guid>
+    <description>ファンケル「シルキーヘアエッセンス」（商品番号 3056-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量60mL、全成分、使い方、使用順序、使用上の注意、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-05）。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -120,6 +274,27 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>HILLS AVENUE（ヒルズアヴェニュー） W100003 カメリア ウェッジソールパンプス の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hillsavenue-w100003-camellia-wedge-pumps</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hillsavenue-w100003-camellia-wedge-pumps</guid>
+    <description>HILLS AVENUE（ヒルズアヴェニュー）W100003「カメリア」の仕様。楽天市場店の商品ページでは、ヒールの高さ約5.5cm、アッパーはラム革エナメル／ラム革スムース、ソールはポリウレタン、日本製と記載があります（確認日 2026-12-04）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HILLS AVENUE（ヒルズアヴェニュー） w100038 ミラナ ビットローファー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hillsavenue-w100038-milana-bit-loafer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hillsavenue-w100038-milana-bit-loafer</guid>
+    <description>HILLS AVENUE（ヒルズアヴェニュー）w100038「ミラナ」ビットローファーの仕様。楽天市場店の商品ページでは、ヒールの高さ約5.5cm、アッパーはラム革スムース、ソールはポリウレタン、日本製と記載があります（確認日 2026-12-04）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>カラダファクトリー 744380 KA･RA･DAミネラルクリーム（マッサージクリーム） の仕様｜内容量・全成分・使い方（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-karadafactory-karada-mineral-cream-90g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-karadafactory-karada-mineral-cream-90g</guid>
+    <description>カラダファクトリー「KA･RA･DAミネラルクリーム」（商品番号 744380）の仕様。カラダマルシェ楽天市場店の商品ページに載っている内容量90g、全成分、使い方、使用上の注意、製造国、販売者を、記載のとおりまとめました（確認日 2026-12-05）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>KOIZUMI（コイズミ） KHD-9040 イオンバランスドライヤー の仕様｜風量・消費電力・サイズ・質量（公式ショップ掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-koizumi-khd9040-ion-balance-dryer</link>
     <guid isPermaLink="true">https://gearnote.net/product-koizumi-khd9040-ion-balance-dryer</guid>
@@ -127,101 +302,10 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ORBIS（オルビス） r4908064095535 エッセンスインヘアマスク の仕様｜内容量・使い方・区分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-orbis-essence-in-hair-mask-200g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-orbis-essence-in-hair-mask-200g</guid>
-    <description>オルビス「エッセンスインヘアマスク」200g（r4908064095535）の仕様。公式ショップ商品ページに書かれた内容量、サイズ、使い方、区分、原産国を記載のとおりまとめました（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ORBIS（オルビス） r4908064094255 リリースバイタッチ ボディクリーム の仕様｜内容量・全成分・区分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-orbis-release-by-touch-body-cream-190g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-orbis-release-by-touch-body-cream-190g</guid>
-    <description>オルビス「リリースバイタッチ ボディクリーム」190g（r4908064094255）の仕様。公式ショップ商品ページに書かれた内容量、サイズ、全成分、区分、原産国を記載のとおりまとめました（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>メイクアップ（美容・健康）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-beauty-makeup</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-beauty-makeup</guid>
-    <description>GEARNOTEに載せているメイクアップ（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-beauty-skincare</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
-    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
-    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シューズ・シューケア（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-shoes-shoecare</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-shoes-shoecare</guid>
-    <description>GEARNOTEに載せているシューズ・シューケア（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
-    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ0775 メタリックバックル ストラップローファー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ0775「メタリックバックル ストラップローファー」の仕様。楽天市場の商品ページでは、合成皮革、ヒール寸は約3、サイズは22.5cmから26.5cmまでの7サイズと記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファンケル（FANCL） 3225-12 スムースタッチ アイブロウペンシル 詰め替え用 カフェブラウン の仕様｜色番・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-smooth-touch-eyebrow-pencil-refill-3225-12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-smooth-touch-eyebrow-pencil-refill-3225-12</guid>
-    <description>ファンケル「スムースタッチ アイブロウペンシル 詰め替え用」カフェブラウン（3225-12）の仕様。公式ショップ商品ページに書かれた色番、別売りホルダー、フレッシュ期間、全成分、商品区分を記載のとおりまとめました（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SJ7819 ラナテックワイドパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SJ7819「ラナテックワイドパンツ」の仕様。楽天市場の商品ページでは、フロントに2タックを施したワイドパンツ、素材はポリエステル100%、サイズはS・M・L、採寸は股上・股下・ウエスト・ヒップの数字が記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SP4276 フリースドロストミニワンピース の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sp4276-fleece-drawstring-mini-dress</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sp4276-fleece-drawstring-mini-dress</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SP4276「フリースドロストミニワンピース」の仕様。楽天市場の商品ページでは、フリース素材のミニワンピース、ハーフジップ、ウエストのドローコード、ポケット付き、素材はポリエステル100%、サイズはFREE、採寸は着丈・バスト・袖丈・袖幅・天幅の数字が記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） ST0333 キルティングミドルコート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-st0333-quilting-mid-coat</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-st0333-quilting-mid-coat</guid>
-    <description>LOWRYS FARM（ローリーズファーム）ST0333「キルティングミドルコート」の仕様。楽天市場の商品ページでは、ビッグシルエットのキルティングモッズコート、ウエストのドローコード、表地ナイロン100%・裏地ポリエステル100%・中わたポリエステル100%、サイズはFREE、採寸は着丈・肩幅・胸囲・袖丈・裄丈・天幅の数字が記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SW0962 ニットワッチ の仕様｜素材・採寸表記・カラー（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sw0962-knit-watch-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sw0962-knit-watch-cap</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SW0962「ニットワッチ」の仕様。公式ショップの商品ページでは、素材はアクリル100%、サイズはFREE、カラーはブラック・グレー・ベージュと記載されています（確認日 2026-12-16）。</description>
+    <title>LOWRYS FARM（ローリーズファーム） SV7970 ケーブルフードマフラー の仕様｜全長・素材・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-sv7970-cable-hood-muffler</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv7970-cable-hood-muffler</guid>
+    <description>LOWRYS FARM（ローリーズファーム）SV7970「ケーブルフードマフラー」の仕様。楽天市場の商品ページでは、全長99.5・フード部分30×26、素材はアクリル42%・ポリエステル33%・ナイロン25%、サイズはFREEと記載があります（確認日 2026-12-15）。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -239,13 +323,6 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） TD2624 ボウタイシャツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-td2624-bowtie-shirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-td2624-bowtie-shirt</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TD2624「ボウタイシャツ」の仕様。楽天市場の商品ページでは、取り外せる大きめのリボンが特徴のボウタイブラウス、素材はポリエステル100%、サイズはFREE、採寸は着丈・肩幅・バスト・袖丈・裄丈・天幅の数字が記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>ORBIS（オルビス） r4908064090400 アクアニスト ウォッシュ の仕様｜内容量・使い方・区分（公式ショップ掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-orbis-aquanist-wash-120g</link>
     <guid isPermaLink="true">https://gearnote.net/product-orbis-aquanist-wash-120g</guid>
@@ -253,109 +330,32 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス） NN2107 バイカラーフロントベルト 二つ折り財布 の仕様｜サイズ・素材・収納（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-samanthathavasa-nn2107-bicolor-front-belt-bifold-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-samanthathavasa-nn2107-bicolor-front-belt-bifold-wallet</guid>
-    <description>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス）NN2107「バイカラーフロントベルト 二つ折り財布」の仕様。楽天市場の商品ページでは、幅11.5cm・高さ8.5cm・マチ2.5cm・重さ85g、カードポケット3と記載されています（確認日 2026-12-16）。</description>
+    <title>ORBIS（オルビス） r4908064095535 エッセンスインヘアマスク の仕様｜内容量・使い方・区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-essence-in-hair-mask-200g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-essence-in-hair-mask-200g</guid>
+    <description>オルビス「エッセンスインヘアマスク」200g（r4908064095535）の仕様。公式ショップ商品ページに書かれた内容量、サイズ、使い方、区分、原産国を記載のとおりまとめました（確認日 2026-12-16）。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Samantha Thavasa（サマンサタバサ） SR7953 スクエアレザートートバッグ小サイズ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-samanthathavasa-sr7953-square-leather-tote-small</link>
-    <guid isPermaLink="true">https://gearnote.net/product-samanthathavasa-sr7953-square-leather-tote-small</guid>
-    <description>Samantha Thavasa（サマンサタバサ）SR7953「スクエアレザートートバッグ小サイズ」の仕様。楽天市場の商品ページでは、幅28.5cm・高さ19cm・マチ11cm・重さ460g、素材は牛革と合成皮革と記載されています（確認日 2026-12-16）。</description>
+    <title>オルビス（ORBIS） r4908064094460 モイストセラムシャンプー ボトル入り の仕様｜内容量・全成分・区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-r4908064094460-moist-serum-shampoo-420ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-r4908064094460-moist-serum-shampoo-420ml</guid>
+    <description>オルビス「モイストセラムシャンプー ボトル入り」（商品管理番号 r4908064094460）の仕様。オルビス公式楽天市場店の商品ページに載っている内容量420mL、区分（化粧品）、全成分、サイズ、香り、メーカー・販売業者を、記載のとおりまとめました（確認日 2026-12-14）。</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） RJ1121 Ciara シアラ トップジップ カードホルダー の仕様｜素材・カードスロット（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-rj1121-ciara-top-zip-card-holder</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-rj1121-ciara-top-zip-card-holder</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）RJ1121「Ciara シアラ トップジップ カードホルダー」の仕様。楽天市場の商品ページでは、約6枚分のカードスロットとジップポケット付き、素材は合成皮革と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ORBIS（オルビス） r4908064094255 リリースバイタッチ ボディクリーム の仕様｜内容量・全成分・区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-release-by-touch-body-cream-190g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-release-by-touch-body-cream-190g</guid>
+    <description>オルビス「リリースバイタッチ ボディクリーム」190g（r4908064094255）の仕様。公式ショップ商品ページに書かれた内容量、サイズ、全成分、区分、原産国を記載のとおりまとめました（確認日 2026-12-16）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） TG3936 Quincy クインシー クリスタルドロップ ピアス の仕様｜素材・サイズ表記・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-tg3936-quincy-crystal-drop-earrings</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tg3936-quincy-crystal-drop-earrings</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）TG3936「Quincy クインシー クリスタルドロップ ピアス」の仕様。楽天市場の商品ページでは、素材はメタル、サイズ表記はR/FREE、カラーはGold・Silver・RoseGoldと記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>CONVERSE（コンバース） RZ0375 ALL STAR RIBBONLACE SLIP OX（オールスター リボンレース スリップ OX） の仕様｜サイズ・素材（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-converse-rz0375-all-star-ribbonlace-slip-ox</link>
-    <guid isPermaLink="true">https://gearnote.net/product-converse-rz0375-all-star-ribbonlace-slip-ox</guid>
-    <description>CONVERSE（コンバース）RZ0375「ALL STAR RIBBONLACE SLIP OX」の仕様。CONVERSE公式ショップの商品ページでは、スリップ仕様のローカットで、素材はUPPERがキャンバス、OUTSOLEがラバー、3(22.0cm)から7.5(26.0cm)の展開と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファンケル（FANCL） 3321-11 エクセレント チーク＆ハイライトブラシ の仕様｜長さ・素材・商品区分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</guid>
-    <description>ファンケル「エクセレント チーク＆ハイライトブラシ」（商品番号 3321-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている長さ約20.3cm、素材、本数1、商品区分（化粧品）、原産国、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファンケル（FANCL） 3090-41 リップクリーム の仕様｜内容量・全成分・使い方の注意（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-lip-cream-3090-41</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-lip-cream-3090-41</guid>
-    <description>ファンケル「リップクリーム」1本（商品番号 3090-41）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量1.9g、サイズ、フレッシュ期間、使用上のご注意、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） PT3749 デニムバギーパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-pt3749-denim-baggy-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-pt3749-denim-baggy-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）PT3749「デニムバギーパンツ」の仕様。楽天市場の商品ページでは、ルーズシルエットのバギーパンツ、素材は綿100%、サイズはM・L、採寸は股上・股下・ウエスト・ヒップ・もも回り・裾回りの数字が記載されています（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） RZ3944 スタイルUPアシメキャミ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-rz3944-style-up-asymmetric-cami</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rz3944-style-up-asymmetric-cami</guid>
-    <description>LOWRYS FARM（ローリーズファーム）RZ3944「スタイルUPアシメキャミ」の仕様。楽天市場の商品ページでは、着丈40・バスト37.5・胸囲76、素材は本体がポリエステル58%・綿42%、メッシュがナイロン100%、手洗い可と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SK4120 レースフードプルオーバー5S の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sk4120-lace-hood-pullover</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sk4120-lace-hood-pullover</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SK4120「レースフードプルオーバー5S」の仕様。楽天市場の商品ページでは、シアージャガード素材のフード付きトップス、素材は本体ポリエステル98%・ポリウレタン2%と別布レーヨン94%・ポリウレタン6%、サイズはFREE、手洗い可と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SQ4855 パファーブルゾン の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sq4855-puffer-blouson</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sq4855-puffer-blouson</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SQ4855「パファーブルゾン」の仕様。楽天市場の商品ページでは、軽くて暖かいパファージャケット、取り外し可能なフード、表地ナイロン100%・裏地ポリエステル100%・中わたポリエステル100%、サイズはFREE、採寸は着丈・肩幅・胸囲・袖丈の数字が記載されています（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SV7970 ケーブルフードマフラー の仕様｜全長・素材・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sv7970-cable-hood-muffler</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv7970-cable-hood-muffler</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SV7970「ケーブルフードマフラー」の仕様。楽天市場の商品ページでは、全長99.5・フード部分30×26、素材はアクリル42%・ポリエステル33%・ナイロン25%、サイズはFREEと記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） TJ8842 ウールライクチェックミニスカート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-tj8842-wool-like-check-mini-skirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tj8842-wool-like-check-mini-skirt</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TJ8842「ウールライクチェックミニスカート」の仕様。楽天市場の商品ページでは、ボックスプリーツのミニスカート、素材は表地・裏地ともポリエステル100%、サイズはFREE、採寸はウエスト65.4ー80・ヒップ101.2・着丈44と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス） TM4323 ミニファーバッグ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-samanthathavasa-tm4323-petit-choice-mini-fur-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-samanthathavasa-tm4323-petit-choice-mini-fur-bag</guid>
-    <description>Samantha Thavasa Petit Choice（サマンサタバサプチチョイス）TM4323「ミニファーバッグ」の仕様。楽天市場の商品ページでは、幅21cm・高さ16cm・マチ9cm・重さ144g、ショルダー紐付きの2Way、素材はポリエステルと記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dyson Airstrait ストレイトナーの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dyson-airstrait</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dyson-airstrait</guid>
-    <description>Dyson Airstrait ストレイトナーの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <title>リゲッタ R-アール- AR-163 ナチュラルストラップパンプス の仕様｜サイズ表・素材（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-regetta-r-ar163-natural-strap-pumps</link>
+    <guid isPermaLink="true">https://gearnote.net/product-regetta-r-ar163-natural-strap-pumps</guid>
+    <description>リゲッタ公式ショップ限定の「R-アール-」AR-163 ナチュラルストラップパンプスの仕様。公式ショップの商品ページでは、ヒール3.5cm、素材は合成皮革・ポリエステル／合成底（ポリウレタン）、日本製と記載があります（確認日 2026-12-03）。</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
