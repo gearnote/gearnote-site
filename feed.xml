@@ -6,166 +6,110 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,308商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-audio</link>
-    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
-    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
+  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ファッションの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-fashion</link>
     <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
     <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>生活家電の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-home</link>
-    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
-    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-smart</link>
-    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
-    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
     <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>おもちゃの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
-    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>クリスマスギフト特集｜子ども・家族・大切な人へ、贈る相手別に選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-christmas-gift-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-christmas-gift-2026</guid>
+    <description>クリスマスの贈り物を、お子さま向けのおもちゃ・ぬいぐるみ、パーティーのお菓子とドリンク、大切な人へのリラックス・美容用品、ゲーム好きへの周辺機器とソフトに分けてまとめた特集。選び方の考え方と、贈る前に確認したい注意つきで紹介します。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>楽天市場でも探せる商品一覧（1239商品）｜GEARNOTE</title>
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
     <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1239件を、ジャンル別にまとめた一覧です。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>メイクアップ（美容・健康）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-beauty-makeup</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-beauty-makeup</guid>
-    <description>GEARNOTEに載せているメイクアップ（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>特集一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/features</link>
+    <guid isPermaLink="true">https://gearnote.net/features</guid>
+    <description>GEARNOTEの特集ページ一覧。季節や用途ごとに、掲載商品を選び方のポイントと注意点つきでまとめたページを掲載しています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル（FANCL） 3321-11 エクセレント チーク＆ハイライトブラシ の仕様｜長さ・素材・商品区分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</guid>
-    <description>ファンケル「エクセレント チーク＆ハイライトブラシ」（商品番号 3321-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている長さ約20.3cm、素材、本数1、商品区分（化粧品）、原産国、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル（FANCL） 3670-11 洗顔パウダー 50g の仕様｜使用量・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-face-wash-powder-3670-11</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-face-wash-powder-3670-11</guid>
-    <description>ファンケル「洗顔パウダー」（商品番号3670-11）の仕様。公式ショップ商品ページに書かれた使用量の目安、使用回数、使用順序、フレッシュ期間、全成分、商品区分を記載のとおりまとめました（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル（FANCL） 3090-41 リップクリーム の仕様｜内容量・全成分・使い方の注意（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-lip-cream-3090-41</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-lip-cream-3090-41</guid>
-    <description>ファンケル「リップクリーム」1本（商品番号 3090-41）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量1.9g、サイズ、フレッシュ期間、使用上のご注意、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>貝印（SELECT100） DH3012 SELECT100 ターナー の仕様｜サイズ・材質・形の特徴（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-select100-turner-dh3012</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-select100-turner-dh3012</guid>
-    <description>貝印「SELECT100 ターナー」DH3012の仕様。公式ショップ商品ページに書かれたサイズ、重量、材質、形の特徴、生産国をまとめました（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>muice うるみオンアイズ 05リラドロップの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muice-urumi-oneyes-05-reladrop</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muice-urumi-oneyes-05-reladrop</guid>
-    <description>muice(ミュアイス) うるみオンアイズ 05リラドロップの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-02）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 4550584465956 ヘアバーム の仕様｜内容量・使い方・全成分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-hair-balm-20g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-hair-balm-20g</guid>
-    <description>無印良品「ヘアバーム」20gの仕様。公式ショップ商品ページに書かれた容量、全成分、使い方、使用上の注意、原産国をまとめました（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>無印良品 4550002545628 ポリエチレン湯たんぽ 中 の仕様｜容量・サイズ・低温やけどの注意（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-polyethylene-yutanpo-1-2l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-polyethylene-yutanpo-1-2l</guid>
-    <description>無印良品「ポリエチレン湯たんぽ・中 1.2L」の仕様。公式ショップ商品ページに書かれた容量、外寸、重量、材質、低温やけどの注意をまとめました（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>無印良品 4550723244633 リラクシング ハンドクリーム の仕様｜内容量・使い方・全成分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-relaxing-hand-cream-50g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-relaxing-hand-cream-50g</guid>
-    <description>無印良品「リラクシング ハンドクリーム」50gの仕様。公式ショップ商品ページに書かれた容量、サイズ、香り、全成分、使い方、使用上の注意、区分をまとめました（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NATURE REPUBLIC ハニーメルティングリップ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-naturerepublic-honey-melting-lip</link>
-    <guid isPermaLink="true">https://gearnote.net/product-naturerepublic-honey-melting-lip</guid>
-    <description>NATURE REPUBLIC(ネイチャーリパブリック) ハニーメルティングリップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE マイクロストレッチネックゲイター NN72216 ユニセックス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-micro-stretch-neck-gaiter-nn72216</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-micro-stretch-neck-gaiter-nn72216</guid>
-    <description>THE NORTH FACE マイクロストレッチネックゲイター NN72216 ユニセックスの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ファンケル（FANCL） 3228 トリートメントマスカラ ブラック／ダークブラウン の仕様｜色番・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-treatment-mascara-3228</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-treatment-mascara-3228</guid>
+    <description>ファンケル「トリートメントマスカラ」（商品番号3228）の仕様。公式ショップ商品ページに書かれた色番31・32、長さ、フレッシュ期間、注意書き、全成分、商品区分を記載のとおりまとめました（確認日 2026-12-18）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -176,10 +120,10 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ORBIS パーフェクトUVリキッドファンデーションの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-orbis-perfect-uv-liquid-foundation</link>
-    <guid isPermaLink="true">https://gearnote.net/product-orbis-perfect-uv-liquid-foundation</guid>
-    <description>オルビス パーフェクトUVリキッドファンデーション SPF50・PA++++の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>ORBIS（オルビス） r4908064094255 リリースバイタッチ ボディクリーム の仕様｜内容量・全成分・区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-release-by-touch-body-cream-190g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-release-by-touch-body-cream-190g</guid>
+    <description>オルビス「リリースバイタッチ ボディクリーム」190g（r4908064094255）の仕様。公式ショップ商品ページに書かれた内容量、サイズ、全成分、区分、原産国を記載のとおりまとめました（確認日 2026-12-16）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -190,6 +134,20 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>パナソニック 洗顔ブラシ EH-2S01Sの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-facial-brush</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-facial-brush</guid>
+    <description>パナソニック 洗顔ブラシ ソフトタイプ EH-2S01Sの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック スチーマー ナノケア W温冷エステタイプの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-steamer-nanocare-w-onre</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-steamer-nanocare-w-onre</guid>
+    <description>パナソニック スチーマー ナノケア W温冷エステタイプ EH-SA9A-Pの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>パンテーン ゴールドダメージリペア 集中補修 洗い流すトリートメント 125gの仕様｜内容量・使い方（メーカー公開情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-pantene-gold-damage-repair-concentrated-treatment-125g</link>
     <guid isPermaLink="true">https://gearnote.net/product-pantene-gold-damage-repair-concentrated-treatment-125g</guid>
@@ -197,17 +155,17 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>フィリップス ソニッケアー HX7401/10 電動歯ブラシ 6100シリーズ ブラック の仕様｜サイズ・充電・同梱品（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-philips-sonicare-6100-hx7401-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-philips-sonicare-6100-hx7401-10</guid>
-    <description>フィリップス ソニッケアー 6100シリーズ HX7401/10（ブラック）の仕様。公式ショップ商品ページに書かれたサイズ、重量、充電、モード、同梱品、保証をまとめました（確認日 2026-12-18）。</description>
+    <title>ReFa マルチシェーバーの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-multi-shaver</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-multi-shaver</guid>
+    <description>リファ(ReFa) マルチシェーバーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Ray-Ban (レイバン) サングラス 0RB2140F WAYFARER の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rayban-rb2140f-wayfarer-sunglasses</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rayban-rb2140f-wayfarer-sunglasses</guid>
-    <description>Ray-Ban ウェイファーラー 0RB2140F（ローブリッジフィット表記）の特徴を整理。アセテートフレーム、サイズ52-22などの仕様、メリット・デメリットをまとめました。</description>
+    <title>SALONIA 電動洗顔ブラシの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-facial-cleansing-brush</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-facial-cleansing-brush</guid>
+    <description>SALONIA（サロニア）電動洗顔ブラシ イオンフェイシャルブラシ シルバーの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -218,31 +176,10 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SHISEIDO ファンデーションブラシ 131 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shiseido-foundation-brush-131</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shiseido-foundation-brush-131</guid>
-    <description>SHISEIDO（資生堂）ファンデーション ブラシ 131（専用ケース付き）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SHISEIDO NANAME FUDE マルチアイブラシの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shiseido-naname-fude-eyebrush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shiseido-naname-fude-eyebrush</guid>
-    <description>SHISEIDO(資生堂) メーキャップ NANAME FUDE マルチ アイブラシの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SHISEIDO スキングロウ プライマーの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shiseido-skinglow-primer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shiseido-skinglow-primer</guid>
-    <description>SHISEIDO(資生堂) メーキャップ エッセンス スキングロウ プライマーの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SHISEIDO テクノサテン ジェル リップスティックの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shiseido-technosatin-gel-lipstick</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shiseido-technosatin-gel-lipstick</guid>
-    <description>SHISEIDO メーキャップ テクノサテン ジェル リップスティック 423 Purple Glitch 3.3gの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>Split Fiction スプリットフィクション Switch2版 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-split-fiction-switch2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-split-fiction-switch2</guid>
+    <description>Split Fiction スプリットフィクション -Switch2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -253,10 +190,31 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>VISEE グロッシーリッチアイズの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-visee-glossy-rich-eyes</link>
-    <guid isPermaLink="true">https://gearnote.net/product-visee-glossy-rich-eyes</guid>
-    <description>KOSE（コーセー）Visee リシェ グロッシーリッチ アイズ N BR-5 ココアブラウン系の仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>龍が如く 極 -Switch2 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yakuza-kiwami-switch2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yakuza-kiwami-switch2</guid>
+    <description>龍が如く 極の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヤーマン ミーゼ ディープコアの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yaman-mese-deepcore-body</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yaman-mese-deepcore-body</guid>
+    <description>ヤーマン ボディ用美容器 ミーゼ mysé ディープコア MS10Pの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヤーマン ミーゼ ディープスキンクリア ウォーターピーリングの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yaman-mese-deepskinclear-water-peeling</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yaman-mese-deepskinclear-water-peeling</guid>
+    <description>ヤーマン 美顔器 ミーゼ ディープスキンクリア ウォーターピーリング MS43Pの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,308商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -267,17 +225,17 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <title>メイクアップ（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-makeup</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-makeup</guid>
+    <description>GEARNOTEに載せているメイクアップ（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -337,10 +295,24 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファンケル（FANCL） 3228 トリートメントマスカラ ブラック／ダークブラウン の仕様｜色番・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fancl-treatment-mascara-3228</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fancl-treatment-mascara-3228</guid>
-    <description>ファンケル「トリートメントマスカラ」（商品番号3228）の仕様。公式ショップ商品ページに書かれた色番31・32、長さ、フレッシュ期間、注意書き、全成分、商品区分を記載のとおりまとめました（確認日 2026-12-18）。</description>
+    <title>ファンケル（FANCL） 3321-11 エクセレント チーク＆ハイライトブラシ の仕様｜長さ・素材・商品区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</guid>
+    <description>ファンケル「エクセレント チーク＆ハイライトブラシ」（商品番号 3321-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている長さ約20.3cm、素材、本数1、商品区分（化粧品）、原産国、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3670-11 洗顔パウダー 50g の仕様｜使用量・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-face-wash-powder-3670-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-face-wash-powder-3670-11</guid>
+    <description>ファンケル「洗顔パウダー」（商品番号3670-11）の仕様。公式ショップ商品ページに書かれた使用量の目安、使用回数、使用順序、フレッシュ期間、全成分、商品区分を記載のとおりまとめました（確認日 2026-12-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3090-41 リップクリーム の仕様｜内容量・全成分・使い方の注意（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-lip-cream-3090-41</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-lip-cream-3090-41</guid>
+    <description>ファンケル「リップクリーム」1本（商品番号 3090-41）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量1.9g、サイズ、フレッシュ期間、使用上のご注意、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +327,34 @@
     <link>https://gearnote.net/product-kai-sekimagoroku-hinoki-cutting-board-ap5225</link>
     <guid isPermaLink="true">https://gearnote.net/product-kai-sekimagoroku-hinoki-cutting-board-ap5225</guid>
     <description>貝印「関孫六 桧まな板 スタンド付」AP5225の仕様。公式ショップ商品ページに書かれたサイズ、重量、材質、塗装、食器洗い乾燥機への対応、原産国をまとめました（確認日 2026-12-17）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>貝印（SELECT100） DH3012 SELECT100 ターナー の仕様｜サイズ・材質・形の特徴（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kai-select100-turner-dh3012</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kai-select100-turner-dh3012</guid>
+    <description>貝印「SELECT100 ターナー」DH3012の仕様。公式ショップ商品ページに書かれたサイズ、重量、材質、形の特徴、生産国をまとめました（確認日 2026-12-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LOWRYS FARM（ローリーズファーム） RG6466 ストライプパジャマパンツ の仕様｜採寸・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-rg6466-stripe-pajama-pants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rg6466-stripe-pajama-pants</guid>
+    <description>LOWRYS FARM（ローリーズファーム）RG6466「ストライプパジャマパンツ」の仕様。楽天市場の商品ページでは、FREEサイズで総丈100、股下65、表地はポリエステル51%・レーヨン49%、手洗い可と記載されています（確認日 2026-12-17）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LOWRYS FARM（ローリーズファーム） RH7153 スタイルUPレースカップキャミ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-rh7153-style-up-lace-cup-cami</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rh7153-style-up-lace-cup-cami</guid>
+    <description>LOWRYS FARM（ローリーズファーム）RH7153「スタイルUPレースカップキャミ」の仕様。楽天市場の商品ページでは、総丈52・胸囲73、本体はレーヨン93%・ポリウレタン7%、洗濯機洗い可（ネット使用）と記載があります（確認日 2026-12-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LOWRYS FARM（ローリーズファーム） RV1497 サングラス（折りたたみ・調光タイプあり） の仕様｜紫外線透過率・素材・採寸（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-rv1497-uv-cut-sunglasses</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rv1497-uv-cut-sunglasses</guid>
+    <description>LOWRYS FARM（ローリーズファーム）RV1497のサングラスの仕様。公式ショップの商品ページでは、紫外線透過率1.0%以下（UVカット率99%以上）と記載され、折りたたみ仕様と調光レンズ仕様のタイプがあります（確認日 2026-12-17）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
