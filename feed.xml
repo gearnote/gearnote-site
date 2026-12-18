@@ -8,10 +8,10 @@
   <language>ja</language>
   <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,302商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <title>Braunの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-braun</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-braun</guid>
+    <description>Braun（ブラウン）のシェーバー・電動歯ブラシ・脱毛器・キッチン家電の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,6 +19,13 @@
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -36,10 +43,17 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,6 +85,83 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ブラウン 電動歯ブラシ オーラルB iO2 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-oral-b-io2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-oral-b-io2</guid>
+    <description>ブラウン 電動歯ブラシ オーラルB iO2の特徴を整理。モード、ブラシ形状、機能、替えブラシの注意をまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラウン 電気シェーバー シリーズ3 3010s 3枚刃 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-braun-series3-3010s</link>
+    <guid isPermaLink="true">https://gearnote.net/product-braun-series3-3010s</guid>
+    <description>ブラウン 電気シェーバー シリーズ3 3010s 3枚刃の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ0775 メタリックバックル ストラップローファー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ0775「メタリックバックル ストラップローファー」の仕様。楽天市場の商品ページでは、合成皮革、ヒール寸は約3、サイズは22.5cmから26.5cmまでの7サイズと記載されています（確認日 2026-12-16）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LOWRYS FARM（ローリーズファーム） SJ7819 ラナテックワイドパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</guid>
+    <description>LOWRYS FARM（ローリーズファーム）SJ7819「ラナテックワイドパンツ」の仕様。楽天市場の商品ページでは、フロントに2タックを施したワイドパンツ、素材はポリエステル100%、サイズはS・M・L、採寸は股上・股下・ウエスト・ヒップの数字が記載されています（確認日 2026-12-16）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>New Balance 530(MR530)の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-530</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-530</guid>
+    <description>ニューバランス 530 (U530/MR530) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>New Trip スーツケース Mサイズの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newtrip-suitcase-m-60l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newtrip-suitcase-m-60l</guid>
+    <description>New Trip スーツケース キャリーケース 拡張機能付き 軽量 大型 Mサイズ 60Lの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PORTER(ポーター) フラッシュ トートバッグ 689-05948の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-flash-tote-689-05948</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-flash-tote-689-05948</guid>
+    <description>ポーター フラッシュ トートバッグ 689-05948の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PORTER(ポーター) ワンダー ロングウォレット 342-06033の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-porter-wonder-long-wallet-342-06033</link>
+    <guid isPermaLink="true">https://gearnote.net/product-porter-wonder-long-wallet-342-06033</guid>
+    <description>ポーター ワンダー ロングウォレット 342-06033の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,302商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>楽天市場でも探せる商品一覧（1230商品）｜GEARNOTE</title>
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
@@ -99,17 +190,38 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ0775 メタリックバックル ストラップローファー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz0775-metallic-buckle-strap-loafer</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ0775「メタリックバックル ストラップローファー」の仕様。楽天市場の商品ページでは、合成皮革、ヒール寸は約3、サイズは22.5cmから26.5cmまでの7サイズと記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>CHARLES &amp; KEITH（チャールズアンドキース） ND7831 ポインテッドトゥ パンプス の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-charleskeith-nd7831-pointed-toe-pumps</link>
     <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nd7831-pointed-toe-pumps</guid>
     <description>CHARLES &amp; KEITH（チャールズアンドキース）ND7831「ポインテッドトゥ パンプス」の仕様。楽天市場の商品ページでは、合成皮革、ヒール高さ9、サイズは22cmから25.5cmと記載されています（確認日 2026-12-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3321-11 エクセレント チーク＆ハイライトブラシ の仕様｜長さ・素材・商品区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</guid>
+    <description>ファンケル「エクセレント チーク＆ハイライトブラシ」（商品番号 3321-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている長さ約20.3cm、素材、本数1、商品区分（化粧品）、原産国、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファンケル（FANCL） 3090-41 リップクリーム の仕様｜内容量・全成分・使い方の注意（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-lip-cream-3090-41</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-lip-cream-3090-41</guid>
+    <description>ファンケル「リップクリーム」1本（商品番号 3090-41）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量1.9g、サイズ、フレッシュ期間、使用上のご注意、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>HARIO（ハリオ） HKM-1T-R 香りマグカップ の仕様｜容量・サイズ・素材・対応（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-hario-aroma-mug-330ml-hkm1tr</link>
+    <guid isPermaLink="true">https://gearnote.net/product-hario-aroma-mug-330ml-hkm1tr</guid>
+    <description>HARIO「香りマグカップ」（HKM-1T-R）の仕様。公式ショップ商品ページに書かれた満水容量、サイズ、素材、電子レンジと食洗機の対応を記載のとおりまとめました（確認日 2026-12-16）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>貝印 AP5225 関孫六 桧まな板 スタンド付 の仕様｜サイズ・材質・お手入れ（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kai-sekimagoroku-hinoki-cutting-board-ap5225</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kai-sekimagoroku-hinoki-cutting-board-ap5225</guid>
+    <description>貝印「関孫六 桧まな板 スタンド付」AP5225の仕様。公式ショップ商品ページに書かれたサイズ、重量、材質、塗装、食器洗い乾燥機への対応、原産国をまとめました（確認日 2026-12-17）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -127,10 +239,10 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SJ7819 ラナテックワイドパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SJ7819「ラナテックワイドパンツ」の仕様。楽天市場の商品ページでは、フロントに2タックを施したワイドパンツ、素材はポリエステル100%、サイズはS・M・L、採寸は股上・股下・ウエスト・ヒップの数字が記載されています（確認日 2026-12-16）。</description>
+    <title>LOWRYS FARM（ローリーズファーム） RV1497 サングラス（折りたたみ・調光タイプあり） の仕様｜紫外線透過率・素材・採寸（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-rv1497-uv-cut-sunglasses</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rv1497-uv-cut-sunglasses</guid>
+    <description>LOWRYS FARM（ローリーズファーム）RV1497のサングラスの仕様。公式ショップの商品ページでは、紫外線透過率1.0%以下（UVカット率99%以上）と記載され、折りたたみ仕様と調光レンズ仕様のタイプがあります（確認日 2026-12-17）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -183,178 +295,66 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance 530(MR530)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-530</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-530</guid>
-    <description>ニューバランス 530 (U530/MR530) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>muice うるみオンアイズ 05リラドロップの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muice-urumi-oneyes-05-reladrop</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muice-urumi-oneyes-05-reladrop</guid>
+    <description>muice(ミュアイス) うるみオンアイズ 05リラドロップの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-02）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance 574(M574/U574)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-574</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-574</guid>
-    <description>ニューバランス 574 (M574/U574) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 空気でできたフロアクッション グレーの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-air-floor-cushion-gray</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-air-floor-cushion-gray</guid>
+    <description>無印良品 空気でできたフロアクッション グレーの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。無印良品(MUJI) 空気でできたフロアクッション グレー 幅65×奥行65×高さ25cmの特徴を整理。メリット・デメリットをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance 996(CM996)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-996</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-996</guid>
-    <description>ニューバランス 996 (U996/CM996) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 竹100％キッチンペーパー ロールタイプ 2個入 44349212の仕様｜サイズ・重量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-bamboo-kitchen-paper-roll-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-bamboo-kitchen-paper-roll-2</guid>
+    <description>無印良品 竹100％キッチンペーパー ロールタイプ 2個入 44349212の仕様。サイズ・重量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。無印良品 竹100％キッチンペーパー ロールタイプ 2個入の特徴を整理。竹の繊維を使った漂白なしのキッチンペーパーの特徴、選び方、向き不向きをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance NB by &#x27;47 Clean Upキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-cleanup-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-cleanup-cap</guid>
-    <description>ニューバランス NB by &#x27;47 Clean Up ベースボールキャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 セラミックファンヒーター 人感センサー付 MJ-SCH1の仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-ceramic-fan-heater-mj-sch1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-ceramic-fan-heater-mj-sch1</guid>
+    <description>無印良品 セラミックファンヒーター 人感センサー付 MJ-SCH1の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance Essentials 積み上げロゴパーカーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-essentials-pullover-hoodie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-essentials-pullover-hoodie</guid>
-    <description>New Balance メンズ Essentials 積み上げロゴ プルオーバーパーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 ふっくらウール マフラー 黒 35×180cm DD0IOA5A の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-fukkura-wool-muffler-black-35x180</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-fukkura-wool-muffler-black-35x180</guid>
+    <description>無印良品 ふっくらウール マフラー 黒 35×180cm DD0IOA5Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance ミッドレングス3Pソックス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-mid-length-socks-3pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-mid-length-socks-3pack</guid>
-    <description>New Balance ミッドレングス3Pソックス(LAS55637)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 おでこのチクチクを抑えたメリノウール混 ワッチ グレー 55〜59cm の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-merino-blend-watch-cap-dbc48a5a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-merino-blend-watch-cap-dbc48a5a</guid>
+    <description>無印良品 おでこのチクチクを抑えたメリノウール混 ワッチ グレー 55〜59cm DBC48A5Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance Fresh Foam RCVRY Slide v1の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-rcvry-slide</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-rcvry-slide</guid>
-    <description>New Balance サンダル Fresh Foam RCVRY Slide v1の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 消臭機能付き くりかえし使える除湿剤 10個入りの仕様｜重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-reusable-dehumidifier-10p</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-reusable-dehumidifier-10p</guid>
+    <description>無印良品 消臭機能付き くりかえし使える除湿剤 10個入りの仕様。重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance Sport 半袖Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-sport-tshirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-sport-tshirt</guid>
-    <description>ニューバランス Sport ショートスリーブTシャツ（MT51801）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>無印良品 4550584935077 海塩のバスソルト フローラルハーブの香り の仕様｜内容量・使い方・全成分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-sea-salt-bath-salt-floral-herb-360g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-sea-salt-bath-salt-floral-herb-360g</guid>
+    <description>無印良品「海塩のバスソルト フローラルハーブの香り」360gの仕様。公式ショップ商品ページに書かれた使用量の目安、全成分、原産国、注意事項をまとめました（確認日 2026-12-17）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Trip スーツケース Mサイズの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newtrip-suitcase-m-60l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newtrip-suitcase-m-60l</guid>
-    <description>New Trip スーツケース キャリーケース 拡張機能付き 軽量 大型 Mサイズ 60Lの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE エア マックス エクシーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-airmax-excee</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-airmax-excee</guid>
-    <description>ナイキ スニーカー ウィメンズ エア マックス エクシー レディースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE Dri-FIT クラブキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-dfclub-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-dfclub-cap</guid>
-    <description>ナイキ Dri-FIT クラブ S CB P キャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE ヘリテージ ウエストパック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-heritage-waist-pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-heritage-waist-pack</guid>
-    <description>NIKE ヘリテージ ウエストパック(DB0490)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE パーク III ショーツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-park-iii-shorts</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-park-iii-shorts</guid>
-    <description>ナイキ メンズ サッカー パーク III ショーツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE BC Fuse Box IIの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-bcfuseboxii</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-bcfuseboxii</guid>
-    <description>ザ・ノース・フェイス リュック BC Fuse Box II BCヒューズボックス2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE ショルダーバッグ カペラ5の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-capella5-shoulder</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-capella5-shoulder</guid>
-    <description>ザ・ノース・フェイス ショルダーバッグ カペラ5の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE イーチップグローブの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-etip-glove</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-etip-glove</guid>
-    <description>ザ・ノース・フェイス イーチップグローブ(ユニセックス)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE フィールドフリースジャケットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-field-fleece-jacket</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-field-fleece-jacket</guid>
-    <description>THE NORTH FACE フィールドフリースジャケットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE ヒストリカルロゴティーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-historicallogo-tee</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-historicallogo-tee</guid>
-    <description>ザ・ノース・フェイス ショートスリーブヒストリカルロゴティー(ユニセックス)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE Hot Shotの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-hotshot</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-hotshot</guid>
-    <description>ザ・ノース・フェイス リュック ホットショット NM72302の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE TNFロゴボックスビーニーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-logobox-beanie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-logobox-beanie</guid>
-    <description>THE NORTH FACE TNFロゴボックス折り返しビーニーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE マウンテンライトジャケットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-mountainlight-jacket</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-mountainlight-jacket</guid>
-    <description>ザ・ノース・フェイス マウンテンライトジャケット Mountain Light Jacketの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) ビート ショルダーバッグ 727-08972の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-beat-shoulder-727-08972</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-beat-shoulder-727-08972</guid>
-    <description>ポーター ビート ショルダーバッグ 727-08972の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) カプセル ウォレット 555-06439の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-capsule-wallet-555-06439</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-capsule-wallet-555-06439</guid>
-    <description>ポーター カプセル ウォレット 555-06439の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) カレント キーケース 052-02206の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-current-keycase-052-02206</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-current-keycase-052-02206</guid>
-    <description>ポーター カレント キーケース 052-02206の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) カレント ウォレット 052-02203の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-current-wallet-052-02203</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-current-wallet-052-02203</guid>
-    <description>ポーター カレント ウォレット 052-02203の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>無印良品 ポリプロピレンシャワーブラシの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-shower-brush-white</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-shower-brush-white</guid>
+    <description>無印良品 ポリプロピレンシャワーブラシ 白 全長約37cmの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
