@@ -11,7 +11,7 @@
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,314商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <description>GEARNOTEに掲載している5,317商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -40,13 +40,6 @@
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,6 +78,13 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -92,10 +92,73 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1247商品）｜GEARNOTE</title>
+    <title>楽天市場でも探せる商品一覧（1251商品）｜GEARNOTE</title>
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1247件を、ジャンル別にまとめた一覧です。</description>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1251件を、ジャンル別にまとめた一覧です。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>メイクアップ（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-makeup</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-makeup</guid>
+    <description>GEARNOTEに載せているメイクアップ（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-skincare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
+    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） TJ3171 Roux ルー Xモチーフ クリスタル バングル の仕様｜サイズ表記・カラー・生産国（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-tj3171-roux-x-motif-crystal-bangle</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-tj3171-roux-x-motif-crystal-bangle</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）TJ3171「Roux ルー Xモチーフ クリスタル バングル」の仕様。楽天市場の商品ページでは、サイズ表記はR/FREE、カラーはGold・Silver・RoseGold、生産国は中国と記載があります（確認日 2026-12-19）。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>FANCL（ファンケル） 3744-31 モイストリファイン 乳液 の仕様｜容量の目安・使う順番・全成分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-moist-refine-emulsion-3744-31</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-moist-refine-emulsion-3744-31</guid>
+    <description>FANCL（ファンケル）「モイストリファイン 乳液」の仕様。公式の楽天市場ショップでは、しっとり・さっぱりの2タイプ、30mLで約30日分、日本製の化粧品と記載があります（確認日 2026-12-19）。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LOWRYS FARM（ローリーズファーム） MC8991 晴雨兼用 ライトウェイトミニカサ の仕様｜サイズ・素材・晴雨兼用の表示（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-mc8991-lightweight-mini-umbrella</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-mc8991-lightweight-mini-umbrella</guid>
+    <description>LOWRYS FARM（ローリーズファーム）MC8991「晴雨兼用 ライトウェイトミニカサ」の仕様。楽天市場の商品ページでは、素材はポリエステル100%、直径84、収納時全長21.5、晴雨兼用と記載があります（確認日 2026-12-19）。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ORBIS（オルビス） o0100 ナチュラルフィットチーク の仕様｜色の種類・使い方・区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-o0100-natural-fit-cheek</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-o0100-natural-fit-cheek</guid>
+    <description>ORBIS（オルビス）o0100「ナチュラルフィットチーク」の仕様。公式の楽天市場ショップでは、ローズ・ソフトレッド・コーラル・ハイライトの4色、区分は化粧品、原産国は日本と記載があります（確認日 2026-12-19）。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>クリスマスギフト特集｜子ども・家族・大切な人へ、贈る相手別に選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-christmas-gift-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-christmas-gift-2026</guid>
+    <description>クリスマスの贈り物を、お子さま向けのおもちゃ・ぬいぐるみ、パーティーのお菓子とドリンク、大切な人へのリラックス・美容用品、ゲーム好きへの周辺機器とソフトに分けてまとめた特集。選び方の考え方と、贈る前に確認したい注意つきで紹介します。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>特集一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/features</link>
+    <guid isPermaLink="true">https://gearnote.net/features</guid>
+    <description>GEARNOTEの特集ページ一覧。季節や用途ごとに、掲載商品を選び方のポイントと注意点つきでまとめたページを掲載しています。</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -103,6 +166,13 @@
     <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
     <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
     <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
+    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -127,48 +197,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SV5505 レッグウォーマー の仕様｜採寸・素材・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sv5505-slit-leg-warmer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv5505-slit-leg-warmer</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SV5505「レッグウォーマー」の仕様。楽天市場の商品ページでは、総丈46（ハイショク49）・幅10（ハイショク10.5）、素材はアクリル46%・ナイロン39%・毛8%ほかと記載があります（確認日 2026-12-19）。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） TA0042 TRワイドカーブパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-ta0042-tr-wide-curve-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-ta0042-tr-wide-curve-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TA0042「TRワイドカーブパンツ」の仕様。楽天市場の商品ページでは、素材はポリエステル64%・レーヨン33%・ポリウレタン3%、サイズはM・Lの採寸が記載されています（確認日 2026-12-19）。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>クリスマスギフト特集｜子ども・家族・大切な人へ、贈る相手別に選ぶ｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-christmas-gift-2026</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-christmas-gift-2026</guid>
-    <description>クリスマスの贈り物を、お子さま向けのおもちゃ・ぬいぐるみ、パーティーのお菓子とドリンク、大切な人へのリラックス・美容用品、ゲーム好きへの周辺機器とソフトに分けてまとめた特集。選び方の考え方と、贈る前に確認したい注意つきで紹介します。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>特集一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/features</link>
-    <guid isPermaLink="true">https://gearnote.net/features</guid>
-    <description>GEARNOTEの特集ページ一覧。季節や用途ごとに、掲載商品を選び方のポイントと注意点つきでまとめたページを掲載しています。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
-    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>LOWRYS FARM（ローリーズファーム） SK2284 ティアードアシメスカート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-lowrysfarm-sk2284-tiered-asymmetric-skirt</link>
     <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sk2284-tiered-asymmetric-skirt</guid>
@@ -183,6 +211,20 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>LOWRYS FARM（ローリーズファーム） SV5505 レッグウォーマー の仕様｜採寸・素材・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-sv5505-slit-leg-warmer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv5505-slit-leg-warmer</guid>
+    <description>LOWRYS FARM（ローリーズファーム）SV5505「レッグウォーマー」の仕様。楽天市場の商品ページでは、総丈46（ハイショク49）・幅10（ハイショク10.5）、素材はアクリル46%・ナイロン39%・毛8%ほかと記載があります（確認日 2026-12-19）。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>LOWRYS FARM（ローリーズファーム） TA0042 TRワイドカーブパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-ta0042-tr-wide-curve-pants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-ta0042-tr-wide-curve-pants</guid>
+    <description>LOWRYS FARM（ローリーズファーム）TA0042「TRワイドカーブパンツ」の仕様。楽天市場の商品ページでは、素材はポリエステル64%・レーヨン33%・ポリウレタン3%、サイズはM・Lの採寸が記載されています（確認日 2026-12-19）。</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>LOWRYS FARM（ローリーズファーム） TJ9682 フラワープリントニットプルオーバー の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
     <link>https://gearnote.net/product-lowrysfarm-tj9682-flower-print-knit-pullover</link>
     <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tj9682-flower-print-knit-pullover</guid>
@@ -190,80 +232,52 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） RH7153 スタイルUPレースカップキャミ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-rh7153-style-up-lace-cup-cami</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rh7153-style-up-lace-cup-cami</guid>
-    <description>LOWRYS FARM（ローリーズファーム）RH7153「スタイルUPレースカップキャミ」の仕様。楽天市場の商品ページでは、総丈52・胸囲73、本体はレーヨン93%・ポリウレタン7%、洗濯機洗い可（ネット使用）と記載があります（確認日 2026-12-18）。</description>
+    <title>ファンケル（FANCL） 3321-11 エクセレント チーク＆ハイライトブラシ の仕様｜長さ・素材・商品区分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-excellent-cheek-highlight-brush-3321-11</guid>
+    <description>ファンケル「エクセレント チーク＆ハイライトブラシ」（商品番号 3321-11）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている長さ約20.3cm、素材、本数1、商品区分（化粧品）、原産国、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SJ7819 ラナテックワイドパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sj7819-lanatec-wide-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SJ7819「ラナテックワイドパンツ」の仕様。楽天市場の商品ページでは、フロントに2タックを施したワイドパンツ、素材はポリエステル100%、サイズはS・M・L、採寸は股上・股下・ウエスト・ヒップの数字が記載されています（確認日 2026-12-16）。</description>
+    <title>ファンケル（FANCL） 3670-11 洗顔パウダー 50g の仕様｜使用量・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-face-wash-powder-3670-11</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-face-wash-powder-3670-11</guid>
+    <description>ファンケル「洗顔パウダー」（商品番号3670-11）の仕様。公式ショップ商品ページに書かれた使用量の目安、使用回数、使用順序、フレッシュ期間、全成分、商品区分を記載のとおりまとめました（確認日 2026-12-18）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SK4120 レースフードプルオーバー5S の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sk4120-lace-hood-pullover</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sk4120-lace-hood-pullover</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SK4120「レースフードプルオーバー5S」の仕様。楽天市場の商品ページでは、シアージャガード素材のフード付きトップス、素材は本体ポリエステル98%・ポリウレタン2%と別布レーヨン94%・ポリウレタン6%、サイズはFREE、手洗い可と記載があります（確認日 2026-12-15）。</description>
+    <title>ファンケル（FANCL） 3090-41 リップクリーム の仕様｜内容量・全成分・使い方の注意（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-lip-cream-3090-41</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-lip-cream-3090-41</guid>
+    <description>ファンケル「リップクリーム」1本（商品番号 3090-41）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている内容量1.9g、サイズ、フレッシュ期間、使用上のご注意、全成分、商品区分（化粧品）、メーカーを、記載のとおりまとめました（確認日 2026-12-15）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SP4276 フリースドロストミニワンピース の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sp4276-fleece-drawstring-mini-dress</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sp4276-fleece-drawstring-mini-dress</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SP4276「フリースドロストミニワンピース」の仕様。楽天市場の商品ページでは、フリース素材のミニワンピース、ハーフジップ、ウエストのドローコード、ポケット付き、素材はポリエステル100%、サイズはFREE、採寸は着丈・バスト・袖丈・袖幅・天幅の数字が記載されています（確認日 2026-12-16）。</description>
+    <title>muice うるみオンアイズ 05リラドロップの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muice-urumi-oneyes-05-reladrop</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muice-urumi-oneyes-05-reladrop</guid>
+    <description>muice(ミュアイス) うるみオンアイズ 05リラドロップの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-02）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SP4989 メランジフリルカーディガンLS の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sp4989-melange-frill-cardigan</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sp4989-melange-frill-cardigan</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SP4989「メランジフリルカーディガンLS」の仕様。楽天市場の商品ページでは、リブ組織のニットカーディガンで、素材はアクリル45%・綿37%・ナイロン18%、サイズはFREEと記載されています（確認日 2026-12-18）。</description>
+    <title>NATURE REPUBLIC ブルーアロエ カーミングポアパッドの仕様｜容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-naturerepublic-blue-aloe-calming-pore-pad</link>
+    <guid isPermaLink="true">https://gearnote.net/product-naturerepublic-blue-aloe-calming-pore-pad</guid>
+    <description>NATURE REPUBLIC ブルーアロエ カーミング ポアパッドの仕様。容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） TJ9544 CONE/フレアデニムパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-tj9544-cone-flare-denim-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tj9544-cone-flare-denim-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TJ9544「CONE/フレアデニムパンツ」の仕様。楽天市場の商品ページでは、CONEデニムを使った裾広がりのフレアデニムパンツで、素材は綿100%、サイズはM・Lと記載されています（確認日 2026-12-18）。</description>
+    <title>NATURE REPUBLIC ハニーメルティングリップ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-naturerepublic-honey-melting-lip</link>
+    <guid isPermaLink="true">https://gearnote.net/product-naturerepublic-honey-melting-lip</guid>
+    <description>NATURE REPUBLIC(ネイチャーリパブリック) ハニーメルティングリップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>New Balance NB by &#x27;47 Clean Upキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-cleanup-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-cleanup-cap</guid>
-    <description>ニューバランス NB by &#x27;47 Clean Up ベースボールキャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance ミッドレングス3Pソックス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-mid-length-socks-3pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-mid-length-socks-3pack</guid>
-    <description>New Balance ミッドレングス3Pソックス(LAS55637)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Trip スーツケース Mサイズの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newtrip-suitcase-m-60l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newtrip-suitcase-m-60l</guid>
-    <description>New Trip スーツケース キャリーケース 拡張機能付き 軽量 大型 Mサイズ 60Lの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE ヘリテージ ウエストパック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-heritage-waist-pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-heritage-waist-pack</guid>
-    <description>NIKE ヘリテージ ウエストパック(DB0490)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>THE NORTH FACE BC Fuse Box IIの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-bcfuseboxii</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-bcfuseboxii</guid>
-    <description>ザ・ノース・フェイス リュック BC Fuse Box II BCヒューズボックス2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>NATURE REPUBLIC PDRN美容液の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-naturerepublic-pdrn-serum</link>
+    <guid isPermaLink="true">https://gearnote.net/product-naturerepublic-pdrn-serum</guid>
+    <description>ネイチャーリパブリック 美容液(PDRN)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -274,31 +288,66 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>THE NORTH FACE イーチップグローブの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-etip-glove</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-etip-glove</guid>
-    <description>ザ・ノース・フェイス イーチップグローブ(ユニセックス)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>numbuzin 2番 Wクレンジングホイップ泡洗顔料 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-numbuzin-no2-cleansing-foam</link>
+    <guid isPermaLink="true">https://gearnote.net/product-numbuzin-no2-cleansing-foam</guid>
+    <description>numbuzin(ナンバーズイン) 2番 Wクレンジングホイップ泡洗顔料 120mlの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>THE NORTH FACE フィールドフリースジャケットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-field-fleece-jacket</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-field-fleece-jacket</guid>
-    <description>THE NORTH FACE フィールドフリースジャケットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>numbuzin 5番 白玉グルタチオンCふりかけマスクの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-numbuzin-no5-sheet-mask</link>
+    <guid isPermaLink="true">https://gearnote.net/product-numbuzin-no5-sheet-mask</guid>
+    <description>ナンバーズイン(numbuzin) シートマスク 5番 白玉グルタチオンCふりかけマスクの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>THE NORTH FACE Hot Shotの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-hotshot</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-hotshot</guid>
-    <description>ザ・ノース・フェイス リュック ホットショット NM72302の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>numbuzin 7番 なでなでグリーンセラムの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-numbuzin-no7-green-serum</link>
+    <guid isPermaLink="true">https://gearnote.net/product-numbuzin-no7-green-serum</guid>
+    <description>ナンバーズイン 7番 なでなでグリーンセラム 50mlの仕様を整理。商品形状・内容量・香り・使う順番・注意点をまとめました。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>THE NORTH FACE マウンテンライトジャケットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-northface-mountainlight-jacket</link>
-    <guid isPermaLink="true">https://gearnote.net/product-northface-mountainlight-jacket</guid>
-    <description>ザ・ノース・フェイス マウンテンライトジャケット Mountain Light Jacketの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>オバジC酵素洗顔パウダーの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-obagi-c-enzyme-wash-powder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-obagi-c-enzyme-wash-powder</guid>
+    <description>Obagi(オバジ) オバジC酵素洗顔パウダー（ビタミンC 酵素2種類）30個の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ORBIS ドライスキンジェルローションの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-dryskin-gel-lotion</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-dryskin-gel-lotion</guid>
+    <description>ORBIS(オルビス) ドライスキンジェルローションの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ORBIS パーフェクトUVリキッドファンデーションの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-perfect-uv-liquid-foundation</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-perfect-uv-liquid-foundation</guid>
+    <description>オルビス パーフェクトUVリキッドファンデーション SPF50・PA++++の仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ORBIS ザ クレンジングオイルの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-the-cleansing-oil</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-the-cleansing-oil</guid>
+    <description>ORBIS（オルビス）ザ クレンジングオイル 120mLの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>オルビスユー エッセンスローションの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-orbis-u-essence-lotion</link>
+    <guid isPermaLink="true">https://gearnote.net/product-orbis-u-essence-lotion</guid>
+    <description>オルビス(ORBIS) ユー エッセンスローション（化粧水）の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>フィリップス ソニッケアー HX7401/10 電動歯ブラシ 6100シリーズ ブラック の仕様｜サイズ・充電・同梱品（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-philips-sonicare-6100-hx7401-10</link>
+    <guid isPermaLink="true">https://gearnote.net/product-philips-sonicare-6100-hx7401-10</guid>
+    <description>フィリップス ソニッケアー 6100シリーズ HX7401/10（ブラック）の仕様。公式ショップ商品ページに書かれたサイズ、重量、充電、モード、同梱品、保証をまとめました（確認日 2026-12-18）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -306,55 +355,6 @@
     <link>https://gearnote.net/product-porter-beat-shoulder-727-08972</link>
     <guid isPermaLink="true">https://gearnote.net/product-porter-beat-shoulder-727-08972</guid>
     <description>ポーター ビート ショルダーバッグ 727-08972の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) カプセル ウォレット 555-06439の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-capsule-wallet-555-06439</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-capsule-wallet-555-06439</guid>
-    <description>ポーター カプセル ウォレット 555-06439の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) カレント キーケース 052-02206の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-current-keycase-052-02206</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-current-keycase-052-02206</guid>
-    <description>ポーター カレント キーケース 052-02206の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) カレント ウォレット 052-02203の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-current-wallet-052-02203</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-current-wallet-052-02203</guid>
-    <description>ポーター カレント ウォレット 052-02203の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) ドローイング コイン＆キーケース 650-09782の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-drawing-coin-key-case-650-09782</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-drawing-coin-key-case-650-09782</guid>
-    <description>ポーター ドローイング コイン＆キーケース 650-09782の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) フラッシュ ショルダーバッグ 689-05938の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-flash-shoulder-689-05938</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-flash-shoulder-689-05938</guid>
-    <description>ポーター フラッシュ ショルダーバッグ 689-05938の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) フラッシュ ショルダーバッグ 689-05940の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-flash-shoulder-689-05940</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-flash-shoulder-689-05940</guid>
-    <description>ポーター フラッシュ ショルダーバッグ 689-05940の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PORTER(ポーター) フラッシュ ショルダーバッグ 689-05949の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-porter-flash-sling-689-05949</link>
-    <guid isPermaLink="true">https://gearnote.net/product-porter-flash-sling-689-05949</guid>
-    <description>ポーター フラッシュ ショルダーバッグ 689-05949の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
