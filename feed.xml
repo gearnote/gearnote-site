@@ -6,356 +6,356 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-baby</link>
     <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
     <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>介護用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ファッションの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-fashion</link>
     <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
     <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
     <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ADAM elements AVISTAR C02（ラグジュアリー）とApple AirTag（第2世代）4個入りの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-adam-avistar-c02-vs-airtag-2nd-gen-4pack</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-adam-avistar-c02-vs-airtag-2nd-gen-4pack</guid>
-    <description>ADAM elements AVISTAR C02（ラグジュアリー）とApple AirTag（第2世代）4個入りの違いを、電池・充電方式、形状、防水防塵、対応環境の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Nano Charging Station 7-in-1 100W（A91C8）とBelkin 7 in 1 充電ステーション（SRZ001ja5）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-a91c8-vs-belkin-srz001ja5-7in1-charging-station</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-a91c8-vs-belkin-srz001ja5-7in1-charging-station</guid>
-    <description>Anker Nano Charging Station 7-in-1 100W（A91C8）とBelkin 7 in 1 充電ステーション（SRZ001ja5）の違いを、ポート構成・出力・ケーブル・安全関連の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>アイリスオーヤマ 布団乾燥機 FK-C3と山善 ZFE-W800の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-fk-c3-vs-yamazen-zfe-w800-futon-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-fk-c3-vs-yamazen-zfe-w800-futon-dryer</guid>
+    <description>アイリスオーヤマ 布団乾燥機 FK-C3と山善 ZFE-W800の違いを、ノズル数・消費電力・本体サイズ・運転設定の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker MagGo Power Bank（10000mAh, Slim）とNano Power Bank（5000mAh, MagGo, Slim）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-maggo-10000-vs-nano-5000</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-maggo-10000-vs-nano-5000</guid>
-    <description>Anker MagGo Power Bank（10000mAh, Slim）とNano Power Bank（5000mAh, MagGo, Slim）の違いを、容量・USB-C出力・厚さの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>アイリスオーヤマ PMO-F2404-Bと山善 MRK-F250TSV(B)の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-pmo-f2404-vs-yamazen-mrk-f250tsv-steam-oven-range</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-pmo-f2404-vs-yamazen-mrk-f250tsv-steam-oven-range</guid>
+    <description>アイリスオーヤマ PMO-F2404-Bと山善 MRK-F250TSV(B)の違いを、庫内容量・自動メニュー数・オーブン高温の運転時間・周波数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker MagGo 3-in-1 ドックスタンドとMagGo スタンド（A25X1）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-maggo-3in1-dock-vs-stand-a25x1</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-maggo-3in1-dock-vs-stand-a25x1</guid>
-    <description>Anker MagGo 3-in-1 ドックスタンドとMagGo スタンド（A25X1）の違いを、充電できる台数・出力・角度調整・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</guid>
+    <description>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを、洗濯容量・標準使用水量・コース・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Nano Power Bank MagGo Slim 5000mAhとMagGo Plus 10000mAhの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-nano-maggo-slim-5000-vs-plus-10000</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-nano-maggo-slim-5000-vs-plus-10000</guid>
-    <description>Anker Nano Power Bank MagGo Slim 5000mAhとMagGo Plus 10000mAhの違いを、容量・厚み・USB-C出力・ワイヤレス充電の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>JBL PartyBox 310とPartyBox 330の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-jbl-partybox-310-vs-330</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-jbl-partybox-310-vs-330</guid>
+    <description>JBL PartyBox 310とPartyBox 330の違いを、最大出力・入力端子・移動のしやすさ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Nano USB-C ハブ 7-in-1・8-in-1（Dual Display）・10-in-1（240Hz）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-nano-usbc-hub-7in1-vs-8in1-vs-10in1</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-nano-usbc-hub-7in1-vs-8in1-vs-10in1</guid>
-    <description>Anker Nano USB-C ハブ 7-in-1・8-in-1（Dual Display）・10-in-1（240Hz）の違いを、映像出力・データ転送速度・給電・サイズと重さの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>貝印 軽量フライパン20cm DW5628とリバーライト 極JAPAN 鉄の炒め鍋28cm J1428の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kai-light-frying-pan-20cm-dw5628-vs-riverlight-kiwami-iron-wok-j1428</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kai-light-frying-pan-20cm-dw5628-vs-riverlight-kiwami-iron-wok-j1428</guid>
+    <description>貝印 軽量フライパン20cm DW5628とリバーライト 極JAPAN 鉄の炒め鍋28cm J1428の違いを、サイズ・重量・素材・対応熱源・お手入れの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker PowerDrive 2 AlloyとPowerDrive III Duoの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-powerdrive-2-alloy-vs-3-duo</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-powerdrive-2-alloy-vs-3-duo</guid>
-    <description>Anker PowerDrive 2 AlloyとPowerDrive III Duoの違いを、出力・ポート構成・急速充電規格・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Keychron B1 ProとKeychron B6 Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</guid>
+    <description>Keychron B1 ProとKeychron B6 Proの違いを、キー数・サイズ・重量・レイアウトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Anker Solix C1000・Jackery ポータブル電源 1000 New・DJI Power 1000 Miniの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-anker-solix-c1000-vs-jackery-1000-new-vs-dji-power-1000-mini</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-anker-solix-c1000-vs-jackery-1000-new-vs-dji-power-1000-mini</guid>
-    <description>Anker Solix C1000・Jackery ポータブル電源 1000 New・DJI Power 1000 Miniの違いを、容量・出力・質量・充電時間・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>キオクシア microSD 256GBとエレコム microSD 64GBの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kioxia-microsd-256gb-vs-elecom-microsd-64gb</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-microsd-256gb-vs-elecom-microsd-64gb</guid>
+    <description>キオクシア microSD 256GBとエレコム microSD 64GBの違いを、容量・読出速度・規格・対応機器・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Apple 20W USB-C電源アダプタとデュアルUSB-Cポート搭載35Wコンパクト電源アダプタの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-apple-20w-vs-35w-dual-usbc-adapter</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-apple-20w-vs-35w-dual-usbc-adapter</guid>
-    <description>Apple 20W USB-C電源アダプタとデュアルUSB-Cポート搭載35Wコンパクト電源アダプタの違いを、出力・ポート数・対応機器の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>キオクシア ポータブルSSD（EXCERIA PLUS G2 1TB）とKingston XS1000（1TB）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kioxia-pkp-1tb-vs-kingston-xs1000-1tb</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-pkp-1tb-vs-kingston-xs1000-1tb</guid>
+    <description>キオクシア ポータブルSSD（EXCERIA PLUS G2 1TB）とKingston XS1000（1TB）の違いを、サイズ・重量・暗号化・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Apple TV 4K（第3世代）とApple TV 4K（第4世代）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-apple-tv-4k-3rd-gen-vs-4th-gen</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-apple-tv-4k-3rd-gen-vs-4th-gen</guid>
-    <description>Apple TV 4K（第3世代）とApple TV 4K（第4世代）の違いを、チップ・Wi-FiとBluetoothの規格・容量とモデル・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>キオクシアのUSBメモリ128GBとサンディスク Ultra Dual Drive Luxe 128GBの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kioxia-usb-flash-128gb-vs-sandisk-ultra-dual-drive-luxe-128gb</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-usb-flash-128gb-vs-sandisk-ultra-dual-drive-luxe-128gb</guid>
+    <description>キオクシアのUSBメモリ128GBとサンディスク Ultra Dual Drive Luxe 128GBの違いを、コネクター・読み出し速度・形状・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Apple Watch Series 11とApple Watch Ultra 3の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-apple-watch-series-11-vs-ultra-3</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-apple-watch-series-11-vs-ultra-3</guid>
-    <description>Apple Watch Series 11とApple Watch Ultra 3の違いを、ケース素材・耐水性能・バッテリー・衛星通信の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>コイズミ KDS-50266Dと山善 YMS-18の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-koizumi-kds-50266d-vs-yamazen-yms-18</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-kds-50266d-vs-yamazen-yms-18</guid>
+    <description>コイズミ KDS-50266Dと山善 YMS-18の違いを、サイズ・消費電力・表面温度・洗濯の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アロン化成 安寿 かるぴったん 標準タイプとステンレス製浴槽台R 10cm（536-440）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-aron-karupittan-vs-stainless-bathtub-stand</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-aron-karupittan-vs-stainless-bathtub-stand</guid>
-    <description>アロン化成 安寿 かるぴったん 標準タイプとステンレス製浴槽台R 10cm（536-440）の違いを、高さ・材質・使用場所・すべり止めの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>コイズミ 家具調こたつ KTR-34262と山善 こたつテーブル EYC-105752の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-koizumi-ktr-34262-vs-yamazen-eyc-105752</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-ktr-34262-vs-yamazen-eyc-105752</guid>
+    <description>コイズミ 家具調こたつ KTR-34262と山善 こたつテーブル EYC-105752の違いを、天板サイズ・ヒーター出力・温度調節方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ASUS ROG Rapture GT-BE19000AIとGT-BE98 Edition 20の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-asus-rog-gt-be19000ai-vs-gt-be98-edition-20</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-asus-rog-gt-be19000ai-vs-gt-be98-edition-20</guid>
-    <description>ASUS ROG Rapture GT-BE19000AIとGT-BE98 Edition 20の違いを、バンド数・有線ポート・プロセッサ・ゲーム機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Lepro AI フロアライト OE1とSwitchBot RGBICフロアライトの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-lepro-oe1-vs-switchbot-rgbic-floor-light</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-lepro-oe1-vs-switchbot-rgbic-floor-light</guid>
+    <description>Lepro AI フロアライト OE1とSwitchBot RGBICフロアライトの違いを、明るさ・光色・連携サービス・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビービョルン ベビーキャリアMINI Airとエルゴベビー ADAPT SoftFlexの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-babybjorn-carrier-mini-air-vs-ergobaby-adapt-softflex</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-babybjorn-carrier-mini-air-vs-ergobaby-adapt-softflex</guid>
-    <description>ベビービョルン ベビーキャリアMINI Airとエルゴベビー ADAPT SoftFlexの違いを、対象年齢・推奨体重・抱き方・お手入れの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Levoit タワーファン LTF-F362-WJPとLTF-F132-WJPの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-levoit-ltf-f362-vs-ltf-f132</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-levoit-ltf-f362-vs-ltf-f132</guid>
+    <description>Levoit タワーファン LTF-F362-WJPとLTF-F132-WJPの違いを、風量の段階・首振り・タイマー・本体サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バルミューダ ザ・グリーンファン（EGF-1800-WG）とコイズミ DCサーキュレーター（KCF-1561）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-balmuda-greenfan-egf-1800-vs-koizumi-kcf-1561</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-balmuda-greenfan-egf-1800-vs-koizumi-kcf-1561</guid>
-    <description>バルミューダ ザ・グリーンファン（EGF-1800-WG）とコイズミ DCサーキュレーター（KCF-1561）の違いを、風量段階・消費電力・首振り・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>LG UltraGear AI 32GX870B-BとPHILIPS EVNIA 27M2N3500NLの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-lg-32gx870b-vs-philips-evnia-27m2n3500nl</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-lg-32gx870b-vs-philips-evnia-27m2n3500nl</guid>
+    <description>LG UltraGear AI 32GX870B-BとPHILIPS EVNIA 27M2N3500NLの違いを、画面サイズ・パネル・解像度・リフレッシュレート・端子の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バトルスピリッツ エントリーデッキ 赫焔ノ風牙・デュエル・マスターズ DM25-SD2・フュージョンワールド スタートデッキ FS06の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-bandai-bs-entry-26rsd01-vs-dm25-sd2-vs-fusionworld-fs06</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-bandai-bs-entry-26rsd01-vs-dm25-sd2-vs-fusionworld-fs06</guid>
-    <description>バトルスピリッツ エントリーデッキ 赫焔ノ風牙・デュエル・マスターズ DM25-SD2・フュージョンワールド スタートデッキ FS06の違いを、デッキ枚数・付属品・対象年齢・発売時期の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ライフリー 一晩中あんしんパッド（6回吸収）とリフレ 一晩中安心さらさらパッド（9回吸収）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-lifree-hitobanjuu-900cc-vs-refre-sarasara-9kai</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-lifree-hitobanjuu-900cc-vs-refre-sarasara-9kai</guid>
+    <description>ライフリー 一晩中あんしんパッド（6回吸収）とリフレ 一晩中安心さらさらパッド（9回吸収）の違いを、吸収量の目安・サイズ・入数・構造の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Beats Studio Pro・Bose QuietComfort Ultra Headphones LE（第2世代）・final UX1000の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-beats-studio-pro-vs-bose-qc-ultra-le-vs-final-ux1000</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-beats-studio-pro-vs-bose-qc-ultra-le-vs-final-ux1000</guid>
-    <description>Beats Studio Pro・Bose QuietComfort Ultra Headphones LE（第2世代）・final UX1000の違いを、連続再生時間・充電・Bluetooth・重量・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ロジクール G PRO X SUPERLIGHT 2とSteelSeries Aerox 3 WL Gen 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-logicool-g-pro-x-superlight-2-vs-steelseries-aerox-3-wl-gen2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-logicool-g-pro-x-superlight-2-vs-steelseries-aerox-3-wl-gen2</guid>
+    <description>ロジクール G PRO X SUPERLIGHT 2とSteelSeries Aerox 3 WL Gen 2の違いを、重量・ポーリングレート・センサー・接続方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BenQ BSH01・Ergotron LX・エレコム DPA-SS02BKの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-benq-bsh01-vs-ergotron-lx-vs-elecom-dpa-ss02bk</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-benq-bsh01-vs-ergotron-lx-vs-elecom-dpa-ss02bk</guid>
-    <description>BenQ BSH01・Ergotron LX・エレコム DPA-SS02BKの違いを、対応サイズ・対応重量・可動範囲・固定方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ロジクールG G PRO X2 SUPERSTRIKEとG PRO X3 SUPERSTRIKEの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-logicool-g-pro-x2-superstrike-vs-x3-superstrike</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-logicool-g-pro-x2-superstrike-vs-x3-superstrike</guid>
+    <description>ロジクールG G PRO X2 SUPERSTRIKEとG PRO X3 SUPERSTRIKEの違いを、解像度・重量・連続使用時間・レポートレートの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BenQ GW2490TとBenQ GW2791Pの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-benq-gw2490t-vs-gw2791p</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-benq-gw2490t-vs-gw2791p</guid>
-    <description>BenQ GW2490TとBenQ GW2791Pの違いを、画面サイズ・リフレッシュレート・スピーカー・スタンドの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ロジクール MX KEYS SとPEBBLE KEYS 2 K380sの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-logicool-mx-keys-s-vs-pebble-keys-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-logicool-mx-keys-s-vs-pebble-keys-2</guid>
+    <description>ロジクール MX KEYS SとPEBBLE KEYS 2 K380sの違いを、充電方式・電池・重量・バックライト・Logi Boltレシーバーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BenQ iScreenBarとScreenBar スタンダードモデルの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-benq-iscreenbar-vs-screenbar-standard</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-benq-iscreenbar-vs-screenbar-standard</guid>
-    <description>BenQ iScreenBarとScreenBar スタンダードモデルの違いを、取り付け方式・給電・色温度と明るさの調整・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>マーナ G+ スーパー浴室シート（W241）と安寿 おく楽すべり止めマットKPの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-marna-gplus-bath-sheet-w241-vs-anju-okuraku-mat-kp</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-marna-gplus-bath-sheet-w241-vs-anju-okuraku-mat-kp</guid>
+    <description>マーナ G+ スーパー浴室シート（W241）と安寿 おく楽すべり止めマットKPの違いを、サイズ・重さ・材質・使う場所の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BenQ MindDuo 2とパナソニック SQ-LD310のデスクライトの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-benq-minduo-2-vs-panasonic-sq-ld310-desk-light</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-benq-minduo-2-vs-panasonic-sq-ld310-desk-light</guid>
-    <description>BenQ MindDuo 2とパナソニック SQ-LD310のデスクライトの違いを、演色性・色温度・操作方式・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>三菱電機のマンガン乾電池 単3形とパナソニックのアルカリ乾電池 単3形の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-mitsubishi-manganese-vs-panasonic-alkaline-aa</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-mitsubishi-manganese-vs-panasonic-alkaline-aa</guid>
+    <description>三菱電機のマンガン乾電池 単3形とパナソニックのアルカリ乾電池 単3形の違いを、電池の種類・本数・質量・使用推奨期限の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BenQ ZOWIE XL2540X+とIODATA GCFX EX-GD252UHBの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-benq-zowie-xl2540xplus-vs-iodata-gcfx-ex-gd252uhb</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-benq-zowie-xl2540xplus-vs-iodata-gcfx-ex-gd252uhb</guid>
-    <description>BenQ ZOWIE XL2540X+とIODATA GCFX EX-GD252UHBの違いを、パネル方式・リフレッシュレート・入力端子・スタンド調整の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Ninjaのポッシブルクッカー MC1101JBKNRとSOUPi QH201JBKNRの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-ninja-possible-cooker-mc1101j-vs-soupi-qh201j</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-ninja-possible-cooker-mc1101j-vs-soupi-qh201j</guid>
+    <description>Ninjaのポッシブルクッカー MC1101JBKNRとSOUPi QH201JBKNRの違いを、調理メニュー・サイズ・重量・容量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BODUM BRAZIL・KENYA・COLUMBIAの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-bodum-brazil-vs-kenya-vs-columbia</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-bodum-brazil-vs-kenya-vs-columbia</guid>
-    <description>BODUM BRAZIL・KENYA・COLUMBIAの違いを、容量・材質・サイズ・重量・お手入れの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>オーム電機 充電式ブックライト NIT-BYL2TDWとエレコム クリップ式リングライト DE-L01BKの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-ohm-book-light-nit-byl2tdw-vs-elecom-ring-light-de-l01bk</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-ohm-book-light-nit-byl2tdw-vs-elecom-ring-light-de-l01bk</guid>
+    <description>オーム電機 充電式ブックライト NIT-BYL2TDWとエレコム クリップ式リングライト DE-L01BKの違いを、電源・調光・明るさ・サイズ・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ブラウン電気シェーバー シリーズ5・シリーズ7・シリーズ8の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-braun-series5-vs-series7-vs-series8</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-braun-series5-vs-series7-vs-series8</guid>
-    <description>ブラウン電気シェーバー シリーズ5・シリーズ7・シリーズ8の違いを、刃の構成・モード・洗浄器・連続使用時間・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>パナソニック炊飯器 Bistro SR-X710E-HとSR-CR10Z1-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-bistro-sr-x710e-vs-sr-cr10z1</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-bistro-sr-x710e-vs-sr-cr10z1</guid>
+    <description>パナソニック炊飯器 Bistro SR-X710E-HとSR-CR10Z1-Wの違いを、容量・炊き技・内釜・調理機能・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ブラザー DCP-J916NとMFC-J6983CDWの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-brother-dcp-j916n-vs-mfc-j6983cdw</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-brother-dcp-j916n-vs-mfc-j6983cdw</guid>
-    <description>ブラザー DCP-J916NとMFC-J6983CDWの違いを、用紙サイズ・FAX・ADF・給紙・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>パナソニック ドルツ EW-DA19-W・EW-DM74-W・EW-DP58-Wの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-doltz-ew-da19-vs-ew-dm74-vs-ew-dp58</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-doltz-ew-da19-vs-ew-dm74-vs-ew-dp58</guid>
+    <description>パナソニック ドルツ EW-DA19-W・EW-DM74-W・EW-DP58-Wの違いを、振動方式・モード・ブラシ・付属品・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ブラザー ピータッチキューブ PT-P710BTとPT-P300BTの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-brother-pt-p710bt-vs-pt-p300bt</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-brother-pt-p710bt-vs-pt-p300bt</guid>
-    <description>ブラザー ピータッチキューブ PT-P710BTとPT-P300BTの違いを、対応テープ幅・接続・電源・サイズ質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>パナソニック バリカン ER-SC61-Kとテスコム バリカン TT490A-Kの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-er-sc61-vs-tescom-tt490a</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-er-sc61-vs-tescom-tt490a</guid>
+    <description>パナソニック バリカン ER-SC61-Kとテスコム バリカン TT490A-Kの違いを、長さ調整・電源と充電・重量・水洗いの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BRUNO ガラスエアフライヤー BOE122-GRGとCOMFEE&#x27; ノンフライヤー 4Lの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-bruno-boe122-vs-comfee-air-fryer-4l</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-bruno-boe122-vs-comfee-air-fryer-4l</guid>
-    <description>BRUNO ガラスエアフライヤー BOE122-GRGとCOMFEE&#x27; ノンフライヤー 4Lの違いを、容量・サイズ・重量・プリセットメニュー数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>パナソニック NC-A58-WとツインバードCM-D457Bの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-nc-a58-vs-twinbird-cm-d457b</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-nc-a58-vs-twinbird-cm-d457b</guid>
+    <description>パナソニック NC-A58-WとツインバードCM-D457Bの違いを、容量・ミルの挽き方・抽出温度・消費電力・保温の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BRUNO BOE139-LGRとアイリスオーヤマ UHM-280S-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-bruno-boe139-vs-iris-uhm-280s-ultrasonic-humidifier</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-bruno-boe139-vs-iris-uhm-280s-ultrasonic-humidifier</guid>
-    <description>BRUNO BOE139-LGRとアイリスオーヤマ UHM-280S-Wの違いを、タンク容量・加湿量・連続運転時間・湿度設定とタイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>パナソニック NF-HM110と象印 STAN. EA-FA10の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-nf-hm110-vs-zojirushi-ea-fa10</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-nf-hm110-vs-zojirushi-ea-fa10</guid>
+    <description>パナソニック NF-HM110と象印 STAN. EA-FA10の違いを、プレートの形状・消費電力・サイズ・質量・温度調節の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー PD 100W 4ポート充電器（BSACPD10005C4BK）とUGREEN Uno 65W ロボット型充電器の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-buffalo-bsacpd10005c4bk-vs-ugreen-uno-65w</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-buffalo-bsacpd10005c4bk-vs-ugreen-uno-65w</guid>
-    <description>バッファロー PD 100W 4ポート充電器（BSACPD10005C4BK）とUGREEN Uno 65W ロボット型充電器の違いを、最大出力・ポート数・入力電圧・機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>パナソニック ラムダッシュ パームインシェーバー（ES-PV3A-K）とラムダッシュPRO（ES-LS9CX）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-panasonic-palmin-es-pv3a-k-vs-ramdash-pro-es-ls9cx</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-palmin-es-pv3a-k-vs-ramdash-pro-es-ls9cx</guid>
+    <description>パナソニック ラムダッシュ パームインシェーバー（ES-PV3A-K）とラムダッシュPRO（ES-LS9CX）の違いを、刃数・本体サイズと質量・充電・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー USBハブ BSH4U125U3BKとエレコム USBハブ U3H-S418BBK/ECの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-buffalo-bsh4u125u3bk-vs-elecom-u3h-s418bbk-usb-hub</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-buffalo-bsh4u125u3bk-vs-elecom-u3h-s418bbk-usb-hub</guid>
-    <description>バッファロー USBハブ BSH4U125U3BKとエレコム USBハブ U3H-S418BBK/ECの違いを、USB規格・電源方式・ケーブル長・機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ぺんてる 水でおとせるふとくれよんとサクラクレパス 水でおとせるクレヨンの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-pentel-futokureyon-vs-sakura-mizudeotosu-crayon-12</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-pentel-futokureyon-vs-sakura-mizudeotosu-crayon-12</guid>
+    <description>ぺんてる 水でおとせるふとくれよんとサクラクレパス 水でおとせるクレヨンの違いを、サイズ・材質・ケース・色の内訳の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッファロー SSD-PUT500U3-B/Nとエレコム ESD-EPD0500GGYの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-buffalo-ssd-put500u3-vs-elecom-esd-epd0500</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-buffalo-ssd-put500u3-vs-elecom-esd-epd0500</guid>
-    <description>バッファロー SSD-PUT500U3-B/Nとエレコム ESD-EPD0500GGYの違いを、インターフェース・転送速度・コネクター・質量・付属ソフトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ぺんてる くるりら12色とサクラクレパス クーピーペンシル12色の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-pentel-kurulira-vs-sakura-coupy-pencil-12</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-pentel-kurulira-vs-sakura-coupy-pencil-12</guid>
+    <description>ぺんてる くるりら12色とサクラクレパス クーピーペンシル12色の違いを、繰り出し式かどうか・対象年齢・同梱物・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カーメイト 車用ティッシュケース DZ491とEXEA セミハードティッシュケース EH-197の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-carmate-dz491-vs-exea-eh197-tissue-case</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-carmate-dz491-vs-exea-eh197-tissue-case</guid>
-    <description>カーメイト 車用ティッシュケース DZ491とEXEA セミハードティッシュケース EH-197の違いを、取り付け方法・対応ティッシュ・形状・材質の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>フィリップス ソニッケアー コードレスパワーフロッサー2000と3000の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-philips-sonicare-powerflosser-2000-vs-3000</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-philips-sonicare-powerflosser-2000-vs-3000</guid>
+    <description>フィリップス ソニッケアー コードレスパワーフロッサー2000と3000の違いを、モード・ノズル・タンク容量・同梱物の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カーメイト 車用ゴミ箱 DZ572とDZ543の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-carmate-dz572-vs-dz543-car-trash</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-carmate-dz572-vs-dz543-car-trash</guid>
-    <description>カーメイト 車用ゴミ箱 DZ572とDZ543の違いを、置き型とボトル型の違い・開閉方式・素材・収納場所の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>カロッツェリア DMH-SZ500とケンウッド DDX5020SRの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-pioneer-dmh-sz500-vs-kenwood-ddx5020sr</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-pioneer-dmh-sz500-vs-kenwood-ddx5020sr</guid>
+    <description>カロッツェリア DMH-SZ500とケンウッド DDX5020SRの違いを、スマホ連携・再生メディア・ステアリングリモコン対応の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コールマン ファイアーディスクソロとBUNDOK Lotus+（BD-467）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-coleman-fire-disc-solo-vs-bundok-lotus-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-coleman-fire-disc-solo-vs-bundok-lotus-plus</guid>
-    <description>コールマン ファイアーディスクソロとBUNDOK Lotus+（BD-467）の違いを、重量・耐荷重・付属品・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>PORTER カレント キーケースとタクティカル キーケースの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-porter-current-keycase-vs-tactical-keycase</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-porter-current-keycase-vs-tactical-keycase</guid>
+    <description>PORTER カレント キーケースとタクティカル キーケースの違いを、素材・キーフック数・開閉方式・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コールマン タスマンキャンピングマミー L-15とロゴス 冷感・吸汗 インナーシュラフの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-coleman-tasman-mummy-l15-vs-logos-cool-inner-sleeping-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-coleman-tasman-mummy-l15-vs-logos-cool-inner-sleeping-bag</guid>
-    <description>コールマン タスマンキャンピングマミー L-15とロゴス 冷感・吸汗 インナーシュラフの違いを、使用可能温度・サイズ・重量・収納サイズ・素材の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Xiaomi REDMI 17とNothing Phone (3a) Liteの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-redmi-17-vs-nothing-phone-3a-lite</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-redmi-17-vs-nothing-phone-3a-lite</guid>
+    <description>Xiaomi REDMI 17とNothing Phone (3a) Liteの違いを、ディスプレイ・バッテリー・充電・カメラ・防塵防水の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コンビ スゴカルR ZA・アップリカ カルーンエアーメッシュ AC・カトージ TOBERUの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-combi-sugocal-r-vs-aprica-karoon-vs-katoji-toberu</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-combi-sugocal-r-vs-aprica-karoon-vs-katoji-toberu</guid>
-    <description>コンビ スゴカルR ZA・アップリカ カルーンエアーメッシュ AC・カトージ TOBERUの違いを、対象年齢・重量・サイズ・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Xiaomi REDMI Watch 6 Active・Lite・REDMI Watch 6の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-redmi-watch-6-active-vs-lite-vs-6</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-redmi-watch-6-active-vs-lite-vs-6</guid>
+    <description>Xiaomi REDMI Watch 6 Active・Lite・REDMI Watch 6の違いを、画面サイズ・GPS/GNSS・防水・バッテリーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-cordless-iron-tefal-mini-vs-toshiba-fdx660-vs-panasonic-wl710</guid>
-    <description>ティファール フリームーブ ミニ・東芝 TA-FDX660・パナソニック NI-WL710の違いを、スチーム量・重量・消費電力・水タンクの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>リッチェル バウンシングシートNとベビービョルン バウンサー Bliss Airの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-richell-bouncing-seat-n-vs-babybjorn-bouncer-bliss-air</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-richell-bouncing-seat-n-vs-babybjorn-bouncer-bliss-air</guid>
+    <description>リッチェル バウンシングシートNとベビービョルン バウンサー Bliss Airの違いを、対象月齢・体重・サイズ・重量・組み立て・お手入れの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-cosori-caf-l501-vs-caf-dc601</guid>
-    <description>COSORI ノンフライヤー 4.7L（CAF-L501-RJP）と6L DC（CAF-DC601）の違いを、容量・モーター・定格消費電力・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>RODE VideoMicro IIとSennheiser MKE 200の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-rode-videomicro-ii-vs-sennheiser-mke200</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-rode-videomicro-ii-vs-sennheiser-mke200</guid>
+    <description>RODE VideoMicro IIとSennheiser MKE 200の違いを、周波数特性・最大音圧レベル・サイズ・重量・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ダイニチ EF-H1200H-Wとシャープ HX-TK12-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-dainichi-ef-h1200h-vs-sharp-hx-tk12</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-dainichi-ef-h1200h-vs-sharp-hx-tk12</guid>
-    <description>ダイニチ EF-H1200H-Wとシャープ HX-TK12-Wの違いを、暖房の目安・加湿の適用床面積・タンク容量・タイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ダイニチ ハイブリッド式加湿器 HD-RX325-WとHD-C300H-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-dainichi-hd-rx325-w-vs-hd-c300h-w</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-dainichi-hd-rx325-w-vs-hd-c300h-w</guid>
-    <description>ダイニチ ハイブリッド式加湿器 HD-RX325-WとHD-C300H-Wの違いを、タンク容量・運転モード・連続加湿時間・運転音・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Dell S2426HSとS2725QCの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-dell-s2426hs-vs-s2725qc</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-dell-s2426hs-vs-s2725qc</guid>
-    <description>Dell S2426HSとS2725QCの違いを、画面サイズ・解像度・リフレッシュレート・入力端子の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ ヴェルティカルド RHJ21F1015とマルチダイナミックヒーター MDHU09の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-delonghi-rhj21f1015-vs-mdhu09</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-rhj21f1015-vs-mdhu09</guid>
-    <description>デロンギ ヴェルティカルド RHJ21F1015とマルチダイナミックヒーター MDHU09の違いを、暖房方式・広さの目安・消費電力・サイズと重量・タイマーの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-delonghi-stilrosa-ec235j-vs-specialista-arte-ec9155j</guid>
-    <description>デロンギ スティローザ EC235Jとラ・スペシャリスタ・アルテ EC9155Jの違いを、グラインダー・水タンク容量・消費電力・サイズと質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>デンソー DIU-9500とパナソニック CY-ET926Dの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-denso-diu-9500-vs-panasonic-cy-et926d</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-denso-diu-9500-vs-panasonic-cy-et926d</guid>
-    <description>デンソー DIU-9500とパナソニック CY-ET926Dの違いを、電源電圧・寸法と質量・音声案内の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ゼンハイザー ACCENTUM OpenとACCENTUM True Wirelessの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-sennheiser-accentum-open-vs-true-wireless</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-sennheiser-accentum-open-vs-true-wireless</guid>
+    <description>ゼンハイザー ACCENTUM OpenとACCENTUM True Wirelessの違いを、装着方式・ノイズ制御・防滴等級・再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
