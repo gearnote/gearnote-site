@@ -11,7 +11,7 @@
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,351商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <description>GEARNOTEに掲載している5,355商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -19,6 +19,13 @@
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,13 +85,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -92,66 +92,59 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>楽天市場でも探せる商品一覧（1281商品）｜GEARNOTE</title>
+    <title>楽天市場でも探せる商品一覧（1285商品）｜GEARNOTE</title>
     <link>https://gearnote.net/feature-rakuten-picks</link>
     <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1281件を、ジャンル別にまとめた一覧です。</description>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1285件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
-    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>メイクアップ（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-makeup</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-makeup</guid>
+    <description>GEARNOTEに載せているメイクアップ（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シューズ・シューケア（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-shoes-shoecare</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-shoes-shoecare</guid>
-    <description>GEARNOTEに載せているシューズ・シューケア（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-skincare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
+    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） MZ9286 Cressida クレシダ キルトプッシュロッククラッチ の仕様｜サイズ・収納・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-mz9286-cressida-quilted-push-lock-clutch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-mz9286-cressida-quilted-push-lock-clutch</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）MZ9286「Cressida クレシダ キルトプッシュロッククラッチ」の仕様。楽天市場の商品ページでは、素材は合成皮革、カードが入るポケット6枚分、チェーンストラップは長さ調整ができると記載されています（確認日 2026-12-21）。</description>
+    <title>CHARLES &amp; KEITH（チャールズアンドキース） NF3100 クリスタル トリプルロー テニスネックレス の仕様｜素材・サイズ表記・生産国（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-charleskeith-nf3100-crystal-triple-row-tennis-necklace</link>
+    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-nf3100-crystal-triple-row-tennis-necklace</guid>
+    <description>CHARLES &amp; KEITH（チャールズアンドキース）NF3100「クリスタル トリプルロー テニスネックレス」の仕様。楽天市場の商品ページでは、素材はメタル、サイズ表記はR、生産国は中国と記載があります（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） RS7590 Everleigh エベルレイ ジップアラウンドスモールウォレット の仕様｜サイズ・収納・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-rs7590-everleigh-zip-around-small-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-rs7590-everleigh-zip-around-small-wallet</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）RS7590「Everleigh エベルレイ ジップアラウンドスモールウォレット」の仕様。楽天市場の商品ページでは、素材は合成皮革、約8枚分のカードスロット、紙幣スペース、コインなどを収納できるジップポケットがあると記載されています（確認日 2026-12-21）。</description>
+    <title>ファンケル（FANCL） 3212-21 リセットパウダー［レフィル（詰め替え用）］ の仕様｜使用順序・全成分・フレッシュ期間（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-fancl-reset-powder-refill-3212-21</link>
+    <guid isPermaLink="true">https://gearnote.net/product-fancl-reset-powder-refill-3212-21</guid>
+    <description>ファンケル「リセットパウダー［レフィル（詰め替え用）］」（商品番号 3212-21）の仕様。FANCL公式ショップ楽天市場店の商品ページに載っている種類、使用順序、フレッシュ期間、全成分、商品区分、メーカーを、記載のとおりまとめました（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>CHARLES &amp; KEITH（チャールズアンドキース） SM7930 プラットフォーム スニーカー の仕様｜サイズ・ソール高・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-charleskeith-sm7930-platform-sneakers</link>
-    <guid isPermaLink="true">https://gearnote.net/product-charleskeith-sm7930-platform-sneakers</guid>
-    <description>CHARLES &amp; KEITH（チャールズアンドキース）SM7930「プラットフォーム スニーカー」の仕様。楽天市場の商品ページでは、素材は合成皮革、ヒール高さは5.5、サイズは22.5cmから26.5cmまでの7サイズと記載されています（確認日 2026-12-21）。</description>
+    <title>無印良品 4550723506298 綿 シャーリング タオルハンカチ（大） の仕様｜サイズ・素材・原産国・お手入れの注意（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-cotton-shirring-towel-handkerchief-30x30-4550723506298</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-cotton-shirring-towel-handkerchief-30x30-4550723506298</guid>
+    <description>無印良品「綿 シャーリング タオルハンカチ（大）」30×30cmの仕様。公式ショップ商品ページに書かれたサイズ、素材、原産国、お取扱い・お洗濯上のご注意をまとめました（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SM2691 アソートカットコクーンパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sm2691-assort-cut-cocoon-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sm2691-assort-cut-cocoon-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SM2691「アソートカットコクーンパンツ」の仕様。楽天市場の商品ページでは、ダブルフェイスのジャージ素材のコクーンシルエットのパンツ、サイズはFREE・S・L、採寸は総丈・ウエスト・股上・ヒップの数字が記載されています（確認日 2026-12-21）。</description>
+    <title>無印良品 4550583941093 マイルド洗顔フォーム の仕様｜容量・使い方・全成分（公式ショップ掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-muji-mild-face-wash-foam-150g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-muji-mild-face-wash-foam-150g</guid>
+    <description>無印良品「マイルド洗顔フォーム」150gの仕様。公式ショップ商品ページに書かれた容量、サイズ、使い方、使用上の注意、全成分をまとめました（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 4550723208239 婦人 脇に縫い目のない 二重ガーゼ長袖パジャマ の仕様｜サイズ・素材・仕様（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-double-gauze-long-sleeve-pajamas-4550723208239</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-double-gauze-long-sleeve-pajamas-4550723208239</guid>
-    <description>無印良品の婦人 脇に縫い目のない 二重ガーゼ長袖パジャマ（4550723208239）の仕様。楽天市場の商品ページでは、本体は綿100％（オーガニックコットン）、サイズはXSからXXL、仕上がり寸法の表が載っています（確認日 2026-12-21）。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +348,13 @@
     <link>https://gearnote.net/compare-bonstar-gomi-shut-m340-vs-m341-drain-net</link>
     <guid isPermaLink="true">https://gearnote.net/compare-bonstar-gomi-shut-m340-vs-m341-drain-net</guid>
     <description>ボンスター ごみシャット M-340（排水口・三角コーナー兼用）とM-341（浅型排水口用）の違いを、対応する形状・サイズ・入数・素材の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラザー HL-L2460DWとHL-L3240CDWの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</guid>
+    <description>ブラザー HL-L2460DWとHL-L3240CDWの違いを、印刷方式・プリント速度・解像度・サイズ・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
