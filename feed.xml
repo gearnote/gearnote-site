@@ -29,13 +29,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -61,6 +54,48 @@
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>保証期間と補修用部品の保有期間の書かれ方｜メーカー公式資料の記載を集計｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-warranty-parts</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-warranty-parts</guid>
+    <description>GEARNOTEの商品ページに転記したメーカー公式資料の記載から、保証期間と補修用性能部品の保有期間が、どのような長さ・条件で書かれているかを集計したレポートです。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-daily</link>
+    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
+    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -239,6 +274,27 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>アイリスオーヤマ 布団乾燥機 FK-C3と山善 ZFE-W800の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-fk-c3-vs-yamazen-zfe-w800-futon-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-fk-c3-vs-yamazen-zfe-w800-futon-dryer</guid>
+    <description>アイリスオーヤマ 布団乾燥機 FK-C3と山善 ZFE-W800の違いを、ノズル数・消費電力・本体サイズ・運転設定の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ PMO-F2404-Bと山善 MRK-F250TSV(B)の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-pmo-f2404-vs-yamazen-mrk-f250tsv-steam-oven-range</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-pmo-f2404-vs-yamazen-mrk-f250tsv-steam-oven-range</guid>
+    <description>アイリスオーヤマ PMO-F2404-Bと山善 MRK-F250TSV(B)の違いを、庫内容量・自動メニュー数・オーブン高温の運転時間・周波数の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iris-washing-machine-6kg-vs-7kg</guid>
+    <description>アイリスオーヤマ 全自動洗濯機 6.0kg（IAW-T606）と7.0kg（ITW-70A01-W）の違いを、洗濯容量・標準使用水量・コース・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>JBL PARTYBOX110とPartyBox 130の違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-jbl-partybox-110-vs-130</link>
     <guid isPermaLink="true">https://gearnote.net/compare-jbl-partybox-110-vs-130</guid>
@@ -246,10 +302,31 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>JBL PartyBox 310とPartyBox 330の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-jbl-partybox-310-vs-330</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-jbl-partybox-310-vs-330</guid>
+    <description>JBL PartyBox 310とPartyBox 330の違いを、最大出力・入力端子・移動のしやすさ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>JBL Pulse 6とJBL GRIPの違いを比較｜スペック比較｜GEARNOTE</title>
     <link>https://gearnote.net/compare-jbl-pulse-6-vs-jbl-grip</link>
     <guid isPermaLink="true">https://gearnote.net/compare-jbl-pulse-6-vs-jbl-grip</guid>
     <description>JBL Pulse 6とJBL GRIPの違いを、最大出力・ライト演出・接続・連続再生時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>貝印 軽量フライパン20cm DW5628とリバーライト 極JAPAN 鉄の炒め鍋28cm J1428の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kai-light-frying-pan-20cm-dw5628-vs-riverlight-kiwami-iron-wok-j1428</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kai-light-frying-pan-20cm-dw5628-vs-riverlight-kiwami-iron-wok-j1428</guid>
+    <description>貝印 軽量フライパン20cm DW5628とリバーライト 極JAPAN 鉄の炒め鍋28cm J1428の違いを、サイズ・重量・素材・対応熱源・お手入れの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Keychron B1 ProとKeychron B6 Proの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-keychron-b1-pro-vs-b6-pro</guid>
+    <description>Keychron B1 ProとKeychron B6 Proの違いを、キー数・サイズ・重量・レイアウトの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -267,94 +344,17 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KIOXIA SDカード 128GBとKIOXIA SDカード 256GBの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-kioxia-sd-card-128gb-vs-256gb</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-sd-card-128gb-vs-256gb</guid>
-    <description>KIOXIA SDカード 128GBとKIOXIA SDカード 256GBの違いを、容量・速度・メーカー保証期間・型番の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>キオクシア microSD 256GBとエレコム microSD 64GBの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kioxia-microsd-256gb-vs-elecom-microsd-64gb</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-microsd-256gb-vs-elecom-microsd-64gb</guid>
+    <description>キオクシア microSD 256GBとエレコム microSD 64GBの違いを、容量・読出速度・規格・対応機器・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コイズミ セラミックヒーター KPH-1226C/WとKPH-1267/Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-koizumi-ceramic-heater-kph-1226c-vs-kph-1267</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-ceramic-heater-kph-1226c-vs-kph-1267</guid>
-    <description>コイズミ セラミックヒーター KPH-1226C/WとKPH-1267/Wの違いを、形状・首振り・人感センサー・運転モードの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ 電気掛敷毛布 KDK-75261RTとKDK-75266Dの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-koizumi-kdk-75261rt-vs-kdk-75266d</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-kdk-75261rt-vs-kdk-75266d</guid>
-    <description>コイズミ 電気掛敷毛布 KDK-75261RTとKDK-75266Dの違いを、タイマー・電磁波カット・消費電力量・表面温度・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ KSS-1026A/HとKEH-0960/Hの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-koizumi-kss-1026a-vs-keh-0960</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-koizumi-kss-1026a-vs-keh-0960</guid>
-    <description>コイズミ KSS-1026A/HとKEH-0960/Hの違いを、ヒーター方式・電力切替・サイズ・スチーム機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マルカ ミニゆたA（600ml）と湯たんぽA（2.5L）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-maruka-mini-yutanpo-vs-a-ace-2-5l</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-maruka-mini-yutanpo-vs-a-ace-2-5l</guid>
-    <description>マルカ ミニゆたA（600ml）と湯たんぽA（2.5L）の違いを、容量・サイズ・加熱方法（直火・IH）の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>みよし漆器本舗 大汁椀 13cm（tw-84）と紀州漆器 B.C. HACHI type1 汁椀の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-miyoshi-ojiru-wan-tw84-vs-kishu-hachi-type1</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-miyoshi-ojiru-wan-tw84-vs-kishu-hachi-type1</guid>
-    <description>みよし漆器本舗 大汁椀 13cm（tw-84）と紀州漆器 B.C. HACHI type1 汁椀の違いを、サイズ・塗装・食洗機と電子レンジの対応・セット内容の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>オーム電機 ソーラー式LEDセンサーウォールライト LS-B400JW-SD2とエルパ もてなしライト HLH-2206の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-ohm-ls-b400jw-vs-elpa-hlh2206</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-ohm-ls-b400jw-vs-elpa-hlh2206</guid>
-    <description>オーム電機 ソーラー式LEDセンサーウォールライト LS-B400JW-SD2とエルパ もてなしライト HLH-2206の違いを、電源方式・明るさ・防水性能・点灯時間の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック DB-RM3M-Cと山善 YMK-FK45KK（掛け敷き兼用電気毛布）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-panasonic-db-rm3m-c-vs-yamazen-ymk-fk45kk</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-db-rm3m-c-vs-yamazen-ymk-fk45kk</guid>
-    <description>パナソニック DB-RM3M-Cと山善 YMK-FK45KK（掛け敷き兼用電気毛布）の違いを、サイズ・素材・温度調節・消費電力・洗い方の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニックの電気毛布 DB-UM5LS-Cと電気ひざかけ くるけっと DC-H6-Tの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-panasonic-electric-blanket-db-um5ls-vs-kurukett-dc-h6</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-electric-blanket-db-um5ls-vs-kurukett-dc-h6</guid>
-    <description>パナソニックの電気毛布 DB-UM5LS-Cと電気ひざかけ くるけっと DC-H6-Tの違いを、寸法・消費電力・質量・温度調整の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック F-PX70CとF-VXW55の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-panasonic-f-px70c-vs-f-vxw55</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-f-px70c-vs-f-vxw55</guid>
-    <description>パナソニック F-PX70CとF-VXW55の違いを、加湿機能・ナノイーX・畳数・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック ビストロ NE-BS5E・NE-BS6E・NE-FS3Eの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-panasonic-ne-bs5e-vs-ne-bs6e-vs-ne-fs3e</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-ne-bs5e-vs-ne-bs6e-vs-ne-fs3e</guid>
-    <description>パナソニック ビストロ NE-BS5E・NE-BS6E・NE-FS3Eの違いを、容量・操作方法・スチーム・センサー・本体サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>POP MART ぬいぐるみペンダント THE MONSTERS PIN FOR LOVE・THE MONSTERS × Sanrio Characters・SKULLPANDA You Found Me!の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-popmart-pin-for-love-vs-sanrio-vs-skullpanda-youfoundme-pendant</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-popmart-pin-for-love-vs-sanrio-vs-skullpanda-youfoundme-pendant</guid>
-    <description>POP MART ぬいぐるみペンダント THE MONSTERS PIN FOR LOVE・THE MONSTERS × Sanrio Characters・SKULLPANDA You Found Me!の違いを、入数・種類数・サイズ・素材の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ポーター ビート・フォース(S)・フラッシュのショルダーバッグの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-porter-beat-vs-force-s-vs-flash-shoulder</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-porter-beat-vs-force-s-vs-flash-shoulder</guid>
-    <description>ポーター ビート・フォース(S)・フラッシュのショルダーバッグの違いを、サイズ・重量・素材・ポケットの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>キオクシア ポータブルSSD（EXCERIA PLUS G2 1TB）とKingston XS1000（1TB）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-kioxia-pkp-1tb-vs-kingston-xs1000-1tb</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-kioxia-pkp-1tb-vs-kingston-xs1000-1tb</guid>
+    <description>キオクシア ポータブルSSD（EXCERIA PLUS G2 1TB）とKingston XS1000（1TB）の違いを、サイズ・重量・暗号化・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
