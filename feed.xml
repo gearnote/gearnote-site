@@ -8,10 +8,24 @@
   <language>ja</language>
   <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,348商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,6 +57,13 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
@@ -64,6 +85,13 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
@@ -71,178 +99,45 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セルスター AR-37LCとユピテル A1200aのレーダー探知機の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-cellstar-ar37lc-vs-yupiteru-a1200a</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-cellstar-ar37lc-vs-yupiteru-a1200a</guid>
-    <description>セルスター AR-37LCとユピテル A1200aのレーダー探知機の違いを、画面サイズ・対応電源・通信機能・重量・保証の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>楽天市場でも探せる商品一覧（1277商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1277件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Dyson HushJet shizuka（SP01）とShark BreatheClear（HP062JGYNC）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-dyson-hushjet-sp01-vs-shark-breatheclear-hp062j</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-dyson-hushjet-sp01-vs-shark-breatheclear-hp062j</guid>
-    <description>Dyson HushJet shizuka（SP01）とShark BreatheClear（HP062JGYNC）の違いを、適用畳数・フィルター・表示と操作・サイズ・質量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
+    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エレコム USB Type-Cケーブル 1m 240W 10Gbps（MPA-CCEC1GS10BK）とバッファロー USB-C to C ケーブル 2m PD240W（BSU2CCY2420BK/N）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-elecom-mpa-ccec1gs10bk-vs-buffalo-bsu2ccy2420bk-usbc-cable</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-elecom-mpa-ccec1gs10bk-vs-buffalo-bsu2ccy2420bk-usbc-cable</guid>
-    <description>エレコム USB Type-Cケーブル 1m 240W 10Gbps（MPA-CCEC1GS10BK）とバッファロー USB-C to C ケーブル 2m PD240W（BSU2CCY2420BK/N）の違いを、データ転送規格・映像出力・ケーブル長・外被の素材の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>LOWRYS FARM（ローリーズファーム） SM2691 アソートカットコクーンパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-sm2691-assort-cut-cocoon-pants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sm2691-assort-cut-cocoon-pants</guid>
+    <description>LOWRYS FARM（ローリーズファーム）SM2691「アソートカットコクーンパンツ」の仕様。楽天市場の商品ページでは、ダブルフェイスのジャージ素材のコクーンシルエットのパンツ、サイズはFREE・S・L、採寸は総丈・ウエスト・股上・ヒップの数字が記載されています（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ホビージャパン ゴットファイブ！と月面コロニー大惨事の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-hobbyjapan-got-five-vs-lunar-colony</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-hobbyjapan-got-five-vs-lunar-colony</guid>
-    <description>ホビージャパン ゴットファイブ！と月面コロニー大惨事の違いを、プレイ人数・プレイ時間・対象年齢・ジャンル・セット内容の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>LOWRYS FARM（ローリーズファーム） SR8561 スウェードマーメイドスカート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-sr8561-suede-mermaid-skirt</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sr8561-suede-mermaid-skirt</guid>
+    <description>LOWRYS FARM（ローリーズファーム）SR8561「スウェードマーメイドスカート」の仕様。楽天市場の商品ページでは、花柄刺繍を全体にあしらったマーメイドシルエットのロングスカート、サイズはS・M・L、採寸は総丈・ウエスト・ヒップの数字が記載されています（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>iPhone 18 ProとiPhone 18 Pro Maxの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-iphone-18-pro-vs-iphone-18-pro-max</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-iphone-18-pro-vs-iphone-18-pro-max</guid>
-    <description>iPhone 18 ProとiPhone 18 Pro Maxの違いを、画面サイズ・本体サイズと重量・バッテリー表記の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>LOWRYS FARM（ローリーズファーム） SS3784 dayme/Wリボンノーカラージャケット の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-ss3784-dayme-w-ribbon-collarless-jacket</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-ss3784-dayme-w-ribbon-collarless-jacket</guid>
+    <description>LOWRYS FARM（ローリーズファーム）SS3784「dayme/Wリボンノーカラージャケット」の仕様。楽天市場の商品ページでは、取り外せるリボンつきのコンパクトなノーカラージャケット、サイズはM・L、採寸は着丈・肩幅・胸囲・袖丈の数字が記載されています（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KURE アイス・オフ 2155とプロスタッフ NEW寒冷地ウォッシャー A-46の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-kure-ice-off-vs-prostaff-cold-region-washer</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-kure-ice-off-vs-prostaff-cold-region-washer</guid>
-    <description>KURE アイス・オフ 2155とプロスタッフ NEW寒冷地ウォッシャー A-46の違いを、内容量・製品サイズ・製品重量・用途の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マルマン ニーモシネ ノートパッド（A5・方眼）とミドリ MDノート（A5・ドット方眼）の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-maruman-mnemosyne-n188a-vs-midori-md-note-a5-dot</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-maruman-mnemosyne-n188a-vs-midori-md-note-a5-dot</guid>
-    <description>マルマン ニーモシネ ノートパッド（A5・方眼）とミドリ MDノート（A5・ドット方眼）の違いを、罫線・枚数とページ数・製本・寸法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>パナソニック ヒゲトリマー ER2405P-Kとフィリップス オールインワントリマー MG3921/15の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-panasonic-er2405p-vs-philips-mg3921</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-panasonic-er2405p-vs-philips-mg3921</guid>
-    <description>パナソニック ヒゲトリマー ER2405P-Kとフィリップス オールインワントリマー MG3921/15の違いを、長さ調整・アタッチメント・充電と使用時間・水洗いの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>プロスタッフ キイロビン ゴールド A-11とソフト99 ガラスリフレッシュ 05066の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-prostaff-kiiroubin-gold-a-11-vs-soft99-glass-refresh-05066</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-prostaff-kiiroubin-gold-a-11-vs-soft99-glass-refresh-05066</guid>
-    <description>プロスタッフ キイロビン ゴールド A-11とソフト99 ガラスリフレッシュ 05066の違いを、内容量・用途・付属品・成分の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シチズン Q＆Q MD06-305とVS18-001の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-qq-md06-305-vs-vs18-001</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-qq-md06-305-vs-vs18-001</guid>
-    <description>シチズン Q＆Q MD06-305とVS18-001の違いを、駆動方式・電波受信・機能・防水・バンドの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ラングス ドッヂビー 235 クロスビームとフリスビー マックスコースターの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-rangs-dodgebee-235-vs-frisbee-maxcoaster</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-rangs-dodgebee-235-vs-frisbee-maxcoaster</guid>
-    <description>ラングス ドッヂビー 235 クロスビームとフリスビー マックスコースターの違いを、サイズ・重量・材質・安全基準の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>リンレイ Gガード固形WAX W-33とウルトラハードダブルコーティング W-35の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-rinrei-gguard-w33-vs-ultra-hard-w35</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-rinrei-gguard-w33-vs-ultra-hard-w35</guid>
-    <description>リンレイ Gガード固形WAX W-33とウルトラハードダブルコーティング W-35の違いを、商品タイプ・内容量・付属品・成分・持続の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シャープ 加湿空気清浄機 KI-SX70-WとKI-SS50-Wの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-sharp-ki-sx70-w-vs-ki-ss50-w</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-sharp-ki-sx70-w-vs-ki-ss50-w</guid>
-    <description>シャープ 加湿空気清浄機 KI-SX70-WとKI-SS50-Wの違いを、適用床面積・加湿量・騒音レベル・サイズと重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シマノ 19 FXと23 セドナの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-shimano-19-fx-vs-23-sedona</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-shimano-19-fx-vs-23-sedona</guid>
-    <description>シマノ 19 FXと23 セドナの違いを、ギア比・ドラグ力・ベアリング数・糸巻量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>シマノ ピットブル 4とハードブル 8+の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-shimano-pitbull-4-vs-hardbull-8plus</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-shimano-pitbull-4-vs-hardbull-8plus</guid>
-    <description>シマノ ピットブル 4とハードブル 8+の違いを、編み数・長さ・号数・最大強力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ショーワグローブ No.846（ポリエチレン）とマツヨシ ニトリルグローブの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-showa-no846-pe-glove-vs-matsuyoshi-nitrile-glove</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-showa-no846-pe-glove-vs-matsuyoshi-nitrile-glove</guid>
-    <description>ショーワグローブ No.846（ポリエチレン）とマツヨシ ニトリルグローブの違いを、材質・色・パウダーフリー・サイズ表記の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タミヤ 1/35 KS600サイドカーとIV号戦車G型の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-tamiya-135-ks600-sidecar-vs-panzer-iv-g</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-tamiya-135-ks600-sidecar-vs-panzer-iv-g</guid>
-    <description>タミヤ 1/35 KS600サイドカーとIV号戦車G型の違いを、完成時サイズ・付属品・パッケージ寸法の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>タミヤ ミニ四駆 マグナムセイバー プレミアムとコペン XMZの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-tamiya-mini4wd-magnum-saber-premium-vs-copen-xmz</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-tamiya-mini4wd-magnum-saber-premium-vs-copen-xmz</guid>
-    <description>タミヤ ミニ四駆 マグナムセイバー プレミアムとコペン XMZの違いを、シリーズ・ギヤ比・サイズ・タイヤの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Toffy 極かるハンズフリーファン HFN3とリズム Silky Wind Miniの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-toffy-hfn3-vs-rhythm-silky-wind-mini</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-toffy-hfn3-vs-rhythm-silky-wind-mini</guid>
-    <description>Toffy 極かるハンズフリーファン HFN3とリズム Silky Wind Miniの違いを、給電方式・重量・サイズ・風量切替・首振りの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>東芝 単4形ニッケル水素電池(TNH-4ME)とパナソニック eneloop 単4形の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-toshiba-tnh-4me-vs-eneloop-aaa</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-toshiba-tnh-4me-vs-eneloop-aaa</guid>
-    <description>東芝 単4形ニッケル水素電池(TNH-4ME)とパナソニック eneloop 単4形の違いを、容量・繰り返し回数・充電器の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山善 セラミックファンヒーター YKDSF-VD121と無印良品 MJ-SCH1の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-yamazen-ykdsf-vd121-vs-muji-mj-sch1-fan-heater</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-yamazen-ykdsf-vd121-vs-muji-mj-sch1-fan-heater</guid>
-    <description>山善 セラミックファンヒーター YKDSF-VD121と無印良品 MJ-SCH1の違いを、消費電力・センサー・タイマー・サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼブラ ハイマッキー 12色セットと三菱鉛筆 ポスカ 中字丸芯 8色セットの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-zebra-hi-mackee-12-vs-posca-pc5m-8</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-zebra-hi-mackee-12-vs-posca-pc5m-8</guid>
-    <description>ゼブラ ハイマッキー 12色セットと三菱鉛筆 ポスカ 中字丸芯 8色セットの違いを、インクの種類・ペン先・色数・特長の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>LOWRYS FARM（ローリーズファーム） TK1868 Randy&#x27;s Donuts /ボーダーロンT の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-lowrysfarm-tk1868-randys-donuts-border-long-tee</link>
+    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tk1868-randys-donuts-border-long-tee</guid>
+    <description>LOWRYS FARM（ローリーズファーム）TK1868「Randy&#x27;s Donuts /ボーダーロンT」の仕様。楽天市場の商品ページでは、ゆったりとしたオーバーシルエットのボーダー柄ロングスリーブTシャツ、サイズはFREEのみ、素材は本体がポリエステル51%・綿49%と記載されています（確認日 2026-12-21）。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +250,111 @@
     <link>https://gearnote.net/compare-aulumu-g05-air-vs-g09</link>
     <guid isPermaLink="true">https://gearnote.net/compare-aulumu-g05-air-vs-g09</guid>
     <description>Aulumu G05 AirとG09の違いを、材質・可動範囲・MagSafe対応・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Aulumu M01 4in1ワイヤレス充電器とTORRAS Ostand PolarCircleの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-aulumu-m01-vs-torras-polarcircle-wireless-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-aulumu-m01-vs-torras-polarcircle-wireless-charger</guid>
+    <description>Aulumu M01 4in1ワイヤレス充電器とTORRAS Ostand PolarCircleの違いを、規格・出力・対応機種・構造の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バルミューダ ザ・トースター K05A・2026年モデルKTT02JP・Pro 2026年モデルKTT03JPの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-balmuda-toaster-k05a-vs-ktt02jp-vs-ktt03jp</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-balmuda-toaster-k05a-vs-ktt02jp-vs-ktt03jp</guid>
+    <description>バルミューダ ザ・トースター K05A・2026年モデルKTT02JP・Pro 2026年モデルKTT03JPの違いを、運転モード・サラマンダーモード・本体寸法・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>EG ウイングガンダム・HG ガンダムエアリアル・SDEX エールストライクガンダムの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bandai-eg-wing-vs-hg-aerial-vs-sdex-aile-strike</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bandai-eg-wing-vs-hg-aerial-vs-sdex-aile-strike</guid>
+    <description>EG ウイングガンダム・HG ガンダムエアリアル・SDEX エールストライクガンダムの違いを、シリーズ・発売日・組み立て方式・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バンダイのスタートデッキ ガンダムカードゲームST02・デジモンカードゲームST-24・UNION ARENA UA37STの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bandai-gundam-st02-vs-digimon-st24-vs-union-arena-ua37st</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bandai-gundam-st02-vs-digimon-st24-vs-union-arena-ua37st</guid>
+    <description>バンダイのスタートデッキ ガンダムカードゲームST02・デジモンカードゲームST-24・UNION ARENA UA37STの違いを、デッキ枚数・同梱物・発売年・対象年齢の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Belkin Qi2 25W 3in1 折りたたみ式とWIZ052スタンドの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-belkin-qi2-foldable-3in1-vs-wiz052-stand</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-belkin-qi2-foldable-3in1-vs-wiz052-stand</guid>
+    <description>Belkin Qi2 25W 3in1 折りたたみ式とWIZ052スタンドの違いを、構造・ウォッチ充電・対応端末・入力の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Belkin MagSafe対応ワイヤレス充電スタンド（WIA008btWH）とAnker Prime Wireless Charging Station（3-in-1）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-belkin-wia008-stand-vs-anker-prime-3in1-wireless-charger</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-belkin-wia008-stand-vs-anker-prime-3in1-wireless-charger</guid>
+    <description>Belkin MagSafe対応ワイヤレス充電スタンド（WIA008btWH）とAnker Prime Wireless Charging Station（3-in-1）の違いを、出力・構成・サイズ・付属品の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BenQ MOBIUZ EX251とMOBIUZ EX271QPの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-benq-mobiuz-ex251-vs-ex271qp</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-benq-mobiuz-ex251-vs-ex271qp</guid>
+    <description>BenQ MOBIUZ EX251とMOBIUZ EX271QPの違いを、解像度・リフレッシュレート・色域・入力端子の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BenQ PD2732UとIODATA EX-CU273AS-Fの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-benq-pd2732u-vs-iodata-ex-cu273as</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-benq-pd2732u-vs-iodata-ex-cu273as</guid>
+    <description>BenQ PD2732UとIODATA EX-CU273AS-Fの違いを、色域・入力端子・USB-C給電・スタンド調整の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BenQ ScreenBar HaloとScreenBar Halo 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-benq-screenbar-halo-vs-halo-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-benq-screenbar-halo-vs-halo-2</guid>
+    <description>BenQ ScreenBar HaloとScreenBar Halo 2の違いを、人感センサー・照明範囲・リモコン・給電方式の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BenQ ScreenBar ProとScreenBar Maxの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-benq-screenbar-pro-vs-max</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-benq-screenbar-pro-vs-max</guid>
+    <description>BenQ ScreenBar ProとScreenBar Maxの違いを、光源構成・照明範囲・検知方式・本体サイズの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブルーエア Blue Max 3250iとBlue Mini Maxの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-blueair-blue-max-3250i-vs-blue-mini-max</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-blueair-blue-max-3250i-vs-blue-mini-max</guid>
+    <description>ブルーエア Blue Max 3250iとBlue Mini Maxの違いを、適用畳数・サイズ・重量・機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>BODUM PILATUS（350ml）とCANTEEN（400ml）のダブルウォールグラスの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bodum-pilatus-vs-canteen-doublewall-glass</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bodum-pilatus-vs-canteen-doublewall-glass</guid>
+    <description>BODUM PILATUS（350ml）とCANTEEN（400ml）のダブルウォールグラスの違いを、容量・素材・サイズ・食洗機や電子レンジの対応の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ボンスター ごみシャット M-340（排水口・三角コーナー兼用）とM-341（浅型排水口用）の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-bonstar-gomi-shut-m340-vs-m341-drain-net</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-bonstar-gomi-shut-m340-vs-m341-drain-net</guid>
+    <description>ボンスター ごみシャット M-340（排水口・三角コーナー兼用）とM-341（浅型排水口用）の違いを、対応する形状・サイズ・入数・素材の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ブラザー HL-L2460DWとHL-L3240CDWの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</guid>
+    <description>ブラザー HL-L2460DWとHL-L3240CDWの違いを、印刷方式・プリント速度・解像度・サイズ・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バッファロー Seagate 外付けHDD HD-SGDA4U3-B/NAと東芝 Canvio Desktop HD-TDA4U3-B/NAの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-buffalo-seagate-hd-sgda4u3-vs-toshiba-canvio-hd-tda4u3</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-buffalo-seagate-hd-sgda4u3-vs-toshiba-canvio-hd-tda4u3</guid>
+    <description>バッファロー Seagate 外付けHDD HD-SGDA4U3-B/NAと東芝 Canvio Desktop HD-TDA4U3-B/NAの違いを、インターフェース・記録方式・テレビ録画・サポートの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
