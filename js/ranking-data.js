@@ -2374,7 +2374,7 @@ const RANKING_POOL = [
   },
   {
     name: "BEYBLADE X シルバーウルフ",
-    excerpt: "安定した回転で当たり負けしにくいスタミナタイプのベイブレード。ブレードとフリーボールビットがセットになったスターター。",
+    excerpt: "フリー回転ギミックでスタミナロスの低減に特化したユニークラインのベイブレード。ブレード・ラチェット・ビットが入ったスターター。遊ぶには別売りの専用スタジアムが必要。",
     img: "https://m.media-amazon.com/images/I/61ms17dm4vL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DGFZND26?tag=hide0122-22",
     page: "product-beyblade-x-silverwolf",
@@ -16951,7 +16951,7 @@ const RANKING_POOL = [
   },
   {
     name: "ラングスジャパン ドッヂビー 235 クロスビーム",
-    excerpt: "外側ナイロン・中ウレタンのやわらかいフライングディスク。直径235mm、約75g、水に浮く。8歳以上。",
+    excerpt: "外側ナイロン・中ウレタンのやわらかいフライングディスク。直径235mm、45g、水に浮く。",
     img: "https://m.media-amazon.com/images/I/817FyPgIlQL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0017PDZ4U?tag=hide0122-22",
     page: "product-rangs-dodgebee-235-crossbeam",
@@ -16965,7 +16965,7 @@ const RANKING_POOL = [
   },
   {
     name: "アガツマ アンパンマン ぴょんぴょんジャンプ トランポリン",
-    excerpt: "アンパンマンデザインの室内用トランポリン。対象年齢3歳以上、制限体重70kg、要組み立て。",
+    excerpt: "アンパンマンデザインの、広げて使うトランポリン。対象年齢3歳以上。",
     img: "https://m.media-amazon.com/images/I/81Nv6zz6RSL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0CP8P47ZL?tag=hide0122-22",
     page: "product-agatsuma-anpanman-pyonpyon-jump-trampoline",
@@ -20038,7 +20038,7 @@ const RANKING_POOL = [
   },
   {
     name: "タカギ ロケット機体セットII A401 ペットボトルロケット部品セット",
-    excerpt: "500ml・1.5Lのペットボトルで作るロケットの機体部品セット。ABS樹脂・エラストマー・PET製。",
+    excerpt: "500ml・1.5Lのペットボトルで作るロケットの機体部品セット。ペットボトルと空気入れ（ポンプ）は別途必要。",
     img: "https://m.media-amazon.com/images/I/71aE7IRRgKL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B002E1B0J8?tag=hide0122-22",
     page: "product-takagi-pet-bottle-rocket-body-set2-a401",
@@ -25297,7 +25297,7 @@ const RANKING_POOL = [
   },
   {
     name: "サーモス 真空断熱ケータイマグ キャリーハンドル付き 600ml スモークブラック JOW-600 SMB",
-    excerpt: "サーモス 真空断熱ケータイマグ キャリーハンドル付き 600ml JOW-600 SMB。保温効力71℃以上（6時間）・保冷効力8℃以下（6時間）、本体約300g、全パーツ食洗機OK。",
+    excerpt: "サーモス 真空断熱ケータイマグ キャリーハンドル付き 600ml JOW-600 SMB。保温効力71℃以上（6時間）・保冷効力8℃以下（6時間）、本体約300g、食洗機対応（メーカー公式ページの表示。全パーツ食洗機OKはAmazon掲載情報）。",
     img: "https://m.media-amazon.com/images/I/513q1QZ6BrL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0GL5JRKYF?tag=hide0122-22",
     page: "product-thermos-vacuum-carry-handle-mug-jow-600-smb",
@@ -26809,7 +26809,7 @@ const RANKING_POOL = [
   },
   {
     name: "Belkin iPhone 18 Pro Max ケース クリア カメラボタン付き MagSafe/Qi2 25W対応 耐衝撃 3m落下保護",
-    excerpt: "Belkin iPhone 18 Pro Max ケース クリア。MagSafe・Qi2 25W対応、最大3mの落下保護（メーカー記載）、黄ばみにくいUV耐性、カメラ周りの段差、押しやすいTPUボタン、ストラップ穴付きと記載。",
+    excerpt: "Belkin iPhone 18 Pro Max ケース クリア。MagSafe・Qi2対応、最大3mの落下保護（メーカー記載）、黄ばみにくい素材、カメラ周りの段差、タッチ感応式のカメラコントロールボタン、ストラップ用アクセサリー対応と記載。",
     img: "https://m.media-amazon.com/images/I/71U3vFbtWSL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0HJ83Y3VY?tag=hide0122-22",
     page: "product-belkin-iphone18promax-clear-case-camera-button-magsafe-qi2",
