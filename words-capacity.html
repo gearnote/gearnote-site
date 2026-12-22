@@ -33,7 +33,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=2fe0b596">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gearnote.net/"},{"@type":"ListItem","position":2,"name":"データ一覧","item":"https://gearnote.net/data"},{"@type":"ListItem","position":3,"name":"GB・TBの容量表記と、パソコンに表示される容量が小さい理由"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"256GBのmicroSDが、パソコンで238GBと表示されるのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"メーカーは1GBを10億バイトで数え、Windowsなどは1GBを1,073,741,824バイトで数えるためです。表示は計算方法の違いによるもので、容量が不足しているわけではありません（KIOXIAのFAQ）。256×10億÷1,073,741,824＝約238です。"}},{"@type":"Question","name":"2TBが1.81TBと表示されるのは、不良ですか？","acceptedAnswer":{"@type":"Answer","text":"不良ではありません。I-O DATAのFAQでは、2TBが約1.81TBと表示される例を挙げ、容量が減ったわけではなく、数え方の違いと説明しています。"}},{"@type":"Question","name":"MacとWindowsで、容量の表示が違いますか？","acceptedAnswer":{"@type":"Answer","text":"SDアソシエーションのFAQでは、Windowsは1024を基数に、Macは1000を基数に計算する、と説明しています。現在の各OSの表示については、確認できていません。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"256GBのmicroSDが、パソコンで238GBと表示されるのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"メーカーは1GBを10億バイトで数え、Windowsなどは1GBを1,073,741,824バイトで数えるためです。表示は計算方法の違いによるもので、容量が不足しているわけではありません（KIOXIAのFAQ）。256×10億÷1,073,741,824＝約238です。"}},{"@type":"Question","name":"2TBが1.81TBと表示されるのは、不良ですか？","acceptedAnswer":{"@type":"Answer","text":"不良ではありません。I-O DATAのFAQでは、2TBが約1.81TBと表示される例を挙げ、容量が減ったわけではなく、数え方の違いと説明しています。"}},{"@type":"Question","name":"MacとWindowsで、容量の表示が違いますか？","acceptedAnswer":{"@type":"Answer","text":"SDアソシエーションのFAQでは、Windowsは1024を基数に、Macは1000を基数に計算する、と説明しています。現在の各OSの表示については、確認できていません。"}},{"@type":"Question","name":"1TBのポータブルSSDは、パソコンで何GBと表示されますか？","acceptedAnswer":{"@type":"Answer","text":"換算では、表記1TB（1000GB）は約931.3GiBです。表示が「GB」と書かれていても、OSによっては2進で数えるため、931前後の数字になります（GEARNOTE運営の計算）。フォーマットしたあとの実際に使える容量は、さらに少なくなります（Apple）。"}},{"@type":"Question","name":"容量が大きいほど、減ったように見える割合も大きくなりますか？","acceptedAnswer":{"@type":"Answer","text":"はい。10進と2進の差は、GBの式で約6.9%、TBの式で約9.1%です（GEARNOTE運営の計算）。割合は数え方の違いで決まる値で、不良ではありません。"}},{"@type":"Question","name":"換算表の数字は、実際に使える容量ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。換算表は、製品の表記容量を、2進で数えたときの値に直したものです。フォーマットでさらに少なくなるため、実際に使える容量は、換算表の数字より小さくなります（Apple）。"}}]}</script>
 </head>
 <body>
 
@@ -143,13 +143,32 @@
       </div>
 
       <div class="pd-deep-section">
-        <h2 class="pd-deep-heading"><span class="num">04</span>出典と、確認できなかったこと</h2>
+        <h2 class="pd-deep-heading"><span class="num">04</span>読み方の例：1TBのSSDと2TBのHDD、256GBのmicroSDを換算する</h2>
+        <p>換算表の使い方を、一覧に載せている商品の表記容量で確かめます（GEARNOTE運営の計算）。たとえばSamsung T7 ポータブルSSD 1TBやKIOXIA EXCERIA PLUS G2 ポータブルSSDのように、一覧で表記が1TB（1000GB）の商品は、1,000×1,000,000,000÷1,073,741,824＝約931.3GiBです。</p>
+        <p>表記2TBのSeagate One Touch ポータブルHDD 2TBやSanDisk Extreme PRO ポータブルSSD E83 2TBは、約1862.6GiBで、1024で割ると約1.819TiBです。I-O DATAのFAQが挙げる約1.81TBと、ほぼ同じ値になります。</p>
+        <p>表記256GBのmicroSD（一覧にはSanDisk Ultra・KIOXIA・Kingston Canvas Go! Plusなどがあります）は約238.4GiB、表記128GBのmicroSDは約119.2GiBで、表記が2倍なら、換算した容量もちょうど2倍です。換算は、全部の容量に同じ比率（約0.931）をかけているだけなので、商品の優劣とは関係がありません。</p>
+      </div>
+
+      <div class="pd-deep-section">
+        <h2 class="pd-deep-heading"><span class="num">05</span>容量が大きいほど、表示との差は大きくなる</h2>
+        <p>換算の比率は、GBの式で約0.931、TBの式で約0.909です。減ったように見える割合に直すと、次のとおりです（GEARNOTE運営の計算）。</p>
+        <ul><li>GBの式：1−0.931＝約6.9%（表記256GBなら、表示は約238.4で、表記より約17.6小さい数字になります）</li><li>TBの式：1−0.909＝約9.1%（表記4TBは、約3.64TiBと表示される計算です）</li></ul>
+        <p>大きな容量ほど、差の見た目も大きくなります。ただし、割合は10進と2進の数え方の違いだけで決まる値で、商品の不良や容量不足を示すものではありません。この割合は、フォーマット後の実際の空き容量とは別の数字です。</p>
+      </div>
+
+      <div class="pd-deep-section">
+        <h2 class="pd-deep-heading"><span class="num">06</span>データ一覧の容量欄を読むときの注意</h2>
+        <ul><li>外付けストレージの一覧の容量欄は、「製品の表記容量」です。換算表は、この表記（10進）の数字にだけ使えます。</li><li>一覧の容量の幅は、USBメモリが32GB〜256GB、ポータブルSSDが480GB〜2TB、外付けHDDが2TB〜4TBで、microSD・SDカードの一覧は64GB〜256GBです（2026年12月時点の一覧）。</li><li>外付けストレージの一覧には、容量欄が空欄の商品が3点あります。商品名に容量が入っていても、容量欄が空欄の商品は、上の換算表の対象に入れていません。</li><li>読み出し・書き込み速度（MB/s）の欄は、メーカーが「最大」と書いた値です。この換算は、容量の数え方だけの話で、速度の欄の数字は変わりません。</li></ul>
+      </div>
+
+      <div class="pd-deep-section">
+        <h2 class="pd-deep-heading"><span class="num">07</span>出典と、確認できなかったこと</h2>
         <p>このページの事実は、2026年11月15日時点で、各ページを実際に開いて確認した公的な資料・規格団体の資料にもとづきます（リンク先は、各項目に付けています）。規格や制度は、改正されることがあります。</p>
         <ul><li>現在のmacOS・iOSが、10進で表示しているかどうかは、確認できていません（Appleのページは、旧版が2進だったと書くのみです）。</li><li>SanDiskとバッファローのFAQは、開けなかったため、書いていません。</li><li>日本の業界団体（JEITAなど）の、容量表記のガイドラインは、確認できていません。</li></ul>
       </div>
 
       <div class="pd-deep-section">
-        <h2 class="pd-deep-heading"><span class="num">05</span>引用するときの書き方</h2>
+        <h2 class="pd-deep-heading"><span class="num">08</span>引用するときの書き方</h2>
         <p>このページの数字や集計は、出典を書いていただければ、ご自由に引用していただけます（修正や再集計をした場合は、その旨も書き添えてください）。文章に書くときの例です。</p>
         <p style="padding:12px 16px;border:1px solid var(--gold,#b08d57);border-radius:10px;overflow-wrap:anywhere;">GEARNOTE「GB・TBの容量表記と、パソコンに表示される容量が小さい理由」（2026年10月31日〜11月11日のデータ、2026年11月16日集計）　https://gearnote.net/words-capacity</p>
         <p>ブログなどにリンクを貼るときは、次の1行をそのまま使えます。</p>
@@ -157,7 +176,7 @@
       </div>
 
       <div class="pd-deep-section">
-        <h2 class="pd-deep-heading"><span class="num">06</span>よくある質問</h2>
+        <h2 class="pd-deep-heading"><span class="num">09</span>よくある質問</h2>
         <div class="faq-list">
           <div class="faq-item">
             <h3><span class="q-mark">Q.</span>256GBのmicroSDが、パソコンで238GBと表示されるのはなぜですか？</h3>
@@ -171,11 +190,23 @@
             <h3><span class="q-mark">Q.</span>MacとWindowsで、容量の表示が違いますか？</h3>
             <p>SDアソシエーションのFAQでは、Windowsは1024を基数に、Macは1000を基数に計算する、と説明しています。現在の各OSの表示については、確認できていません。</p>
           </div>
+          <div class="faq-item">
+            <h3><span class="q-mark">Q.</span>1TBのポータブルSSDは、パソコンで何GBと表示されますか？</h3>
+            <p>換算では、表記1TB（1000GB）は約931.3GiBです。表示が「GB」と書かれていても、OSによっては2進で数えるため、931前後の数字になります（GEARNOTE運営の計算）。フォーマットしたあとの実際に使える容量は、さらに少なくなります（Apple）。</p>
+          </div>
+          <div class="faq-item">
+            <h3><span class="q-mark">Q.</span>容量が大きいほど、減ったように見える割合も大きくなりますか？</h3>
+            <p>はい。10進と2進の差は、GBの式で約6.9%、TBの式で約9.1%です（GEARNOTE運営の計算）。割合は数え方の違いで決まる値で、不良ではありません。</p>
+          </div>
+          <div class="faq-item">
+            <h3><span class="q-mark">Q.</span>換算表の数字は、実際に使える容量ですか？</h3>
+            <p>いいえ。換算表は、製品の表記容量を、2進で数えたときの値に直したものです。フォーマットでさらに少なくなるため、実際に使える容量は、換算表の数字より小さくなります（Apple）。</p>
+          </div>
         </div>
       </div>
 
       <div class="pd-deep-section">
-        <h2 class="pd-deep-heading"><span class="num">07</span>関連ページ</h2>
+        <h2 class="pd-deep-heading"><span class="num">10</span>関連ページ</h2>
         <ul><li><a href="data-external-storage">外付けストレージの仕様一覧</a></li><li><a href="data-microsd">microSDの仕様一覧</a></li><li><a href="words-microsd">microSDの表記の読み方</a></li><li><a href="words">スペック用語集</a></li></ul>
       </div>
 
