@@ -1938,3 +1938,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .nav-sub-all { font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+.cat-jump { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 0 0 18px; font-size: 0.88rem; }
+.cat-jump-label { color: var(--text-muted); }
+.cat-jump a { padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px; color: var(--text); text-decoration: none; background: var(--surface); }
+.cat-jump a:hover { border-color: var(--brand-light, #d8b45a); }
+.cat-subgroup { scroll-margin-top: 80px; }

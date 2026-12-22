@@ -110,12 +110,35 @@
     addCompareButtons(out);
   }
 
+  // 2026-12-23: ガイド・ランキング・比較ページ（タイトルだけ）も検索する。商品の結果の上に、最大8件を別枠で出す。
+  var pagesData = [], pagesEl = null;
+  function renderPages(q) {
+    if (!pagesEl) { pagesEl = document.createElement("div"); pagesEl.className = "site-search-pages"; out.parentNode.insertBefore(pagesEl, out); }
+    pagesEl.innerHTML = "";
+    var terms = norm(q).split(/\s+/).filter(Boolean);
+    if (!terms.length || !pagesData.length) return;
+    var groups = terms.map(expand), hits = [];
+    for (var k = 0; k < pagesData.length; k++) {
+      var n = norm(pagesData[k].n + " " + pagesData[k].k), ok = true;
+      for (var g = 0; g < groups.length && ok; g++) {
+        var f = false;
+        for (var v = 0; v < groups[g].length; v++) if (n.indexOf(groups[g][v]) >= 0) { f = true; break; }
+        if (!f) ok = false;
+      }
+      if (ok) hits.push(pagesData[k]);
+    }
+    if (!hits.length) return;
+    var html = '<p class="quiz-h3" style="margin-top:8px;">関連するガイド・ランキング・比較ページ（' + hits.length + '件）</p><ul class="site-search-pagelist">';
+    hits.slice(0, 8).forEach(function (h) { html += '<li><a href="' + h.s + '">' + esc(h.n) + '</a> <span class="site-search-cat">' + esc(h.k) + "</span></li>"; });
+    pagesEl.innerHTML = html + "</ul>";
+  }
   function run() {
     var q = input.value.trim();
     out.innerHTML = ""; shown = 0;
     try { history.replaceState(null, "", q ? "?q=" + encodeURIComponent(q) : location.pathname); } catch (e) {}
-    if (!q) { current = []; countEl.textContent = "全" + data.length + "商品から探せます"; moreBtn.hidden = true; emptyEl.hidden = false; return; }
+    if (!q) { current = []; if (pagesEl) pagesEl.innerHTML = ""; countEl.textContent = "全" + data.length + "商品から探せます"; moreBtn.hidden = true; emptyEl.hidden = false; return; }
     current = search(q);
+    renderPages(q);
     emptyEl.hidden = current.length > 0 ? true : false;
     countEl.textContent = current.length ? current.length + "件見つかりました" : "見つかりませんでした。別のキーワードや、ジャンルから探してみてください。";
     renderMore();
@@ -125,6 +148,7 @@
   var timer;
   input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(run, 120); });
 
+  fetch("search-pages.json", { credentials: "same-origin" }).then(function (r) { return r.json(); }).then(function (d) { pagesData = d; if (input.value.trim()) renderPages(input.value.trim()); }).catch(function () {});
   fetch("search-index.json", { credentials: "same-origin" }).then(function (r) { return r.json(); }).then(function (d) {
     data = d;
     haystack = d.map(function (x) { return { n: norm(x.n), c: norm(x.c || "") }; });

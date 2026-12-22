@@ -508,7 +508,7 @@ document.addEventListener("DOMContentLoaded", () => {
     } catch (e) {}
     // 4) ガイドの目次(見出し6つ以上のときだけ)
     try {
-      if (document.querySelector(".pd-guide-title")) {
+      if (!document.querySelector(".pd-info") && document.querySelector(".pd-deep")) {
         var hs = [].slice.call(document.querySelectorAll(".pd-deep .pd-deep-heading"));
         if (hs.length >= 6 && !document.querySelector(".pd-toc")) {
           var det = document.createElement("details"); det.className = "pd-toc";
@@ -526,6 +526,24 @@ document.addEventListener("DOMContentLoaded", () => {
           var deep = document.querySelector(".pd-deep");
           deep.insertBefore(det, deep.firstChild);
         }
+      }
+    } catch (e) {}
+    // 4b) カテゴリページ: 小ジャンルへのジャンプバー（3つ以上あるとき）
+    try {
+      var sgs = [].slice.call(document.querySelectorAll(".cat-subgroup"));
+      if (sgs.length >= 3 && !document.querySelector(".cat-jump")) {
+        var bar = document.createElement("nav"); bar.className = "cat-jump"; bar.setAttribute("aria-label", "ジャンル内の小分類");
+        var lab = document.createElement("span"); lab.className = "cat-jump-label"; lab.textContent = "小分類へ移動："; bar.appendChild(lab);
+        sgs.forEach(function (g, i) {
+          var t = g.querySelector(".cat-subgroup-title"); if (!t) return;
+          if (!g.id) g.id = "sub-" + (i + 1);
+          var a = document.createElement("a"); a.href = "#" + g.id;
+          a.textContent = t.textContent.replace(/\(\d+\)/, "").trim();
+          bar.appendChild(a);
+        });
+        var firstTab = document.querySelector(".cat-tab");
+        var anchor = firstTab ? firstTab.parentNode : sgs[0];
+        anchor.parentNode.insertBefore(bar, anchor);
       }
     } catch (e) {}
     // 5) 表: 全行同じ値の列は、スマホでは隠す / 先頭が「商品」の表は商品名の列を固定
