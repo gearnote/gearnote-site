@@ -25787,7 +25787,7 @@ const RANKING_POOL = [
   },
   {
     name: "THE NORTH FACE ザ・ノース・フェイス ニット帽 カプッチョリッド ユニセックス ニットキャップ NN42544 ブラック F",
-    excerpt: "THE NORTH FACE カプッチョリッド ニット帽 NN42544 ブラック F。ホールガーメント製法、適合サイズ56.5〜59.5cm、重量約60g、アクリル85%・ナイロン10%・毛5%。",
+    excerpt: "THE NORTH FACE カプッチョリッド ニット帽 NN42544 ブラック F。ホールガーメント製法、サイズはF、重量約55g（Fサイズ）、アクリル85%・ナイロン10%・毛5%。",
     img: "https://m.media-amazon.com/images/I/61gTLQ-p2xL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DPKX7RJG?tag=hide0122-22",
     page: "product-northface-cappucho-lid-beanie-nn42544-black",
