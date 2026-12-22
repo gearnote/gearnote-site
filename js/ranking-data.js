@@ -1457,7 +1457,7 @@ const RANKING_POOL = [
   },
   {
     name: "チャオ ちゅ~るゼリー スティック 40本",
-    excerpt: "ゼリー状で液だれしにくく、あげる時に手が汚れにくいスティックタイプの猫用おやつ。",
+    excerpt: "スティックタイプ（ちゅ~るゼリー）のバラエティ40本入り、成猫用の猫用おやつ。",
     img: "https://m.media-amazon.com/images/I/71XPuBNinHL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B087Z7C3YX?tag=hide0122-22",
     page: "product-ciao-churu-jelly-stick-40",
@@ -2206,7 +2206,7 @@ const RANKING_POOL = [
   },
   {
     name: "ANDERY 車載スマホホルダー",
-    excerpt: "真空ゲル吸盤とN55マグネットで固定する車載スマホホルダー。可動範囲は360°回転と記載されています。",
+    excerpt: "車載スマホホルダー。固定方式（真空ゲル吸盤＋N55マグネット）はAmazon掲載情報（メーカー公式ページは確認できていません）の記載で、可動範囲は360°回転と記載されています。",
     img: "https://m.media-amazon.com/images/I/712lUnThXpL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DN1S1YLV?tag=hide0122-22",
     page: "product-andery-car-phone-holder-magnet",
@@ -2633,7 +2633,7 @@ const RANKING_POOL = [
   },
   {
     name: "ポカリスエット 24本",
-    excerpt: "安定した味で飽きが来ないイオン飲料。水分・電解質補給に安心で、ケース買いで家族分まで常備しやすい。",
+    excerpt: "カリウム、カルシウム、マグネシウムなどを含むイオン飲料。500ml×24本のケース販売で、保存料・着色料不使用。",
     img: "https://m.media-amazon.com/images/I/51vuytmNg-L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B000K82WFI?tag=hide0122-22",
     page: "product-pocari-sweat-24",
@@ -2668,7 +2668,7 @@ const RANKING_POOL = [
   },
   {
     name: "レッドブル エナジードリンク 24本",
-    excerpt: "癖がなく飲みやすい味のエナジードリンク。仕事や勉強、ドライブの気分転換に重宝するという声が多い。",
+    excerpt: "250ml缶×24本セットのエナジードリンク。",
     img: "https://m.media-amazon.com/images/I/515RB5k2dYL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0C64XBSTX?tag=hide0122-22",
     page: "product-redbull-energy-drink-24",
@@ -2976,7 +2976,7 @@ const RANKING_POOL = [
   },
   {
     name: "DHC Q10美容液 シャンプー EX",
-    excerpt: "コエンザイムQ10配合の美容液シャンプー、詰め替え用。長年のロングセラー商品。",
+    excerpt: "コエンザイムQ10配合の美容液シャンプー、詰め替え用。",
     img: "https://m.media-amazon.com/images/I/513EDBOtx1L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B079NBYJYF?tag=hide0122-22",
     page: "product-dhc-q10-shampoo",
@@ -3655,7 +3655,7 @@ const RANKING_POOL = [
   },
   {
     name: "plus eau シャンプー・トリートメントセット",
-    excerpt: "ホワイトフローラル＆ペアーの香りの詰替え用セット、350ml×2本。しっとりタイプのリポア処方。",
+    excerpt: "ホワイトフローラル＆ペアーの香りの詰替え用セット、350ml×2本。",
     img: "https://m.media-amazon.com/images/I/6133tNxEF4L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DHXK3MTM?tag=hide0122-22",
     page: "product-plus-eau-shampoo-set",
@@ -3802,7 +3802,7 @@ const RANKING_POOL = [
   },
   {
     name: "ザバス プロテインバー チョコレート味",
-    excerpt: "明治のプロテインバー、1本あたりたんぱく質15g・ビタミン配合、12本×1箱。",
+    excerpt: "明治のプロテインバー、1本にプロテイン15g配合（たんぱく質は1本44gあたり17.2g）・ビタミン配合、12本×1箱。",
     img: "https://m.media-amazon.com/images/I/71X5HXedl8L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0C695B8S6?tag=hide0122-22",
     page: "product-savas-protein-bar",
@@ -3823,7 +3823,7 @@ const RANKING_POOL = [
   },
   {
     name: "ミツワ うずらの卵 味付け 100個",
-    excerpt: "国産うずらの卵の醤油味付け、個包装100個の業務用サイズ。常温で180日保存可能。",
+    excerpt: "うずらの卵の醤油味付け、個包装100個の業務用サイズ。原産国は国産と記載。常温で180日保存可能。",
     img: "https://m.media-amazon.com/images/I/61-QyKBdWLL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B08KGY4JV5?tag=hide0122-22",
     page: "product-mitsuwa-quail-eggs",
@@ -4243,7 +4243,7 @@ const RANKING_POOL = [
   },
   {
     name: "Kaedear バイク スマホホルダー KDR-M11CPJ-BK",
-    excerpt: "振動吸収機能付きでしっかり固定できるバイク用スマホホルダー。",
+    excerpt: "バイク用スマホホルダー。振動吸収とロック機構を備えると、Amazon掲載情報（メーカー公式ページは確認できていません）に記載されています。",
     img: "https://m.media-amazon.com/images/I/61jbE+MuJPL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0CWVJ26Y2?tag=hide0122-22",
     page: "product-kaedear-bike-phone-holder-kdrm11cpj",
@@ -4607,7 +4607,7 @@ const RANKING_POOL = [
   },
   {
     name: "ESR iPhone 18 Pro ケース Flexスタンド クリア",
-    excerpt: "MagSafeワイヤレス充電を妨げない隠しスタンド内蔵のクリアケース。動画視聴やビデオ通話に便利。",
+    excerpt: "隠しスタンド（Flexスタンド）内蔵のクリアケース。MagSafe対応はAmazon掲載情報（メーカー公式は商品名に「マグネットケース」とあるのみ）。動画視聴やビデオ通話に便利。",
     img: "https://m.media-amazon.com/images/I/71XURA9ZwwL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0FCY239B9?tag=hide0122-22",
     page: "product-esr-iphone18pro-flexstand-case",
@@ -8543,7 +8543,7 @@ const RANKING_POOL = [
   },
   {
     name: "ドクターペッパー 500ml PET×24本",
-    excerpt: "原材料は果糖ぶどう糖、香料、酸味料、保存料、カフェインなど。100mlあたり46kcal、500mlペットボトル×24本入り。",
+    excerpt: "原材料は果糖ぶどう糖、香料、酸味料、保存料、カフェインなど。100mlあたり44kcal、500mlペットボトル×24本入り。",
     img: "https://m.media-amazon.com/images/I/81zkU1HS1LL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B001U7651A?tag=hide0122-22",
     page: "product-coca-cola-dr-pepper-500ml-24",
@@ -11113,7 +11113,7 @@ const RANKING_POOL = [
   },
   {
     name: "なとり おいしいサラミ 46g×8袋",
-    excerpt: "デンマークポークを低温でじっくり寝かせ、くるみ樹チップでほんのりスモークしたサラミ。46g×8袋入り。",
+    excerpt: "デンマークポークを使用し、13種類のスパイスで味付けしてスモークしたあと、じっくり寝かせたと案内されるサラミ。46g×8袋入り。",
     img: "https://m.media-amazon.com/images/I/61sUSCELJKL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0BHWKWZ2N?tag=hide0122-22",
     page: "product-natori-oishii-salami-46g-8",
@@ -16720,7 +16720,7 @@ const RANKING_POOL = [
   },
   {
     name: "タイガー魔法瓶 炊飯器 3合 一人暮らし 遠赤黒特厚釜 低温調理 パン焼き 冷凍ご飯 早炊き マイコン マットブラック JBS-A055KM",
-    excerpt: "3合炊きのマイコン式炊飯器。約3mmの遠赤黒特厚釜と釜包みヒーターを備え、白米・玄米のほか低温調理やパン焼きなど12メニューに対応する。",
+    excerpt: "3合炊きのマイコン式炊飯器。約3mmの遠赤黒特厚釜と釜包みヒーターを備え、白米・玄米のほか低温調理やパン焼きなど13メニューに対応する。",
     img: "https://m.media-amazon.com/images/I/81dF9HHv6vL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B09NKPQVLD?tag=hide0122-22",
     page: "product-tiger-rice-cooker-3go-jbsa055km",
@@ -16888,7 +16888,7 @@ const RANKING_POOL = [
   },
   {
     name: "キャスドン ダイソン コードレス トイクリーナー",
-    excerpt: "ダイソンのコードレス掃除機モチーフの掃除機おもちゃ。日本語説明付き、対象年齢3歳以上、単3電池3本別売。",
+    excerpt: "ダイソンのコードレス掃除機モチーフの掃除機おもちゃ。日本語説明付き。対象年齢3歳以上と電池（単3電池3本別売）はAmazon掲載情報（メーカー公式ページは確認できていません）の記載。",
     img: "https://m.media-amazon.com/images/I/51fOC7rZQNL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0BGMVPBGD?tag=hide0122-22",
     page: "product-casdon-dyson-cordless-toy-cleaner",
@@ -16909,14 +16909,14 @@ const RANKING_POOL = [
   },
   {
     name: "サン・アロー となりのトトロ 大トトロ 吠え ぬいぐるみ S",
-    excerpt: "『となりのトトロ』の大トトロが吠えるポーズのぬいぐるみ。Sサイズ・H24×W20×D18cm、対象年齢3歳以上。",
+    excerpt: "『となりのトトロ』の大トトロが吠えるポーズのぬいぐるみ。Sサイズ・H24×W20×D18cm、対象年齢3歳以上（Amazon掲載情報（メーカー公式ページは確認できていません））。",
     img: "https://m.media-amazon.com/images/I/71Z+oeDAoAL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0CJ2B1BF4?tag=hide0122-22",
     page: "product-sunarrow-ghibli-totoro-big-howl-s-k9241",
   },
   {
     name: "DADWAY ミッフィー ぬいぐるみ 25cm フラッフィー ピンク",
-    excerpt: "優しい鈴の音とフワフワのお洋服が特徴の25cmのミッフィー。洗濯機で洗え、対象年齢0〜3歳。",
+    excerpt: "優しい鈴の音とフワフワのお洋服が特徴の25cmのミッフィー。洗濯機で洗え、メーカー推奨年齢はおたんじょうから。",
     img: "https://m.media-amazon.com/images/I/51+9xqmftiL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0C7ZM79J9?tag=hide0122-22",
     page: "product-dadway-miffy-fluffy-25cm-pink",
@@ -17490,7 +17490,7 @@ const RANKING_POOL = [
   },
   {
     name: "ティッシュ 360枚(180組) 60箱 クリネックス (ケース品)",
-    excerpt: "ボックスティッシュ。360枚(180組)×60箱(5箱パック×12パック)のケース品、2枚重ね、無香。パルプ100%で蛍光染料不使用。",
+    excerpt: "ボックスティッシュ。360枚(180組)×60箱(5箱パック×12パック)のケース品、2枚重ね。パルプ100%（Amazon掲載情報）。",
     img: "https://m.media-amazon.com/images/I/61kz9g48QOL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B06Y2THDMP?tag=hide0122-22",
     page: "product-kleenex-tissue-360-60box-case",
@@ -17504,7 +17504,7 @@ const RANKING_POOL = [
   },
   {
     name: "NEWクレラップ お徳用レギュラー 30cm×50m",
-    excerpt: "食品用ラップ。幅30cm×長さ50mの1本入り、原材料はポリ塩化ビニリデン。耐熱温度140度・耐冷温度マイナス60度と記載。電子レンジは使い方の注意あり。",
+    excerpt: "食品用ラップ。幅30cm×長さ50m、原材料はポリ塩化ビニリデン。入数1本はAmazon掲載情報の記載。耐熱温度140度・耐冷温度マイナス60度と記載。電子レンジは使い方の注意あり。",
     img: "https://m.media-amazon.com/images/I/515GkuogMQL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0012VQLKY?tag=hide0122-22",
     page: "product-kureha-new-kurelap-regular-30cm-50m",
@@ -19926,7 +19926,7 @@ const RANKING_POOL = [
   },
   {
     name: "タカラトミー トミカビークルタウン ビッグに変形 2階だてバスロータリー",
-    excerpt: "トミカで遊ぶ街のセット。2階だてバスロータリー、トミカ付き、3歳以上、電池不要。",
+    excerpt: "トミカで遊ぶ街のセット。2階だてバスロータリー、トミカ付き。対象年齢3歳以上と電池不要はAmazon掲載情報（メーカー公式ページには記載がありません）の記載。",
     img: "https://m.media-amazon.com/images/I/717Oh3wHMjL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0GPPHVJ31?tag=hide0122-22",
     page: "product-takaratomy-tomica-vehicletown-2floor-bus-rotary",
@@ -19940,7 +19940,7 @@ const RANKING_POOL = [
   },
   {
     name: "バンダイ DXブレーザーブレス 最強なりきりセット",
-    excerpt: "『ウルトラマンブレーザー』の変身アイテム。7つのLEDの回転発光とストーン10種付き、3歳以上。",
+    excerpt: "『ウルトラマンブレーザー』の変身アイテム。7つのLEDの回転発光とストーン10種付き。対象年齢3歳以上はAmazon掲載情報（メーカー公式ページは確認できていません）の記載。",
     img: "https://m.media-amazon.com/images/I/81WlWQq+P-L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0C2BTKYNP?tag=hide0122-22",
     page: "product-bandai-ultraman-blazer-dx-blazer-bless",
@@ -19982,35 +19982,35 @@ const RANKING_POOL = [
   },
   {
     name: "サンエックス リラックマ 立てるリラックマぬいぐるみ MV26001",
-    excerpt: "立たせて飾れるリラックマのぬいぐるみ。約H375mm・ガラスペレット入り・6歳以上。",
+    excerpt: "立たせて飾れるリラックマのぬいぐるみ。約H375mm・ガラスペレット入り。",
     img: "https://m.media-amazon.com/images/I/71fqK2rQvUL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0FHPCHMH8?tag=hide0122-22",
     page: "product-sanx-rilakkuma-tateru-plush-mv26001",
   },
   {
     name: "セキグチ ムーミン マシュマロぬいぐるみ ムーミン M",
-    excerpt: "ムーミンのマシュマロぬいぐるみMサイズ。約高さ32cm・ポリエステル・18か月以上。",
+    excerpt: "ムーミンのマシュマロぬいぐるみMサイズ。約高さ32cm。",
     img: "https://m.media-amazon.com/images/I/51nfR6QLccL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B07VT995WL?tag=hide0122-22",
     page: "product-sekiguchi-moomin-marshmallow-plush-m",
   },
   {
     name: "セキグチ ドラえもん ぬいぐるみ M 695393",
-    excerpt: "セキグチのドラえもん スタンダードぬいぐるみMサイズ。約H24×W18×D16cm・6歳以上。",
+    excerpt: "セキグチのドラえもん スタンダードぬいぐるみMサイズ。約H24×W18×D16cm・3歳以上。",
     img: "https://m.media-amazon.com/images/I/51cEJduAyeL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DFYD1MNF?tag=hide0122-22",
     page: "product-sekiguchi-doraemon-plush-m-695393",
   },
   {
     name: "タカラトミーアーツ ディズニー Nuiパン ぬいぐるみS ミッキーマウス(すわり)",
-    excerpt: "パンのような見た目のディズニーぬいぐるみ。ミッキーマウス（すわり）・高さ約19cm・6歳以上。",
+    excerpt: "パンのような見た目のディズニーぬいぐるみ。ミッキーマウス（すわり）・高さ約19cm・6歳以上（Amazon掲載情報（メーカー公式ページには記載がありません））。",
     img: "https://m.media-amazon.com/images/I/61NnrC-2N0L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DPMJT9G6?tag=hide0122-22",
     page: "product-takaratomyarts-disney-nuipan-mickey-sitting-s",
   },
   {
     name: "セキグチ NETFLIX ONE PIECE Season2 チョッパーぬいぐるみ 656103",
-    excerpt: "Netflix実写ドラマ版『ONE PIECE』シーズン2のチョッパーぬいぐるみ。約H27cm・6歳以上。",
+    excerpt: "Netflix実写ドラマ版『ONE PIECE』シーズン2のチョッパーぬいぐるみ。約H27cm。",
     img: "https://m.media-amazon.com/images/I/61zWZNfIx5L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0GR2RPPXM?tag=hide0122-22",
     page: "product-sekiguchi-netflix-onepiece-chopper-plush-656103",
@@ -20430,14 +20430,14 @@ const RANKING_POOL = [
   },
   {
     name: "いなば 焼ささみ チキンミックス味 10本 猫用おやつ",
-    excerpt: "若鶏のささみを香ばしく焼き上げた、小さめの食べきりサイズの猫用おやつ。チキンミックス味で10本入り、保存料・発色剤・着色料不使用と案内されています。",
+    excerpt: "若鶏のささみを香ばしく焼き上げた、小さめの食べきりサイズの猫用おやつ。チキンミックス味で10本入り、保存料・着色料不使用と案内されています。",
     img: "https://m.media-amazon.com/images/I/61+FRB0NAXL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0BG6VNTGW?tag=hide0122-22",
     page: "product-inaba-yakisasami-chicken-mix-cat-10",
   },
   {
     name: "ペティオ できたて厨房 キャット 蒸しささみ プチ 1切れ×10パック",
-    excerpt: "素材そのままのささみをやわらかく蒸した猫用おやつ。1切れずつの個包装で、ほたてとかにのエキスを配合し、保存料・着色料不使用と案内された10パック入りです。",
+    excerpt: "鶏ササミをやわらかく蒸した猫用おやつ。1切れ×10パック入りで、原材料にほたてエキス、かにエキスを含みます。",
     img: "https://m.media-amazon.com/images/I/71pd1vFhVIL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B00MO2AHH8?tag=hide0122-22",
     page: "product-petio-dekitate-chubo-cat-steamed-sasami-petit-10",
@@ -21349,7 +21349,7 @@ const RANKING_POOL = [
   },
   {
     name: "KONG コングジギーズ チキン味",
-    excerpt: "コングSサイズ用のスティック状おやつ。穀物不使用で、デンタルケア・トレーニング用途に使える。",
+    excerpt: "コングSサイズ用のスティック状おやつ。穀物不使用（Amazon掲載情報）で、デンタルケア・トレーニング用途に使える。",
     img: "https://m.media-amazon.com/images/I/71FrhQPS2uL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0036D6K8O?tag=hide0122-22",
     page: "product-kong-ziggies-chicken-s",
@@ -21468,7 +21468,7 @@ const RANKING_POOL = [
   },
   {
     name: "ウィスパー うすさら安心 220cc 24枚",
-    excerpt: "安心用の尿とりパッド。長時間の外出や就寝時の安心感を重視。",
+    excerpt: "安心用の尿とりパッド。吸収量目安は220cc、24枚入り。",
     img: "https://m.media-amazon.com/images/I/81U7Zqg8JbL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0DFLMZYSB?tag=hide0122-22",
     page: "product-whisper-ususara-anshin-220cc-24",
@@ -22532,7 +22532,7 @@ const RANKING_POOL = [
   },
   {
     name: "ジーピー カタン スタンダード版 2026年版",
-    excerpt: "資源を集めて島を開拓する戦略ボードゲームの基本セット。3〜4人・8歳以上・60分以上。デザイン刷新の2026年版。",
+    excerpt: "資源を集めて島を開拓する戦略ボードゲームの基本セット。3〜4人・8歳以上・約60分。デザイン刷新の2026年版。",
     img: "https://m.media-amazon.com/images/I/81xuRjMI7AL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0GNLZX2DJ?tag=hide0122-22",
     page: "product-gp-catan-standard-2026",
@@ -22952,7 +22952,7 @@ const RANKING_POOL = [
   },
   {
     name: "キュキュット 【大容量】食器洗い乾燥機専用 クリア除菌 粉末タイプ オレンジオイル配合 つめかえ用 800ｇ",
-    excerpt: "食器洗い乾燥機専用の粉末洗剤。つめかえ用800g、グレープフルーツの香り(微香性)。成分に酵素や漂白剤(炭酸塩)を含む。",
+    excerpt: "食器洗い乾燥機専用の粉末洗剤。つめかえ用800g、オレンジの香り（オレンジオイル配合）。成分に酵素や漂白剤(炭酸塩)を含む。",
     img: "https://m.media-amazon.com/images/I/712duJ8KfGL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0FP2DRWT5?tag=hide0122-22",
     page: "product-kyukyutto-dishwasher-powder-clear-jokin-refill-800",
@@ -23008,7 +23008,7 @@ const RANKING_POOL = [
   },
   {
     name: "スクラビングバブル 風呂釜洗浄剤 ジャバ 2つ穴用 粉末タイプ 120g×3個",
-    excerpt: "追いだき配管用の風呂釜洗浄剤。2つ穴用の粉末タイプで、120g×3個入り、無香料。メーカーはジョンソン。",
+    excerpt: "追いだき配管用の風呂釜洗浄剤。2つ穴用の粉末タイプで、120g×3個入り、無香料（Amazon掲載情報（メーカー公式ページには記載がありません））。メーカーはジョンソン。",
     img: "https://m.media-amazon.com/images/I/81Rlq2uFK1L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B01MTETC4U?tag=hide0122-22",
     page: "product-scrubbing-bubbles-jaba-2hole-120x3",
@@ -23351,7 +23351,7 @@ const RANKING_POOL = [
   },
   {
     name: "いなば ちゅ~るビッツ とりささみバラエティ 12g×28袋 犬用おやつ",
-    excerpt: "外はふっくら、中はちゅ~る入りの犬用おやつ。チキン・ビーフ・野菜の3つの味、12g×28袋入りで、1袋約20kcalと記載。",
+    excerpt: "外はふっくら、中はちゅ~る入りの犬用おやつ。とりささみ ビーフ入り・チーズ入り・軟骨入りの3つの味、12g×28袋入りで、1袋約20kcalと記載。",
     img: "https://m.media-amazon.com/images/I/711QDnHSDmL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0BG4MLKSN?tag=hide0122-22",
     page: "product-inaba-churubitz-torisasami-variety-12g28",
@@ -25129,7 +25129,7 @@ const RANKING_POOL = [
   },
   {
     name: "カゴメ 野菜スープ 野菜たっぷりスープ SO-50 160g×4種×各4袋 計16袋 長期保存対応",
-    excerpt: "カゴメ 野菜たっぷりスープ SO-50（160g×4種×各4袋）。製造日から5.5年の賞味期間、食塩相当量1食あたり1g以下、1袋50〜86kcal、アレルゲンは商品ページ記載の通り。",
+    excerpt: "カゴメ 野菜たっぷりスープ SO-50（160g×4種×各4袋）。賞味期間は製造日から5.5年、食塩相当量は1食（160g）あたり1g以下とAmazon表に記載（メーカー欄は1袋（160g）当たり0.8〜0.9g、賞味期間の記載なし）、1袋50〜86kcal、アレルゲンは商品ページ記載の通り。",
     img: "https://m.media-amazon.com/images/I/81GhaIGSOmL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B084DRZ4JQ?tag=hide0122-22",
     page: "product-kagome-yasai-soup-so-50",
@@ -25325,7 +25325,7 @@ const RANKING_POOL = [
   },
   {
     name: "山崎産業(Yamazaki Sangyo)【日本製】結露 取り ワイパー S 窓 ガラス ボトル 容量 200ml 水切り 水滴 除去 掃除 カビ 対策 スクイジー 浴室 332519",
-    excerpt: "山崎産業 結露取りワイパー S 332519。独自のヘッド形状で水滴を集める、透明ボトル（容量約200ml）、ヘッドABS・ボトルPP・ブレードPVC、幅213mm、190g、日本製。",
+    excerpt: "山崎産業 結露取りワイパー S 332519。独自のヘッド形状で水滴を集める、透明ボトル（容量約200ml）、ヘッドABS・ボトルPP・ブレードPVC、使用サイズ 幅370×奥行45×高さ213mm（メーカー表記）、約100g、日本製。",
     img: "https://m.media-amazon.com/images/I/71ubq1zO6KL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B000FQOVT0?tag=hide0122-22",
     page: "product-yamazaki-sangyo-condensation-wiper-s-332519",
@@ -27649,7 +27649,7 @@ const RANKING_POOL = [
   },
   {
     name: "green cola (グリーン コーラ) 500ml 24本 [ 炭酸 ][ コーラ ][ ゼロカロリー ][ アサヒ飲料 ]",
-    excerpt: "アサヒ飲料 green cola（グリーン コーラ）500ml×24本。100mLあたり0kcal・糖類0g、カフェイン11mg、甘味料スクラロース・ステビア、保存料不使用と記載。",
+    excerpt: "アサヒ飲料 green cola（グリーン コーラ）500ml×24本。100mLあたり0kcal・糖類0g、カフェイン約10mg（100mLあたり）、甘味料スクラロース・ステビア、保存料不使用と記載。",
     img: "https://m.media-amazon.com/images/I/61pdZY48PvL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0H75QM1RZ?tag=hide0122-22",
     page: "product-asahi-green-cola-500ml-24",
