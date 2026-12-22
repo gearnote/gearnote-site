@@ -467,3 +467,95 @@ document.addEventListener("DOMContentLoaded", () => {
   r.defer = true;
   document.head.appendChild(r);
 })();
+
+// 2026-12-23 UX helpers (HTMLは変えずに表示だけ補う): ガイド目次 / 表の見やすさ(スマホ) / スキップリンク / メニューの状態 / 全ガイド・ランキングへの入口
+(function () {
+  function ready(fn) { if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn); }
+  ready(function () {
+    // 1) スキップリンク
+    try {
+      var firstSec = document.querySelector("header.site-header ~ .wrap, header.site-header ~ section, header.site-header ~ main");
+      if (firstSec && !document.getElementById("main-content")) {
+        var nxt = document.querySelector("header.site-header ~ section") || firstSec;
+        nxt.id = nxt.id || "main-content";
+        var sk = document.createElement("a");
+        sk.href = "#" + nxt.id; sk.className = "skip-link"; sk.textContent = "本文へ移動";
+        document.body.insertBefore(sk, document.body.firstChild);
+      }
+    } catch (e) {}
+    // 2) メニューボタンの開閉状態
+    try {
+      var tg = document.querySelector(".nav-toggle"), nv = document.querySelector(".main-nav");
+      if (tg && nv) {
+        tg.setAttribute("aria-expanded", "false");
+        new MutationObserver(function () { tg.setAttribute("aria-expanded", nv.classList.contains("open") ? "true" : "false"); })
+          .observe(nv, { attributes: true, attributeFilter: ["class"] });
+      }
+    } catch (e) {}
+    // 3) スマホのメニューに「すべてのガイド」「すべてのランキング」を足す
+    try {
+      var items = document.querySelectorAll(".main-nav .nav-item.has-sub");
+      items.forEach(function (it) {
+        var top = it.querySelector("a.nav-top"); var sub = it.querySelector(".nav-sub-in");
+        if (!top || !sub) return;
+        var h = top.getAttribute("href");
+        var label = h === "guides" ? "すべての選び方ガイド" : h === "rankings" ? "すべてのランキング・比較" : h === "all-products" ? "すべてのジャンル" : null;
+        if (!label) return;
+        if (sub.querySelector('a[href="' + h + '"]')) return;
+        var a = document.createElement("a"); a.href = h; a.textContent = label; a.className = "nav-sub-all";
+        sub.insertBefore(a, sub.firstChild);
+      });
+    } catch (e) {}
+    // 4) ガイドの目次(見出し6つ以上のときだけ)
+    try {
+      if (document.querySelector(".pd-guide-title")) {
+        var hs = [].slice.call(document.querySelectorAll(".pd-deep .pd-deep-heading"));
+        if (hs.length >= 6 && !document.querySelector(".pd-toc")) {
+          var det = document.createElement("details"); det.className = "pd-toc";
+          var sm = document.createElement("summary"); sm.textContent = "この記事の目次（" + hs.length + "項目）"; det.appendChild(sm);
+          var ol = document.createElement("ol");
+          hs.forEach(function (h, i) {
+            var sec = h.closest(".pd-deep-section") || h;
+            if (!sec.id) sec.id = "sec-" + (i + 1);
+            var li = document.createElement("li"), a = document.createElement("a");
+            a.href = "#" + sec.id;
+            a.textContent = h.textContent.replace(/^\s*\d+\s*/, "").trim();
+            li.appendChild(a); ol.appendChild(li);
+          });
+          det.appendChild(ol);
+          var deep = document.querySelector(".pd-deep");
+          deep.insertBefore(det, deep.firstChild);
+        }
+      }
+    } catch (e) {}
+    // 5) 表: 全行同じ値の列は、スマホでは隠す / 先頭が「商品」の表は商品名の列を固定
+    try {
+      document.querySelectorAll("table.compare-table.guide-table").forEach(function (t) {
+        if (!t.tHead || !t.tBodies[0]) return;
+        var heads = [].slice.call(t.tHead.rows[0].cells);
+        if (heads.length < 5) return;
+        var rows = [].slice.call(t.tBodies[0].rows);
+        if (rows.length < 4) return;
+        if (heads[0].textContent.trim() === "商品") t.classList.add("gt-sticky");
+        for (var c = 1; c < heads.length; c++) {
+          var first = null, same = true;
+          for (var r = 0; r < rows.length; r++) {
+            var cell = rows[r].cells[c]; if (!cell) { same = false; break; }
+            var tx = cell.textContent.replace(/\s+/g, " ").trim();
+            if (first === null) first = tx; else if (tx !== first) { same = false; break; }
+          }
+          if (same && first && first !== "記載なし") {
+            heads[c].classList.add("gt-uniform");
+            rows.forEach(function (r) { if (r.cells[c]) r.cells[c].classList.add("gt-uniform"); });
+            var cap = t.parentNode.querySelector(".gt-uniform-note");
+            if (!cap) {
+              cap = document.createElement("p"); cap.className = "gt-uniform-note pd-source-note";
+              t.parentNode.parentNode.insertBefore(cap, t.parentNode.nextSibling);
+            }
+            cap.textContent = "※ 「" + heads[c].textContent.trim() + "」は全行「" + first + "」です（スマホでは表から省いています）。";
+          }
+        }
+      });
+    } catch (e) {}
+  });
+})();
