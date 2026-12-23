@@ -6,356 +6,356 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>本・文房具の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-books</link>
+    <guid isPermaLink="true">https://gearnote.net/category-books</guid>
+    <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。ペン先の太さ、罫線や枚数、収容枚数、対応機種など、小分類ごとの仕様の見方と比較ページへの入口もあります。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>車・バイク用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>介護用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
     <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-smart</link>
     <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
     <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アブラサス 小さい財布 の仕様｜重さ・サイズ（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-abrasus-chiisai-saifu-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-abrasus-chiisai-saifu-black</guid>
-    <description>アブラサス（abrAsus）小さい財布の仕様。メーカーページではサイズ縦約60mm×横約90mm×厚約10mm（未収納時）、重さ約32g、素材は天然牛革エンボス加工と記載があります（確認日 2026-11-27）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ブラザー HL-L2460DWとHL-L3240CDWの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-brother-hl-l2460dw-vs-hl-l3240cdw</guid>
+    <description>ブラザー HL-L2460DWとHL-L3240CDWの違いを、印刷方式・プリント速度・解像度・サイズ・重量の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン ガジェタブルR ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-gadgetable-r-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-gadgetable-r-backpack</guid>
-    <description>ace.GENE(エースジーン) ビジネスリュック ガジェタブルR 14.0インチPC対応の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>プリンター・複合機の選び方ガイド｜インクジェットとレーザー・用紙サイズ・接続・印刷速度・ラベル・フォト印刷の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-printer</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-printer</guid>
+    <description>インクジェット複合機とレーザープリンターの違い、A4とA3の用紙サイズ、印刷速度（ppm・ipm）と解像度、無線LAN・有線LAN・USBの接続、ADFと両面印刷、ラベルライターやフォトプリンターの読み方を、当サイト掲載のブラザー・エプソン・キヤノン・Xiaomi・NIIMBOTの記載値とあわせて解説します。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン ホバーライトショルダーバッグの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-hoverlight-shoulder-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-hoverlight-shoulder-bag</guid>
-    <description>エースジーン ショルダーバッグ ホバーライト 59010の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ベルトラボ 姫路レザーベルト BLLB0344の仕様｜サイズ・重さ（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-beltlabo-himeji-leather-belt</link>
+    <guid isPermaLink="true">https://gearnote.net/product-beltlabo-himeji-leather-belt</guid>
+    <description>ベルトラボ 姫路レザーベルト BLLB0344の仕様。サイズ・重さはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ace.GENE ジェットエクセルの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-jetexcel-hard-suitcase</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-jetexcel-hard-suitcase</guid>
-    <description>ace.GENE スーツケース 機内持ち込み 13.3インチPC キャリーケース ジェットエクセルの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ BSH01 モニターアーム シングル ブラックの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-bsh01-monitor-arm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-bsh01-monitor-arm</guid>
+    <description>BenQ BSH01 モニターアーム シングル ブラックの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。BenQ BSH01 モニターアームの特徴を整理。対応モニター重量やVESA規格、メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン ラグレンティス ビジネスリュックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-ragrentice-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-ragrentice-backpack</guid>
-    <description>エースジーン ラグレンティス リュックサック 68322の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ GV50 天井モバイルプロジェクターの仕様｜寸法・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-gv50-ceiling-projector</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-gv50-ceiling-projector</guid>
+    <description>BenQ GV50 天井モバイルプロジェクターの仕様。寸法・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。BenQ GV50 天井モバイルプロジェクターの特徴を整理。バッテリー内蔵やGoogle TV対応、自動補正機能、メリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>エースジーン スリファムヘザー レディースリュック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-acegene-slifum-heather-womens-backpack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-acegene-slifum-heather-womens-backpack</guid>
-    <description>エースジーン スリファムヘザー レディース ビジネスリュック 15インチ対応 11012の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ GW2490T 23.8インチ アイケアモニターの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-gw2490t-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-gw2490t-monitor</guid>
+    <description>BenQ GW2490T 23.8インチ アイケアモニターの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。BenQ GW2490T アイケアモニターの特徴を整理。高さ調整・ピボット機能や輝度自動調整、メリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セガフェイブ プリちぃビーンズ アンパンマンの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anpanman-purichi-beans-plush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anpanman-purichi-beans-plush</guid>
-    <description>セガフェイブ(SEGA FAVE) プリちぃ ビーンズ コレクション アンパンマンの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ GW2791P 27インチ アイケアモニター FHD IPS 120Hzの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-gw2791p-27-fhd-ips-120hz-eyecare-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-gw2791p-27-fhd-ips-120hz-eyecare-monitor</guid>
+    <description>BenQ GW2791P 27インチ アイケアモニター FHD IPS 120Hzの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アヴィレックス ボディーバッグ AVX591の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-body-bag-avx591</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-body-bag-avx591</guid>
-    <description>アヴィレックス(Avirex) ボディーバッグ AVX591の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ iScreenBar モニターライト iMac向けの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-iscreenbar</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-iscreenbar</guid>
+    <description>BenQ iScreenBarモニターライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX ロゴプリント コンビベルト の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-combi-belt-ax4204</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-combi-belt-ax4204</guid>
-    <description>AVIREX ロゴプリント レザー テープ材 コンビベルト AX4204の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ MindDuo 2 学習用デスクライトの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-minduo-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-minduo-2</guid>
+    <description>BenQ MindDuo 2学習用デスクライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アヴィレックス ミリタリー ベーシック ファティーグ カーゴパンツ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-fatigue-cargo-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-fatigue-cargo-pants</guid>
-    <description>アヴィレックス ミリタリー ベーシック ファティーグ パンツ カーゴパンツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ MOBIUZ EX251 24.5インチ ゲーミングモニター の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-mobiuz-ex251-gaming-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-mobiuz-ex251-gaming-monitor</guid>
+    <description>BenQ MOBIUZ EX251 ゲーミングモニターの特徴を整理。220Hz・1msの応答速度やDisplayHDR 400、メリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アヴィレックス 大容量ヒューズボックスリュック AVX598の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-fusebox-backpack-avx598</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-fusebox-backpack-avx598</guid>
-    <description>アヴィレックス(Avirex) 大容量ヒューズボックスリュック AVX598 30Lの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ MOBIUZ EX271QP 27インチ WQHD 260Hz IPS ゲーミングモニターの仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-mobiuz-ex271qp-27-wqhd-260hz-ips-gaming-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-mobiuz-ex271qp-27-wqhd-260hz-ips-gaming-monitor</guid>
+    <description>BenQ MOBIUZ EX271QP 27インチ WQHD 260Hz IPS ゲーミングモニターの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX デイリー ヘンリーネック半袖Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-henley-tee</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-henley-tee</guid>
-    <description>アヴィレックス DAILY RIB S/S HENLY NECK TEE ヘンリーネック半袖Tシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ ScreenBar Halo モニターライト 無線リモコン付きの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-screenbar-halo</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-screenbar-halo</guid>
+    <description>BenQ ScreenBar Haloモニターライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX イーグルシリーズ ヒップバッグ AVX3521の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-hip-bag-avx3521</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-hip-bag-avx3521</guid>
-    <description>アヴィレックス イーグルシリーズ ボディバッグ・ヒップバッグ・ウエストバッグ AVX3521の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ ScreenBar Halo 2 モニターライト バックライト搭載モデルの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-screenbar-halo-2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-screenbar-halo-2</guid>
+    <description>BenQ ScreenBar Halo 2 モニターライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX ブーツ HORNETの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-hornet-boots</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-hornet-boots</guid>
-    <description>AVIREX(アビレックス) ブーツ HORNETの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ ScreenBar Max モニターライト デュアルモニター向けの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-screenbar-max</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-screenbar-max</guid>
+    <description>BenQ ScreenBar Maxモニターライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX MA-1 リモデル マーク2 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-ma1-remodel-mark2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-ma1-remodel-mark2</guid>
-    <description>AVIREX MA-1 リモデル マーク2 フライトジャケットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ ScreenBar Pro モニターライト アップグレードモデルの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-screenbar-pro</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-screenbar-pro</guid>
+    <description>BenQ ScreenBar Proモニターライトの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX ミリタリー ローキャップ(XL)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-military-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-military-cap</guid>
-    <description>アヴィレックス ミリタリー ローキャップ 大きいサイズXLの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ ScreenBar モニターライト スタンダードモデルの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-screenbar-standard</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-screenbar-standard</guid>
+    <description>BenQ ScreenBarモニターライト スタンダードモデルの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アヴィレックス トートバッグ スーパーホーネット AVX600 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-superhornet-tote-bag</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-superhornet-tote-bag</guid>
-    <description>アヴィレックス トートバッグ スーパーホーネット AVX600の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BenQ ZOWIE XL2540X+ 24.1インチ フルHD 280Hzの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-benq-zowie-xl2540xplus-monitor</link>
+    <guid isPermaLink="true">https://gearnote.net/product-benq-zowie-xl2540xplus-monitor</guid>
+    <description>BenQ ZOWIE XL2540X+ 24.1インチ フルHD 280Hzの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。BenQ ZOWIE XL2540X+ esportsゲーミングモニターの特徴を整理。280Hzリフレッシュレート・Fast TNパネル・Black eQualizerなど、メリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX ブーツ TIGERの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-tiger-boots</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-tiger-boots</guid>
-    <description>AVIREX(アビレックス) ブーツ TIGERの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Bestway Rangs キッズプール 70×30cm 3リング 51033の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bestway-rangs-kids-pool-3ring-70x30</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bestway-rangs-kids-pool-3ring-70x30</guid>
+    <description>Bestway Rangs キッズプール 70×30cm 3リング 51033の特徴を整理。容量43L・修理パッチ付きのビニールプールの仕様をまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AVIREX デイリー ジップ リブ パーカーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-avirex-zip-parka</link>
-    <guid isPermaLink="true">https://gearnote.net/product-avirex-zip-parka</guid>
-    <description>アヴィレックス DAILY FULLZIP RIB PARKA デイリー ジップ リブ パーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BEYBLADE X シルバーウルフ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-beyblade-x-silverwolf</link>
+    <guid isPermaLink="true">https://gearnote.net/product-beyblade-x-silverwolf</guid>
+    <description>BEYBLADE X ベイブレードX UX-08 スターター シルバーウルフ 3-80FBの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AXE(アックス) ブラック デフィニティブホールド マッドワックス 65g の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-axe-black-definitive-mud-wax-65g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-axe-black-definitive-mud-wax-65g</guid>
-    <description>AXE(アックス) ブラック デフィニティブホールド マッドワックス 65gの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BIALETTI(ビアレッティ) モカエキスプレス 3カップ用 直火式 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bialetti-moka-express-3cup</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bialetti-moka-express-3cup</guid>
+    <description>BIALETTI(ビアレッティ) モカエキスプレス 3カップ用 直火式 エスプレッソメーカー マキネッタの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AXE(アックス) フレグランス ボディスプレー クリック 60g×3個 リーフレット付き の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-axe-click-bodyspray-60g-3set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-axe-click-bodyspray-60g-3set</guid>
-    <description>AXE(アックス) フレグランス ボディスプレー クリック 60g×3個の特徴を整理。スパイシーシトラス系の香りやメリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ビベッタ 長袖お食事エプロン ウルトラビブ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bibetta-ultra-bib-longsleeve-elephant</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bibetta-ultra-bib-longsleeve-elephant</guid>
+    <description>ビベッタ ウルトラビブの仕様を整理。6か月〜30か月・ネオプレン素材・洗濯機洗い対応（Amazon掲載）など特徴と注意点をまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AXE(アックス) フレグランス ボディスプレー ダークテンプテーション 単品 60mlの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-axe-darktemptation-bodyspray-60ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-axe-darktemptation-bodyspray-60ml</guid>
-    <description>AXE(アックス) フレグランス ボディスプレー ダークテンプテーションの特徴を整理。ダークチョコレートのさりげない香りやメリット・デメリットをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ベビービョルン ベビースタイ フリーサイズ 単品 パウダーピンク（シリコン不使用・約66g）の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bjorn-baby-bib-powder-pink</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bjorn-baby-bib-powder-pink</guid>
+    <description>ベビービョルン ベビースタイ フリーサイズ 単品 パウダーピンク（シリコン不使用・約66g）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AXE(アックス) フレグランス ボディスプレー エッセンス 60g×3個 リーフレット付き の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-axe-essence-bodyspray-60g-3set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-axe-essence-bodyspray-60g-3set</guid>
-    <description>AXE(アックス) フレグランス ボディスプレー エッセンス 60g×3個の特徴を整理。パウダリーフローラル系の香りやメリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ブラックキャップ ゴキブリ駆除剤の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-blackcap-cockroach-bait</link>
+    <guid isPermaLink="true">https://gearnote.net/product-blackcap-cockroach-bait</guid>
+    <description>ブラックキャップ ゴキブリ駆除剤 [12個入]の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AXE(アックス) フレグランス ボディスプレー キロ 60g×3個 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-axe-kilo-bodyspray-60g-3set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-axe-kilo-bodyspray-60g-3set</guid>
-    <description>AXE(アックス) フレグランス ボディスプレー キロ 60g×3個 リーフレット付きの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>マテルゲーム(Mattel Game) ブロックス(Blokus) ブロックス の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-blokus-board-game</link>
+    <guid isPermaLink="true">https://gearnote.net/product-blokus-board-game</guid>
+    <description>マテルゲーム ブロックス(Blokus) ボードゲームの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AXE(アックス) フレグランス ボディスプレー スウィート 60g×3個 リーフレット付きの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-axe-sweet-bodyspray-60g-3set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-axe-sweet-bodyspray-60g-3set</guid>
-    <description>AXE(アックス) フレグランス ボディスプレー スウィートの特徴を整理。フルーティーフローラルの香りやメリット・デメリットをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ブルーエア 空気清浄機 22畳 Blue Max 3250i リビング 寝室の仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-blueair-air-purifier-blue-max-3250i</link>
+    <guid isPermaLink="true">https://gearnote.net/product-blueair-air-purifier-blue-max-3250i</guid>
+    <description>ブルーエア 空気清浄機 22畳 Blue Max 3250i リビング 寝室 センサー搭載の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コカ・コーラ 綾鷹の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ayataka-green-tea</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ayataka-green-tea</guid>
-    <description>コカ・コーラ 綾鷹の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ブルーエア Blue Mini Max 小型空気清浄機 12畳 グレー（オンラインモデル）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-blueair-blue-mini-max-air-purifier-12jo</link>
+    <guid isPermaLink="true">https://gearnote.net/product-blueair-blue-mini-max-air-purifier-12jo</guid>
+    <description>ブルーエア Blue Mini Max 小型空気清浄機 12畳 グレー（オンラインモデル）の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>AZ 超強力 解氷スプレー 420ml DE-ICER AW764 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-az-de-icer-spray-420-aw764</link>
-    <guid isPermaLink="true">https://gearnote.net/product-az-de-icer-spray-420-aw764</guid>
-    <description>AZ 超強力 解氷スプレー 420ml DE-ICER AW764の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>液体ブルーレットおくだけ除菌EX フレグランス 本体 ホワイトホワイティッシュリリー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bluelet-okudake-jokin-ex-fragrance-white-lily-body</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bluelet-okudake-jokin-ex-fragrance-white-lily-body</guid>
+    <description>液体ブルーレットおくだけ除菌EX フレグランス 本体 ホワイティッシュリリーの仕様を整理。成分、使えないトイレ、使い方などをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アズマ アズマジック 油汚れ洗剤 キッチンクリーナー 換気扇 400ml CH862の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-azuma-azumagic-oil-stain-cleaner-400-ch862</link>
-    <guid isPermaLink="true">https://gearnote.net/product-azuma-azumagic-oil-stain-cleaner-400-ch862</guid>
-    <description>アズマ アズマジック 油汚れ洗剤 キッチンクリーナー 換気扇 400ml CH862の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。アズマ アズマジック 油汚れ洗剤 キッチンクリーナー 換気扇 400ml CH862の仕様を整理。液性、成分、使える場所、使用上の注意点などをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>液体ブルーレットおくだけ プレミアムパフューム 水洗トイレ用 洗浄剤の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bluelet-okudake-premium-perfume-fleur-savon-70x4</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bluelet-okudake-premium-perfume-fleur-savon-70x4</guid>
+    <description>液体ブルーレットおくだけ プレミアムパフューム フルールシャボン つけ替用の特徴を整理。タンクの上に置く洗浄剤の使い方、向き不向き、注意点をまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アズマ工業 お風呂床用ブラシスポG 浴室床洗い BT751の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-azuma-bath-floor-brush-sponge-g-bt751</link>
-    <guid isPermaLink="true">https://gearnote.net/product-azuma-bath-floor-brush-sponge-g-bt751</guid>
-    <description>アズマ工業 お風呂床用ブラシスポG 浴室床洗い BT751の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。アズマ工業 お風呂床用ブラシスポG 浴室床洗い BT751の仕様を整理。材質、サイズ、使える素材、ブラシの特徴などをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ブルーレットスタンピー 除菌 フレッシュコットン つけ替用の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bluelet-stampy-fresh-cotton-refill-3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bluelet-stampy-fresh-cotton-refill-3</guid>
+    <description>ブルーレットスタンピー 除菌 黒ズミ対策 フレッシュコットンの香り つけ替用の特徴を整理。貼るタイプのトイレ洗浄剤の選び方、メリット・デメリット、使用上の注意をまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アズマ 排水パイプ用洗剤 アズマジック排水パイプ洗浄剤 50g×4包 CH850の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-azuma-magic-drain-pipe-cleaner-50x4</link>
-    <guid isPermaLink="true">https://gearnote.net/product-azuma-magic-drain-pipe-cleaner-50x4</guid>
-    <description>アズマ 排水パイプ用洗剤 アズマジック排水パイプ洗浄剤 50g×4包 CH850の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。アズマ 排水パイプ用洗剤 アズマジック排水パイプ洗浄剤 50g×4包 CH850の仕様を整理。液性、成分、使い方、使用上の注意などをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BLUETTI ポータブル電源 AC2A 204Wh/300W APP遠隔操作の仕様｜寸法・重量・定格出力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bluetti-ac2a-204wh</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bluetti-ac2a-204wh</guid>
+    <description>BLUETTI ポータブル電源 AC2A 204Wh/300W APP遠隔操作 自動切替機能 リン酸鉄リチウムの仕様。寸法・重量・定格出力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アズマ工業 TK伸縮自在 ガラス網戸ワイパー ピンクの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-azuma-tk-telescopic-glass-screen-wiper-pink</link>
-    <guid isPermaLink="true">https://gearnote.net/product-azuma-tk-telescopic-glass-screen-wiper-pink</guid>
-    <description>アズマ工業 TK伸縮自在 ガラス網戸ワイパー ピンクの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。アズマ工業 TK 伸縮自在 ガラス網戸ワイパー ピンクの特徴を整理。網戸を外さず片手で拭ける伸縮式ワイパーの特徴、使い方、向き不向きをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム BISTRO ビストロ ダブルウォール カフェラテカップの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-bistro-cafelatte-cup-450ml-2set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-bistro-cafelatte-cup-450ml-2set</guid>
+    <description>BODUM ボダム BISTRO ビストロ ダブルウォール カフェラテカップ 450ml 2個セット 10608-10の仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>換気扇フィルター 汎用297×341mm A2の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-b1shop-range-hood-filter-a2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-b1shop-range-hood-filter-a2</guid>
-    <description>換気扇フィルター レンジフードフィルター 297×341mm 12枚 汎用品 特厚1cm 難燃性 国産 A2の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム BISTRO ビストロ 電動式コーヒーグラインダー ブラックの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-bistro-electric-grinder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-bistro-electric-grinder</guid>
+    <description>BODUM BISTRO 電動式コーヒーグラインダー ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビービョルン バウンサー Bliss Airの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-babybjorn-bouncer-bliss-air-006102</link>
-    <guid isPermaLink="true">https://gearnote.net/product-babybjorn-bouncer-bliss-air-006102</guid>
-    <description>ベビービョルン バウンサー Bliss Airの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ベビービョルン バウンサーBliss Airの仕様を整理。生後約1か月〜2歳頃・体重目安・メッシュ素材・カバー洗濯可など特徴と注意点をまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM BRAZIL フレンチプレス 350ml ブラックの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-brazil-french-press-350ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-brazil-french-press-350ml</guid>
+    <description>BODUM ボダム ブラジル フレンチプレス コーヒーメーカー 350ml ブラックの特徴を整理。耐熱ガラス製フレンチプレスのメリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ベビービョルン ベビーキャリアMINI Airの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-babybjorn-carrier-mini-air-anthracite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-babybjorn-carrier-mini-air-anthracite</guid>
-    <description>ベビービョルン ベビーキャリアMINI Airの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。ベビービョルン ベビーキャリアMINI Airの仕様を整理。新生児〜12か月目安・3.2〜11kg・重量約500g（メーカー公式）など特徴と注意点をまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム CANTEEN キャンティーン ダブルウォールグラスの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-canteen-doublewall-glass-400ml-2set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-canteen-doublewall-glass-400ml-2set</guid>
+    <description>BODUM CANTEEN ダブルウォールグラス 400ml 2個セットの仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BAL(大橋産業) ブースターケーブル 80A 3.5m DC12V No.1681 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bal-booster-cable-80a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bal-booster-cable-80a</guid>
-    <description>BAL ブースターケーブル80A・3.5mの特徴を整理。対応電流や対応車種の目安、安全な使い方の注意点をまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM シャンボール フレンチプレス 350ml シルバーの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-chambord-french-press-350ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-chambord-french-press-350ml</guid>
+    <description>BODUM シャンボール フレンチプレス 350ml シルバーの仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。BODUM ボダム コーヒーメーカー コーヒープレス CHAMBORD シャンボール フレンチプレス コーヒーメーカー 350ml シルバーの特徴を整理。メリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>BAL(大橋産業) トルクレンチ プレセット型 ラチェット 30〜180N・mの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-bal-torque-wrench-preset-2059</link>
-    <guid isPermaLink="true">https://gearnote.net/product-bal-torque-wrench-preset-2059</guid>
-    <description>BAL(大橋産業) トルクレンチ プレセット型 ラチェット 30〜180N・mの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。BAL トルクレンチ No.2059の特徴を整理。タイヤ交換向けのプレセット型ラチェット式、トルク設定範囲30〜180N・m、付属ソケットと使い方の注意をまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM COLUMBIA フレンチプレス ダブルウォール 500ml シルバーの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-columbia-french-press-500ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-columbia-french-press-500ml</guid>
+    <description>BODUM ボダム コロンビア フレンチプレス コーヒーメーカー ダブルウォール 500ml シルバーの特徴を整理。ステンレス二重構造の保温性とメリット・デメリットをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バルミューダ ザ・ブリュー コーヒーメーカー K06A-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-balmuda-the-brew-k06a-bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-brew-k06a-bk</guid>
-    <description>バルミューダ ザ・ブリュー コーヒーメーカー K06A-BKの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム KENYA ケニア フレンチプレス コーヒーメーカーの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-kenya-french-press-350ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-kenya-french-press-350ml</guid>
+    <description>BODUM KENYA フレンチプレス コーヒーメーカー 350ml ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バルミューダ ザ・グリーンファン DCモーター扇風機 静音 省エネ 日本製の仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-balmuda-the-greenfan-egf-1800-wg</link>
-    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-greenfan-egf-1800-wg</guid>
-    <description>バルミューダ ザ・グリーンファン DCモーター扇風機 静音 省エネ 日本製 BALMUDA The GreenFan EGF-1800-WG (ホワイト×グレー)の仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム LATTEO ラテオ ミルクフローサー 250ml ブラック 1446-01の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-latteo-milk-frother-250ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-latteo-milk-frother-250ml</guid>
+    <description>BODUM LATTEO ミルク泡立て器 250ml ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バルミューダ ザ・ポット 550ml 電気ケトル KPT03JP-CR（クローム）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-balmuda-the-pot-electric-kettle-550ml-kpt03jp-cr</link>
-    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-pot-electric-kettle-550ml-kpt03jp-cr</guid>
-    <description>バルミューダ ザ・ポット 550ml 電気ケトル KPT03JP-CR（クローム）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム PAVINA パヴィーナ ダブルウォールグラス 350mlの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-pavina-doublewall-glass-350ml-2set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-pavina-doublewall-glass-350ml-2set</guid>
+    <description>BODUM ボダム PAVINA パヴィーナ ダブルウォールグラス 350ml 2個セット 4559-10の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バルミューダ ザ・トースター 2026年モデル ブラック KTT02JP-BKの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-bk</link>
-    <guid isPermaLink="true">https://gearnote.net/product-balmuda-the-toaster-2026-ktt02jp-bk</guid>
-    <description>BALMUDA The Toaster 2026年モデル（KTT02JP-BK）の仕様を整理。トーストなど4つの専用モードとスチームデリモード、2枚焼き、消費電力1300W、タイマー15分です。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <title>BODUM ボダム PILATUS ピラトゥス ダブルウォールグラス 350mlの仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bodum-pilatus-doublewall-glass-350ml-2set</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bodum-pilatus-doublewall-glass-350ml-2set</guid>
+    <description>BODUM PILATUS ダブルウォールグラス 350ml 2個セットの仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
