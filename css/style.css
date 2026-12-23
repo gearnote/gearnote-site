@@ -1950,3 +1950,6 @@ html { scroll-padding-top: 88px; }
 .pc-box.good h3 { color: #8fc79a; }
 .pc-box.bad h3 { color: #e39a92; }
 .pd-cat, .pd-verdict strong, .pd-compare-link a { color: var(--brand-light); }
+.fav-btn::after { content: ""; position: absolute; inset: -7px; }
+.to-top-btn { position: fixed; right: 14px; bottom: 76px; z-index: 40; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 1.1rem; line-height: 1; cursor: pointer; box-shadow: var(--shadow-lg, 0 4px 14px rgba(0,0,0,.4)); opacity: 0; pointer-events: none; transition: opacity .2s; }
+.to-top-btn.show { opacity: 1; pointer-events: auto; }

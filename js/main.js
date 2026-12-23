@@ -577,3 +577,19 @@ document.addEventListener("DOMContentLoaded", () => {
     } catch (e) {}
   });
 })();
+
+// 2026-12-23: 「先頭へ」ボタン（画面の高さの約6倍より長いページだけ）
+(function () {
+  window.addEventListener('load', function () {
+    try {
+      var h = document.documentElement.scrollHeight;
+      if (!(h > window.innerHeight * 6)) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'to-top-btn'; b.setAttribute('aria-label', 'ページの先頭へ戻る'); b.textContent = '\u2191';
+      b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      document.body.appendChild(b);
+      var on = function () { b.classList.toggle('show', window.scrollY > window.innerHeight * 1.5); };
+      window.addEventListener('scroll', on, { passive: true }); on();
+    } catch (e) {}
+  });
+})();
