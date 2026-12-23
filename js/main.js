@@ -477,7 +477,16 @@ document.addEventListener("DOMContentLoaded", () => {
       var firstSec = document.querySelector("header.site-header ~ .wrap, header.site-header ~ section, header.site-header ~ main");
       if (firstSec && !document.getElementById("main-content")) {
         var nxt = document.querySelector("header.site-header ~ section") || firstSec;
-        nxt.id = nxt.id || "main-content";
+        // 2026-12-23: ヘッダーとフッターの間を <main> で包む（スクリーンリーダーの「本文へ移動」用）
+        var hd = document.querySelector("header.site-header"), ft = document.querySelector("footer.site-footer");
+        if (hd && ft && hd.parentNode === ft.parentNode && !document.querySelector("main")) {
+          var mn = document.createElement("main"); mn.id = "main-content";
+          hd.parentNode.insertBefore(mn, ft);
+          var cur = hd.nextSibling, mv = [];
+          while (cur && cur !== mn) { mv.push(cur); cur = cur.nextSibling; }
+          mv.forEach(function (n) { if (n.nodeType === 1 && (n.tagName === "SCRIPT" || n.tagName === "NOSCRIPT")) return; mn.appendChild(n); });
+          nxt = mn;
+        } else { nxt.id = nxt.id || "main-content"; }
         var sk = document.createElement("a");
         sk.href = "#" + nxt.id; sk.className = "skip-link"; sk.textContent = "本文へ移動";
         document.body.insertBefore(sk, document.body.firstChild);
@@ -506,9 +515,33 @@ document.addEventListener("DOMContentLoaded", () => {
         sub.insertBefore(a, sub.firstChild);
       });
     } catch (e) {}
+    // 3b) 「ジャンル別」のメニューに全ジャンルを並べる（HTMLは2件だけなので表示時に補う）
+    try {
+      var CATS = [["category-audio","イヤホン・オーディオ"],["category-home","生活家電"],["category-smart","ガジェット・スマホ・PC"],["category-beauty","美容・健康"],["category-food","食べ物"],["category-drinks","飲料"],["category-daily","日用品・消耗品"],["category-baby","ベビー・キッズ"],["category-care","介護用品"],["category-fashion","ファッション"],["category-pets","ペット用品"],["category-sports","スポーツ・アウトドア"],["category-books","本・文房具"],["category-car","車・バイク用品"],["category-kitchen","キッチン用品"],["category-toys","おもちゃ"],["category-games","ゲーム"]];
+      var ni = [].slice.call(document.querySelectorAll(".main-nav .nav-item.has-sub")).filter(function (it) { var a = it.querySelector("a.nav-top"); return a && a.getAttribute("href") === "all-products"; })[0];
+      if (ni) {
+        var sb = ni.querySelector(".nav-sub-in");
+        if (sb && !sb.querySelector('a[href="category-audio"]')) {
+          var have = {}; [].forEach.call(sb.querySelectorAll("a"), function (x) { have[x.getAttribute("href")] = 1; });
+          var anchorEl = sb.querySelector('a[href="new-arrivals"]');
+          CATS.forEach(function (c) {
+            if (have[c[0]]) return;
+            var a = document.createElement("a"); a.href = c[0]; a.textContent = c[1];
+            sb.insertBefore(a, anchorEl || null);
+          });
+          sb.classList.add("nav-sub-cols");
+        }
+      }
+    } catch (e) {}
+    // 3c) 一覧のサムネイル画像は、すぐ隣に商品名の文字があるので読み上げ用の説明を空にする（二重読みを防ぐ）
+    try {
+      [].forEach.call(document.querySelectorAll("a.cat-product-item img.cat-product-thumb, a.compare-row img.compare-row-thumb"), function (im) {
+        if (im.getAttribute("alt")) im.setAttribute("alt", "");
+      });
+    } catch (e) {}
     // 4) ガイドの目次(見出し6つ以上のときだけ)
     try {
-      if (!document.querySelector(".pd-info") && document.querySelector(".pd-deep")) {
+      if (document.querySelector(".pd-deep")) {
         var hs = [].slice.call(document.querySelectorAll(".pd-deep .pd-deep-heading"));
         if (hs.length >= 6 && !document.querySelector(".pd-toc")) {
           var det = document.createElement("details"); det.className = "pd-toc";
