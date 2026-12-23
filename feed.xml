@@ -8,6 +8,13 @@
   <language>ja</language>
   <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>このサイトについて｜GEARNOTE</title>
+    <link>https://gearnote.net/about</link>
+    <guid isPermaLink="true">https://gearnote.net/about</guid>
+    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>全商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/all-products</link>
     <guid isPermaLink="true">https://gearnote.net/all-products</guid>
@@ -15,10 +22,31 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>エースジーンの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-acegene</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-acegene</guid>
+    <description>エースジーン製品の特徴、ビジネスリュック・バッグ・スーツケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-proudmen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
+    <description>PROUDMEN.（プラウドメン）の香水・スキンケア・ボディケア・ヘアケア用品の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -78,108 +106,17 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>おもちゃの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
-    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>楽天市場でも探せる商品一覧（1314商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1314件を、ジャンル別にまとめた一覧です。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
-    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Champion フーデッドスウェットパーカー C3-W101Zの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-champion-hoodie-c3w101z</link>
-    <guid isPermaLink="true">https://gearnote.net/product-champion-hoodie-c3w101z</guid>
-    <description>チャンピオン パーカー 長袖 裏毛 ワンポイントロゴ刺繍 フーデッドスウェットシャツC3-W101Zの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Hanes タンクトップ2枚組の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hanes-tanktop-2pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hanes-tanktop-2pack</guid>
-    <description>ヘインズ タンクトップ(2枚組) 綿100% ノースリーブ HM2-K701の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） RK5299 フラワーレースフリルブラウス の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-rk5299-flower-lace-frill-blouse</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rk5299-flower-lace-frill-blouse</guid>
-    <description>LOWRYS FARM（ローリーズファーム）RK5299「フラワーレースフリルブラウス」の仕様。楽天市場の商品ページに記載された素材とFREEサイズの採寸をまとめています（確認日 2026-12-23）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） SK3463 バルーンMA-1 の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sk3463-balloon-ma1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sk3463-balloon-ma1</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SK3463「バルーンMA-1」の仕様。楽天市場の商品ページに記載された表地・裏地・中わたの素材とFREEサイズの採寸をまとめています（確認日 2026-12-23）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） TD2815 ランダムタックスカート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-td2815-random-tuck-skirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-td2815-random-tuck-skirt</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TD2815「ランダムタックスカート」の仕様。楽天市場の商品ページに記載された素材とFREEサイズの総丈・ウエスト・ヒップをまとめています（確認日 2026-12-23）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>LOWRYS FARM（ローリーズファーム） TQ6211 ラップワイドパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-tq6211-wrap-wide-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tq6211-wrap-wide-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TQ6211「ラップワイドパンツ」の仕様。楽天市場の商品ページに記載された素材とM・Lの丈・ウエスト・ヒップ・股下をまとめています（確認日 2026-12-23）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ユナイテッドアスレ 5.6OZ Tシャツの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-unitedathle-56oz-hq-tshirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-unitedathle-56oz-hq-tshirt</guid>
-    <description>ユナイテッドアスレ 5.6OZ Tシャツ カジュアルハンソデTシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーンの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-acegene</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-acegene</guid>
-    <description>エースジーン製品の特徴、ビジネスリュック・バッグ・スーツケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-proudmen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
-    <description>PROUDMEN.（プラウドメン）の香水・スキンケア・ボディケア・ヘアケア用品の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
     <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +292,69 @@
     <link>https://gearnote.net/feature-furusato-nozei-2026</link>
     <guid isPermaLink="true">https://gearnote.net/feature-furusato-nozei-2026</guid>
     <description>Amazonふるさと納税を使う前に知っておきたい、制度のしくみ、年内の寄附と手続きの目安、控除上限額の確認、選び方と注意点をまとめた特集。返礼品カテゴリーへの入口も掲載しています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>新生活・一人暮らしスタート特集｜そろえるものを用途別に整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-new-life-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-new-life-2026</guid>
+    <description>新生活・一人暮らしの準備を、キッチン・洗濯と掃除・寝具と収納・照明と電源・日用品・季節家電・ガジェット・引っ越し用品・まとめ買い向けの飲料と食品に分けて整理。何からそろえるかの考え方と、選ぶときの確認点・使うときの注意つき。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>お正月・年始の準備特集 2027｜帰省の荷物・手帳・冬の室内・収納を仕様で選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-new-year-2027</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-new-year-2027</guid>
+    <description>2027年の年始に向けた準備を、帰省・移動の荷物、手帳・文具、寒い時期の室内、年始に整える収納の4つに分けてまとめた特集。何を確認して選ぶかを、各商品ページの仕様・メーカー欄の記載にもとづいて整理しました。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>楽天市場でも探せる商品一覧（1314商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1314件を、ジャンル別にまとめた一覧です。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>冬支度特集｜暖房・加湿・寝具・ぽかぽか小物まとめ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-winter-prep-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-winter-prep-2026</guid>
+    <description>冬支度に役立つ商品を用途別にまとめた特集。暖房・加湿と結露対策・部屋干し・寝具・小物・温かい飲み物・乾燥ケア・電気まわり・車の準備まで、選び方のポイントと安全上の注意つきで紹介します。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>在宅ワーク・デスク環境特集｜入力機器・画面・音・照明・電源まわりを用途別に整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-work-from-home-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-work-from-home-2026</guid>
+    <description>在宅ワークの机まわりに関わる商品を用途別にまとめた特集。キーボード・マウス、画面まわり、ヘッドホンとマイク、デスクの明かり、電源・配線、文房具、飲み物、室内環境、ネットワークまで、選び方のポイントと使うときの注意つきで紹介します。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>年末大掃除特集｜キッチン・水まわり・窓・掃除機・洗濯・収納を場所別に整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-year-end-cleaning-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-year-end-cleaning-2026</guid>
+    <description>年末の大掃除に使う掃除用品・掃除家電を、キッチン・トイレとお風呂・窓と床・掃除機・洗濯まわり・道具・ニオイ対策・収納の場所別にまとめた特集。洗剤の液性の考え方や、混ぜるな危険などの安全上の注意つきで紹介します。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>年末年始ギフト特集｜家族・友人・自分へ、贈る相手別に選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-year-end-gift-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-year-end-gift-2026</guid>
+    <description>年末年始の贈り物を、贈る相手・場面別にまとめた特集。家族への実用品、食べ物・飲み物、リラックス用品、お子さま・ベビー向け、ペット、ガジェット、文房具・手帳、ゲームまで、選び方の考え方と贈るときの注意つきで紹介します。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
+    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スマートフォン・PC（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-smartphone-pc</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-smartphone-pc</guid>
+    <description>GEARNOTEに載せているスマートフォン・PC（ガジェット・スマホ・PC）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
