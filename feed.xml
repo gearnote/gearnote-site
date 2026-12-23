@@ -8,6 +8,34 @@
   <language>ja</language>
   <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>このサイトについて｜GEARNOTE</title>
+    <link>https://gearnote.net/about</link>
+    <guid isPermaLink="true">https://gearnote.net/about</guid>
+    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,381商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エースジーンの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-acegene</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-acegene</guid>
+    <description>エースジーン製品の特徴、ビジネスリュック・バッグ・スーツケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-proudmen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
+    <description>PROUDMEN.（プラウドメン）の香水・スキンケア・ボディケア・ヘアケア用品の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -89,41 +117,6 @@
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>楽天市場でも探せる商品一覧（1314商品）｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-rakuten-picks</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
-    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1314件を、ジャンル別にまとめた一覧です。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,381商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーンの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-acegene</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-acegene</guid>
-    <description>エースジーン製品の特徴、ビジネスリュック・バッグ・スーツケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-proudmen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
-    <description>PROUDMEN.（プラウドメン）の香水・スキンケア・ボディケア・ヘアケア用品の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -313,6 +306,13 @@
     <link>https://gearnote.net/feature-new-year-2027</link>
     <guid isPermaLink="true">https://gearnote.net/feature-new-year-2027</guid>
     <description>2027年の年始に向けた準備を、帰省・移動の荷物、手帳・文具、寒い時期の室内、年始に整える収納の4つに分けてまとめた特集。何を確認して選ぶかを、各商品ページの仕様・メーカー欄の記載にもとづいて整理しました。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>楽天市場でも探せる商品一覧（1314商品）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-rakuten-picks</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-rakuten-picks</guid>
+    <description>GEARNOTEの商品ページのうち、楽天市場のショップにも同じ商品（同じ品番・色・入数）が載っているもの1314件を、ジャンル別にまとめた一覧です。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>

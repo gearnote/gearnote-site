@@ -426,7 +426,7 @@ a { color: inherit; text-decoration: none; }
   flex-wrap: wrap;
 }
 .section-head .tag {
-  color: var(--brand);
+  color: var(--brand-light);
   font-weight: 700;
   font-size: 0.85rem;
   letter-spacing: 0.1em;
