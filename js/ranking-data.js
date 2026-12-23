@@ -1758,7 +1758,7 @@ const RANKING_POOL = [
   },
   {
     name: "ティファール 電気ケトル",
-    excerpt: "1250Wのハイパワーでカップ1杯分を約70秒で沸かせる大容量1.2Lの電気ケトル。",
+    excerpt: "1250Wのハイパワーでカップ1杯分（140mL）を約1分（水温・室温23℃、メーカー公表の条件）で沸かせる大容量1.2Lの電気ケトル。",
     img: "https://m.media-amazon.com/images/I/41wBfE2S-hL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B0F93N3W1J?tag=hide0122-22",
     page: "product-tefal-justin-lock-kettle-12l",
@@ -4271,7 +4271,7 @@ const RANKING_POOL = [
   },
   {
     name: "マリオカート8 デラックス",
-    excerpt: "42コース収録の定番レースゲーム。家族や友人と最大4人で対戦できる。",
+    excerpt: "豊富なコースとキャラクター・アイテムのレースゲーム。家族や友人と最大4人で対戦できる。",
     img: "https://m.media-amazon.com/images/I/71H5KLn0c1L._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B01N12G06K?tag=hide0122-22",
     page: "product-mariokart8-deluxe-switch",
@@ -15348,7 +15348,7 @@ const RANKING_POOL = [
   },
   {
     name: "リフレ はくパンツ 1枚で一晩中安心 LL 26枚",
-    excerpt: "大人用の紙パンツ。LLサイズ26枚入り、ウエスト90〜125cm、全吸収量1300ml、日本製。",
+    excerpt: "大人用の紙パンツ。LLサイズ26枚入り、ウエスト90〜125cm、おしっこ6回分吸収（1回の排尿量150mLとして）、日本製。",
     img: "https://m.media-amazon.com/images/I/71+7igInynL._AC_SX300_.jpg",
     link: "https://www.amazon.co.jp/dp/B007VT4WDO?tag=hide0122-22",
     page: "product-refre-hakupants-ichiban-ll-26",
