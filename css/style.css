@@ -1955,3 +1955,33 @@ html { scroll-padding-top: 88px; }
 .to-top-btn.show { opacity: 1; pointer-events: auto; }
 @media (min-width: 961px) { .main-nav .nav-sub-in.nav-sub-cols { display: grid; grid-template-columns: repeat(2, minmax(150px, 1fr)); column-gap: 6px; min-width: 340px; } }
 main#main-content { display: block; }
+/* 2026-12-23 usability round 2 */
+@media (max-width: 960px) {
+  .main-nav:not(.open) { visibility: hidden; transition: max-height 0.3s ease, visibility 0s linear 0.3s; }
+  .main-nav.open { visibility: visible; }
+}
+.pd-sticky-cta:not(.show) { visibility: hidden; }
+.to-top-btn:not(.show) { visibility: hidden; }
+.product-search:focus-within { border-color: var(--brand-light); box-shadow: 0 0 0 2px rgba(176, 141, 87, 0.45); }
+@media (max-width: 760px) { .product-search-input, .nav-search input { font-size: 16px; } }
+.cat-subgroup { scroll-margin-top: 0; }
+.dt-cell { display: flex; align-items: center; gap: 10px; }
+.dt-img { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 6px; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.dt-img:empty { background: transparent; }
+.dt-img img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.compare-table.guide-table tbody th:first-child .dt-cell a { min-width: 0; }
+@media (min-width: 761px) { .compare-table.guide-table tbody th:has(.dt-cell) { min-width: 250px; width: auto; } }
+.dt-cell a { overflow-wrap: break-word; }
+.dt-txt { min-width: 0; overflow-wrap: break-word; }
+/* thumbnails on phones: stack the image above the name so the name column keeps its width; no empty boxes */
+@media (max-width: 760px) {
+  .dt-cell { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .dt-img { flex: 0 0 auto; width: 36px; height: 36px; }
+  .dt-img:empty { display: none; }
+  /* 3列以下の狭い表では、スマホは画像を出さない（商品名の列が細くなりすぎるため） */
+  table:not(:has(tr > :nth-child(4))) .dt-img { display: none; }
+  table:not(:has(tr > :nth-child(4))) .dt-cell { display: block; }
+  .gt-sticky .dt-img, .compare-table .dt-img { width: 32px; height: 32px; }
+}
+/* data-table-tools checkbox column: keep it narrow (the first-child width rule above was catching it) */
+.compare-table.guide-table thead th.dtt-chk, .compare-table.guide-table tbody td.dtt-chk { width: 36px; min-width: 0; padding-left: 4px; padding-right: 4px; }

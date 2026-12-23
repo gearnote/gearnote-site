@@ -244,11 +244,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "fav-btn";
-    btn.setAttribute("aria-label", "お気に入りに追加");
+    const setFavLabel = (on) => { btn.setAttribute("aria-label", on ? "お気に入りから外す" : "お気に入りに追加"); btn.setAttribute("aria-pressed", on ? "true" : "false"); };
+    setFavLabel(false);
     btn.textContent = "♡";
     if (product.link && isFavorited(product.link)) {
       btn.classList.add("active");
       btn.textContent = "♥";
+      setFavLabel(true);
     }
     btn.addEventListener("click", (e) => {
       e.preventDefault();
@@ -257,6 +259,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const nowFav = toggleFavorite(product);
       btn.classList.toggle("active", nowFav);
       btn.textContent = nowFav ? "♥" : "♡";
+      setFavLabel(nowFav);
       const onFavPage = document.getElementById("favorites-list");
       if (onFavPage && !nowFav) {
         renderFavorites();
@@ -626,3 +629,13 @@ document.addEventListener("DOMContentLoaded", () => {
     } catch (e) {}
   });
 })();
+
+// 2026-12-23: Escapeキーでナビのドロップダウンを閉じる / 購入バーに名前（role）を付ける
+document.addEventListener('keydown', function (e) {
+  if (e.key !== 'Escape') return;
+  var a = document.activeElement;
+  if (a && a.closest && a.closest('.main-nav .nav-item')) { a.blur(); }
+});
+document.addEventListener('DOMContentLoaded', function () {
+  var sc = document.querySelector('.pd-sticky-cta'); if (sc && !sc.getAttribute('role')) sc.setAttribute('role', 'region');
+});
