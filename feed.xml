@@ -8,6 +8,48 @@
   <language>ja</language>
   <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>このサイトについて｜GEARNOTE</title>
+    <link>https://gearnote.net/about</link>
+    <guid isPermaLink="true">https://gearnote.net/about</guid>
+    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,385商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>エースジーンの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-acegene</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-acegene</guid>
+    <description>エースジーン製品の特徴、ビジネスリュック・バッグ・スーツケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コクヨの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kokuyo</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kokuyo</guid>
+    <description>コクヨ(KOKUYO)製品の特徴、ノート・文房具の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-proudmen</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
+    <description>PROUDMEN.（プラウドメン）の香水・スキンケア・ボディケア・ヘアケア用品の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>洗濯機の洗濯槽・糸くずフィルターのお手入れ｜槽洗浄の間隔と使う洗浄剤のメーカーごとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/care-washer</link>
+    <guid isPermaLink="true">https://gearnote.net/care-washer</guid>
+    <description>洗濯機の糸くずフィルターと洗濯槽のお手入れを、アクア・ハイセンス・日立・アイリスオーヤマ・東芝の取扱説明書の記載で比べました。槽洗浄の間隔、使う洗浄剤、使わないもの、槽乾燥の書き方の違いを表にしています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
@@ -26,6 +68,13 @@
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>本・文房具の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-books</link>
+    <guid isPermaLink="true">https://gearnote.net/category-books</guid>
+    <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。ペン先の太さ、罫線や枚数、収容枚数、対応機種など、小分類ごとの仕様の見方と比較ページへの入口もあります。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -89,139 +138,6 @@
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>COSORI ノンフライヤー 4.7Lの仕様｜寸法・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-cosori-air-fryer-47l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-cosori-air-fryer-47l</guid>
-    <description>COSORI ノンフライヤー 4.7L 大容量 家庭用エアフライヤーの仕様。寸法・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>DualSenseの特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-dualsense-wireless-controller</link>
-    <guid isPermaLink="true">https://gearnote.net/product-dualsense-wireless-controller</guid>
-    <description>PS5純正のDualSenseワイヤレスコントローラー（CFI-ZCT2J01 ミッドナイトブラック）の仕様を整理。約280g、USB Type-CとBluetooth接続に対応。USBケーブルは同梱されません。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>EZVIZ ペットカメラ C6Nの仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ezviz-pet-camera-c6n</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ezviz-pet-camera-c6n</guid>
-    <description>EZVIZ ペットカメラ C6Nの仕様。寸法・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>アイリスオーヤマ 電気ケトル 800mlの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iris-ohyama-electric-kettle-800ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iris-ohyama-electric-kettle-800ml</guid>
-    <description>アイリスオーヤマ 電気ケトル 800ml IKEB800Wの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KIOXIA EXCERIA PLUS G2 ポータブルSSDの仕様｜寸法・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-exceria-plus-g2-ssd-1tb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-exceria-plus-g2-ssd-1tb</guid>
-    <description>KIOXIA(キオクシア) EXCERIA PLUS G2 ポータブルSSD 1TBの仕様。寸法・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>KIOXIA SDカード 128GBの仕様｜寸法・容量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kioxia-sd-card-128gb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kioxia-sd-card-128gb</guid>
-    <description>KIOXIA(キオクシア) SDカード 128GB SDXC UHS-I Class10の仕様。寸法・容量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コイズミ 超音波式加湿器 KHM-1092の仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-ultrasonic-humidifier-khm1092</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-ultrasonic-humidifier-khm1092</guid>
-    <description>コイズミ(Koizumi) 超音波式 小型加湿器 アロマ対応 KHM-1092の仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロジクール ワイヤレスキーボード K295GPの仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-logicool-k295gp-wireless-keyboard</link>
-    <guid isPermaLink="true">https://gearnote.net/product-logicool-k295gp-wireless-keyboard</guid>
-    <description>ロジクール ワイヤレスキーボード K295GPの仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Marshall Emberton IIIの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-marshall-emberton-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-marshall-emberton-3</guid>
-    <description>Marshall Emberton IIIの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Shark EVOPOWER W30 充電式ハンディクリーナーの仕様｜サイズ・重量・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-evopower-w30-handy</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-evopower-w30-handy</guid>
-    <description>Shark EVOPOWER W30 充電式ハンディクリーナーの仕様。サイズ・重量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ソニー SRS-XB100の仕様｜寸法・質量・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sony-srs-xb100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sony-srs-xb100</guid>
-    <description>ソニー SRS-XB100 ワイヤレススピーカーの仕様。寸法・質量・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SOUNDPEATS H3 完全ワイヤレスイヤホン HiFi音質 55dBノイズキャンセリングの仕様｜重さ・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-soundpeats-h3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-soundpeats-h3</guid>
-    <description>SOUNDPEATS H3 完全ワイヤレスイヤホンの仕様。重さ・保証・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>このサイトについて｜GEARNOTE</title>
-    <link>https://gearnote.net/about</link>
-    <guid isPermaLink="true">https://gearnote.net/about</guid>
-    <description>GEARNOTEのサイト概要です。商品の選び方と情報の出典、運営と確認の体制、生成AIの使い方、比較表の並び順の考え方、アフィリエイト表記、プライバシーポリシーとCookieの扱いをまとめています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,385商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>エースジーンの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-acegene</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-acegene</guid>
-    <description>エースジーン製品の特徴、ビジネスリュック・バッグ・スーツケースの選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>コクヨの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-kokuyo</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-kokuyo</guid>
-    <description>コクヨ(KOKUYO)製品の特徴、ノート・文房具の選び方、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>PROUDMEN.（プラウドメン）の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/brand-proudmen</link>
-    <guid isPermaLink="true">https://gearnote.net/brand-proudmen</guid>
-    <description>PROUDMEN.（プラウドメン）の香水・スキンケア・ボディケア・ヘアケア用品の選び方。仕様の早見表、選ぶときに確認したい項目、向いている人・向かない人の目安をまとめています。数字の出典は各商品ページで確認できます。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>洗濯機の洗濯槽・糸くずフィルターのお手入れ｜槽洗浄の間隔と使う洗浄剤のメーカーごとの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/care-washer</link>
-    <guid isPermaLink="true">https://gearnote.net/care-washer</guid>
-    <description>洗濯機の糸くずフィルターと洗濯槽のお手入れを、アクア・ハイセンス・日立・アイリスオーヤマ・東芝の取扱説明書の記載で比べました。槽洗浄の間隔、使う洗浄剤、使わないもの、槽乾燥の書き方の違いを表にしています。</description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>本・文房具の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-books</link>
-    <guid isPermaLink="true">https://gearnote.net/category-books</guid>
-    <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。ペン先の太さ、罫線や枚数、収容枚数、対応機種など、小分類ごとの仕様の見方と比較ページへの入口もあります。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -355,6 +271,90 @@
     <link>https://gearnote.net/compare-siroca-sp-2df231-vs-panasonic-nf-pc400</link>
     <guid isPermaLink="true">https://gearnote.net/compare-siroca-sp-2df231-vs-panasonic-nf-pc400</guid>
     <description>シロカ SP-2DF231とパナソニック NF-PC400の違いを、容量・消費電力・調理方法・サイズ・予約の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>訂正・確認ログ｜メーカー公式と食い違っていた記載を直した記録｜GEARNOTE</title>
+    <link>https://gearnote.net/corrections-log</link>
+    <guid isPermaLink="true">https://gearnote.net/corrections-log</guid>
+    <description>GEARNOTEの商品ページの記載を、メーカー公式ページと照合し直して見つけた食い違いと、直した内容を、確認日つきで公開します。表はCSVでも使えます。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>有線ヘッドホンとワイヤレスヘッドホンの違い｜コーデック・遅延・インピーダンスの書き方（掲載44台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-headphone-wired-vs-wireless</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-headphone-wired-vs-wireless</guid>
+    <description>有線ヘッドホンとワイヤレス（Bluetooth）ヘッドホンの違いを、ソニーの公式ヘルプと仕様表で確かめて整理しました。コーデック、遅延、有線でも使える機種の条件、インピーダンスの書き方を、掲載44台の集計つきでまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>iPadとAndroidタブレットの違い｜OS・WhとmAh・microSD・画面サイズの書き方（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-ipad-vs-android-tablet</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-ipad-vs-android-tablet</guid>
+    <description>iPadとAndroidタブレットの違いを、AppleとXiaomiの公式仕様で確かめて整理しました。OS、バッテリーのWhとmAh、microSDカード、画面サイズの測り方、ストレージの書き方の違いを、掲載16台の集計つきでまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Fire TV・Chromecast（Google TV）・Apple TVの違い｜OS・給電・有線LANの書き方（掲載11台）｜GEARNOTE</title>
+    <link>https://gearnote.net/diff-streaming-device-fire-google-apple</link>
+    <guid isPermaLink="true">https://gearnote.net/diff-streaming-device-fire-google-apple</guid>
+    <description>Fire TV、Chromecast・Google TV、Apple TVの違いを、Amazon・Google・Appleの公式仕様で確かめて整理しました。OS、テレビからの給電、有線LAN、HDMIケーブルの扱いを、掲載11台の集計つきでまとめています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>防災グッズ特集｜水・食料・トイレ・明かり・電源・家族別の備えを整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-bosai-goods-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-bosai-goods-2026</guid>
+    <description>防災の備えを用途別にまとめた特集。水・食料の備蓄、トイレ・衛生、明かり、乾電池・モバイルバッテリー・ポータブル電源、持ち出し品、乳幼児・介護・ペットの備え、車まわりの備えまで、選び方の考え方と安全上の注意つきで紹介します。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>クリスマスギフト特集｜子ども・家族・大切な人へ、贈る相手別に選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-christmas-gift-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-christmas-gift-2026</guid>
+    <description>クリスマスの贈り物を、お子さま向けのおもちゃ・ぬいぐるみ、パーティーのお菓子とドリンク、大切な人へのリラックス・美容用品、ゲーム好きへの周辺機器とソフトに分けてまとめた特集。選び方の考え方と、贈る前に確認したい注意つきで紹介します。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Amazonふるさと納税特集｜しくみ・手続きの流れ・返礼品カテゴリーの探し方｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-furusato-nozei-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-furusato-nozei-2026</guid>
+    <description>Amazonふるさと納税を使う前に知っておきたい、制度のしくみ、年内の寄附と手続きの目安、控除上限額の確認、選び方と注意点をまとめた特集。返礼品カテゴリーへの入口も掲載しています。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>新生活・一人暮らしスタート特集｜そろえるものを用途別に整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-new-life-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-new-life-2026</guid>
+    <description>新生活・一人暮らしの準備を、キッチン・洗濯と掃除・寝具と収納・照明と電源・日用品・季節家電・ガジェット・引っ越し用品・まとめ買い向けの飲料と食品に分けて整理。何からそろえるかの考え方と、選ぶときの確認点・使うときの注意つき。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>お正月・年始の準備特集 2027｜帰省の荷物・手帳・冬の室内・収納を仕様で選ぶ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-new-year-2027</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-new-year-2027</guid>
+    <description>2027年の年始に向けた準備を、帰省・移動の荷物、手帳・文具、寒い時期の室内、年始に整える収納の4つに分けてまとめた特集。何を確認して選ぶかを、各商品ページの仕様・メーカー欄の記載にもとづいて整理しました。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>花粉の季節の家電特集｜仕様表の読み方（空気清浄機・部屋干し・そうじ）｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-pollen-season-2027</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-pollen-season-2027</guid>
+    <description>2〜4月の花粉の季節に向けて、空気清浄機・衣類乾燥除湿機・サーキュレーター・掃除機などの仕様表の読み方を整理した特集。対応畳数、フィルターの交換とお手入れ、運転音、乾燥方式、サイズを、各商品ページの記載にもとづいて紹介します。商品の体調や症状への作用については何も述べていません。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>バレンタイン・ホワイトデー特集｜贈り物を選ぶときの見方を整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-valentine-2027</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-valentine-2027</guid>
+    <description>2027年のバレンタイン（2月14日）・ホワイトデー（3月14日）の贈り物を、選ぶときの見方で整理した特集。食べ物・飲み物、身につける小物、暮らしの雑貨ごとに、確認したい点と注意をまとめました。</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>冬支度特集｜暖房・加湿・寝具・ぽかぽか小物まとめ｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-winter-prep-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-winter-prep-2026</guid>
+    <description>冬支度に役立つ商品を用途別にまとめた特集。暖房・加湿と結露対策・部屋干し・寝具・小物・温かい飲み物・乾燥ケア・電気まわり・車の準備まで、選び方のポイントと安全上の注意つきで紹介します。</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>

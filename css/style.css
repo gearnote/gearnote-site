@@ -1985,3 +1985,5 @@ main#main-content { display: block; }
 }
 /* data-table-tools checkbox column: keep it narrow (the first-child width rule above was catching it) */
 .compare-table.guide-table thead th.dtt-chk, .compare-table.guide-table tbody td.dtt-chk { width: 36px; min-width: 0; padding-left: 4px; padding-right: 4px; }
+/* 楽天リンクのトップ画像: タグの属性は楽天発行のまま(規約)。見た目はCSS側で整える */
+.pd-image > a[href*="hb.afl.rakuten.co.jp"] { display: block; width: 100%; height: 100%; }
