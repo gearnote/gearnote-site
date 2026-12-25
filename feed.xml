@@ -6,356 +6,356 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>車・バイク用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-daily</link>
-    <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
-    <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
     <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-smart</link>
     <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
     <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ANUA ドクダミトナー ダブルスージングマスクパック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-anua-heartleaf-double-soothing-mask</link>
-    <guid isPermaLink="true">https://gearnote.net/product-anua-heartleaf-double-soothing-mask</guid>
-    <description>ANUA ドクダミトナー ダブルスージングマスクパック（30枚入り）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>3M スコッチ 超強力両面テープの仕様｜サイズ・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-3m-scotch-premiumgold-tape-25mm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-3m-scotch-premiumgold-tape-25mm</guid>
+    <description>3M スコッチ 超強力両面テープ プレミアゴールド スーパー多用途 粗面用 幅25mm長さ1m KPR-25Rの仕様。サイズ・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>フィアンセ フレグランスネイルオイル ピュアシャンプーの香りの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-fiance-nail-oil-pureshampoo-7ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-fiance-nail-oil-pureshampoo-7ml</guid>
-    <description>フィアンセ フレグランスネイルオイル ピュアシャンプーの香りの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。同じ種類のネイルオイルとの違いを、各ページの記載で並べました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ネスカフェ ふわラテ バラエティーアソートパック 40P の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nescafe-fuwa-latte-variety-assorted-pack-40p</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nescafe-fuwa-latte-variety-assorted-pack-40p</guid>
+    <description>ネスカフェ ふわラテ バラエティーアソートパック 40Pの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ホテイ やきとり塩味の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-hotei-yakitori-shio-12cans</link>
-    <guid isPermaLink="true">https://gearnote.net/product-hotei-yakitori-shio-12cans</guid>
-    <description>ホテイフーズ やきとり塩味3缶×4（計12缶）の原材料・使い方を整理。メリット・デメリット、他のおつまみとの組み合わせをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ネスカフェ ゴールドブレンド カフェインレスの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nescafe-gold-blend-decaf-80g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nescafe-gold-blend-decaf-80g</guid>
+    <description>ネスカフェ ゴールドブレンド カフェインレスの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ネスカフェ ゴールドブレンド カフェインレス 80g（瓶）の特徴を整理。カフェインレスインスタントコーヒーの選び方、メリット・デメリットをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>imaa(アイマ) 今治タオル タオルハンカチ ハンドタオル メンズ ビジネス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-imaa-imabari-towel-handkerchief-6set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-imaa-imabari-towel-handkerchief-6set</guid>
-    <description>imaa（アイマ）今治タオル タオルハンカチ 6枚セットの特徴を整理。綿100%、25×25cm、今治タオル認定ネーム付きなどの仕様、メリット・デメリット、選び方をまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ネスカフェ アイスブレンド ボトルコーヒー 無糖 900ml×12本の特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nescafe-ice-blend-bottle-coffee-mutou-900ml-12</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nescafe-ice-blend-bottle-coffee-mutou-900ml-12</guid>
+    <description>ネスカフェ アイスブレンド ボトルコーヒー 無糖 900ml×12本の原材料・製法・特徴を整理。他のアイスコーヒーとの違いの見方もまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>IRIYULI シルクシュシュ 天然シルク100% ヘアゴム 3.5cm の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-iriyuli-silk-scrunchie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-iriyuli-silk-scrunchie</guid>
-    <description>IRIYULI シルクシュシュの特徴を整理。天然シルク100%や匁（もんめ）表記などの仕様、メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ネスプレッソ オリジナル エッセンサ ミニ D30-MM-W（マットブラック・Amazon.co.jp限定）の仕様｜重量・定格電圧｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nespresso-essenza-mini-d30-mm-w-matte-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nespresso-essenza-mini-d30-mm-w-matte-black</guid>
+    <description>ネスプレッソ オリジナル エッセンサ ミニ D30-MM-W（マットブラック・Amazon.co.jp限定）の仕様。重量・定格電圧・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>JewelVOX バレッタ セミマット ゴールド の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-jewelvox-barrette-gold</link>
-    <guid isPermaLink="true">https://gearnote.net/product-jewelvox-barrette-gold</guid>
-    <description>JewelVOX バレッタ セミマット ゴールドの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ネスレ アイソカル ゼリー ハイカロリー HC バラエティパック 66g×24個の仕様｜内容量・栄養成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nestle-isocal-jelly-hc-variety-24</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nestle-isocal-jelly-hc-variety-24</guid>
+    <description>ネスレ アイソカル ゼリー ハイカロリー HC バラエティパック 66g×24個の仕様。内容量・栄養成分・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>亀田製菓 亀田の柿の種 180g×6袋の仕様｜内容量・原材料・賞味期間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kameda-kakinotane-180g6</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kameda-kakinotane-180g6</guid>
-    <description>亀田製菓 亀田の柿の種6袋詰 180g×6袋（Amazon.co.jp限定）の仕様。内容量・原材料・賞味期間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance 327(MS327)の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-327</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-327</guid>
+    <description>ニューバランス 327 (U327/MS327) スニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ハミング消臭実感 ホワイトソープの香り 本体 510g の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kao-humming-shoshu-jikkan-white-soap-body-510</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kao-humming-shoshu-jikkan-white-soap-body-510</guid>
-    <description>ハミング消臭実感 ホワイトソープの香り 本体 510gの仕様を整理。成分、特徴、選び方などをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance 530(MR530)の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-530</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-530</guid>
+    <description>ニューバランス 530 (U530/MR530) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>[Kawaoto] キーケース メンズ 4連フック プエブロレザー 日本製 本革 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kawaoto-pueblo-leather-4hook-key-case</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kawaoto-pueblo-leather-4hook-key-case</guid>
-    <description>Kawaoto プエブロレザー 4連キーケースの特徴を整理。イタリア輸入のプエブロレザー、日本製、4連フック、カードポケット2箇所、片手で開けるボタン式、11×6cmの仕様、メリット・デメリットをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance 996(CM996)の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-996</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-996</guid>
+    <description>ニューバランス 996 (U996/CM996) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>便座除菌クリーナ 小林製薬の流せるシートタイプ アルコール除菌 トイレ掃除に 本体 50枚の仕様｜寸法・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kobayashi-benza-josei-cleaner-sheet-50</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kobayashi-benza-josei-cleaner-sheet-50</guid>
-    <description>便座除菌クリーナ 小林製薬の流せるシートタイプ アルコール除菌 トイレ掃除に 本体 50枚の仕様。寸法・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。便座除菌クリーナ 小林製薬 流せるシートタイプ 本体 50枚の特徴を整理。アルコール系の流せる除菌シートの使い方、向き不向き、注意点をまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance トップローディングバックパック35Lの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-backpack-35l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-backpack-35l</guid>
+    <description>ニューバランス トップローディングバックパック35L(JABF1665)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KOKUBO(コクボ) カワーク トイレブラシ ケース付 ホワイト の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kokubo-kawork-toilet-brush-case-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kokubo-kawork-toilet-brush-case-white</guid>
-    <description>KOKUBO(コクボ) カワーク トイレブラシ ケース付 ホワイトの仕様を整理。ブラシの形状、ケースの特徴、材質、サイズなどをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance NB by &#x27;47 Clean Upキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-cleanup-cap</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-cleanup-cap</guid>
+    <description>ニューバランス NB by &#x27;47 Clean Up ベースボールキャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>国分 K&amp;K 缶つま 広島かき燻製油漬けの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kokubu-kantsuma-hiroshima-oyster-smoked-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kokubu-kantsuma-hiroshima-oyster-smoked-2</guid>
-    <description>国分 K&amp;K 缶つま 広島県産 かき燻製油漬け（2個）の原材料・使い方・開缶後の注意を整理。缶詰おつまみの選び方もまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance Essentials 積み上げロゴパーカーの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-essentials-pullover-hoodie</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-essentials-pullover-hoodie</guid>
+    <description>New Balance メンズ Essentials 積み上げロゴ プルオーバーパーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>国分 K&amp;K 缶つま つぶ貝燻製油漬けの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kokubu-kantsuma-tsubugai-smoked-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kokubu-kantsuma-tsubugai-smoked-2</guid>
-    <description>国分 K&amp;K 缶つま 北海道産 つぶ貝燻製油漬け（2個）の原材料・食感の特徴・開缶後の注意を整理。缶詰おつまみの選び方もまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance FuelCell Rebel v5の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-fuelcell-rebel-v5</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-fuelcell-rebel-v5</guid>
+    <description>ニューバランス FuelCell Rebel v5(MFCX) 軽量ランニングシューズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コミネ EK-220 ライディングヒートグローブセット バイク用 電熱グローブ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-komine-ek-220-heat-glove-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-komine-ek-220-heat-glove-set</guid>
-    <description>コミネ EK-220 ライディングヒートグローブセット バイク用 電熱グローブの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance ミッドレングス3Pソックス の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-mid-length-socks-3pack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-mid-length-socks-3pack</guid>
+    <description>New Balance ミッドレングス3Pソックス(LAS55637)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>lapisia 刻印可能 指輪 リング メンズ レディース ペアリング サージカルステンレス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lapisia-engraving-ring-pair</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lapisia-engraving-ring-pair</guid>
-    <description>lapisia 刻印可能 指輪 リング メンズ レディース ペアリング サージカルステンレス の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance Fresh Foam RCVRY Slide v1の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-rcvry-slide</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-rcvry-slide</guid>
+    <description>New Balance サンダル Fresh Foam RCVRY Slide v1の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リーフ＆ボタニクス オイルインハンドソープ ベルガモットの仕様｜容量・全成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-leaf-and-botanics-oil-in-hand-soap-bergamot</link>
-    <guid isPermaLink="true">https://gearnote.net/product-leaf-and-botanics-oil-in-hand-soap-bergamot</guid>
-    <description>リーフ＆ボタニクス オイルインハンドソープ ベルガモットの仕様。容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance スウェットジョガーパンツ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-small-logo-sweatpants</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-small-logo-sweatpants</guid>
+    <description>New Balance Small logo スウェットジョガーパンツ(MP41519)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>レノア ハピネス 柔軟剤の特徴・比較｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lenor-happiness-softener</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lenor-happiness-softener</guid>
-    <description>レノア ハピネス 柔軟剤の特徴を整理。メリット・デメリット、IROKAフレアフレグランス・ソフランアロマリッチとの比較、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance Sport Essentials ショーツ5インチの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-sport-essentials-shorts</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-sport-essentials-shorts</guid>
+    <description>New Balance Sport Essentials ショーツ5インチ(インナー付き)の仕様（5インチ・インナーブリーフ付き・S〜2XL）を整理し、ASICS・NIKE・UNDER ARMOURのショーツとの選び分けを、各ページの記載だけで並べました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Levi&#x27;s 501 オリジナルジーンズの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-levis-501-original</link>
-    <guid isPermaLink="true">https://gearnote.net/product-levis-501-original</guid>
-    <description>リーバイス 501 オリジナル ボタンフライ ストレート ジーンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Balance Sport 半袖Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newbalance-sport-tshirt</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newbalance-sport-tshirt</guid>
+    <description>ニューバランス Sport ショートスリーブTシャツ（MT51801）の仕様（ポリエステル100%・クルーネック・半袖・洗濯機可）を整理し、PUMA・ASICS・United Athleとの選び分けを、各ページの記載だけで並べました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Levi&#x27;s ハーフパンツ チノストレッチ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-levis-chino-shorts</link>
-    <guid isPermaLink="true">https://gearnote.net/product-levis-chino-shorts</guid>
-    <description>Levi&#x27;s ハーフパンツ チノ ストレッチ 85229の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>New Trip スーツケース Mサイズの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-newtrip-suitcase-m-60l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-newtrip-suitcase-m-60l</guid>
+    <description>New Trip スーツケース Mサイズ 60L（4〜7泊・マチ幅5cm拡張・TSAロック）の仕様を整理し、New Trip S 40L・ace.GENE・カナナプロジェクトとの選び分けを、各ページの記載だけで並べました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Levi&#x27;s トライフォールドウォレットの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-levis-trifold-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/product-levis-trifold-wallet</guid>
-    <description>リーバイス メンズ 三つ折り財布 Trifold Walletのメンズウォレットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Nextorage microSD Express GシリーズEX 256GBの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nextorage-microsd-express-g-ex-256gb-switch2</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nextorage-microsd-express-g-ex-256gb-switch2</guid>
+    <description>Nextorage microSD Express GシリーズEX 256GB Nintendo Switch 2専用 メモリーカードの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ペットキレイ 除菌できるウェットティッシュ ペット用 80枚入×8個 ライオンペットの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lion-petkirei-wet-tissue-80x8</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lion-petkirei-wet-tissue-80x8</guid>
-    <description>ペットキレイ 除菌できるウェットティッシュ ペット用 80枚入×8個 ライオンペットの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。ペットキレイ 除菌できるウェットティッシュ 80枚入×8個の仕様を整理。成分、特徴、選び方などをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Nextorage PS5専用 内蔵SSD 2TB NEM-PAD（M.2 PCIe Gen4 NVMe・ヒートシンク付き）の仕様｜寸法・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nextorage-nem-pad-2tb-ps5-internal-ssd-heatsink</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nextorage-nem-pad-2tb-ps5-internal-ssd-heatsink</guid>
+    <description>Nextorage PS5専用 内蔵SSD 2TB NEM-PAD（M.2 PCIe Gen4 NVMe・ヒートシンク付き）の仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ライオン シュシュット! オシッコ・ウンチ専用消臭剤 猫用 つめかえ特大容量 720mlの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lion-shushutto-cat-urine-deodorant-720ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lion-shushutto-cat-urine-deodorant-720ml</guid>
-    <description>ライオン シュシュット! オシッコ・ウンチ専用消臭剤 猫用 つめかえ特大容量 720mlの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-15）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>ニチバン セロテープ 大巻の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nichiban-cellotape-omaki-10pack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nichiban-cellotape-omaki-10pack</guid>
+    <description>ニチバン セロテープ 大巻 10巻入 15mm×35mの仕様を整理。サイズ・入数・基材はメーカー公開情報に記載があり、梱包用や文房具用の他のテープとの数字の並びもまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） RG6466 ストライプパジャマパンツ の仕様｜採寸・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-rg6466-stripe-pajama-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rg6466-stripe-pajama-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）RG6466「ストライプパジャマパンツ」の仕様。楽天市場の商品ページでは、FREEサイズで総丈100、股下65、表地はポリエステル51%・レーヨン49%、手洗い可と記載されています（確認日 2026-12-17）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE エアフォース1 &#x27;07の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-airforce1</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-airforce1</guid>
+    <description>ナイキ スニーカー エアフォース1 AIR FORCE 1 07 メンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） RZ3944 スタイルUPアシメキャミ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-rz3944-style-up-asymmetric-cami</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-rz3944-style-up-asymmetric-cami</guid>
-    <description>LOWRYS FARM（ローリーズファーム）RZ3944「スタイルUPアシメキャミ」の仕様。楽天市場の商品ページでは、着丈40・バスト37.5・胸囲76、素材は本体がポリエステル58%・綿42%、メッシュがナイロン100%、手洗い可と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE エア マックス エクシーの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-airmax-excee</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-airmax-excee</guid>
+    <description>ナイキ スニーカー ウィメンズ エア マックス エクシー レディースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SP4276 フリースドロストミニワンピース の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sp4276-fleece-drawstring-mini-dress</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sp4276-fleece-drawstring-mini-dress</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SP4276「フリースドロストミニワンピース」の仕様。楽天市場の商品ページでは、フリース素材のミニワンピース、ハーフジップ、ウエストのドローコード、ポケット付き、素材はポリエステル100%、サイズはFREE、採寸は着丈・バスト・袖丈・袖幅・天幅の数字が記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE ビーニーカフの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-beanie-cuff</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-beanie-cuff</guid>
+    <description>Nike ユニセックス ビーニーカフの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SR8561 スウェードマーメイドスカート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sr8561-suede-mermaid-skirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sr8561-suede-mermaid-skirt</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SR8561「スウェードマーメイドスカート」の仕様。楽天市場の商品ページでは、花柄刺繍を全体にあしらったマーメイドシルエットのロングスカート、サイズはS・M・L、採寸は総丈・ウエスト・ヒップの数字が記載されています（確認日 2026-12-21）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE ベナッシ JDIの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-benassi-sandal</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-benassi-sandal</guid>
+    <description>NIKE ナイキ ベナッシ JDIの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SS5882 タックミドルトレンチコート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-ss5882-tuck-mid-trench-coat</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-ss5882-tuck-mid-trench-coat</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SS5882「タックミドルトレンチコート」の仕様。楽天市場の商品ページでは、ポリエステル100%のチノクロス、裏地なし、サイズはFREEと記載されています（確認日 2026-12-19）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE クラブ フルジップパーカー の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-club-fleece-fullzip-hoodie</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-club-fleece-fullzip-hoodie</guid>
+    <description>NIKE クラブ フレンチテリー フルジップフーディ(BV2649)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SV7812 静電防止 フリンジガラストール の仕様｜素材・採寸の表記・カラー（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sv7812-fringe-gauze-stole</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv7812-fringe-gauze-stole</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SV7812「静電防止 フリンジガラストール」の仕様。公式ショップの商品ページでは、素材はポリエステル98%・ナイロン2%、採寸欄は全長200・幅30・フリンジ16と記載されています（確認日 2026-12-20）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE Dri-FIT クラブキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-dfclub-cap</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-dfclub-cap</guid>
+    <description>ナイキ Dri-FIT クラブ S CB P キャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SV7814 コードツキボアミトン の仕様｜採寸・素材・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sv7814-cord-boa-mitten</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv7814-cord-boa-mitten</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SV7814「コードツキボアミトン」の仕様。楽天市場の商品ページでは、全長23.5・幅12・コード全長140、素材は表地・裏地・コードともポリエステル100%、サイズはFREEと記載があります（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE フューチュラ アイコン Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-futura-tshirt</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-futura-tshirt</guid>
+    <description>ナイキ 半袖Tシャツ フューチュラ アイコン S/S Tシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SV7970 ケーブルフードマフラー の仕様｜全長・素材・カラー（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sv7970-cable-hood-muffler</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sv7970-cable-hood-muffler</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SV7970「ケーブルフードマフラー」の仕様。楽天市場の商品ページでは、全長99.5・フード部分30×26、素材はアクリル42%・ポリエステル33%・ナイロン25%、サイズはFREEと記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE フープス エリート バックパックの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-hoops-elite-backpack</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-hoops-elite-backpack</guid>
+    <description>ナイキ フープス エリート バックパック(32L)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） SW0962 ニットワッチ の仕様｜素材・採寸表記・カラー（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-sw0962-knit-watch-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-sw0962-knit-watch-cap</guid>
-    <description>LOWRYS FARM（ローリーズファーム）SW0962「ニットワッチ」の仕様。公式ショップの商品ページでは、素材はアクリル100%、サイズはFREE、カラーはブラック・グレー・ベージュと記載されています（確認日 2026-12-16）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE パーク III ショーツの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-park-iii-shorts</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-park-iii-shorts</guid>
+    <description>ナイキ メンズ サッカー パーク III ショーツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） TH6153 フロントリボンパテッドブルゾン の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-th6153-front-ribbon-padded-blouson</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-th6153-front-ribbon-padded-blouson</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TH6153「フロントリボンパテッドブルゾン」の仕様。楽天市場の商品ページでは、フロントのリボンがポイントの中綿ブルゾンで、サイズはFREEと記載されています（確認日 2026-12-18）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE レボリューション 7の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-revolution7</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-revolution7</guid>
+    <description>ナイキ レボリューション 7 ランニングシューズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） TH6242 アシメギャザーボタンカーディガン の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-th6242-asymmetric-gather-button-cardigan</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-th6242-asymmetric-gather-button-cardigan</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TH6242「アシメギャザーボタンカーディガン」の仕様。楽天市場の商品ページでは、前開きの位置が中心ではないアシンメトリーのデザイン、素材はレーヨン38%・ナイロン37%・ポリエステル25%、サイズはFREE、採寸は着丈52.5・身幅43・天幅17・袖丈65.5と記載があります（確認日 2026-12-05）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIKE ウインドランナー ジャケットの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nike-windrunner-jacket</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nike-windrunner-jacket</guid>
+    <description>NIKE ウインドフルジップ NSW HE WR ウーブン フーディ ジャケットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） TJ8842 ウールライクチェックミニスカート の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-tj8842-wool-like-check-mini-skirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tj8842-wool-like-check-mini-skirt</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TJ8842「ウールライクチェックミニスカート」の仕様。楽天市場の商品ページでは、ボックスプリーツのミニスカート、素材は表地・裏地ともポリエステル100%、サイズはFREE、採寸はウエスト65.4ー80・ヒップ101.2・着丈44と記載があります（確認日 2026-12-15）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>NIMASO Apple Watch Series 12 46mm 保護フィルムの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nimaso-applewatch-series12-46mm-film</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nimaso-applewatch-series12-46mm-film</guid>
+    <description>NIMASO Apple Watch Series 12（46mm）用保護フィルム（3枚組）の特徴を整理。素材・硬度・貼り付け方法と注意点をまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>LOWRYS FARM（ローリーズファーム） TQ6211 ラップワイドパンツ の仕様｜サイズ・素材（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-lowrysfarm-tq6211-wrap-wide-pants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-lowrysfarm-tq6211-wrap-wide-pants</guid>
-    <description>LOWRYS FARM（ローリーズファーム）TQ6211「ラップワイドパンツ」の仕様。楽天市場の商品ページに記載された素材とM・Lの丈・ウエスト・ヒップ・股下をまとめています（確認日 2026-12-23）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Ninja Blast Max コードレスミキサー BC251JGYの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ninja-blast-max-blender-bc251j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ninja-blast-max-blender-bc251j</guid>
+    <description>Ninja Blast Max コードレスミキサー BC251JGYの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Ninja Blast Max コードレスミキサー BC251JGY（3つのAuto-iQプログラム搭載の持ち運べるブレンダー）の特徴を整理。容量、刃の仕様、充電時間など注意点をまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 綿 シャーリング タオルハンカチ（大） の仕様｜サイズ・素材・原産国・お手入れの注意（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-cotton-shirring-towel-handkerchief-30x30-4550723506298</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-cotton-shirring-towel-handkerchief-30x30-4550723506298</guid>
-    <description>無印良品「綿 シャーリング タオルハンカチ（大）」30×30cmの仕様。公式ショップ商品ページに書かれたサイズ、素材、原産国、お取扱い・お洗濯上のご注意をまとめました（確認日 2026-12-21）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Ninja Crispi FN101J（自動調理器）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ninja-crispi-fn101j-airfryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ninja-crispi-fn101j-airfryer</guid>
+    <description>Ninja Crispi FN101J（自動調理器）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Ninja Crispi FN101JGYNR（ガラスコンテナ式ノンフライヤー）の特徴を整理。3つの調理モード、耐熱ガラスコンテナ、食洗機対応など仕様と注意点をまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 ふっくらウール マフラー 黒 35×180cm DD0IOA5A の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-fukkura-wool-muffler-black-35x180</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-fukkura-wool-muffler-black-35x180</guid>
-    <description>無印良品 ふっくらウール マフラー 黒 35×180cm DD0IOA5Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Ninja ミニエアフライヤー AF080JNRの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ninja-mini-air-fryer-af080j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ninja-mini-air-fryer-af080j</guid>
+    <description>Ninja ミニエアフライヤー AF080JNRの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Ninja ミニエアフライヤー AF080JNR（ダイヤル式の小型エアフライヤー）の特徴を整理。コンパクトなサイズ、操作方法、仕様と注意点をまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 おでこのチクチクを抑えたメリノウール混 ワッチ グレー 55〜59cm の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-merino-blend-watch-cap-dbc48a5a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-merino-blend-watch-cap-dbc48a5a</guid>
-    <description>無印良品 おでこのチクチクを抑えたメリノウール混 ワッチ グレー 55〜59cm DBC48A5Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Ninja SOUPi オートスープメーカー QH201JBKNR（Amazon.co.jp限定・ブラック）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ninja-soupi-auto-soup-maker-qh201jbknr</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ninja-soupi-auto-soup-maker-qh201jbknr</guid>
+    <description>Ninja SOUPi オートスープメーカー QH201JBKNR（Amazon.co.jp限定・ブラック）の仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 敏感肌用化粧水 高保湿 の仕様｜容量・使い方・全成分（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-sensitive-skin-lotion-deep-moisture-300ml</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-sensitive-skin-lotion-deep-moisture-300ml</guid>
-    <description>無印良品「敏感肌用化粧水 高保湿」300mLの仕様。公式ショップ商品ページに書かれた容量、サイズ、使い方、使用上の注意、全成分をまとめました（確認日 2026-12-22）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>Ninja Twisti ミキサー SS151Jの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ninja-twisti-blender-ss151j</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ninja-twisti-blender-ss151j</guid>
+    <description>Ninja Twisti ミキサー SS151Jの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Ninja Twisti ミキサー SS151J（1100Wハイパワー・内蔵タンパー搭載の据え置き型ミキサー）の特徴を整理。刃の仕様、自動プログラム、お手入れ方法をまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>無印良品 ポリプロピレンシャワーブラシの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-shower-brush-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-shower-brush-white</guid>
-    <description>無印良品 ポリプロピレンシャワーブラシ 白 全長約37cmの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>無印良品 婦人 なめらかリブブラタンクトップ の仕様｜サイズ・素材・仕様（楽天市場店掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-muji-smooth-rib-bra-tanktop-4550723535076</link>
-    <guid isPermaLink="true">https://gearnote.net/product-muji-smooth-rib-bra-tanktop-4550723535076</guid>
-    <description>無印良品の婦人 なめらかリブブラタンクトップ（4550723535076）の仕様。楽天市場の商品ページでは、本体はリヨセル68％・綿29％・ポリウレタン3％、サイズはXSからXXL、仕上がり寸法の表があります（確認日 2026-12-22）。</description>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <title>任天堂 花札 大統領 黒 遊びかた説明書つきの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-nintendo-hanafuda-daitoryo-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-nintendo-hanafuda-daitoryo-black</guid>
+    <description>任天堂 花札 大統領 黒の特徴を整理。素材・遊び方とメリット・デメリットをまとめました。</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
