@@ -11,6 +11,7 @@
 質量,電気毛布,https://gearnote.net/data-electric-blanket,質量,kg,13,20,0.5,1.2,2.6,1200,2026-10-31
 質量,電動歯ブラシ,https://gearnote.net/data-electric-toothbrush,質量（ブラシ・ブラシヘッド装着時）,g,9,19,30,95,102,95,2026-11-21
 質量,外付けストレージ,https://gearnote.net/data-external-storage,質量（メーカー記載値）,g,19,23,6,42,900,42,2026-11-24
+質量,ヘアドライヤー,https://gearnote.net/data-hair-dryer,質量（ノズルを除く）,g,8,15,348,469,550,469,2026-11-21
 質量,ヘッドホン,https://gearnote.net/data-headphone,質量（コード・ケーブルを除く）,g,10,43,125,216.5,320,216.5,2026-11-21
 質量,加湿器,https://gearnote.net/data-humidifier,質量,kg,28,33,0.195,2.85,10.2,2850,2026-11-21
 質量,マイク,https://gearnote.net/data-microphone,質量（マイク本体。ワイヤレスは送信機1台）,g,10,14,10,74,880,74,2026-11-06
@@ -39,7 +40,7 @@
 消費電力,電気毛布,https://gearnote.net/data-electric-blanket,定格消費電力,W,18,20,32,54,75,54,2026-10-31
 消費電力,電気ケトル,https://gearnote.net/data-electric-kettle,消費電力,W,15,19,800,1250,1300,1250,2026-11-21
 消費電力,衣類スチーマー・スチームアイロン,https://gearnote.net/data-garment-steamer,消費電力,W,9,11,800,1200,1400,1200,2026-10-31
-消費電力,ヘアドライヤー,https://gearnote.net/data-hair-dryer,消費電力（範囲表記を除く）,W,12,15,1100,1200,1300,1200,2026-11-21
+消費電力,ヘアドライヤー,https://gearnote.net/data-hair-dryer,消費電力（範囲表記を除く）,W,13,15,1100,1200,1300,1200,2026-11-21
 消費電力,ヒーター・ストーブ,https://gearnote.net/data-heater,消費電力（電気式・メーカー表記の最大値）,W,31,55,120,1200,1500,1200,2026-11-24
 消費電力,ホットカーペット・こたつ,https://gearnote.net/data-hot-carpet-kotatsu,消費電力,W,7,9,200,500,600,500,2026-10-31
 消費電力,ホットプレート,https://gearnote.net/data-hot-plate,消費電力,W,8,11,1200,1250,1300,1250,2026-11-21

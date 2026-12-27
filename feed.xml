@@ -6,83 +6,342 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>KINUJO（キヌージョ）の商品一覧｜ブランド特集｜GEARNOTE</title>
+    <link>https://gearnote.net/brand-kinujo</link>
+    <guid isPermaLink="true">https://gearnote.net/brand-kinujo</guid>
+    <description>KINUJO（キヌージョ）の特徴、シルクプレート採用のヘアドライヤー・ヘアアイロンとしての強み、こんな人におすすめする理由をまとめて紹介。おすすめ商品一覧も掲載。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>美容・健康の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-beauty</link>
     <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
     <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>車・バイク用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>介護用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-care</link>
     <guid isPermaLink="true">https://gearnote.net/category-care</guid>
     <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>日用品・消耗品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ファッションの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-fashion</link>
     <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
     <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>生活家電の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-home</link>
     <guid isPermaLink="true">https://gearnote.net/category-home</guid>
     <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>キッチン用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-smart</link>
     <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
     <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-sports</link>
     <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
     <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>おもちゃの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-toys</link>
     <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
     <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアドライヤーの仕様一覧｜消費電力・風量・質量・電源コードの長さ（掲載15台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/data-hair-dryer</guid>
+    <description>GEARNOTEに掲載しているヘアドライヤー15台の、消費電力（W）、風量（m³/分）、質量（g）、電源コードの長さ（m）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアアイロンの仕様一覧｜最高・最低温度・消費電力・コードの長さ・自動電源オフ・質量（掲載18台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/data-hair-iron</guid>
+    <description>GEARNOTEに掲載しているヘアアイロン（ストレート／カール／2WAY・ミニ・フィンガーほか）18台の、設定できる最高・最低温度（℃）、消費電力（W）、電源コードの長さ（m）、自動で電源が切れるまでの時間（分）、質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Amazon 初売り 2027 特集（1/3〜1/7）｜公式発表の整理｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-amazon-hatsuuri-2027</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-amazon-hatsuuri-2027</guid>
+    <description>2027年1月3日(日)9:00〜1月7日(木)23:59に開催される「Amazon 初売り」の公式発表を整理。福袋・寒さ対策特集・プレミアムブランドセール・逸品家電・暮らしが変わる家電特集・ポイントアップキャンペーンの概要と、買う前に自分で確かめることをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>特集一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/features</link>
+    <guid isPermaLink="true">https://gearnote.net/features</guid>
+    <description>GEARNOTEの特集ページ一覧。イベント・行事・暮らしの場面ごとの特集を、開催期間や条件の確認先とあわせて掲載しています。終了した特集には「終了」と表示しています。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-hair-dryer-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-hair-dryer-iron</guid>
+    <description>GEARNOTEに載せているヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ドライヤーの選び方ガイド｜風量・温度・重さ・イオン機能の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-hair-dryer</guid>
+    <description>ヘアドライヤーの風量（㎥/分）・温風温度・重さ・イオン機能・ノズルの見方を、髪の長さや使い方別の考え方とあわせて解説します。機能の説明は仕様の範囲にとどめた内容です。掲載しているドライヤーを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアアイロンの選び方ガイド｜プレート幅・温度設定・素材・安全機能の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-hair-iron</guid>
+    <description>ヘアアイロンのストレートとカールの違い、プレート幅・バレル径の見方、温度設定と最大温度の表記、プレート素材、電源方式、海外対応、オートオフなどの安全機能といった仕様表の見方を、当サイト掲載のKINUJO・SALONIA・ReFa・パナソニック・Dysonなどの記載値とあわせて解説します。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ドライヤー・ヘアアイロンの寿命の目安は？コード・お手入れ・保証・補修用部品のメーカー記載（掲載33台）｜GEARNOTE</title>
+    <link>https://gearnote.net/life-hair-dryer-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/life-hair-dryer-iron</guid>
+    <description>ヘアドライヤーとヘアアイロンの「寿命○年」は公的には決まっていません。補修用性能部品の保有期間、保証、電源コードとフィルターのお手入れのメーカー記載を、GEARNOTE掲載33台で数え、NITEの注意喚起も原文で引用しました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアドライヤーの電気代は1か月いくら？消費電力（W）の読み方と目安（掲載15台）｜GEARNOTE</title>
+    <link>https://gearnote.net/power-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/power-hair-dryer</guid>
+    <description>ヘアドライヤーの電気代は1か月いくら？家電公取協の目安単価31円/kWhで、1日10分・20分の電気代を試算しました（商品の値段ではありません）。1200Wは何の運転の数字か、15Aの注意も、GEARNOTE掲載15台のメーカー公開情報で数えました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアアイロンの消費電力（W）の読み方｜18〜77W、「0〜750W」の幅表記、充電式の充電時W（掲載18台）｜GEARNOTE</title>
+    <link>https://gearnote.net/power-hair-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/power-hair-iron</guid>
+    <description>GEARNOTE掲載のヘアアイロンで、消費電力が1つの数字で書かれた9台は18〜77Wでした。メーカー公開情報から、「0〜750W」のような幅の書き方、電圧ごとの数字、充電式の充電時W、ドライヤーとの差をまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>消費電力（W）の読み方｜定格・最大・待機時・50Hz/60Hz、Wと年間消費電力量（kWh/年）の違い｜GEARNOTE</title>
+    <link>https://gearnote.net/power-w-how-to-read</link>
+    <guid isPermaLink="true">https://gearnote.net/power-w-how-to-read</guid>
+    <description>家電の「消費電力○W」は、定格・最大・強弱・待機時・50Hz/60Hzで書き方が違います。Wと年間消費電力量（kWh/年）の違いも含め、消費者庁・JEMA・家電公取協・メーカー公式の資料で確かめ、掲載14ジャンルの記載の範囲を数えました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>セザンヌ UVシルクカバーパウダーの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-cezanne-uv-silk-cover-powder</link>
+    <guid isPermaLink="true">https://gearnote.net/product-cezanne-uv-silk-cover-powder</guid>
+    <description>CEZANNE（セザンヌ）UVシルクカバーパウダー 01 ライトの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KINUJO 2WAY IRONの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-2way-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-2way-iron</guid>
+    <description>KINUJO(キヌージョ) 2WAY IRON 32mmの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KINUJO ミニアイロン ドゥーの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-mini-iron-deux</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-mini-iron-deux</guid>
+    <description>KINUJO(キヌージョ) ミニアイロン ドゥー MINI IRON deuxの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KINUJO ストレートヘアアイロン LM225の仕様｜サイズ・質量・温度範囲（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-straight-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-straight-iron</guid>
+    <description>KINUJO(キヌージョ) ストレートヘアアイロン 絹女 LM225の仕様。サイズ・質量・温度範囲はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KINUJO 絹女ワールド ヘアアイロンの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kinujo-world-straight-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kinujo-world-straight-iron</guid>
+    <description>KINUJO(キヌージョ) 絹女ワールド ヘアアイロンの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>コイズミ サロンセンス ヘアアイロンの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-koizumi-salon-sense-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/product-koizumi-salon-sense-iron</guid>
+    <description>コイズミ サロンセンス ヘアアイロン ストレート シルキーモイスト KHS-8771/WHの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ドライヤー イオニティ EH-NE5P-A（アイスブルー・1200W）の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-ionity-dryer-eh-ne5p-a-ice-blue</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-ionity-dryer-eh-ne5p-a-ice-blue</guid>
+    <description>パナソニック ドライヤー イオニティ EH-NE5P-A（アイスブルー・1200W）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-04）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ドライヤー イオニティ EH-NE7P-V（ミスティラベンダー・1200W）の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-ionity-dryer-eh-ne7p-v-misty-lavender</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-ionity-dryer-eh-ne7p-v-misty-lavender</guid>
+    <description>パナソニック ドライヤー イオニティ EH-NE7P-V（ミスティラベンダー・1200W）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ナノケアドライヤー EH-NA0Kの特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-nanocare-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-nanocare-dryer</guid>
+    <description>パナソニック ナノケアドライヤー EH-NA0Kの特徴を整理。メリット・デメリット、シャープ IB-WX901・ReFaビューテックとの比較、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>パナソニック ストレートヘアアイロン ナノケアの仕様｜質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-straight-iron-nanocare-eh-hn50-w</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-straight-iron-nanocare-eh-hn50-w</guid>
+    <description>パナソニック ストレートヘアアイロン ナノケア 高浸透ナノイー&amp;ミネラル搭載 EH-HN50-W ウォームホワイトの仕様。質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ReFaビューテックドライヤーの特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-beautech-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-beautech-dryer</guid>
+    <description>ReFa ビューテックドライヤー スマートWの特徴を整理。メリット・デメリット、パナソニック ナノケア・シャープ IB-WX901との比較、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ReFa BEAUTECH DRYER SE（リファビューテックドライヤーSE）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-beautech-dryer-se</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-beautech-dryer-se</guid>
+    <description>ReFa BEAUTECH DRYER SE（リファビューテックドライヤーSE）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ReFa HEART DRYER Aira リファハート ドライヤー アイラの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</guid>
+    <description>ReFa HEART DRYER Aira リファハート ドライヤー アイラ レッド RE-CO-01Aの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SALONIA グロッシーケア ドライヤーの仕様｜サイズ・重量・定格電圧（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-glossy-care-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-glossy-care-dryer</guid>
+    <description>SALONIA サロニア グロッシーケア ドライヤー グレー 【Amazon.co.jp限定】の仕様。サイズ・重量・定格電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SALONIA スピーディーイオン ドライヤーの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-speedy-ion-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-speedy-ion-dryer</guid>
+    <description>SALONIA サロニア スピーディーイオン ドライヤーの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SALONIA スピーディーイオンドライヤー SAL25220XG（シャンパンゴールド）の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-speedy-ion-dryer-champagne-gold-sal25220xg</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-speedy-ion-dryer-champagne-gold-sal25220xg</guid>
+    <description>SALONIA スピーディーイオンドライヤー SAL25220XG（シャンパンゴールド）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>シャープ ヘアドライヤー IB-P801の仕様｜質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sharp-ib-p801</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sharp-ib-p801</guid>
+    <description>シャープ ヘアドライヤー IB-P801-B プラズマクラスター 速乾エアロフォルムの仕様。質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>シャープ IB-WX901の特徴｜大風量ドライヤーの選び方・デメリット｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sharp-ib-wx901</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sharp-ib-wx901</guid>
+    <description>シャープ ヘアドライヤー IB-WX901の特徴を整理。メリット・デメリット、パナソニック ナノケア・ReFaビューテックとの比較、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>テスコム ドライヤー プロテクトイオン Speedom TEC-HD2400-Kの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tescom-speedom-dryer-tec-hd2400-k</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tescom-speedom-dryer-tec-hd2400-k</guid>
+    <description>テスコム ドライヤー プロテクトイオン Speedom TEC-HD2400-K ブラック（495g・大風量）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヤーマン リフトドライヤー スマートの仕様｜サイズ・質量・定格電源（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-yaman-lift-dryer-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/product-yaman-lift-dryer-smart</guid>
+    <description>ヤーマン(Ya-man) ドライヤー リフトドライヤー スマート タッピングアタッチメント付の仕様。サイズ・質量・定格電源はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>GEARNOTE 仕様データレポート2026｜ジャンル別の質量・消費電力の集計（CSV・引用の書き方つき）｜GEARNOTE</title>
+    <link>https://gearnote.net/report-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/report-2026</guid>
+    <description>GEARNOTEのデータ一覧から、33ジャンル・452商品のメーカー記載の質量と、18ジャンル・234商品の消費電力を、ジャンル別に集計したデータ集です。CSVのダウンロード、集計の方法と限界、引用の書き方つき。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>同じ名前でも条件が違う仕様の数字｜質量・消費電力・畳数の台帳｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-condition-ledger</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-condition-ledger</guid>
+    <description>仕様表の質量・消費電力・運転音・連続使用時間・適用畳数が、商品ごとにどんな条件で書かれているかを、63ジャンルのデータ一覧から集めて並べた台帳です。数字を比べる前に、条件がそろっているかを確かめるためのページです。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>KINUJO（キヌージョ）の数字まとめ｜ヘアアイロン・ヘアドライヤーの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-kinujo</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-kinujo</guid>
+    <description>GEARNOTEに掲載しているKINUJO（キヌージョ）のヘアドライヤー、ヘアアイロンの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ヘアドライヤーの重さの読み方｜電源コード・ノズル込みかで変わる数字｜GEARNOTE</title>
+    <link>https://gearnote.net/weight-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/weight-hair-dryer</guid>
+    <description>ヘアドライヤーの質量は、電源コードを含むか、ノズルなどの付属品を付けた状態かで数字が変わります。掲載15台のメーカー公開仕様の書き方を数え、電源コードとセットフードの分の重さをGEARNOTE運営が計算しました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
     <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
@@ -92,269 +351,10 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヘアアイロンの仕様一覧｜最高・最低温度・消費電力・コードの長さ・自動電源オフ・質量（掲載18台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-hair-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/data-hair-iron</guid>
-    <description>GEARNOTEに掲載しているヘアアイロン（ストレート／カール／2WAY・ミニ・フィンガーほか）18台の、設定できる最高・最低温度（℃）、消費電力（W）、電源コードの長さ（m）、自動で電源が切れるまでの時間（分）、質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
-    <link>https://gearnote.net/data-spec-disclosure</link>
-    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
-    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>ストレートアイロンとカールアイロン（コテ）の違い｜プレートとパイプ径・温度・海外対応の書き方（掲載13台）｜GEARNOTE</title>
     <link>https://gearnote.net/diff-hair-iron-straight-curl</link>
     <guid isPermaLink="true">https://gearnote.net/diff-hair-iron-straight-curl</guid>
     <description>ストレートアイロンとカールアイロン（コテ）の違いを、パナソニックの公式説明で確かめて整理しました。プレート幅とパイプ径、設定温度の範囲、自動電源オフの時間、海外での使用の書き方を、掲載13台の数字で並べています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>バレンタイン・ホワイトデー特集｜贈り物を選ぶときの見方を整理｜GEARNOTE</title>
-    <link>https://gearnote.net/feature-valentine-2027</link>
-    <guid isPermaLink="true">https://gearnote.net/feature-valentine-2027</guid>
-    <description>2027年のバレンタイン（2月14日）・ホワイトデー（3月14日）の贈り物を、選ぶときの見方で整理した特集。食べ物・飲み物、身につける小物、暮らしの雑貨ごとに、確認したい点と注意をまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>特集一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/features</link>
-    <guid isPermaLink="true">https://gearnote.net/features</guid>
-    <description>GEARNOTEの特集ページ一覧。イベント・行事・暮らしの場面ごとの特集を、開催期間や条件の確認先とあわせて掲載しています。終了した特集には「終了」と表示しています。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヘアアイロンの選び方ガイド｜プレート幅・温度設定・素材・安全機能の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-hair-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-hair-iron</guid>
-    <description>ヘアアイロンのストレートとカールの違い、プレート幅・バレル径の見方、温度設定と最大温度の表記、プレート素材、電源方式、海外対応、オートオフなどの安全機能といった仕様表の見方を、当サイト掲載のKINUJO・SALONIA・ReFa・パナソニック・Dysonなどの記載値とあわせて解説します。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>3M スコッチ 超強力両面テープの仕様｜サイズ・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-3m-scotch-premiumgold-tape-25mm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-3m-scotch-premiumgold-tape-25mm</guid>
-    <description>3M スコッチ 超強力両面テープ プレミアゴールド スーパー多用途 粗面用 幅25mm長さ1m KPR-25Rの仕様。サイズ・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ブラウン マルチミックス1 ハンドミキサー HM1011の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-braun-multimix1-hand-mixer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-braun-multimix1-hand-mixer</guid>
-    <description>ブラウン(Braun) マルチミックス1 ハンドミキサー HM1011の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>貝印(KAI) 鼻毛カッター KQ1833の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kai-kq1833-nose-trimmer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kai-kq1833-nose-trimmer</guid>
-    <description>貝印(KAI) 鼻毛カッター KQ1833の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>マキアージュ エッセンスリキッド EX ファンデーションの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-maquillage-essence-liquid-ex-foundation</link>
-    <guid isPermaLink="true">https://gearnote.net/product-maquillage-essence-liquid-ex-foundation</guid>
-    <description>マキアージュ エッセンスリキッド EX オークル10 24mL SPF50+/PA++++（Amazon仕様表）の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ネスカフェ ふわラテ バラエティーアソートパック 40P の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nescafe-fuwa-latte-variety-assorted-pack-40p</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nescafe-fuwa-latte-variety-assorted-pack-40p</guid>
-    <description>ネスカフェ ふわラテ バラエティーアソートパック 40Pの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ネスカフェ ゴールドブレンド カフェインレスの仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nescafe-gold-blend-decaf-80g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nescafe-gold-blend-decaf-80g</guid>
-    <description>ネスカフェ ゴールドブレンド カフェインレスの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ネスカフェ ゴールドブレンド カフェインレス 80g（瓶）の特徴を整理。カフェインレスインスタントコーヒーの選び方、メリット・デメリットをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ネスカフェ アイスブレンド ボトルコーヒー 無糖 900ml×12本の特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nescafe-ice-blend-bottle-coffee-mutou-900ml-12</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nescafe-ice-blend-bottle-coffee-mutou-900ml-12</guid>
-    <description>ネスカフェ アイスブレンド ボトルコーヒー 無糖 900ml×12本の原材料・製法・特徴を整理。他のアイスコーヒーとの違いの見方もまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ネスプレッソ オリジナル エッセンサ ミニ D30-MM-W（マットブラック・Amazon.co.jp限定）の仕様｜重量・定格電圧｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nespresso-essenza-mini-d30-mm-w-matte-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nespresso-essenza-mini-d30-mm-w-matte-black</guid>
-    <description>ネスプレッソ オリジナル エッセンサ ミニ D30-MM-W（マットブラック・Amazon.co.jp限定）の仕様。重量・定格電圧・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ネスレ アイソカル ゼリー ハイカロリー HC バラエティパック 66g×24個の仕様｜内容量・栄養成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nestle-isocal-jelly-hc-variety-24</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nestle-isocal-jelly-hc-variety-24</guid>
-    <description>ネスレ アイソカル ゼリー ハイカロリー HC バラエティパック 66g×24個の仕様。内容量・栄養成分・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance 327(MS327)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-327</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-327</guid>
-    <description>ニューバランス 327 (U327/MS327) スニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance 530(MR530)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-530</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-530</guid>
-    <description>ニューバランス 530 (U530/MR530) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance 996(CM996)の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-996</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-996</guid>
-    <description>ニューバランス 996 (U996/CM996) 現行モデルスニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance トップローディングバックパック35Lの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-backpack-35l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-backpack-35l</guid>
-    <description>ニューバランス トップローディングバックパック35L(JABF1665)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance NB by &#x27;47 Clean Upキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-cleanup-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-cleanup-cap</guid>
-    <description>ニューバランス NB by &#x27;47 Clean Up ベースボールキャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance Essentials 積み上げロゴパーカーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-essentials-pullover-hoodie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-essentials-pullover-hoodie</guid>
-    <description>New Balance メンズ Essentials 積み上げロゴ プルオーバーパーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance FuelCell Rebel v5の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-fuelcell-rebel-v5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-fuelcell-rebel-v5</guid>
-    <description>ニューバランス FuelCell Rebel v5(MFCX) 軽量ランニングシューズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance ミッドレングス3Pソックス の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-mid-length-socks-3pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-mid-length-socks-3pack</guid>
-    <description>New Balance ミッドレングス3Pソックス(LAS55637)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance Fresh Foam RCVRY Slide v1の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-rcvry-slide</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-rcvry-slide</guid>
-    <description>New Balance サンダル Fresh Foam RCVRY Slide v1の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance スウェットジョガーパンツ の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-small-logo-sweatpants</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-small-logo-sweatpants</guid>
-    <description>New Balance Small logo スウェットジョガーパンツ(MP41519)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance Sport Essentials ショーツ5インチの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-sport-essentials-shorts</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-sport-essentials-shorts</guid>
-    <description>New Balance Sport Essentials ショーツ5インチ(インナー付き)の仕様（5インチ・インナーブリーフ付き・S〜2XL）を整理し、ASICS・NIKE・UNDER ARMOURのショーツとの選び分けを、各ページの記載だけで並べました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Balance Sport 半袖Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newbalance-sport-tshirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newbalance-sport-tshirt</guid>
-    <description>ニューバランス Sport ショートスリーブTシャツ（MT51801）の仕様（ポリエステル100%・クルーネック・半袖・洗濯機可）を整理し、PUMA・ASICS・United Athleとの選び分けを、各ページの記載だけで並べました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>New Trip スーツケース Mサイズの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-newtrip-suitcase-m-60l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-newtrip-suitcase-m-60l</guid>
-    <description>New Trip スーツケース Mサイズ 60L（4〜7泊・マチ幅5cm拡張・TSAロック）の仕様を整理し、New Trip S 40L・ace.GENE・カナナプロジェクトとの選び分けを、各ページの記載だけで並べました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Nextorage microSD Express GシリーズEX 256GBの仕様｜寸法・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nextorage-microsd-express-g-ex-256gb-switch2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nextorage-microsd-express-g-ex-256gb-switch2</guid>
-    <description>Nextorage microSD Express GシリーズEX 256GB Nintendo Switch 2専用 メモリーカードの仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>Nextorage PS5専用 内蔵SSD 2TB NEM-PAD（M.2 PCIe Gen4 NVMe・ヒートシンク付き）の仕様｜寸法・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nextorage-nem-pad-2tb-ps5-internal-ssd-heatsink</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nextorage-nem-pad-2tb-ps5-internal-ssd-heatsink</guid>
-    <description>Nextorage PS5専用 内蔵SSD 2TB NEM-PAD（M.2 PCIe Gen4 NVMe・ヒートシンク付き）の仕様。寸法・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ニチバン セロテープ 大巻の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nichiban-cellotape-omaki-10pack</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nichiban-cellotape-omaki-10pack</guid>
-    <description>ニチバン セロテープ 大巻 10巻入 15mm×35mの仕様を整理。サイズ・入数・基材はメーカー公開情報に記載があり、梱包用や文房具用の他のテープとの数字の並びもまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE エアフォース1 &#x27;07の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-airforce1</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-airforce1</guid>
-    <description>ナイキ スニーカー エアフォース1 AIR FORCE 1 07 メンズの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE エア マックス エクシーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-airmax-excee</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-airmax-excee</guid>
-    <description>ナイキ スニーカー ウィメンズ エア マックス エクシー レディースの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE ビーニーカフの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-beanie-cuff</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-beanie-cuff</guid>
-    <description>Nike ユニセックス ビーニーカフの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE ベナッシ JDIの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-benassi-sandal</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-benassi-sandal</guid>
-    <description>NIKE ナイキ ベナッシ JDIの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE クラブ フルジップパーカー の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-club-fleece-fullzip-hoodie</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-club-fleece-fullzip-hoodie</guid>
-    <description>NIKE クラブ フレンチテリー フルジップフーディ(BV2649)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE Dri-FIT クラブキャップの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-dfclub-cap</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-dfclub-cap</guid>
-    <description>ナイキ Dri-FIT クラブ S CB P キャップの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>NIKE フューチュラ アイコン Tシャツの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-nike-futura-tshirt</link>
-    <guid isPermaLink="true">https://gearnote.net/product-nike-futura-tshirt</guid>
-    <description>ナイキ 半袖Tシャツ フューチュラ アイコン S/S Tシャツの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
