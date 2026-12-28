@@ -8,17 +8,17 @@
   <language>ja</language>
   <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/apple-guide</link>
+    <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
+    <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-baby</link>
-    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
-    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -33,6 +33,13 @@
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>介護用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-care</link>
+    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
+    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -71,290 +78,283 @@
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ラングス ドッヂビー 235 クロスビームとフリスビー マックスコースターの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-rangs-dodgebee-235-vs-frisbee-maxcoaster</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-rangs-dodgebee-235-vs-frisbee-maxcoaster</guid>
-    <description>ラングス ドッヂビー 235 クロスビームとフリスビー マックスコースターの違いを、サイズ・重量・材質・安全基準の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1176商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1176商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>池田工業社 ゴム動力模型飛行機 イーグル 000056680の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ikeda-rubber-power-plane-eagle-56680</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ikeda-rubber-power-plane-eagle-56680</guid>
-    <description>池田工業社 ゴム動力模型飛行機 イーグルの特徴を整理。カーボンシャフトの胴体・ゴム動力で、対象年齢の組み立て式の仕様をまとめました。</description>
+    <title>リッチェル(Richell) おでかけストローマグ ベージュ 320mL 7カ月頃からの仕様｜サイズ・容量・部品（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-odekake-straw-mug-320</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-odekake-straw-mug-320</guid>
+    <description>リッチェル(Richell) おでかけストローマグ ベージュ 320mL 7カ月頃からの仕様。サイズ・容量・部品はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。リッチェル おでかけストローマグの仕様を整理。ストローが常に手前にくる設計など特徴とメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KINUJO 2WAY IRONの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kinujo-2way-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kinujo-2way-iron</guid>
-    <description>KINUJO(キヌージョ) 2WAY IRON 32mmの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>リッチェル やわらかシャワーチェア ワイドタイプ 背付 ピンクの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-yawaraka-shower-chair-wide-back</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-yawaraka-shower-chair-wide-back</guid>
+    <description>リッチェル やわらかシャワーチェア ワイドタイプ 背付 ピンク の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KINUJO ストレートヘアアイロン LM225の仕様｜サイズ・質量・温度範囲（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kinujo-straight-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kinujo-straight-iron</guid>
-    <description>KINUJO(キヌージョ) ストレートヘアアイロン 絹女 LM225の仕様。サイズ・質量・温度範囲はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>RingConn Gen 2 スマートリングの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-ringconn-gen2-smart-ring</link>
+    <guid isPermaLink="true">https://gearnote.net/product-ringconn-gen2-smart-ring</guid>
+    <description>RingConn Gen 2 スマートリングの仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>KINUJO 絹女ワールド ヘアアイロンの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-kinujo-world-straight-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-kinujo-world-straight-iron</guid>
-    <description>KINUJO(キヌージョ) 絹女ワールド ヘアアイロンの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>凛りん ピアス しずく フックピアス サージカルステンレス レディース 両耳用2個セット の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-rinrin-teardrop-hook-earrings</link>
+    <guid isPermaLink="true">https://gearnote.net/product-rinrin-teardrop-hook-earrings</guid>
+    <description>凛りん しずくピアス（フックタイプ）の特徴を整理。サージカルステンレスなどの仕様、メリット・デメリット、金属アレルギーの注意点をまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コイズミ サロンセンス ヘアアイロンの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-koizumi-salon-sense-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-koizumi-salon-sense-iron</guid>
-    <description>コイズミ サロンセンス ヘアアイロン ストレート シルキーモイスト KHS-8771/WHの仕様。寸法・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
+    <title>ロボットプラザ ロボット子猫の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-robotplaza-robot-cat</link>
+    <guid isPermaLink="true">https://gearnote.net/product-robotplaza-robot-cat</guid>
+    <description>ロボットプラザ(ROBOT PLAZA) ロボット子猫(簡易プログラミング機能付き)の特徴を整理。操作方法や電源、メリット・デメリットをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>パナソニック ドライヤー イオニティ EH-NE7P-V（ミスティラベンダー・1200W）の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-panasonic-ionity-dryer-eh-ne7p-v-misty-lavender</link>
-    <guid isPermaLink="true">https://gearnote.net/product-panasonic-ionity-dryer-eh-ne7p-v-misty-lavender</guid>
-    <description>パナソニック ドライヤー イオニティ EH-NE7P-V（ミスティラベンダー・1200W）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>ロートV5粒の仕様｜内容量・原材料（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-rohto-v5-lutein-supplement</link>
+    <guid isPermaLink="true">https://gearnote.net/product-rohto-v5-lutein-supplement</guid>
+    <description>ロートV5粒 62粒 目のサプリメント ルテイン ゼアキサンチンの仕様。内容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PUMA CALI ウェッジ厚底スニーカーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-puma-cali-wedge</link>
-    <guid isPermaLink="true">https://gearnote.net/product-puma-cali-wedge</guid>
-    <description>プーマ レディース CALI ウェッジ厚底スニーカーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ラッセルホブス ティーケトル プラス 7107JP-BK（600mL・7段階の温度調整・ブラック）の仕様｜サイズ・質量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-russell-hobbs-tea-kettle-plus-7107jp-bk-600ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-russell-hobbs-tea-kettle-plus-7107jp-bk-600ml</guid>
+    <description>ラッセルホブス ティーケトル プラス 7107JP-BK（600mL・7段階の温度調整・ブラック）の仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PUMA コートポイント VULC V2の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-puma-courtpoint-vulc-v2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-puma-courtpoint-vulc-v2</guid>
-    <description>プーマ スニーカー コートポイント VULC V2の特徴を整理。PUMA公式サイトの記載（合成皮革のアッパー、ラバーのアウトソール、レースアップ式）と購入前の確認点をまとめました。</description>
+    <title>エースジーンの数字まとめ｜ショルダーバッグ・トートバッグ・サコッシュ・リュック・バックパックの、メーカー公開仕様（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-acegene</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-acegene</guid>
+    <description>GEARNOTEに掲載しているエースジーンのリュック・バックパック、ショルダーバッグ・トートバッグ・サコッシュの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ラングスジャパン ドッヂビー 235 クロスビームの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rangs-dodgebee-235-crossbeam</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rangs-dodgebee-235-crossbeam</guid>
-    <description>ラングスジャパン ドッヂビー 235 クロスビームの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。ラングスジャパン ドッヂビー 235 クロスビームの特徴を整理。直径235mm・重量45gのやわらかいフライングディスクの仕様をまとめました。</description>
+    <title>Ankerの数字まとめ｜充電・電源・オーディオ・カメラなどの、メーカー公開仕様（掲載48台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-anker</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-anker</guid>
+    <description>GEARNOTEに掲載しているAnkerのUSB充電器、モバイルバッテリー、ワイヤレス充電器、USB-Cケーブル、ポータブル電源、電源タップ・延長コードなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ラングスジャパン アースカイト オレンジの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rangs-earth-kite-orange</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rangs-earth-kite-orange</guid>
-    <description>ラングスジャパン アースカイト オレンジの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-01）。ラングスジャパン アースカイト オレンジの特徴を整理。直径8cmのケースに収まる携帯型ナイロンカイトで、糸の長さ15m・対象年齢の仕様をまとめました。</description>
+    <title>Belkinの数字まとめ｜充電器・モバイルバッテリー・ケーブルなどの、メーカー公開仕様（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-belkin</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-belkin</guid>
+    <description>GEARNOTEに掲載しているBelkinのUSB充電器、モバイルバッテリー、ワイヤレス充電器、USB-Cケーブル、USBハブ・ドッキングステーションの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ラングスジャパン フリスビー マックスコースターの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rangs-frisbee-maxcoaster</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rangs-frisbee-maxcoaster</guid>
-    <description>ラングスジャパン(RANGS) フリスビー マックスコースター(対象年齢6歳以上)の特徴を整理。サイズや素材、メリット・デメリットをまとめました。</description>
+    <title>BenQの数字まとめ｜モニターなどの、メーカー公開仕様（掲載6台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-benq</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-benq</guid>
+    <description>GEARNOTEに掲載しているBenQのモニターの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ラングスジャパン ルームラング パープル 室内用ブーメランの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rangs-room-rang-purple</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rangs-room-rang-purple</guid>
-    <description>ラングスジャパン ルームラング パープル 室内用ブーメランの特徴を整理。発泡ウレタン製で翼長185mm、飛距離1〜5mの仕様をまとめました。</description>
+    <title>Boseの数字まとめ｜ポータブルスピーカー・ワイヤレスイヤホン・ヘッドホンなどの、メーカー公開仕様（掲載15台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-bose</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-bose</guid>
+    <description>GEARNOTEに掲載しているBoseのワイヤレスイヤホン、ヘッドホン、ポータブルスピーカー、スマートスピーカー、サウンドバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ラベンスバーガー スコットランドヤード 24909 日本語版（2〜6人・8歳以上） の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-ravensburger-scotland-yard-24909-japanese</link>
-    <guid isPermaLink="true">https://gearnote.net/product-ravensburger-scotland-yard-24909-japanese</guid>
-    <description>ラベンスバーガー スコットランドヤード 24909 日本語版（2〜6人・8歳以上）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Braunの数字まとめ｜電動歯ブラシ・メンズ電気シェーバー・ブレンダー・ミキサーの、メーカー公開仕様（掲載14台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-braun</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-braun</guid>
+    <description>GEARNOTEに掲載しているBraunのブレンダー・ミキサー、電動歯ブラシ、メンズ電気シェーバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Ray-Ban (レイバン) サングラス 0RB2140F WAYFARER の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-rayban-rb2140f-wayfarer-sunglasses</link>
-    <guid isPermaLink="true">https://gearnote.net/product-rayban-rb2140f-wayfarer-sunglasses</guid>
-    <description>Ray-Ban ウェイファーラー 0RB2140F（ローブリッジフィット表記）の特徴を整理。アセテートフレーム、サイズ52-22などの仕様、メリット・デメリットをまとめました。</description>
+    <title>ブラザーの数字まとめ｜プリンター・スキャナーの、メーカー公開仕様（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-brother</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-brother</guid>
+    <description>GEARNOTEに掲載しているブラザーのドキュメントスキャナー、プリンター・ラベルライターの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>レイコップ コードレス布団クリーナー RJS2 レニーの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-raycop-rjs2-cordless-futon-cleaner</link>
-    <guid isPermaLink="true">https://gearnote.net/product-raycop-rjs2-cordless-futon-cleaner</guid>
-    <description>レイコップ コードレス布団クリーナー RJS2 レニーの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。レイコップ UV コードレス 布団クリーナー 2024年新型モデル RJS2 レニー 強力吸引 HEPAフィルタ RAYCOP ふとん掃除機の特徴を整理。メリット・デメリットをまとめました。</description>
+    <title>BUFFALOの数字まとめ｜Wi-Fiルーター・外付けストレージ・キーボード・マウス・充電器などの、メーカー公開仕様（掲載17台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-buffalo</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-buffalo</guid>
+    <description>GEARNOTEに掲載しているBUFFALOのキーボード、ワイヤレスマウス、外付けストレージ、Wi-Fiルーター・中継機、USB充電器、USB-Cケーブルなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>レイメイ藤井 システム手帳 ダヴィンチ スタンダード バイブルサイズ ブラックの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-raymay-davinci-systemnotebook-jdb3007b</link>
-    <guid isPermaLink="true">https://gearnote.net/product-raymay-davinci-systemnotebook-jdb3007b</guid>
-    <description>レイメイ藤井 システム手帳 ダヴィンチ スタンダード バイブルサイズ ブラックの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。リフィルを自由に入れ替えられるリング式のシステム手帳。バイブルサイズで、カバー素材はレザーです。</description>
+    <title>CIOの数字まとめ｜充電器・モバイルバッテリー・ケーブルなどの、メーカー公開仕様（掲載11台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-cio</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-cio</guid>
+    <description>GEARNOTEに掲載しているCIOのUSB充電器、モバイルバッテリー、USB-Cケーブル、電源タップ・延長コードの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Razer DeathAdder V3 HyperSpeedの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-razer-deathadder-v3-hyperspeed-wireless-55g</link>
-    <guid isPermaLink="true">https://gearnote.net/product-razer-deathadder-v3-hyperspeed-wireless-55g</guid>
-    <description>Razer DeathAdder V3 HyperSpeed ワイヤレスゲーミングマウス 55g 右利き用の仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>COMFEE&#x27;の数字まとめ｜洗濯機・ノンフライヤー（エアフライヤー）・サーキュレーター・扇風機などの、メーカー公開仕様（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-comfee</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-comfee</guid>
+    <description>GEARNOTEに掲載しているCOMFEE&#x27;のノンフライヤー（エアフライヤー）、サーキュレーター・扇風機、加湿器、電子レンジ・オーブンレンジ、オーブントースター、冷蔵庫などの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Razer Kiyo X ストリーミング ウェブカメラ フルHDの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-razer-kiyo-x-webcam-rz19-04170100</link>
-    <guid isPermaLink="true">https://gearnote.net/product-razer-kiyo-x-webcam-rz19-04170100</guid>
-    <description>Razer Kiyo X ストリーミング ウェブカメラ フルHD（1080p 30FPS・720p 60fps・オートフォーカス・USB 2.0）の特徴を整理。仕様、選び方、注意点をまとめました。</description>
+    <title>同じ名前でも条件が違う仕様の数字｜質量・消費電力・畳数の台帳｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-condition-ledger</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-condition-ledger</guid>
+    <description>仕様表の質量・消費電力・運転音・連続使用時間・適用畳数が、商品ごとにどんな条件で書かれているかを、63ジャンルのデータ一覧から集めて並べた台帳です。数字を比べる前に、条件がそろっているかを確かめるためのページです。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Razer Seiren V3 Mini USBコンデンサーマイク 超コンパクト の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-razer-seiren-v3-mini-white-usb-mic</link>
-    <guid isPermaLink="true">https://gearnote.net/product-razer-seiren-v3-mini-white-usb-mic</guid>
-    <description>Razer Seiren V3 Mini USBコンデンサーマイク 超コンパクト タップ式ミュート ホワイトの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>COSORIの数字まとめ｜ノンフライヤー（エアフライヤー）・電気ケトルの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-cosori</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-cosori</guid>
+    <description>GEARNOTEに掲載しているCOSORIのノンフライヤー（エアフライヤー）、電気ケトルの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>レコルト プレスサンドメーカー ミニ RPS-3の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-recolte-press-sand-maker-rps3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-recolte-press-sand-maker-rps3</guid>
-    <description>レコルト プレスサンドメーカー ミニ RPS-3の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。recolte レコルト プレスサンドメーカー ミニ ホットサンドメーカー 電気式 1枚用 耳まで焼ける RPS-3(BL)の特徴を整理。耳圧着やノンスティックコーティング、メリット・デメリットをまとめました。</description>
+    <title>デロンギの数字まとめ｜コーヒーメーカー・ヒーター・ストーブ・電気ケトルの、メーカー公開仕様（掲載9台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-delonghi</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-delonghi</guid>
+    <description>GEARNOTEに掲載しているデロンギのコーヒーメーカー、電気ケトル、ヒーター・ストーブの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>レッドブル エナジードリンク 24本の仕様｜容量・原材料（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-redbull-energy-drink-24</link>
-    <guid isPermaLink="true">https://gearnote.net/product-redbull-energy-drink-24</guid>
-    <description>レッドブル エナジードリンク 250ml×24本の仕様。容量・原材料はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>DJIの数字まとめ｜アクションカメラ・360度カメラ・マイク・ポータブル電源の、メーカー公開仕様（掲載14台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-dji</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-dji</guid>
+    <description>GEARNOTEに掲載しているDJIのアクションカメラ・360度カメラ、マイク、ポータブル電源の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa エールブラシの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-aile-brush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-aile-brush</guid>
-    <description>ReFa AILE BRUSH（エールブラシ）の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Dysonの数字まとめ｜空気清浄機・コードレス掃除機・ヒーター・ストーブなどの、メーカー公開仕様（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-dyson</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-dyson</guid>
+    <description>GEARNOTEに掲載しているDysonの空気清浄機、サーキュレーター・扇風機、コードレス掃除機、ハンディクリーナー・布団クリーナー・スチームモップ、ヘッドホン、ヒーター・ストーブなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa Aira ミラーコームの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-aira-mirror-comb</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-aira-mirror-comb</guid>
-    <description>ReFa Aira ミラーコームの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>EarFunの数字まとめ｜ワイヤレスイヤホン・ヘッドホン・ポータブルスピーカーの、メーカー公開仕様（掲載13台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-earfun</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-earfun</guid>
+    <description>GEARNOTEに掲載しているEarFunのワイヤレスイヤホン、ヘッドホン、ポータブルスピーカーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa AURA ヘアブラシの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-aura-brush</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-aura-brush</guid>
-    <description>ReFa AURA ヘアブラシの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>エレコムの数字まとめ｜充電器・ケーブル・キーボード・マウス・ストレージなどの、メーカー公開仕様（掲載29台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-elecom</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-elecom</guid>
+    <description>GEARNOTEに掲載しているエレコムのUSB充電器、モバイルバッテリー、USB-Cケーブル、電源タップ・延長コード、USBハブ・ドッキングステーション、キーボードなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFaビューテックドライヤーの特徴・デメリット・比較｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-beautech-dryer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-beautech-dryer</guid>
-    <description>ReFa ビューテックドライヤー スマートWの特徴を整理。メリット・デメリット、パナソニック ナノケア・シャープ IB-WX901との比較、こんな人におすすめかをまとめました。</description>
+    <title>世代差ログ｜同じシリーズで型番が進むと、仕様の数字はどう変わる？｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-generation-log</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-generation-log</guid>
+    <description>GEARNOTEのデータ一覧から、同じシリーズで型番や世代が進んだ商品の仕様の数字を並べて、変わった数字・同じだった数字・小さくなった数字をまとめたログです。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa BEAUTECH DRYER SE（リファビューテックドライヤーSE）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-beautech-dryer-se</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-beautech-dryer-se</guid>
-    <description>ReFa BEAUTECH DRYER SE（リファビューテックドライヤーSE）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Googleの数字まとめ｜スマートウォッチ・ストリーミングデバイス・ワイヤレスイヤホンなどの、メーカー公開仕様（掲載12台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-google</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-google</guid>
+    <description>GEARNOTEに掲載しているGoogleのワイヤレスイヤホン、スマートスピーカー、スマートウォッチ、ストリーミングデバイス、Wi-Fiルーター・中継機の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa CAXAの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-caxa</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-caxa</guid>
-    <description>リファカッサ(ReFa CAXA)の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Hisenseの数字まとめ｜冷蔵庫・テレビ・洗濯機の、メーカー公開仕様（掲載8台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-hisense</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-hisense</guid>
+    <description>GEARNOTEに掲載しているHisenseの冷蔵庫、テレビ、洗濯機の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa カールアイロン プロ 32mmの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-curl-iron-pro-32mm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-curl-iron-pro-32mm</guid>
-    <description>ReFa CURL IRON PRO 32mmの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>HORIの数字まとめ｜ゲームコントローラー・周辺機器の、メーカー公開仕様（掲載5台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-hori</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-hori</guid>
+    <description>GEARNOTEに掲載しているHORIのゲームコントローラーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa ファインバブル ユー＋の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-fine-bubble</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-fine-bubble</guid>
-    <description>ReFa ファインバブル ユー＋の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>HUAWEIの数字まとめ｜ワイヤレスイヤホン・スマートウォッチ・Wi-Fiルーター・中継機の、メーカー公開仕様（掲載19台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-huawei</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-huawei</guid>
+    <description>GEARNOTEに掲載しているHUAWEIのワイヤレスイヤホン、スマートウォッチ、Wi-Fiルーター・中継機の、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa フィンガーアイロン ST6の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-finger-iron-st6</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-finger-iron-st6</guid>
-    <description>ReFa FINGER IRON ST6（リファフィンガーアイロン）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Insta360の数字まとめ｜アクションカメラ・360度カメラ・Webカメラの、メーカー公開仕様（掲載10台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-insta360</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-insta360</guid>
+    <description>GEARNOTEに掲載しているInsta360のアクションカメラ・360度カメラ、Webカメラの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa for BODYの仕様｜サイズ・重量・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-for-body</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-for-body</guid>
-    <description>ReFa for BODY（リファフォーボディ）の仕様。サイズ・重量・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>JBLの数字まとめ｜ポータブルスピーカー・ワイヤレスイヤホン・ヘッドホンなどの、メーカー公開仕様（掲載19台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-jbl</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-jbl</guid>
+    <description>GEARNOTEに掲載しているJBLのワイヤレスイヤホン、ヘッドホン、マイク、ポータブルスピーカー、サウンドバーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa GRACE HEAD SPAの仕様｜サイズ・重量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-grace-headspa</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-grace-headspa</guid>
-    <description>ReFa GRACE HEAD SPA 電動頭皮ブラシの仕様。サイズ・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>KINUJO（キヌージョ）の数字まとめ｜ヘアアイロン・ヘアドライヤーの、メーカー公開仕様（掲載7台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-kinujo</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-kinujo</guid>
+    <description>GEARNOTEに掲載しているKINUJO（キヌージョ）のヘアドライヤー、ヘアアイロンの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa HEART DRYER Aira リファハート ドライヤー アイラの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</guid>
-    <description>ReFa HEART DRYER Aira リファハート ドライヤー アイラ レッド RE-CO-01Aの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>KIOXIAの数字まとめ｜外付けストレージ・microSDカードの、メーカー公開仕様（掲載13台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-kioxia</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-kioxia</guid>
+    <description>GEARNOTEに掲載しているKIOXIAの外付けストレージ、microSD・SDカードの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa マルチシェーバーの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-multi-shaver</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-multi-shaver</guid>
-    <description>リファ(ReFa) マルチシェーバーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>コイズミの数字まとめ｜電気毛布・ヒーター・ストーブ・サーキュレーター・扇風機などの、メーカー公開仕様（掲載27台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-koizumi</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-koizumi</guid>
+    <description>GEARNOTEに掲載しているコイズミのサーキュレーター・扇風機、電気毛布、ヘアドライヤー、ヘアアイロン、ヒーター・ストーブ、ホットカーペット・こたつなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ReFa パワーストレートアイロン プロの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refa-power-straight-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refa-power-straight-iron</guid>
-    <description>ReFa POWER STRAIGHT IRON PRO（アイボリー）の仕様を整理。プレート温度120〜200℃の5段階、AC100〜240V対応、約425g（コード含む）。お手入れと保管の注意もまとめています。</description>
+    <title>ロジクールの数字まとめ｜キーボード・マウス・ウェブカメラなどの、メーカー公開仕様（掲載30台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-logicool</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-logicool</guid>
+    <description>GEARNOTEに掲載しているロジクールのキーボード、ワイヤレスマウス、ウェブカメラ、マイク、ゲームコントローラーの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リフレ はくパンツ 1枚で一晩中安心 お得用パック LLサイズ 26枚入りの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-refre-hakupants-ichiban-ll-26</link>
-    <guid isPermaLink="true">https://gearnote.net/product-refre-hakupants-ichiban-ll-26</guid>
-    <description>リフレ はくパンツ 1枚で一晩中安心 お得用パック LLサイズ 26枚入り の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <title>質量（重さ）早見表｜ジャンル別の最小・中央値・最大｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-mass-table</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-mass-table</guid>
+    <description>GEARNOTEのデータ一覧から、33ジャンル・452商品のメーカー記載の質量を、ジャンル別の最小・中央値・最大で集計した早見表です。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リゲッタ R-アール- AR-163 ナチュラルストラップパンプス の仕様｜サイズ表・素材（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-regetta-r-ar163-natural-strap-pumps</link>
-    <guid isPermaLink="true">https://gearnote.net/product-regetta-r-ar163-natural-strap-pumps</guid>
-    <description>リゲッタ公式ショップ限定の「R-アール-」AR-163 ナチュラルストラップパンプスの仕様。公式ショップの商品ページでは、ヒール3.5cm、素材は合成皮革・ポリエステル／合成底（ポリウレタン）、日本製と記載があります（確認日 2026-12-03）。</description>
+    <title>Panasonicの数字まとめ｜メンズ電気シェーバー・電気毛布・電動歯ブラシなどの、メーカー公開仕様（掲載53台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-panasonic</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-panasonic</guid>
+    <description>GEARNOTEに掲載しているPanasonicの空気清浄機、ブレンダー・ミキサー、コーヒーメーカー、コードレス掃除機、除湿機、ワイヤレスイヤホンなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リゲッタ R-アール- AR-165 クロスベルトパンプス の仕様｜サイズ表・素材（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-regetta-r-ar165-cross-belt-pumps</link>
-    <guid isPermaLink="true">https://gearnote.net/product-regetta-r-ar165-cross-belt-pumps</guid>
-    <description>リゲッタ公式ショップ限定の「R-アール-」AR-165 クロスベルトパンプスの仕様。公式ショップの商品ページでは、ヒール5.5cm、素材は合成皮革・ポリエステル／合成底（ポリウレタン）、日本製と記載があります（確認日 2026-12-03）。</description>
+    <title>Philipsの数字まとめ｜電動歯ブラシ・メンズ電気シェーバー・空気清浄機などの、メーカー公開仕様（掲載17台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-philips</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-philips</guid>
+    <description>GEARNOTEに掲載しているPhilipsのノンフライヤー（エアフライヤー）、空気清浄機、コーヒーメーカー、電動歯ブラシ、ヘッドホン、メンズ電気シェーバーなどの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>リゲッタ R-アール- AR-169 サイドゴアショートブーツ の仕様｜サイズ表・素材（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-regetta-r-ar169-sidegore-short-boots</link>
-    <guid isPermaLink="true">https://gearnote.net/product-regetta-r-ar169-sidegore-short-boots</guid>
-    <description>リゲッタ公式ショップ限定の「R-アール-」AR-169 サイドゴアショートブーツの仕様。公式ショップの商品ページでは、ヒール3.5cm、素材は合成皮革・ゴム／合成底（ポリウレタン）、日本製と記載があります（確認日 2026-12-05）。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>リゲッタ R-アール- AR-5201 コインローファー の仕様｜サイズ表・素材（公式ショップ掲載情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-regetta-r-ar5201-coin-loafer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-regetta-r-ar5201-coin-loafer</guid>
-    <description>リゲッタ公式ショップ限定の「R-アール-」AR-5201 コインローファーの仕様。公式ショップの商品ページでは、ヒール2.5cm、素材は合成皮革／合成底、日本製と記載があります（確認日 2026-12-03）。</description>
+    <title>PORTER（吉田カバン）の数字まとめ｜財布・カードケース・キーケース・ショルダーバッグ・トートバッグ・サコッシュ・リュック・バックパックの、メーカー公開仕様（掲載25台）｜GEARNOTE</title>
+    <link>https://gearnote.net/spec-porter</link>
+    <guid isPermaLink="true">https://gearnote.net/spec-porter</guid>
+    <description>GEARNOTEに掲載しているPORTER（吉田カバン）のリュック・バックパック、ショルダーバッグ・トートバッグ・サコッシュ、財布・カードケース・キーケースの、メーカー公開仕様の数字を、ジャンル全体の中央値と並べてまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
