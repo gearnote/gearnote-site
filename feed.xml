@@ -8,17 +8,31 @@
   <language>ja</language>
   <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-audio</link>
+    <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
+    <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>美容・健康の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-beauty</link>
+    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
+    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>車・バイク用品の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-car</link>
     <guid isPermaLink="true">https://gearnote.net/category-car</guid>
     <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>介護用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-care</link>
-    <guid isPermaLink="true">https://gearnote.net/category-care</guid>
-    <description>大人用紙おむつ・尿とりパッド・防水シーツ・口腔ケア用品・介護食・とろみ剤・杖・シャワーチェア・浴槽手すりなど、特徴をもとに厳選した介護用品一覧。寸法、使用者の体重、使う場所など、購入前に確かめたいメーカー記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -29,10 +43,10 @@
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,206 +57,87 @@
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー MOMENTUM True Wireless 3と5の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-sennheiser-momentum-tw3-vs-tw5</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-sennheiser-momentum-tw3-vs-tw5</guid>
-    <description>ゼンハイザー MOMENTUM True Wireless 3と5の違いを、バッテリー・空間オーディオ・通話機能の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>[CITIZEN] 腕時計 BM8180-62E 光発電エコ・ドライブの仕様｜サイズ・重量・防水（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-citizen-collection-bm8180-62e-eco-drive</link>
-    <guid isPermaLink="true">https://gearnote.net/product-citizen-collection-bm8180-62e-eco-drive</guid>
-    <description>[CITIZEN] 腕時計 BM8180-62E 光発電エコ・ドライブの仕様。サイズ・重量・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。シチズン コレクション BM8180-62E エコ・ドライブの特徴を整理。光発電、10気圧防水、ケース径36.5mm、デイ＆デイト、夜光の仕様、メリット・デメリットをまとめました。</description>
+    <title>KURE LOOX レインコート 撥水ボディコート 240mlの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-kure-loox-raincoat-bodycoat-1190</link>
+    <guid isPermaLink="true">https://gearnote.net/product-kure-loox-raincoat-bodycoat-1190</guid>
+    <description>KURE LOOX レインコート 撥水ボディコート 240mlの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。KURE(呉工業) LOOX(ルックス) レインコート 240ml 超耐久撥水ボディコート 1190の特徴を整理。塗装・プラスチック・メッキ部分への対応（Amazon掲載）と、メーカー公開の成分・使用しない条件、ほかのコーティング剤との数字の並びを整理しました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>サンリオ ぬいぐるみS シナモロール 147168の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sanrio-cinnamoroll-plush-s-147168</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sanrio-cinnamoroll-plush-s-147168</guid>
-    <description>サンリオ ぬいぐるみS シナモロール 147168の特徴を整理。幅約21×奥行9×高さ14cmのSサイズで、メーカー推奨年齢3歳以上・ポリエステル素材の仕様をまとめました。</description>
+    <title>Pioneer DJ DDJ-FLX4の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-pioneer-dj-ddj-flx4</link>
+    <guid isPermaLink="true">https://gearnote.net/product-pioneer-dj-ddj-flx4</guid>
+    <description>Pioneer DJ マルチアプリ対応2ch DJコントローラー DDJ-FLX4の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ささめ針(SASAME) TKS49 特選 SLちょい投げ ライトセット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sasame-tks49-choinage-light-set</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sasame-tks49-choinage-light-set</guid>
-    <description>ささめ針 TKS49 特選SLちょい投げ ライトセットの特徴を整理。ハリ号数・ハリス・全長などの仕様、メリット・デメリットをまとめました。</description>
+    <title>プロスタッフ CCウォーターゴールドの仕様｜サイズ・重量・内容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-prostaff-cc-water-gold-480ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-prostaff-cc-water-gold-480ml</guid>
+    <description>プロスタッフ ガラス系ボディーコーティング剤 CCウォーターゴールド 480mlの仕様。サイズ・重量・内容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>SEA TO SUMMIT(シートゥサミット) ポンプ エアストリームの仕様｜重量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seatosummit-airstream-pump-drysack-20l</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seatosummit-airstream-pump-drysack-20l</guid>
-    <description>SEA TO SUMMIT(シートゥサミット) ポンプ エアストリームの仕様。重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。シートゥサミット エアストリーム ドライサック 1700496の特徴を整理。容量・重量・素材などの仕様、メリット・デメリットをまとめました。</description>
+    <title>プラウドメン バブルクレイフェイスウォッシュ 150gの仕様｜内容量・全成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-proudmen-bubble-clay-facewash-150g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-proudmen-bubble-clay-facewash-150g</guid>
+    <description>プラウドメン バブルクレイフェイスウォッシュ 150gの仕様。内容量・全成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。プラウドメン バブルクレイフェイスウォッシュ 150gの特徴を整理。炭酸泡・4種のクレイ配合で泡立て不要のメンズ洗顔料のメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セガフェイブ アンパンマン おさつスイスイ セルフでピピッ レジスターの仕様｜サイズ・電池（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-segafave-anpanman-self-register</link>
-    <guid isPermaLink="true">https://gearnote.net/product-segafave-anpanman-self-register</guid>
-    <description>セガフェイブ アンパンマン おさつスイスイ セルフでピピッ レジスターの仕様。サイズ・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。セガフェイブ アンパンマン セルフでピピッ レジスターの特徴を整理。18か月以上、4つの学習モード、ハンドスキャナーとスター型のセンサーの2種類のスキャン方法などの仕様をまとめました。</description>
+    <title>Razer Seiren V3 Mini USBコンデンサーマイク 超コンパクト の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-razer-seiren-v3-mini-white-usb-mic</link>
+    <guid isPermaLink="true">https://gearnote.net/product-razer-seiren-v3-mini-white-usb-mic</guid>
+    <description>Razer Seiren V3 Mini USBコンデンサーマイク 超コンパクト タップ式ミュート ホワイトの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>[セイコーウオッチ]5 Sports SBSA229 メンズ・ユニセックス腕時計 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiko-5-sports-sbsa229-skx-mid-size</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiko-5-sports-sbsa229-skx-mid-size</guid>
-    <description>セイコー 5 Sports SBSA229（SKX Mid-size）の特徴を整理。日本製メカニカル自動巻（手巻つき）、最大巻上時約41時間持続、ケース径38mmの仕様、メリット・デメリットをまとめました。</description>
+    <title>リッチェル わけわけフリージング ブロックトレー 80の仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-richell-wakewake-freezing-blocktray-80</link>
+    <guid isPermaLink="true">https://gearnote.net/product-richell-wakewake-freezing-blocktray-80</guid>
+    <description>リッチェル わけわけフリージング ブロックトレー 80の仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-12-28）。リッチェル わけわけフリージング ブロックトレー 80の仕様を整理。1ブロック80mlの小分け冷凍ができる特徴とメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セイコー セレクション SBTQ045 クロノグラフ腕時計 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiko-selection-sbtq045-chronograph-red</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiko-selection-sbtq045-chronograph-red</guid>
-    <description>セイコー セレクション SBTQ045 クロノグラフ腕時計の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>リンレイ スプレー ウルトラハードダブルコーティング W-35の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-rinrei-ultra-hard-double-coating-w35</link>
+    <guid isPermaLink="true">https://gearnote.net/product-rinrei-ultra-hard-double-coating-w35</guid>
+    <description>リンレイ スプレー ウルトラハードダブルコーティング W-35の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。RINREI(リンレイ) スプレー ウルトラハードダブルコーティング W-35（450ml）の特徴を整理。スプレータイプのコーティングワックスとしての使い方をまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>星光産業 EXEA サングラスホルダー EC-239 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seikosangyo-exea-sunglass-holder-ec239</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seikosangyo-exea-sunglass-holder-ec239</guid>
-    <description>星光産業 EXEA サングラスホルダー EC-239の特徴を整理。スプリング式の着脱構造や取り付け場所の考え方をまとめました。</description>
+    <title>ロムアンド ゼロベルベットティント の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-romand-zero-velvet-tint</link>
+    <guid isPermaLink="true">https://gearnote.net/product-romand-zero-velvet-tint</guid>
+    <description>rom&amp;nd(ロムアンド) ゼロベルベットティント #05ウィッティーの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セイワ(SEIWA) 車外用品 カープロテクター ドアパンチ防止 K448 ブラック 4個入りの仕様｜サイズ・重量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-car-protector-door-punch-k448</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-car-protector-door-punch-k448</guid>
-    <description>セイワ(SEIWA) 車外用品 カープロテクター ドアパンチ防止 K448 ブラック 4個入りの仕様。サイズ・パッケージ重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。セイワ カープロテクター K448の特徴を整理。貼り直せる粘着ゲルタイプで丸洗いできる4個入りの、ドアパンチ防止用プロテクターの特徴と注意点をまとめました。</description>
+    <title>西海陶器(Saikaitoki) 波佐見焼 お茶碗 5点セット 藍玉柄 19863の仕様｜サイズ・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-saikaitoki-hasami-chawan-5set-aidama</link>
+    <guid isPermaLink="true">https://gearnote.net/product-saikaitoki-hasami-chawan-5set-aidama</guid>
+    <description>西海陶器(Saikaitoki) 波佐見焼 お茶碗 5点セット 藍玉柄 19863の仕様。サイズ・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-17）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>セイワ マグネットカーテン IMP160の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-magnet-curtain-lll-imp160</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-magnet-curtain-lll-imp160</guid>
-    <description>セイワ マグネットカーテン IMP160の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。セイワ マグネットカーテン IMP160の特徴を整理。マグネット式の取り付け方や紫外線カット性能をまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セイワ(SEIWA) 車内用品 ショートシートフック 2本入り IMP129 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-short-seat-hook-2p-imp129</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-short-seat-hook-2p-imp129</guid>
-    <description>セイワ ショートシートフック IMP129の特徴を整理。ヘッドレストに引っ掛ける買い物フック2本セットの長さ調節、取り付け時の注意点をまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セイワ(SEIWA) スノーブラシ スクレーパー 伸縮 3段階 65〜82cm の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiwa-snow-brush-scraper-imp356</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiwa-snow-brush-scraper-imp356</guid>
-    <description>セイワ スノーブラシ IMP356の特徴を整理。65/73/82cmの3段階伸縮、幅26cmのブラシと取り外せるスクレーパー、使い方の注意点をまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>SEIYA INTERNATIONAL ブレスレット メンズ レディース の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-seiya-bracelet-mantel-chain-silver</link>
-    <guid isPermaLink="true">https://gearnote.net/product-seiya-bracelet-mantel-chain-silver</guid>
-    <description>SEIYA INTERNATIONAL ステンレス マンテルチェーンブレスレットの仕様（幅10mm・長さ21cm・シルバー）を整理。Umiwe・GAVU・Cream dot.の3点と、仕様表の記載だけで並べました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>世界のアソビ大全51-Switch の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sekai-no-asobi-taizen-51-switch</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sekai-no-asobi-taizen-51-switch</guid>
-    <description>世界のアソビ大全51-Switchの人数（本体1台・通信）とゲーム数の書かれ方を整理。マリオパーティ スーパースターズ、ジャンボリー（Switch）との違いも、各ページの記載だけで並べました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セキグチ ドラえもん ぬいぐるみ M 695393の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sekiguchi-doraemon-plush-m-695393</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sekiguchi-doraemon-plush-m-695393</guid>
-    <description>セキグチ ドラえもん ぬいぐるみ M 695393の仕様（約H24×W18×D16cm・対象年齢3歳以上）を整理。スヌーピー S・ムーミン M・ピカチュウ Sとの違いも、各ページの記載だけで並べました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セキグチ ムーミン マシュマロぬいぐるみ ムーミン Mの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sekiguchi-moomin-marshmallow-plush-m</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sekiguchi-moomin-marshmallow-plush-m</guid>
-    <description>セキグチ ムーミン マシュマロぬいぐるみ ムーミン Mの特徴を整理。高さ約32cmのMサイズの仕様をまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セキグチ NETFLIX ONE PIECE Season2 チョッパーぬいぐるみの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sekiguchi-netflix-onepiece-chopper-plush-656103</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sekiguchi-netflix-onepiece-chopper-plush-656103</guid>
-    <description>セキグチ NETFLIX ONE PIECE Season2 チョッパーぬいぐるみの特徴を整理。実写ドラマ版のチョッパーを立体化した、H27×W22×D14cmの仕様をまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>セキグチ しあわせスヌーピー クラシック Sの特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sekiguchi-shiawase-snoopy-classic-s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sekiguchi-shiawase-snoopy-classic-s</guid>
-    <description>セキグチ しあわせスヌーピー クラシック S 683369の特徴を整理。サイズ(H19×W17×D16cm)の仕様をまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー ACCENTUM Open オープンイヤー型ワイヤレスイヤホンの仕様｜重量・Bluetooth（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-accentum-open-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-accentum-open-earbuds</guid>
-    <description>ゼンハイザー ACCENTUM Openの仕様。重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー ACCENTUM True Wireless ワイヤレスイヤホンの仕様｜質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-accentum-true-wireless</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-accentum-true-wireless</guid>
-    <description>ゼンハイザー ACCENTUM True Wirelessの仕様。質量・バッテリー・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー AMBEO Soundbar Plusの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-ambeo-soundbar-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-ambeo-soundbar-plus</guid>
-    <description>ゼンハイザー AMBEO Soundbar Plusの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー HD 280 Pro 密閉型ヘッドホンの仕様｜質量・保証・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-hd-280-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-hd-280-pro</guid>
-    <description>ゼンハイザー HD 280 Proの仕様。質量・保証・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー HD 480 PRO PLUSの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-hd-480-pro-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-hd-480-pro-plus</guid>
-    <description>ゼンハイザー HD 480 PRO PLUSの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー HD 560S 開放型ヘッドホンの仕様｜寸法・質量・接続（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-hd-560s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-hd-560s</guid>
-    <description>ゼンハイザー HD 560Sの仕様。寸法・質量・接続はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー HD 599 SE 開放型スタジオヘッドホン（有線） の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-hd-599-se</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-hd-599-se</guid>
-    <description>ゼンハイザー HD 599 SE 開放型ヘッドホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー IE 200 有線イヤホン（MMCX・国内正規品） の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-ie-200</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-ie-200</guid>
-    <description>ゼンハイザー IE 200 有線イヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ゼンハイザー IE 300 有線カナル型イヤホンの仕様｜インピーダンス・周波数特性（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-ie-300</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-ie-300</guid>
-    <description>ゼンハイザー IE 300の仕様。インピーダンス・音圧レベル・周波数特性はメーカー公開情報に記載があります（確認日 2026-10-12）。保証はAmazon掲載情報です。</description>
+    <title>サクラクレパス 水でおとせるクレヨン 12色 WYL12の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sakura-mizudeotosu-crayon-12</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sakura-mizudeotosu-crayon-12</guid>
+    <description>サクラクレパス 水でおとせるクレヨン 12色 WYL12の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。サクラクレパス 水でおとせるクレヨン 12色 WYL12の特徴を整理。色数、1本のサイズ（Amazon掲載情報でΦ15×70mm）、水で落としやすい特長をまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -253,108 +148,213 @@
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー MOMENTUM 4 Wireless ワイヤレスヘッドホンの仕様｜バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-momentum-4-wireless</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-momentum-4-wireless</guid>
-    <description>ゼンハイザー MOMENTUM 4 Wirelessの仕様。バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>シャープ プラズマクラスター車載用イオン発生機 IG-MX15の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sharp-ig-mx15</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sharp-ig-mx15</guid>
+    <description>シャープ プラズマクラスター イオン発生機 車載用 IG-MX15の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー MOMENTUM 5 Wireless ワイヤレスヘッドホンの仕様｜寸法・質量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-momentum-5-wireless-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-momentum-5-wireless-black</guid>
-    <description>ゼンハイザー MOMENTUM 5 Wireless ワイヤレスヘッドホン ブラック【国内正規品】の仕様。寸法・質量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>霜鳥製作所 デコレーションケーキ型 底取18cm No.142の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shimotori-decoration-cake-mold-18cm-no142</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shimotori-decoration-cake-mold-18cm-no142</guid>
+    <description>霜鳥製作所 デコレーションケーキ型 底取 18cm 中 ステンレス 日本製 142の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー MOMENTUM True Wireless 3 ワイヤレスイヤホンの仕様｜重量・Bluetooth｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-momentum-true-wireless-3</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-momentum-true-wireless-3</guid>
-    <description>ゼンハイザー MOMENTUM True Wireless 3の仕様。重量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO PERFUME FREESIA MIST ハンド美容液 90gの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-perfume-freesiamist-handserum-90g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-perfume-freesiamist-handserum-90g</guid>
+    <description>SHIRO PERFUME FREESIA MIST ハンド美容液 90gの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。同じSHIROのハンド美容液（サボン・ホワイトリリー、どちらも55g）と、内容量・成分欄・対象年齢の記載を並べて整理しています。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゼンハイザー MOMENTUM True Wireless 5 ワイヤレスイヤホンの仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-sennheiser-momentum-true-wireless-5</link>
-    <guid isPermaLink="true">https://gearnote.net/product-sennheiser-momentum-true-wireless-5</guid>
-    <description>ゼンハイザー MOMENTUM True Wireless 5 ワイヤレスイヤホンの仕様。寸法・質量・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。ゼンハイザー MOMENTUM True Wireless 5の特徴を整理。TrueResponseドライバー、Dolby Atmos対応、アダプティブノイズキャンセリングなど、メリット・デメリットをまとめました。</description>
+    <title>SHIRO さくら ボディミスト 100mL【限定品】の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-sakura-bodymist-100ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-sakura-bodymist-100ml</guid>
+    <description>SHIRO さくら ボディミスト 100mL【限定品】の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャボン玉石けん 洗たく槽クリーナー 500gの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shabondama-laundry-tub-cleaner-500</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shabondama-laundry-tub-cleaner-500</guid>
-    <description>シャボン玉石けん 洗たく槽クリーナー 500gの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。シャボン玉石けん 洗たく槽クリーナー 500gの特徴を整理。酸素系の粉末洗濯槽クリーナーの特徴、使い方、向き不向き、注意点をまとめました。</description>
+    <title>SHIRO さくら オードパルファン 40mL【限定品】の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-sakura-eaudeparfum-40ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-sakura-eaudeparfum-40ml</guid>
+    <description>SHIRO さくら オードパルファン 40mL【限定品】の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シヤチハタ ビジネススタンパー A型 非複写タイプ 原本 X-ANF0001の仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shachihata-business-stamper-anf0001</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shachihata-business-stamper-anf0001</guid>
-    <description>シヤチハタ ビジネススタンパー A型 非複写タイプ 原本 X-ANF0001の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。書類に「原本」と押すスタンプ。印影は目で見え、白黒コピーには写らない非複写タイプです（カラーコピー・スキャナーには写ります）。</description>
+    <title>SHIRO サボン ボディコロン 100mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-savon-bodycolon-100ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-savon-bodycolon-100ml</guid>
+    <description>SHIRO サボン ボディコロン 100mL 香水の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シャチハタ 速乾朱肉40号 MQN-40の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shachihata-sokkan-shuniku-mqn40</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shachihata-sokkan-shuniku-mqn40</guid>
-    <description>シャチハタ 速乾朱肉40号 MQN-40の仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。乾燥時間約3秒とされるシヤチハタの速乾朱肉。40号・丸型で、補充インキOQN-28に対応します。</description>
+    <title>SHIRO サボン フレグランスディフューザー(スティック付き) 180mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-savon-diffuser-180ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-savon-diffuser-180ml</guid>
+    <description>SHIRO サボン フレグランスディフューザーの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark 2-IN-1プロスチームモップ S3974Jの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-2in1-steam-mop-s3974j</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-2in1-steam-mop-s3974j</guid>
-    <description>Shark シャーク 2-IN-1 プロスチームモップ S3974Jの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO サボン オードパルファン 40mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-savon-eaudeparfum-40ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-savon-eaudeparfum-40ml</guid>
+    <description>SHIRO サボン オードパルファン 40mL 香水の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark ActiClean 自動ゴミ収集ドック付き コードレススティッククリーナー LC950JBKNC（Amazon.co.jp限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-acticlean-lc950jbknc-amazon-model</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-acticlean-lc950jbknc-amazon-model</guid>
-    <description>Shark ActiClean 自動ゴミ収集ドック付き コードレススティッククリーナー LC950JBKNC（Amazon.co.jp限定）の仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO サボン ヘアミスト 80mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-savon-hairmist-80ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-savon-hairmist-80ml</guid>
+    <description>SHIRO サボン ヘアミスト 80mLの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jbknc</guid>
-    <description>Shark BreatheClear 空気清浄機 HP062JBKNC（ブラック・Amazon.co.jp限定）の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO サボン ハンド美容液 55gの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-savon-handserum-55g</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-savon-handserum-55g</guid>
+    <description>SHIRO サボン ハンド美容液 55gの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。SHIRO サボン ハンド美容液 55gの特徴を整理。がごめ昆布・シアバター配合のウォータリーなテクスチャーのハンドクリームのメリット・デメリットをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様｜サイズ・質量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-breatheclear-air-purifier-hp062jgync-amazon-gray</guid>
-    <description>Shark BreatheClear 空気清浄機 HP062JGYNC グレー（Amazon限定）の仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO ホワイトリリー ボディコロン 100mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-whitelily-bodycolon-100ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-whitelily-bodycolon-100ml</guid>
+    <description>SHIRO ホワイトリリー ボディコロン 100mL 香水の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark EVOPOWER SYSTEM ADVの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-evopower-adv-cordless</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-evopower-adv-cordless</guid>
-    <description>Shark（シャーク）EVOPOWER SYSTEM ADV コードレススティッククリーナー CS651Jの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO ホワイトリリー オードパルファン 40mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-whitelily-eaudeparfum-40ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-whitelily-eaudeparfum-40ml</guid>
+    <description>SHIRO ホワイトリリー オードパルファンの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark EVOPOWER SYSTEM FIT+の仕様｜サイズ・質量・容量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-evopower-fit-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-evopower-fit-plus</guid>
-    <description>Shark シャーク 掃除機 スティック コードレス EVOPOWER SYSTEM FIT+ LC150Jの仕様。サイズ・質量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>SHIRO ホワイトティー オードパルファン 40mLの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiro-whitetea-eaudeparfum-40ml</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiro-whitetea-eaudeparfum-40ml</guid>
+    <description>SHIRO ホワイトティー オードパルファンの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark EVOPOWER SYSTEM FIT+ 自動ゴミ収集ドック の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-evopower-fitplus-auto-dock</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-evopower-fitplus-auto-dock</guid>
-    <description>Shark シャーク 掃除機 コードレス 自動ゴミ収集ドック付き スティッククリーナー LC156JGY1 EVOPOWER SYSTEM FIT+の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>エリクシール ブライトニング ローションの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-elixir-brightening-lotion</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-elixir-brightening-lotion</guid>
+    <description>エリクシール ブライトニング ローションの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。資生堂 エリクシール（ELIXIR）ブライトニング ローション しっとりタイプ 170mLの特徴を整理。メリット・デメリット、向き不向きをまとめました。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shark EVOPOWER SYSTEM iQ+の仕様｜サイズ・重量・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-shark-evopower-iq-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-shark-evopower-iq-plus</guid>
-    <description>Shark シャーク 掃除機 スティック コードレス EVOPOWER SYSTEM iQ＋ CS851JMVAEの仕様。サイズ・重量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-21）。</description>
+    <title>SHISEIDO ファンデーションブラシ 131 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-foundation-brush-131</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-foundation-brush-131</guid>
+    <description>SHISEIDO（資生堂）ファンデーション ブラシ 131（専用ケース付き）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SHISEIDO スキングロウ ファンデーションの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-skinglow-foundation</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-skinglow-foundation</guid>
+    <description>SHISEIDO メーキャップ エッセンス スキングロウ ファンデーション 130 Opalのamazonの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SHISEIDO スキングロウ プライマーの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-skinglow-primer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-skinglow-primer</guid>
+    <description>SHISEIDO(資生堂) メーキャップ エッセンス スキングロウ プライマーの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SHISEIDO スポッツカバー クリームファウンデイションの仕様｜サイズ・内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-spots-cover-concealer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-spots-cover-concealer</guid>
+    <description>SHISEIDO(資生堂) スポッツカバー クリーム ファウンデイション(ベースカラー) H100 20gの仕様。サイズ・内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SHISEIDO テクノサテン ジェル リップスティックの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-technosatin-gel-lipstick</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-technosatin-gel-lipstick</guid>
+    <description>SHISEIDO メーキャップ テクノサテン ジェル リップスティック 423 Purple Glitch 3.3gの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>SHISEIDO アルティミューン パワライジング セラムの仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shiseido-ultimune-power-serum</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shiseido-ultimune-power-serum</guid>
+    <description>SHISEIDO アルティミューン パワライジング セラム 30mLの仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Shokz OpenDots ONE イヤーカフ型オープンイヤーイヤホンの仕様｜重量・保証・電池（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shokz-opendots-one</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shokz-opendots-one</guid>
+    <description>Shokz OpenDots ONE イヤーカフ型オープンイヤーイヤホンの仕様。重量・保証・電池はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。Shokz OpenDots ONEの特徴を整理。イヤーカフ型のオープンイヤー設計、Dolby Audio、最大40時間再生、ワイヤレス充電対応ケース、選び方と注意点をまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Shokz OpenFit Pro 耳掛け型オープンイヤーイヤホン（ブラック）の仕様｜重量・充電時間（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shokz-openfit-pro-open-ear-earbuds-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shokz-openfit-pro-open-ear-earbuds-black</guid>
+    <description>Shokz OpenFit Pro 耳掛け型オープンイヤーイヤホン（ブラック）の仕様。重量・充電時間・Bluetoothはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Shokz OpenRun Air 2 骨伝導イヤホン（ブラック）の仕様｜重量・Bluetooth・防水（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shokz-openrun-air-2-bone-conduction-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shokz-openrun-air-2-bone-conduction-black</guid>
+    <description>Shokz OpenRun Air 2 骨伝導イヤホン（ブラック）の仕様。重量・Bluetooth・防水はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Shokz OpenRun Air 2 Mini 骨伝導イヤホン（ブラック）の仕様｜寸法・重量・保証（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shokz-openrun-air-2-mini-bone-conduction-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shokz-openrun-air-2-mini-bone-conduction-black</guid>
+    <description>Shokz OpenRun Air 2 Mini 骨伝導イヤホン（ブラック）の仕様。寸法・重量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Shokz OpenRunの仕様｜重量・保証・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shokz-openrun-bone-conduction</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shokz-openrun-bone-conduction</guid>
+    <description>Shokz OpenRun 骨伝導ヘッドホン(Bluetooth)の仕様。重量・保証・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>消臭力 [まとめ買い] ペット用 置き型 フルーティーガーデン 400mL×6個の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shoshuriki-pet-deodorizer-400ml6</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shoshuriki-pet-deodorizer-400ml6</guid>
+    <description>消臭力 [まとめ買い] ペット用 置き型 フルーティーガーデン 400mL×6個の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>消臭力 トイレ用 置き型 香り4種アソートパック の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shoshuriki-toilet-assort-400</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shoshuriki-toilet-assort-400</guid>
+    <description>エステー 消臭力 トイレ用 置き型 香り4種アソートパック（アクアソープ・アップルミント・グレープフルーツ・ラブリーブーケ）400mL×4個の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>消臭力 トイレ クリアキープ ラベルレス 無香料 400mL×3個の仕様｜内容量・成分（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shoshuriki-toilet-clearkeep-unscented-400x3</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shoshuriki-toilet-clearkeep-unscented-400x3</guid>
+    <description>消臭力 トイレ クリアキープ ラベルレス 無香料 400mL×3個の仕様。内容量・成分はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-14）。消臭力 トイレ クリアキープ ラベルレス 無香料 400mL×3個の仕様を整理。香り、成分、使用期間の目安、置き方の注意点などをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショーワグローブ きれいな手 つかいきりグローブ No.846 Mサイズ 100枚入 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-showa-glove-no846-kirei-na-te-tsukaikiri-m-100</link>
+    <guid isPermaLink="true">https://gearnote.net/product-showa-glove-no846-kirei-na-te-tsukaikiri-m-100</guid>
+    <description>ショーワグローブ きれいな手 つかいきりグローブ No.846 M 100枚入の仕様を整理。素材、サイズ、使い方の注意などをまとめました。</description>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ショウワノート 学習帳 ジャポニカフレンド 5mm方眼 算数 青 B5サイズ の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-showa-note-japonica-friend-sansu-5mm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-showa-note-japonica-friend-sansu-5mm</guid>
+    <description>5mm方眼罫(リーダー入り)のB5判・算数用学習帳。科目シールが付属します。</description>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
