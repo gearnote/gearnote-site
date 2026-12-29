@@ -8,10 +8,31 @@
   <language>ja</language>
   <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,435商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
+    <link>https://gearnote.net/apple-guide</link>
+    <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
+    <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ベビー・キッズ用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-baby</link>
+    <guid isPermaLink="true">https://gearnote.net/category-baby</guid>
+    <description>哺乳びん乳首・おしゃぶり・おむつ・乳頭ケアクリームなど、特徴をもとに厳選したベビー・キッズ用品一覧。小分類ごとの探し方、購入前の確認リスト、寸法や対象月齢などの記載の見方、比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -43,10 +64,31 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>飲料の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-drinks</link>
+    <guid isPermaLink="true">https://gearnote.net/category-drinks</guid>
+    <description>ミネラルウォーター・お茶・コーヒー・プロテイン飲料など、特徴をもとに厳選した飲料一覧。各商品ページでは内容量などの仕様と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>ファッションの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-fashion</link>
     <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
     <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>食べ物の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-food</link>
+    <guid isPermaLink="true">https://gearnote.net/category-food</guid>
+    <description>プロテインバー・栄養補助食品、おつまみ・珍味、お菓子・スイーツ、ナッツ・保存食まで、特徴をもとに厳選した食品一覧。内容量や栄養成分、アレルゲンの記載をどこで見るかと、小分類ごとの探し方、購入前の確認リストもまとめています。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ゲームの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-games</link>
+    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
+    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。対応ハードの確認、年齢区分の見方、購入前の確認リスト、AとBの違いを並べた比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -61,6 +103,13 @@
     <link>https://gearnote.net/category-kitchen</link>
     <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
     <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ペット用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-pets</link>
+    <guid isPermaLink="true">https://gearnote.net/category-pets</guid>
+    <description>キャットフード・ドッグフード・トイレ用品・デンタルケアなど、特徴をもとに厳選したペット用品一覧。サイズ、適応体重、内容量、使用上の注意など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -85,276 +134,227 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Buds 8 Liteの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-buds-8-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-8-lite</guid>
-    <description>Xiaomi シャオミ REDMI Buds 8 Lite ワイヤレスイヤホンの仕様。ノイズキャンセリング・IP54・再生時間などはメーカー公開情報に記載があります（確認日 2026-12-07）。</description>
+    <title>iPhone 18 ProとiPhone 18 Pro Maxの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-iphone-18-pro-vs-iphone-18-pro-max</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-iphone-18-pro-vs-iphone-18-pro-max</guid>
+    <description>iPhone 18 ProとiPhone 18 Pro Maxの違いを、画面サイズ・本体サイズと重量・バッテリー表記の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Buds 8 Proの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-buds-8-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-8-pro</guid>
-    <description>Xiaomi REDMI Buds 8 Pro ワイヤレスイヤホンの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>PORTERの長財布 カレント・ワンダー・タクティカル・ドローイングの違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-porter-long-wallet-current-vs-wonder-vs-tactical-vs-drawing</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-porter-long-wallet-current-vs-wonder-vs-tactical-vs-drawing</guid>
+    <description>PORTERの長財布 カレント・ワンダー・タクティカル・ドローイングの違いを、サイズ・重量・素材・開閉方式・カードスロットの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Buds 8 ワイヤレスイヤホン（ホワイト）の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-buds-8-white-anc-earbuds</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-buds-8-white-anc-earbuds</guid>
-    <description>Xiaomi REDMI Buds 8 ワイヤレスイヤホン（ホワイト）の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>Shokz OpenRunとOpenRun Air 2の違いを比較｜スペック比較｜GEARNOTE</title>
+    <link>https://gearnote.net/compare-shokz-openrun-vs-openrun-air-2</link>
+    <guid isPermaLink="true">https://gearnote.net/compare-shokz-openrun-vs-openrun-air-2</guid>
+    <description>Shokz OpenRunとOpenRun Air 2の違いを、再生時間・急速充電・Bluetooth・サウンド技術の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi Redmi Pad 2の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-pad-2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-pad-2</guid>
-    <description>シャオミ(Xiaomi) タブレット Redmi Pad 2 4GB+128GBの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>データ一覧｜GEARNOTE掲載商品の仕様を1枚の表にまとめたデータ集｜GEARNOTE</title>
+    <link>https://gearnote.net/data</link>
+    <guid isPermaLink="true">https://gearnote.net/data</guid>
+    <description>GEARNOTEに掲載している商品の仕様表の数字を、ジャンルごとに1枚の表にまとめたデータ集です。集計（件数・最小・中央値・最大）、集計方法、CSV、引用の書き方つき。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Watch 6 Active スマートウォッチ（ミッドナイトブラック）の仕様｜寸法・重量｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-watch-6-active-midnight-black</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-watch-6-active-midnight-black</guid>
-    <description>Xiaomi REDMI Watch 6 Active スマートウォッチ（ミッドナイトブラック）の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ヘアドライヤーの仕様一覧｜消費電力・風量・質量・電源コードの長さ（掲載16台）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/data-hair-dryer</guid>
+    <description>GEARNOTEに掲載しているヘアドライヤー16台の、消費電力（W）、風量（m³/分）、質量（g）、電源コードの長さ（m）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Watch 6 Active（オレンジ・BHR09CYGL）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-watch-6-active-orange</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-watch-6-active-orange</guid>
-    <description>Xiaomi REDMI Watch 6 Active（オレンジ・BHR09CYGL）の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-04）。</description>
+    <title>仕様表で数字が見つからない項目｜63ジャンル・1178商品の記載状況レポート｜GEARNOTE</title>
+    <link>https://gearnote.net/data-spec-disclosure</link>
+    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
+    <description>GEARNOTEのデータ一覧63ジャンル・1178商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Watch 6 Lite スマートウォッチの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-watch-6-lite</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-watch-6-lite</guid>
-    <description>Xiaomi REDMI Watch 6 Lite スマートウォッチの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>財布・カードケース・キーケースの仕様一覧｜幅・高さ・奥行・質量（掲載18点）｜GEARNOTE</title>
+    <link>https://gearnote.net/data-wallet</link>
+    <guid isPermaLink="true">https://gearnote.net/data-wallet</guid>
+    <description>GEARNOTEに掲載している財布・カードケース・キーケース18点（長財布／二つ折りなど／カードケース・キーケース・コインケース）の、製品サイズの幅・高さ・奥行（mm）と質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi REDMI Watch 6 スマートウォッチ GPS搭載（シルバーグレー）の仕様｜寸法・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-redmi-watch-6-silver-gray-gps</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-redmi-watch-6-silver-gray-gps</guid>
-    <description>Xiaomi REDMI Watch 6 スマートウォッチ GPS搭載（シルバーグレー）の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>イヤホン（イヤホン・オーディオ）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-audio-earphones</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-audio-earphones</guid>
+    <description>GEARNOTEに載せているイヤホン（イヤホン・オーディオ）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi ロボット掃除機 6 ローラーモップ ホワイト 30,000Paの仕様｜寸法・重量・定格電力・電圧（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-robot-vacuum-6-roller-mop-white</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-robot-vacuum-6-roller-mop-white</guid>
-    <description>Xiaomi ロボット掃除機 6 ローラーモップ ホワイト 30,000Paの仕様。寸法・重量・定格電力・電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>ヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-hair-dryer-iron</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-hair-dryer-iron</guid>
+    <description>GEARNOTEに載せているヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi ロボット掃除機 S40Cの仕様｜寸法・重量・定格電力・電圧（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-robot-vacuum-s40c</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-robot-vacuum-s40c</guid>
-    <description>Xiaomi シャオミ ロボット掃除機 S40C 5,000Pa強力吸引の仕様。寸法・重量・定格電力・電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-beauty-skincare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
+    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi Smart Band 10の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-smart-band-10</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-smart-band-10</guid>
-    <description>Xiaomi Smart Band 10 スマートウォッチの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
+    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi Smart Band 11の仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-smart-band-11</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-smart-band-11</guid>
-    <description>Xiaomi Smart Band 11の仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-14）。Xiaomi Smart Band 11 スマートバンドの特徴を整理。1.72インチAMOLED、5ATM防水、睡眠HRVモニタリング、iPhoneとXiaomiスマホの2台連携など、Amazon商品ページの記載をもとにまとめました。</description>
+    <title>シューズ・シューケア（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-shoes-shoecare</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-shoes-shoecare</guid>
+    <description>GEARNOTEに載せているシューズ・シューケア（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi Smart Band 11 Active スマートバンドの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-smart-band-11-active</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-smart-band-11-active</guid>
-    <description>Xiaomi Smart Band 11 Activeの仕様を整理。1.47インチ・60Hzのカラー画面、50種類のスポーツモード、5ATM防水、心拍数や睡眠の記録、バッテリーはライトユース時最大21日（メーカー公式）です。</description>
+    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
+    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi スマートカメラ C500 Neo 室内用 3.5K 見守りカメラの仕様｜寸法・ワイヤレス（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-smart-camera-c500-neo</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-smart-camera-c500-neo</guid>
-    <description>Xiaomi スマートカメラ C500 Neo 室内用 3.5K 見守りカメラの仕様。寸法・ワイヤレスはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>空気清浄・加湿・除湿（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-air-quality</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-air-quality</guid>
+    <description>GEARNOTEに載せている空気清浄・加湿・除湿（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi サウンドポケットの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-sound-pocket-speaker</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-sound-pocket-speaker</guid>
-    <description>Xiaomi サウンドポケット Bluetoothスピーカー ポータブルスピーカーの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>扇風機・サーキュレーター・暖房器具（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-fans-circulators</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-fans-circulators</guid>
+    <description>GEARNOTEに載せている扇風機・サーキュレーター・暖房器具（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi TV A Pro 43 2026 の仕様｜消費電力・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-tv-a-pro-43-2026-4k-qled</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-tv-a-pro-43-2026-4k-qled</guid>
-    <description>Xiaomi TV A Pro 43 2026の仕様。メーカーページでは電力75W、重量6kg（台座を含む）／5.9kg（台座を含まず）、4K QLED、RAM 2GB・ROM 8GBと記載があります（確認日 2026-11-26）。</description>
+    <title>洗濯機・衣類ケア家電（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-laundry-appliances</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-laundry-appliances</guid>
+    <description>GEARNOTEに載せている洗濯機・衣類ケア家電（生活家電）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Xiaomi Watch S4 41mm スマートウォッチの仕様｜寸法・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xiaomi-watch-s4-41mm</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xiaomi-watch-s4-41mm</guid>
-    <description>Xiaomi Watch S4 41mm スマートウォッチの仕様。寸法・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
+    <title>掃除機（生活家電）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-home-vacuums</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-home-vacuums</guid>
+    <description>GEARNOTEに載せている掃除機（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>XPPen ペンタブ Deco mini7W V2の仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-xppen-deco-mini7w-v2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-xppen-deco-mini7w-v2</guid>
-    <description>XPPen ペンタブ Deco mini7W V2（Bluetooth5.0ワイヤレス・8192筆圧レベル・コンパクト板タブ）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>カメラ（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-cameras</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-cameras</guid>
+    <description>GEARNOTEに載せているカメラ（ガジェット・スマホ・PC）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>槌屋ヤック(Tsuchiya Yac) 車内用品 カーゴマット の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yac-cargo-mat-rv66</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yac-cargo-mat-rv66</guid>
-    <description>槌屋ヤック カーゴマット RV-66の特徴を整理。軽自動車からミニバンまで使える汎用サイズの防汚トランクシートと、座席アレンジ用スリットの考え方をまとめました。</description>
+    <title>スマートフォン・PC（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-smartphone-pc</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-smartphone-pc</guid>
+    <description>GEARNOTEに載せているスマートフォン・PC（ガジェット・スマホ・PC）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>コカ・コーラ やかんの麦茶の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yakan-mugicha</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yakan-mugicha</guid>
-    <description>コカ・コーラ やかんの麦茶の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>テレビ・ストリーミング（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
+    <link>https://gearnote.net/genre-smart-tv-streaming</link>
+    <guid isPermaLink="true">https://gearnote.net/genre-smart-tv-streaming</guid>
+    <description>GEARNOTEに載せているテレビ・ストリーミング（ガジェット・スマホ・PC）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>龍が如く0 誓いの場所 Director&#x27;s Cut -Switch2 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yakuza-0-directors-cut-switch2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yakuza-0-directors-cut-switch2</guid>
-    <description>龍が如く0 誓いの場所 Director&#x27;s Cutの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>アクションカメラ・360度カメラの選び方ガイド｜画質・手ブレ補正・防水・バッテリーの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-action-camera</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-action-camera</guid>
+    <description>アクションカメラと360度カメラの違い、解像度とフレームレート、センサーサイズ、手ブレ補正、防水表記の条件、バッテリーと記録メディアといった仕様表の見方を、当サイト掲載のDJI Osmo・GoPro・Insta360の記載値とあわせて解説します。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>龍が如く 極 -Switch2 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yakuza-kiwami-switch2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yakuza-kiwami-switch2</guid>
-    <description>龍が如く 極の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>ドライヤーの選び方ガイド｜風量・温度・重さ・イオン機能の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-hair-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-hair-dryer</guid>
+    <description>ヘアドライヤーの風量（㎥/分）・温風温度・重さ・イオン機能・ノズルの見方を、髪の長さや使い方別の考え方とあわせて解説します。機能の説明は仕様の範囲にとどめた内容です。掲載しているドライヤーを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>山田照明 Z-LIGHT LED デスクライト 高演色LEDRa97の仕様｜寸法・重量・定格光束（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamada-z-light-z-80proiiw-desk-light</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamada-z-light-z-80proiiw-desk-light</guid>
-    <description>山田照明 Z-LIGHT LED デスクライト 高演色LEDRa97 Z-80PROIIW ホワイト セード幅450mm・アーム長360+360mmの仕様。寸法・重量・定格光束はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>ホットプレートの選び方ガイド｜プレートの枚数・サイズと重さ・消費電力・温度調節・お手入れの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-hot-plate</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-hot-plate</guid>
+    <description>ホットプレートのプレートの種類（平面・焼肉・たこ焼き）と枚数、人数に合うサイズ、消費電力と温度調節の範囲、重さと収納、お手入れの条件の読み方を、当サイト掲載のパナソニック・象印・タイガー・山善・BRUNO・レコルトの記載値とあわせて解説します。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤマハ MG06Xの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamaha-mg06x-mixer</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamaha-mg06x-mixer</guid>
-    <description>ヤマハ(YAMAHA) アナログミキサー MG06Xの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
+    <title>ロボット掃除機の選び方ガイド｜吸引力Pa・ナビゲーション・ステーションの見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-robot-vacuum</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-robot-vacuum</guid>
+    <description>ロボット掃除機の吸引力（Pa）、ナビゲーション方式（LiDAR・レーザー）、水拭き機能、自動ゴミ収集ステーション、アプリ連携・Wi-Fi対応といった仕様の見方を、住まい別の考え方とあわせて解説します。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤマハ SR-B30Aの特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamaha-sr-b30a-soundbar</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamaha-sr-b30a-soundbar</guid>
-    <description>ヤマハ サウンドバー SR-B30Aの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>スマートウォッチの選び方ガイド｜対応スマホ・バッテリー・GPS・防水の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-smartwatch</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-smartwatch</guid>
+    <description>スマートウォッチ・スマートバンドの種類と、対応するスマホ（iPhone／Android）、バッテリー持続時間、GPS、防水、決済機能などスペック表の見方を、使う目的別に解説します。掲載しているスマートウォッチを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤマハ SR-C20Aの仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamaha-sr-c20a-soundbar</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamaha-sr-c20a-soundbar</guid>
-    <description>ヤマハ コンパクトサウンドバー SR-C20Aの仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>水栓・シャワーホース・排水まわりの交換部品の選び方ガイド｜ねじ規格・取付穴径・適合サイズ・使用水圧の見方｜GEARNOTE</title>
+    <link>https://gearnote.net/guide-water-parts</link>
+    <guid isPermaLink="true">https://gearnote.net/guide-water-parts</guid>
+    <description>水栓本体、泡沫器、シャワーホース、シャワーヘッド、ロータンクのボールタップ、洗濯機の給水ホースや排水トラップ、排水口まわりの部品を選ぶときの、ねじ規格（M22×1.25・G1/2）、取付穴径、適合サイズ、使用水圧と温度の見方を、当サイトに掲載しているSANEI（サンエイ）の記載値とあわせて解説します。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤマキ 龍馬鍋つゆ 地鶏だし塩 700g×2の仕様｜内容量・原材料・賞味期限（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamaki-ryoma-nabetsuyu-jidori-shio-700g2</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamaki-ryoma-nabetsuyu-jidori-shio-700g2</guid>
-    <description>ヤマキ 龍馬鍋つゆ 地鶏だし塩 700g×2の仕様。内容量・原材料・賞味期限はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
+    <title>新着商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/new-arrivals</link>
+    <guid isPermaLink="true">https://gearnote.net/new-arrivals</guid>
+    <description>GEARNOTEに最近追加した商品を、追加日ごとに新しい順で紹介します。仕様は各商品ページで確認でき、新着商品からも探せます。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤーマン キャビスパ 360の特徴・デメリット｜選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-cabispa-360</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-cabispa-360</guid>
-    <description>ヤーマン ボディ用美容器 キャビスパ 360 HDS100Bの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>Amazfit Bip 6 スマートウォッチの仕様｜サイズ・重量・バッテリー（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amazfit-bip-6-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amazfit-bip-6-black</guid>
+    <description>Amazfit Bip 6 スマートウォッチ ブラック（GPS内蔵・1.97インチ AMOLED）の仕様。サイズ・重量・バッテリーはメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤーマン リフトドライヤー スマートの仕様｜サイズ・質量・定格電源（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-lift-dryer-smart</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-lift-dryer-smart</guid>
-    <description>ヤーマン(Ya-man) ドライヤー リフトドライヤー スマート タッピングアタッチメント付の仕様。サイズ・質量・定格電源はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>Amazfit Bip Max スマートウォッチの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-amazfit-bip-max</link>
+    <guid isPermaLink="true">https://gearnote.net/product-amazfit-bip-max</guid>
+    <description>Amazfit Bip Max スマートウォッチの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤーマン ミーゼ ディープコアの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-mese-deepcore-body</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-mese-deepcore-body</guid>
-    <description>ヤーマン ボディ用美容器 ミーゼ mysé ディープコア MS10Pの仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>Apple iPhone 18 Pro 256GB ブラックの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-apple-iphone-18-pro-256gb-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-apple-iphone-18-pro-256gb-black</guid>
+    <description>Apple iPhone 18 Pro 256GB ブラックの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤーマン ミーゼ ディープスキンクリア ウォーターピーリングの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-mese-deepskinclear-water-peeling</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-mese-deepskinclear-water-peeling</guid>
-    <description>ヤーマン 美顔器 ミーゼ ディープスキンクリア ウォーターピーリング MS43Pの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
+    <title>ベビーダン ベビーゲート マルチダン BD108 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-babydan-multidan-gate-bd108</link>
+    <guid isPermaLink="true">https://gearnote.net/product-babydan-multidan-gate-bd108</guid>
+    <description>ベビーダン マルチダン BD108の仕様を整理。EN1930規格・バリアフリー・スクリュー設置・幅62.5〜106.8cmなど特徴と注意点をまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヤーマン ミーゼ スカルプリフト プラスの仕様｜サイズ・質量・充電時間（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-mese-scalp-lift-plus</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-mese-scalp-lift-plus</guid>
-    <description>ヤーマン ミーゼ スカルプリフト プラス MS82Wの仕様。サイズ・質量・充電時間はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤーマン フォトプラス EX スムースSの仕様｜サイズ・質量・保証（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-photoplus-ex-smooth-s</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-photoplus-ex-smooth-s</guid>
-    <description>ヤーマン 美顔器 フォトプラス EX スムースS 低刺激モデル HRF20L2の仕様。サイズ・質量・保証はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤーマン レイボーテ Rフラッシュ シルキーの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-rayborte-rflash-silky</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-rayborte-rflash-silky</guid>
-    <description>ヤーマン 脱毛器 レイボーテ Rフラッシュ シルキー STA210Cの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤーマン スムースアイロン フォトイオン カールの仕様｜サイズ・質量・定格電源（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-smooth-iron-curl</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-smooth-iron-curl</guid>
-    <description>ヤーマン(YA-MAN) カールヘアアイロン スムースアイロン フォトイオン 32mmの仕様。サイズ・質量・定格電源はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤーマン 振動マシン スイングビートの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-swing-beat-vibration-machine</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-swing-beat-vibration-machine</guid>
-    <description>ヤーマン 振動マシン スイングビート AYS35Rの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤーマン トリートメントアイロン シャインプロの仕様｜サイズ・質量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yaman-treatment-iron-shine-pro</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yaman-treatment-iron-shine-pro</guid>
-    <description>ヤーマン トリートメントアイロン シャインプロ HC21Gの仕様。サイズ・質量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ヤマシタ エギ王K エギングの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamashita-egiking-2-5-muramura-cherry</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamashita-egiking-2-5-muramura-cherry</guid>
-    <description>ヤマシタ エギング エギ王K 2.5号 ムラムラチェリーの仕様。サイズ・重量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-18）。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>山下工芸 縦切エッグカッターGM-1500の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-yamashita-kogei-egg-cutter-gm1500</link>
-    <guid isPermaLink="true">https://gearnote.net/product-yamashita-kogei-egg-cutter-gm1500</guid>
-    <description>山下工芸(Yamashita kogei) GM-1500 縦切エッグカッター 2分割・1本線 120060231の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
+    <title>小林製薬 ブルーレットドボン ドボン2倍 トイレタンク洗浄剤 ハーブ120gの特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-bluelet-dobon-2bai-tank-herb-120</link>
+    <guid isPermaLink="true">https://gearnote.net/product-bluelet-dobon-2bai-tank-herb-120</guid>
+    <description>小林製薬 ブルーレットドボン ドボン2倍 ハーブ 120gの特徴を整理。タンクに入れる粉末タイプの洗浄剤の使い方、向き不向き、注意点をまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
