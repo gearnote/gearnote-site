@@ -11675,7 +11675,7 @@ const RANKING_POOL = [
     name: "レイメイ藤井 システム手帳リフィル",
     excerpt: "バイブルサイズのシステム手帳用リフィル。トモエリバー紙で裏写りが少ない。",
     img: "https://m.media-amazon.com/images/I/718Laje8oEL._AC_SX450_.jpg",
-    link: "https://www.amazon.co.jp/dp/B0D53BN1SQ?tag=hide0122-22",
+    link: "https://www.amazon.co.jp/dp/B0HQJ8D99T?tag=hide0122-22",
     page: "product-raymay-davinci-refill-bible-grid",
   },
   {
