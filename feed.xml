@@ -6,19 +6,82 @@
   <atom:link href="https://gearnote.net/feed.xml" rel="self" type="application/rss+xml" />
   <description>ガジェットから生活家電・美容・食品まで、スペックや特徴を整理して買う前の判断を助ける商品比較メディア。良い点も気になる点も正直にまとめています。</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
-  <item>
-    <title>全商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/all-products</link>
-    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
-    <description>GEARNOTEに掲載している5,425商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
   <item>
     <title>イヤホン・オーディオの商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-audio</link>
     <guid isPermaLink="true">https://gearnote.net/category-audio</guid>
     <description>イヤホン・ヘッドホン・ポータブルスピーカーなど、特徴をもとに厳選したオーディオ機器一覧。用途別のおすすめもまとめています。再生時間、コーデック、防水等級、端子など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>美容・健康の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-beauty</link>
+    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
+    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-car</link>
+    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
+    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ファッションの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-fashion</link>
+    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
+    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>生活家電の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-home</link>
+    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
+    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>キッチン用品の商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-kitchen</link>
+    <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
+    <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-smart</link>
+    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
+    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-sports</link>
+    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
+    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>おもちゃの商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/category-toys</link>
+    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
+    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Amazonふるさと納税特集｜しくみ・手続きの流れ・返礼品カテゴリーの探し方｜GEARNOTE</title>
+    <link>https://gearnote.net/feature-furusato-nozei-2026</link>
+    <guid isPermaLink="true">https://gearnote.net/feature-furusato-nozei-2026</guid>
+    <description>Amazonふるさと納税を使う前に知っておきたい、制度のしくみ、年内の寄附と手続きの目安、控除上限額の確認、選び方と注意点をまとめた特集。返礼品カテゴリーへの入口も掲載しています。</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>全商品一覧｜GEARNOTE</title>
+    <link>https://gearnote.net/all-products</link>
+    <guid isPermaLink="true">https://gearnote.net/all-products</guid>
+    <description>GEARNOTEに掲載している5,425商品を、キーワード検索とジャンル別の入口から探せます。ガジェット・生活家電・美容・食品・ペット用品まで、各ジャンルの商品一覧と比較表にすぐ進めます。商品ごとの仕様と情報の出典も確認できます。</description>
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -29,24 +92,10 @@
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>美容・健康の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-beauty</link>
-    <guid isPermaLink="true">https://gearnote.net/category-beauty</guid>
-    <description>ヘアドライヤー・シェーバー・スキンケア・メイクアップなど、特徴をもとに厳選した美容・健康アイテム一覧。各商品ページでは仕様表と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
     <title>本・文房具の商品一覧｜GEARNOTE</title>
     <link>https://gearnote.net/category-books</link>
     <guid isPermaLink="true">https://gearnote.net/category-books</guid>
     <description>筆記具・ノート・ファイル・梱包用品・プリンタやラベルライターなどのオフィス機器など、特徴をもとに厳選した文房具・オフィス用品一覧。ペン先の太さ、罫線や枚数、収容枚数、対応機種など、小分類ごとの仕様の見方と比較ページへの入口もあります。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>車・バイク用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-car</link>
-    <guid isPermaLink="true">https://gearnote.net/category-car</guid>
-    <description>洗車・コーティング用品からカーアクセサリ、整備・安全用品まで、特徴をもとに厳選した車・バイク用品一覧。液性や使えない箇所、取り付け寸法、対応電圧など、車用品で先に確認したい記載の見方と比較ページへの入口もあります。</description>
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -61,34 +110,6 @@
     <link>https://gearnote.net/category-daily</link>
     <guid isPermaLink="true">https://gearnote.net/category-daily</guid>
     <description>洗濯用品・掃除用品からオーラルケア、害虫対策まで、特徴をもとに厳選した日用品・消耗品一覧。電池、トイレ用品、掃除・洗濯用品などの小分類ごとに、仕様のどこを見るかと比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>生活家電の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-home</link>
-    <guid isPermaLink="true">https://gearnote.net/category-home</guid>
-    <description>掃除機、空気清浄・加湿・除湿、扇風機・サーキュレーター、調理家電、冷蔵庫、洗濯機、収納・照明・DIY用品まで、特徴をもとに厳選した生活家電一覧。適用床面積、運転時間、年間消費電力量など、小分類ごとの仕様の見方と、AとBの違いを並べた比較ページへの入口もあります。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>キッチン用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-kitchen</link>
-    <guid isPermaLink="true">https://gearnote.net/category-kitchen</guid>
-    <description>鍋・フライパンから調理道具、キッチン家電まで、特徴をもとに厳選したキッチン用品一覧。対応熱源、容量、耐熱温度、食洗機の可否など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ガジェット・スマホ・PCの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-smart</link>
-    <guid isPermaLink="true">https://gearnote.net/category-smart</guid>
-    <description>スマートフォン・PC・スマートホームデバイス・スマホケースなど、ガジェット関連のおすすめアイテムをまとめています。通信規格、画面やストレージ、防水等級など、小分類ごとの仕様の見方と比較ページへの入口もまとめています。</description>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>おもちゃの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-toys</link>
-    <guid isPermaLink="true">https://gearnote.net/category-toys</guid>
-    <description>ボードゲーム・知育玩具・ぬいぐるみ・電子玩具など、特徴をもとに厳選したおもちゃ一覧。対象年齢、プレイ人数、サイズ、電池の本数など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
@@ -113,248 +134,227 @@
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>マルマン(maruman) ノート リングノート B5 横罫6.5mm の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-maruman-basic-ringnote-b5-150</link>
-    <guid isPermaLink="true">https://gearnote.net/product-maruman-basic-ringnote-b5-150</guid>
-    <description>大容量150枚のリングノート。B5サイズ・横罫6.5mmで、切り取りミシン目付きです。</description>
+    <title>パナソニック ドライヤー イオニティ EH-NE5P-A（アイスブルー・1200W）の仕様｜寸法・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-ionity-dryer-eh-ne5p-a-ice-blue</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-ionity-dryer-eh-ne5p-a-ice-blue</guid>
+    <description>パナソニック ドライヤー イオニティ EH-NE5P-A（アイスブルー・1200W）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-11-04）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ツバメノート(TSUBAME NOTE) ノート B5 方眼5mm 30枚 N3045 の特徴・選び方｜GEARNOTE</title>
-    <link>https://gearnote.net/product-tsubamenote-notebook-b5-grid</link>
-    <guid isPermaLink="true">https://gearnote.net/product-tsubamenote-notebook-b5-grid</guid>
-    <description>ツバメ中性紙フールスを使用した、5mm方眼罫・30枚の糸綴じノートです。</description>
+    <title>パナソニック ドライヤー イオニティ EH-NE7P-V（ミスティラベンダー・1200W）の仕様｜寸法・質量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-ionity-dryer-eh-ne7p-v-misty-lavender</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-ionity-dryer-eh-ne7p-v-misty-lavender</guid>
+    <description>パナソニック ドライヤー イオニティ EH-NE7P-V（ミスティラベンダー・1200W）の仕様。寸法・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Apple製品の違い・比較・充電の数字まとめ｜iPhone・iPad・Apple Watch・AirPodsの前のモデルとの違い｜GEARNOTE</title>
-    <link>https://gearnote.net/apple-guide</link>
-    <guid isPermaLink="true">https://gearnote.net/apple-guide</guid>
-    <description>iPhone・iPad・Mac・Apple Watch・AirPods・周辺機器の、前のモデルとの違い、モデル間の違い、充電の数字を、メーカー仕様にもとづいて並べたページへの入口です。</description>
+    <title>ナノケアドライヤー EH-NA0Kの特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-panasonic-nanocare-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-panasonic-nanocare-dryer</guid>
+    <description>パナソニック ナノケアドライヤー EH-NA0Kの特徴を整理。メリット・デメリット、シャープ IB-WX901・ReFaビューテックとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>飲料の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-drinks</link>
-    <guid isPermaLink="true">https://gearnote.net/category-drinks</guid>
-    <description>ミネラルウォーター・お茶・コーヒー・プロテイン飲料など、特徴をもとに厳選した飲料一覧。各商品ページでは内容量などの仕様と出典を確認できます。迷ったときは、AとBの違いを並べた比較ページから絞り込めます。</description>
+    <title>ReFaビューテックドライヤーの特徴・デメリット・比較｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-beautech-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-beautech-dryer</guid>
+    <description>ReFa ビューテックドライヤー スマートWの特徴を整理。メリット・デメリット、パナソニック ナノケア・シャープ IB-WX901との比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ファッションの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-fashion</link>
-    <guid isPermaLink="true">https://gearnote.net/category-fashion</guid>
-    <description>バッグ・スーツケース・Tシャツ・シューズ・時計など、特徴をもとに厳選したファッションアイテム一覧。寸法、容量、重量、素材、サイズ表など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>ReFa BEAUTECH DRYER SE（リファビューテックドライヤーSE）の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-beautech-dryer-se</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-beautech-dryer-se</guid>
+    <description>ReFa BEAUTECH DRYER SE（リファビューテックドライヤーSE）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>食べ物の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-food</link>
-    <guid isPermaLink="true">https://gearnote.net/category-food</guid>
-    <description>プロテインバー・栄養補助食品、おつまみ・珍味、お菓子・スイーツ、ナッツ・保存食まで、特徴をもとに厳選した食品一覧。内容量や栄養成分、アレルゲンの記載をどこで見るかと、小分類ごとの探し方、購入前の確認リストもまとめています。</description>
+    <title>ReFa HEART DRYER Aira リファハート ドライヤー アイラの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</link>
+    <guid isPermaLink="true">https://gearnote.net/product-refa-heart-dryer-aira-red-re-co-01a</guid>
+    <description>ReFa HEART DRYER Aira リファハート ドライヤー アイラ レッド RE-CO-01Aの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-16）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ゲームの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-games</link>
-    <guid isPermaLink="true">https://gearnote.net/category-games</guid>
-    <description>Nintendo Switch/Switch2・PS5の本体や周辺機器・ソフトなど、特徴をもとに厳選したゲーム関連商品一覧。対応ハードの確認、年齢区分の見方、購入前の確認リスト、AとBの違いを並べた比較ページへの入口もまとめています。</description>
+    <title>SALONIA グロッシーケア ドライヤーの仕様｜サイズ・重量・定格電圧（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-glossy-care-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-glossy-care-dryer</guid>
+    <description>SALONIA サロニア グロッシーケア ドライヤー グレー 【Amazon.co.jp限定】の仕様。サイズ・重量・定格電圧はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-31）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ペット用品の商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-pets</link>
-    <guid isPermaLink="true">https://gearnote.net/category-pets</guid>
-    <description>キャットフード・ドッグフード・トイレ用品・デンタルケアなど、特徴をもとに厳選したペット用品一覧。サイズ、適応体重、内容量、使用上の注意など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>SALONIA スピーディーイオン ドライヤーの仕様｜サイズ・質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-speedy-ion-dryer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-speedy-ion-dryer</guid>
+    <description>SALONIA サロニア スピーディーイオン ドライヤーの仕様。サイズ・質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スポーツ・アウトドアの商品一覧｜GEARNOTE</title>
-    <link>https://gearnote.net/category-sports</link>
-    <guid isPermaLink="true">https://gearnote.net/category-sports</guid>
-    <description>トレーニング器具・ヨガマット・自転車用品・キャンプ用品など、特徴をもとに厳選したスポーツ・アウトドア用品一覧。寸法、重量、耐荷重、防水や規格など、小分類ごとの記載の見方と比較ページへの入口もまとめています。</description>
+    <title>SALONIA スピーディーイオンドライヤー SAL25220XG（シャンパンゴールド）の仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-salonia-speedy-ion-dryer-champagne-gold-sal25220xg</link>
+    <guid isPermaLink="true">https://gearnote.net/product-salonia-speedy-ion-dryer-champagne-gold-sal25220xg</guid>
+    <description>SALONIA スピーディーイオンドライヤー SAL25220XG（シャンパンゴールド）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-19）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>iPhone 18 ProとiPhone 18 Pro Maxの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-iphone-18-pro-vs-iphone-18-pro-max</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-iphone-18-pro-vs-iphone-18-pro-max</guid>
-    <description>iPhone 18 ProとiPhone 18 Pro Maxの違いを、画面サイズ・本体サイズと重量・バッテリー表記の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>SanDisk Extreme microSD UHS-Iカード 256GB の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sandisk-extreme-microsd-256gb-sdsqxh9</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sandisk-extreme-microsd-256gb-sdsqxh9</guid>
+    <description>SanDisk Extreme microSD UHS-Iカード 256GB SDSQXH9-256G-GHQMAの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>PORTERの長財布 カレント・ワンダー・タクティカル・ドローイングの違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-porter-long-wallet-current-vs-wonder-vs-tactical-vs-drawing</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-porter-long-wallet-current-vs-wonder-vs-tactical-vs-drawing</guid>
-    <description>PORTERの長財布 カレント・ワンダー・タクティカル・ドローイングの違いを、サイズ・重量・素材・開閉方式・カードスロットの記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>シャープ ヘアドライヤー IB-P801の仕様｜質量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sharp-ib-p801</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sharp-ib-p801</guid>
+    <description>シャープ ヘアドライヤー IB-P801-B プラズマクラスター 速乾エアロフォルムの仕様。質量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Shokz OpenRunとOpenRun Air 2の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-shokz-openrun-vs-openrun-air-2</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-shokz-openrun-vs-openrun-air-2</guid>
-    <description>Shokz OpenRunとOpenRun Air 2の違いを、再生時間・急速充電・Bluetooth・サウンド技術の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>シャープ IB-WX901の特徴｜大風量ドライヤーの選び方・デメリット｜GEARNOTE</title>
+    <link>https://gearnote.net/product-sharp-ib-wx901</link>
+    <guid isPermaLink="true">https://gearnote.net/product-sharp-ib-wx901</guid>
+    <description>シャープ ヘアドライヤー IB-WX901の特徴を整理。メリット・デメリット、パナソニック ナノケア・ReFaビューテックとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>東芝 単4形ニッケル水素電池(TNH-4ME)とパナソニック eneloop 単4形の違いを比較｜スペック比較｜GEARNOTE</title>
-    <link>https://gearnote.net/compare-toshiba-tnh-4me-vs-eneloop-aaa</link>
-    <guid isPermaLink="true">https://gearnote.net/compare-toshiba-tnh-4me-vs-eneloop-aaa</guid>
-    <description>東芝 単4形ニッケル水素電池(TNH-4ME)とパナソニック eneloop 単4形の違いを、容量・繰り返し回数・充電器の記載で比較。各商品ページの掲載情報をもとに整理しました。</description>
+    <title>Shokz OpenFit Air 2 オープンイヤーイヤホン 耳掛け型 ブラック の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-shokz-openfit-air-2-black</link>
+    <guid isPermaLink="true">https://gearnote.net/product-shokz-openfit-air-2-black</guid>
+    <description>Shokz OpenFit Air 2 オープンイヤーイヤホン 耳掛け型 ブラックの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>データ一覧｜GEARNOTE掲載商品の仕様を1枚の表にまとめたデータ集｜GEARNOTE</title>
-    <link>https://gearnote.net/data</link>
-    <guid isPermaLink="true">https://gearnote.net/data</guid>
-    <description>GEARNOTEに掲載している商品の仕様表の数字を、ジャンルごとに1枚の表にまとめたデータ集です。集計（件数・最小・中央値・最大）、集計方法、CSV、引用の書き方つき。</description>
+    <title>ティファール 衣類スチーマー アクセススチーム コンパクト DT1034J0 折りたたみの仕様｜サイズ・重量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-access-steam-compact-dt1034j0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-access-steam-compact-dt1034j0</guid>
+    <description>ティファール 衣類スチーマー アクセススチーム コンパクト DT1034J0 折りたたみの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヘアドライヤーの仕様一覧｜消費電力・風量・質量・電源コードの長さ（掲載16台）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-hair-dryer</link>
-    <guid isPermaLink="true">https://gearnote.net/data-hair-dryer</guid>
-    <description>GEARNOTEに掲載しているヘアドライヤー16台の、消費電力（W）、風量（m³/分）、質量（g）、電源コードの長さ（m）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>ティファール 衣類スチーマーの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-access-steam-easy-dt7132j0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-access-steam-easy-dt7132j0</guid>
+    <description>ティファール 衣類スチーマー「アクセススチーム イージー ブラック＆ホワイト」DT7132J0【Amazon.co.jp限定】の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>仕様表で数字が見つからない項目｜63ジャンル・1178商品の記載状況レポート｜GEARNOTE</title>
-    <link>https://gearnote.net/data-spec-disclosure</link>
-    <guid isPermaLink="true">https://gearnote.net/data-spec-disclosure</guid>
-    <description>GEARNOTEのデータ一覧63ジャンル・1178商品の仕様表で、条件をそろえた数字が見つかる割合を項目の種類別・ジャンル別に集計しました。CSVつき。</description>
+    <title>ティファール エアココット 24cmの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-aircocotte-24cm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-aircocotte-24cm</guid>
+    <description>ティファール ココット鍋 24cm キャストライン エアココットの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>財布・カードケース・キーケースの仕様一覧｜幅・高さ・奥行・質量（掲載18点）｜GEARNOTE</title>
-    <link>https://gearnote.net/data-wallet</link>
-    <guid isPermaLink="true">https://gearnote.net/data-wallet</guid>
-    <description>GEARNOTEに掲載している財布・カードケース・キーケース18点（長財布／二つ折りなど／カードケース・キーケース・コインケース）の、製品サイズの幅・高さ・奥行（mm）と質量（g）を1枚の表にまとめました。集計方法・CSV・引用の書き方つき。</description>
+    <title>ティファール ブレンドフォース ネオの特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-blendforce-neo-mixer</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-blendforce-neo-mixer</guid>
+    <description>ティファール ミキサー ブレンドフォース ネオ パウエリックス マルチ 1,250mLの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>イヤホン（イヤホン・オーディオ）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-audio-earphones</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-audio-earphones</guid>
-    <description>GEARNOTEに載せているイヤホン（イヤホン・オーディオ）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール 電気ケトル「カフェ ロック コントロール」0.8L ホワイト KO9201JPAの仕様｜サイズ・重量｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-cafe-lock-control-kettle-08l-ko9201jpa</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-cafe-lock-control-kettle-08l-ko9201jpa</guid>
+    <description>ティファール 電気ケトル「カフェ ロック コントロール」0.8L ホワイト KO9201JPAの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-beauty-hair-dryer-iron</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-beauty-hair-dryer-iron</guid>
-    <description>GEARNOTEに載せているヘアドライヤー・ヘアアイロン（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール クックフォーミー エクスプレスの仕様｜サイズ・重量・定格電圧／周波数（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-cookformi-express-pressure-cooker</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-cookformi-express-pressure-cooker</guid>
+    <description>ティファール 電気圧力鍋 クックフォーミー エクスプレス 6Lの仕様。サイズ・重量・定格電圧／周波数はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スキンケア（美容・健康）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-beauty-skincare</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-beauty-skincare</guid>
-    <description>GEARNOTEに載せているスキンケア（美容・健康）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>ティファール コードレススチームアイロン フリームーブ ミニ FV6111J0の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-cordless-steam-iron-free-move-mini-fv6111j0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-cordless-steam-iron-free-move-mini-fv6111j0</guid>
+    <description>ティファール コードレススチームアイロン フリームーブ ミニ FV6111J0 ジェットスチーム最大約80g/分・立ち上がり最短約30秒（低温設定時）の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>バッグ・財布・スーツケース（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-bags-wallets-suitcases</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-bags-wallets-suitcases</guid>
-    <description>GEARNOTEに載せているバッグ・財布・スーツケース（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール 電気ケトル 0.8L 温度調節 9段階 転倒お湯もれロックの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-electric-kettle-appresia-lock-control-ko8608j0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-electric-kettle-appresia-lock-control-ko8608j0</guid>
+    <description>ティファール 電気ケトル 0.8L 温度調節 9段階 転倒お湯もれロック アプレシア ロック コントロール ブラック KO8608J0の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>シューズ・シューケア（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-shoes-shoecare</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-shoes-shoecare</guid>
-    <description>GEARNOTEに載せているシューズ・シューケア（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>ティファール 電気ケトル ジャスティン グレージュ 1.0L KO5J1BJ0の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-electric-kettle-justin-greige-10l-ko5j1bj0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-electric-kettle-justin-greige-10l-ko5j1bj0</guid>
+    <description>ティファール 電気ケトル ジャスティン グレージュ 1.0L KO5J1BJ0の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>Tシャツ・アパレル（ファッション）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-fashion-tshirts-apparel</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-fashion-tshirts-apparel</guid>
-    <description>GEARNOTEに載せているTシャツ・アパレル（ファッション）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール フライパンの特徴・比較｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-frypan-26cm-cranberry-red</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-frypan-26cm-cranberry-red</guid>
+    <description>ティファール フライパン 26cmの特徴を整理。メリット・デメリット、貝印・サーモスとの比較、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>空気清浄・加湿・除湿（生活家電）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-home-air-quality</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-home-air-quality</guid>
-    <description>GEARNOTEに載せている空気清浄・加湿・除湿（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>ティファール 衣類スチーマー ピュアフォース DT8732J0の仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-garment-steamer-pure-force-dt8732j0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-garment-steamer-pure-force-dt8732j0</guid>
+    <description>ティファール 衣類スチーマー ピュアフォース DT8732J0の仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>扇風機・サーキュレーター・暖房器具（生活家電）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-home-fans-circulators</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-home-fans-circulators</guid>
-    <description>GEARNOTEに載せている扇風機・サーキュレーター・暖房器具（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール 赤外線ヒーティング エアフライヤー 6L EY8228J0の仕様｜容量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-infrared-airfryer-6l-ey8228j0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-infrared-airfryer-6l-ey8228j0</guid>
+    <description>ティファール 赤外線ヒーティング エアフライヤー 6L EY8228J0の仕様。容量6L、定格消費電力1,100W、本体重量約4.7kgとメーカー公開情報に記載があります（確認日 2026-11-19）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>洗濯機・衣類ケア家電（生活家電）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-home-laundry-appliances</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-home-laundry-appliances</guid>
-    <description>GEARNOTEに載せている洗濯機・衣類ケア家電（生活家電）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>ティファール 赤外線ヒーティング エアフライヤー ライト 6L EY820AJ0 の仕様｜容量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-infrared-airfryer-lite-6l-ey820aj0</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-infrared-airfryer-lite-6l-ey820aj0</guid>
+    <description>ティファール 赤外線ヒーティング エアフライヤー ライト 6L EY820AJ0の仕様。メーカーページでは容量6L、定格消費電力1,100W、本体重量約3.5kgと記載があります（確認日 2026-11-24）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>掃除機（生活家電）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-home-vacuums</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-home-vacuums</guid>
-    <description>GEARNOTEに載せている掃除機（生活家電）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>ティファール 玉子焼き器 インジニオ・ネオの仕様｜サイズ・重量・容量（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-ingenio-egg-roaster</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-ingenio-egg-roaster</guid>
+    <description>ティファール 取っ手のとれる 玉子焼き インジニオ・ネオ エッグロースターの仕様。サイズ・重量・容量はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-26）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>カメラ（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-smart-cameras</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-smart-cameras</guid>
-    <description>GEARNOTEに載せているカメラ（ガジェット・スマホ・PC）の商品一覧です。選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。寸法や数値、使うときの注意点を、メーカーの記載をもとに確かめたいときの入口です。</description>
+    <title>ティファール インジニオ・ネオ フライパンセット8点 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-ingenio-neo-frypan-set-8pc</guid>
+    <description>ティファール 取っ手のとれる 鍋 フライパンセット 8点（インジニオ・ネオ）の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>スマートフォン・PC（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-smart-smartphone-pc</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-smart-smartphone-pc</guid>
-    <description>GEARNOTEに載せているスマートフォン・PC（ガジェット・スマホ・PC）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール インジニオ・ネオ IHステンレス ウォックパン 26cm L89303 の特徴・選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-ingenio-neo-wok-26cm-ih-stainless-luminere-l89303</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-ingenio-neo-wok-26cm-ih-stainless-luminere-l89303</guid>
+    <description>ティファール インジニオ・ネオ IHステンレス ウォックパン 26cm L89303の特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>テレビ・ストリーミング（ガジェット・スマホ・PC）の商品一覧と見方｜GEARNOTE</title>
-    <link>https://gearnote.net/genre-smart-tv-streaming</link>
-    <guid isPermaLink="true">https://gearnote.net/genre-smart-tv-streaming</guid>
-    <description>GEARNOTEに載せているテレビ・ストリーミング（ガジェット・スマホ・PC）の商品一覧です。比較表、選び方ガイドへの案内と、数字の読み方の注意をまとめています。商品ごとの仕様と出典は各商品ページで確認できます。</description>
+    <title>ティファール 電気ケトル ジャスティン ロックの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-justin-lock-kettle-12l</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-justin-lock-kettle-12l</guid>
+    <description>ティファール 電気ケトル ジャスティン ロック 1.2L ブラックの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>アクションカメラ・360度カメラの選び方ガイド｜画質・手ブレ補正・防水・バッテリーの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-action-camera</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-action-camera</guid>
-    <description>アクションカメラと360度カメラの違い、解像度とフレームレート、センサーサイズ、手ブレ補正、防水表記の条件、バッテリーと記録メディアといった仕様表の見方を、当サイト掲載のDJI Osmo・GoPro・Insta360の記載値とあわせて解説します。</description>
+    <title>ティファール ポップアップトースター メゾンの仕様｜サイズ・重量・消費電力（メーカー公開情報）｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-maison-toaster</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-maison-toaster</guid>
+    <description>ティファール ポップアップトースター メゾンの仕様。サイズ・重量・消費電力はメーカー公開情報に記載があります（メーカー公開情報の確認日 2026-10-12）。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
   <item>
-    <title>ドライヤーの選び方ガイド｜風量・温度・重さ・イオン機能の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-hair-dryer</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-hair-dryer</guid>
-    <description>ヘアドライヤーの風量（㎥/分）・温風温度・重さ・イオン機能・ノズルの見方を、髪の長さや使い方別の考え方とあわせて解説します。機能の説明は仕様の範囲にとどめた内容です。掲載しているドライヤーを仕様の数字で並べた表もあり、出典は各商品ページで確認できます。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ホットプレートの選び方ガイド｜プレートの枚数・サイズと重さ・消費電力・温度調節・お手入れの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-hot-plate</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-hot-plate</guid>
-    <description>ホットプレートのプレートの種類（平面・焼肉・たこ焼き）と枚数、人数に合うサイズ、消費電力と温度調節の範囲、重さと収納、お手入れの条件の読み方を、当サイト掲載のパナソニック・象印・タイガー・山善・BRUNO・レコルトの記載値とあわせて解説します。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ペットのトイレ・猫砂・ペットシーツ・消臭用品の選び方ガイド｜形状・サイズ・内容量・素材・持続期間の見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-pet-toilet-deodorant</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-pet-toilet-deodorant</guid>
-    <description>猫のシステムトイレ、猫砂（ペレット）、ペットシーツ、犬猫兼用のトイレトレー、うんち処理袋、置き型・スプレー式の消臭用品、犬のマナーベルトやおむつパッドについて、形状・サイズ・内容量・素材・持続期間といった仕様表の見方を、当サイト掲載の商品の記載値とあわせて解説します。</description>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>ロボット掃除機の選び方ガイド｜吸引力Pa・ナビゲーション・ステーションの見方｜GEARNOTE</title>
-    <link>https://gearnote.net/guide-robot-vacuum</link>
-    <guid isPermaLink="true">https://gearnote.net/guide-robot-vacuum</guid>
-    <description>ロボット掃除機の吸引力（Pa）、ナビゲーション方式（LiDAR・レーザー）、水拭き機能、自動ゴミ収集ステーション、アプリ連携・Wi-Fi対応といった仕様の見方を、住まい別の考え方とあわせて解説します。</description>
+    <title>ティファール オプティスペース片手鍋の特徴・デメリット｜選び方｜GEARNOTE</title>
+    <link>https://gearnote.net/product-tefal-optispace-saucepan-16cm</link>
+    <guid isPermaLink="true">https://gearnote.net/product-tefal-optispace-saucepan-16cm</guid>
+    <description>ティファール 片手鍋 16cm オプティスペース IHステンレス マルチポットの特徴を整理。メリット・デメリット、こんな人におすすめかをまとめました。</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
   </item>
 </channel>
